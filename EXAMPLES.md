@@ -579,6 +579,336 @@ const queryParams = await auth.getQueryParams({
 });
 ```
 
+## Vonage Conversations Package
+
+### Conversations Class
+
+A client for talking to the Vonage Conversation API.
+
+Create a standalone Conversation client
+
+
+```ts
+import { Conversations } from '@vonage/conversation';
+
+const conversationClient = new Conversations({
+  applicationId: VONAGE_APPLICATION_ID,
+  privateKey: VONAGE_APPLICATION_PRIVATE_KEY_PATH,
+});
+```
+
+Create an Conversation client from the Vonage client
+
+
+```ts
+import { Vonage } from '@vonage/server-client';
+
+const vonage = new Vonage({
+  applicationId: VONAGE_APPLICATION_ID,
+  privateKey: VONAGE_APPLICATION_PRIVATE_KEY_PATH,
+});
+
+const conversationClient = vonage.conversations
+```
+
+
+#### createConversation
+
+Creates a new conversation with the provided details.
+
+Create a new conversation
+
+
+```ts
+const conversation = await conversationClient.createConversation({
+  name: 'My Conversation',
+});
+
+console.log(conversation.id);
+```
+
+#### createEvent
+
+Creates a new event with the provided details.
+
+Create a new event
+
+
+```ts
+const event = await eventClient.createEvent({
+  name: 'My Event',
+});
+
+console.log(event.id);
+```
+
+#### createMember
+
+Creates a new member with the provided details.
+
+Create a new member
+
+
+```ts
+const member = await memberClient.createMember(
+  CONVERSATION_ID,
+  {
+    name: 'My Member',
+  },
+);
+
+console.log(member.id);
+```
+
+#### deleteConversation
+
+Deletes an conversation by its unique identifier.
+
+Delete an conversation
+
+
+```ts
+await conversationClient.deleteConversation(conversation_ID);
+```
+
+#### deleteEvent
+
+Deletes an event by its unique identifier.
+
+Delete an event
+
+
+```ts
+await eventClient.deleteEvent(conversation_ID);
+```
+
+#### getConversation
+
+Retrieves an conversation by its unique identifier.
+
+Retrieve an conversation
+
+
+```ts
+const conversation = await conversationClient.getConversation(conversation_ID);
+console.log(conversation.name);
+```
+
+#### getConversationPage
+
+Retrieves a page of conversations based on filter parameters.
+
+Get a single page of conversations
+
+
+```ts
+const conversations = await conversationClient.getConversationPage({
+  page: 1,
+  size: 10
+});
+
+conversations.conversations.forEach(conversation => {
+  console.log(conversation.name);
+});
+```
+
+#### getEvent
+
+Retrieves an event by its unique identifier.
+
+Retrieve an event
+
+
+```ts
+const event = await eventClient.getEvent(CONVERSATION_ID, event_ID);
+console.log(event.name);
+```
+
+#### getEventPage
+
+Retrieves a page of events based on filter parameters.
+
+Get a single page of events
+
+
+```ts
+const events = await eventClient.getEventPage({
+  page: 1,
+  size: 10
+});
+
+events.events.forEach(event => {
+  console.log(event.name);
+});
+```
+
+#### getMe
+
+This retrieves the member associated with the sub claim on the JWT
+
+Retrieve an member
+
+
+```ts
+const member = await memberClient.getMe(CONVERSATION_ID);
+console.log(member.name);
+```
+
+#### getMember
+
+Retrieves an member by its unique identifier.
+
+Retrieve an member
+
+
+```ts
+const member = await memberClient.getMember(CONVERSATION_ID, MEMBER_ID);
+console.log(member.name);
+```
+
+#### getMemberPage
+
+Retrieves a page of members in a conversation based on filter parameters.
+
+Get a single page of members
+
+
+```ts
+const members = await memberClient.getMemberPage(
+  CONVERSATION_ID,
+  {
+    page: 1,
+    size: 10
+  }
+);
+
+members.members.forEach(member => {
+  console.log(member.name);
+});
+```
+
+#### getUserSessionsPage
+
+Retrieves a page of sessions based on filter parameters.
+
+Get a single page of sessions
+
+
+```ts
+const sessions = await conversationClient.getUserSessionPage(
+  USER_ID,
+  {
+    page: 1,
+    size: 10
+  }
+);
+
+sessions.sessions.forEach(session => {
+  console.log(session.id);
+});
+```
+
+#### listAllConversations
+
+Retrieves all conversations, iterating over paginated results.
+
+List conversations with pagination using an iterator
+
+
+```ts
+for await (const conversation of conversationClient.listAllConversations()) {
+  console.log(conversation.name);
+}
+```
+
+#### listAllEvents
+
+Retrieves all events, iterating over paginated results.
+
+List events with pagination using an iterator
+
+
+```ts
+for await (const event of eventClient.listAllEvents()) {
+  console.log(event.name);
+}
+```
+
+#### listAllMembers
+
+Retrieves all members, iterating over paginated results.
+
+List members with pagination using an iterator
+
+
+```ts
+for await (const member of memberClient.listAllMembers(CONVERSATION_ID)) {
+  console.log(member.name);
+}
+```
+
+#### listAllUserConversations
+
+Retrieves all conversations, for a user
+
+List conversations with pagination using an iterator
+
+
+```ts
+for await (const conversation of conversationClient.listAllUserConversations(USER_ID)) {
+  console.log(conversation.name);
+}
+```
+
+#### listAllUserSessions
+
+Retrieves all session, for a user
+
+List sessions with pagination using an iterator
+
+
+```ts
+for await (const session of conversationClient.listAllUserSessions(USER_ID)) {
+  console.log(session.id);
+}
+```
+
+#### updateConversation
+
+Updates an existing conversation with the provided details.
+
+Update an conversation
+
+
+```ts
+const conversation = await conversationClient.updateConversation({
+  id: conversation_ID,
+  name: 'My Conversation',
+});
+console.log(conversation.name);
+```
+
+#### updateMember
+
+Updates an existing member with the provided details.
+
+Setting the state to left will result in the member leaving the conversation.
+
+```ts
+import { MemberState } from '@vonage/conversation';
+
+const member = await memberClient.updateMember(
+  CONVERSATION_ID,
+  MEMBER_ID,
+  {
+    state: MemberState.LEFT,
+    from: USER_ID,
+  },
+);
+
+console.log(member.name);
+```
+
 ## Vonage Media Package
 
 ### Media Class
