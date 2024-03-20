@@ -1378,8 +1378,8 @@ const { messageUUID } = await messagesClient.send(new MMSVcard({
  to: TO_NUMBER,
  from: FROM_NUMBER,
  vcard: {
-   name: 'John Doe',
-   phoneNumber: '15555555555',
+   url: 'https://example.com/vcard.vcf',
+   caption: 'Download my contact information',
  },
  clientRef: 'my-personal-reference',
 }));
@@ -1570,6 +1570,25 @@ const { messageUUID } = await messagesClient.send(new SMS({
  from: FROM_NUMBER,
  text: 'Hello world',
  clientRef: 'my-personal-reference',
+}));
+
+console.log(`Message sent successfully with UUID ${messageUUID}`);
+```
+
+Send SMS with entity ID and content ID
+
+```ts
+import { SMS } from '@vonage/messages';
+
+const { messageUUID } = await messagesClient.send(new SMS({
+ to: TO_NUMBER,
+ from: FROM_NUMBER,
+ text: 'Hello world',
+ clientRef: 'my-personal-reference',
+ sms: {
+   entityId: 'MyEntityID',
+   contentId: 'MyContentID'
+ }
 }));
 
 console.log(`Message sent successfully with UUID ${messageUUID}`);
