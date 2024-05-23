@@ -126,7 +126,7 @@ Use this insight to check the fraud score associated with a phone number.
 
 ###### Source
 
-[number-insight-v2/lib/enums/insight.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/insight.ts#L8)
+[number-insight-v2/lib/enums/insight.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/insight.ts#L8)
 
 ##### SIM\_SWAP
 
@@ -136,7 +136,7 @@ Use this insight to check if a SIM swap has occurred for a phone number in the l
 
 ###### Source
 
-[number-insight-v2/lib/enums/insight.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/insight.ts#L13)
+[number-insight-v2/lib/enums/insight.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/insight.ts#L13)
 
 ***
 
@@ -154,7 +154,7 @@ Represents a high risk score.
 
 ###### Source
 
-[number-insight-v2/lib/enums/label.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/label.ts#L18)
+[number-insight-v2/lib/enums/label.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/label.ts#L18)
 
 ##### LOW
 
@@ -164,7 +164,7 @@ Represents a low risk score.
 
 ###### Source
 
-[number-insight-v2/lib/enums/label.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/label.ts#L8)
+[number-insight-v2/lib/enums/label.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/label.ts#L8)
 
 ##### MEDIUM
 
@@ -174,7 +174,7 @@ Represents a medium risk score.
 
 ###### Source
 
-[number-insight-v2/lib/enums/label.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/label.ts#L13)
+[number-insight-v2/lib/enums/label.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/label.ts#L13)
 
 ***
 
@@ -192,7 +192,7 @@ Indicates that it is recommended to allow the action based on the risk score.
 
 ###### Source
 
-[number-insight-v2/lib/enums/riskRecommendation.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L8)
+[number-insight-v2/lib/enums/riskRecommendation.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L8)
 
 ##### BLOCK
 
@@ -202,7 +202,7 @@ Indicates that it is recommended to block the action based on the risk score.
 
 ###### Source
 
-[number-insight-v2/lib/enums/riskRecommendation.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L18)
+[number-insight-v2/lib/enums/riskRecommendation.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L18)
 
 ##### FLAG
 
@@ -212,7 +212,7 @@ Indicates that it is recommended to flag the action based on the risk score.
 
 ###### Source
 
-[number-insight-v2/lib/enums/riskRecommendation.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L13)
+[number-insight-v2/lib/enums/riskRecommendation.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L13)
 
 ***
 
@@ -230,7 +230,7 @@ Indicates that the operation has been completed successfully.
 
 ###### Source
 
-[number-insight-v2/lib/enums/status.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/status.ts#L8)
+[number-insight-v2/lib/enums/status.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/status.ts#L8)
 
 ##### FAILED
 
@@ -240,7 +240,7 @@ Indicates that the operation has failed.
 
 ###### Source
 
-[number-insight-v2/lib/enums/status.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/enums/status.ts#L13)
+[number-insight-v2/lib/enums/status.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/enums/status.ts#L13)
 
 ## Classes
 
@@ -311,7 +311,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[number-insight-v2/lib/numberInsightV2.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/numberInsightV2.ts#L9)
+[number-insight-v2/lib/numberInsightV2.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/numberInsightV2.ts#L9)
 
 ##### config
 
@@ -432,7 +432,7 @@ console.log(`Fraud score: ${score.riskScore}`);
 
 ###### Source
 
-[number-insight-v2/lib/numberInsightV2.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/numberInsightV2.ts#L60)
+[number-insight-v2/lib/numberInsightV2.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/numberInsightV2.ts#L60)
 
 ##### parseResponse()
 
@@ -832,7 +832,7 @@ The type of lookup used in the request. Currently always 'phone'.
 
 #### Source
 
-[number-insight-v2/lib/types/fraudCheck.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/types/fraudCheck.ts#L8)
+[number-insight-v2/lib/types/fraudCheck.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/types/fraudCheck.ts#L8)
 
 ***
 
@@ -865,7 +865,7 @@ The type of lookup used in the request. Currently always 'phone'.
 
 #### Source
 
-[number-insight-v2/lib/types/parameters/fraudParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/types/parameters/fraudParameters.ts#L6)
+[number-insight-v2/lib/types/parameters/fraudParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/types/parameters/fraudParameters.ts#L6)
 
 ***
 
@@ -903,7 +903,7 @@ The type of lookup used in the request. Currently always 'phone'.
 
 #### Source
 
-[number-insight-v2/lib/types/requests/fraudCheckRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/types/requests/fraudCheckRequest.ts#L10)
+[number-insight-v2/lib/types/requests/fraudCheckRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/types/requests/fraudCheckRequest.ts#L10)
 
 ***
 
@@ -940,7 +940,7 @@ The response data for the 'sim_swap' insight operation.
 
 #### Source
 
-[number-insight-v2/lib/types/responses/fraudCheckResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/types/responses/fraudCheckResponse.ts#L12)
+[number-insight-v2/lib/types/responses/fraudCheckResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/types/responses/fraudCheckResponse.ts#L12)
 
 ***
 
@@ -981,7 +981,7 @@ Must be one of the values from the 'Status' enum.
 
 #### Source
 
-[number-insight-v2/lib/types/fraudScore.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/types/fraudScore.ts#L6)
+[number-insight-v2/lib/types/fraudScore.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/types/fraudScore.ts#L6)
 
 ***
 
@@ -1013,7 +1013,7 @@ Score derived from evaluating fraud-related data associated with the phone numbe
 
 #### Source
 
-[number-insight-v2/lib/types/responses/fraudScoreResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/types/responses/fraudScoreResponse.ts#L11)
+[number-insight-v2/lib/types/responses/fraudScoreResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/types/responses/fraudScoreResponse.ts#L11)
 
 ***
 
@@ -1047,7 +1047,7 @@ Included if insights included 'fraud_score'.
 
 #### Source
 
-[number-insight-v2/lib/types/phoneInfo.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/types/phoneInfo.ts#L4)
+[number-insight-v2/lib/types/phoneInfo.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/types/phoneInfo.ts#L4)
 
 ***
 
@@ -1080,4 +1080,4 @@ Returned only if the sim swap check succeeds.
 
 #### Source
 
-[number-insight-v2/lib/types/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insight-v2/lib/types/simSwap.ts#L6)
+[number-insight-v2/lib/types/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insight-v2/lib/types/simSwap.ts#L6)

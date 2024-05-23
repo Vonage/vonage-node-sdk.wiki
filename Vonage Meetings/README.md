@@ -162,7 +162,7 @@ Event type for the end of recording.
 
 ###### Source
 
-[meetings/lib/enums/eventTypes.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/eventTypes.ts#L28)
+[meetings/lib/enums/eventTypes.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/eventTypes.ts#L28)
 
 ##### RECORDING\_READY
 
@@ -172,7 +172,7 @@ Event type for a recording that is ready.
 
 ###### Source
 
-[meetings/lib/enums/eventTypes.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/eventTypes.ts#L33)
+[meetings/lib/enums/eventTypes.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/eventTypes.ts#L33)
 
 ##### RECORDING\_STARTED
 
@@ -182,7 +182,7 @@ Event type for the start of recording.
 
 ###### Source
 
-[meetings/lib/enums/eventTypes.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/eventTypes.ts#L23)
+[meetings/lib/enums/eventTypes.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/eventTypes.ts#L23)
 
 ##### ROOM\_EXPIRED
 
@@ -192,7 +192,7 @@ Event type for a room that has expired.
 
 ###### Source
 
-[meetings/lib/enums/eventTypes.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/eventTypes.ts#L8)
+[meetings/lib/enums/eventTypes.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/eventTypes.ts#L8)
 
 ##### SESSION\_ENDED
 
@@ -202,7 +202,7 @@ Event type for the end of a session.
 
 ###### Source
 
-[meetings/lib/enums/eventTypes.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/eventTypes.ts#L18)
+[meetings/lib/enums/eventTypes.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/eventTypes.ts#L18)
 
 ##### SESSION\_PARTICIPANT\_JOINED
 
@@ -212,7 +212,7 @@ Event type for a participant joining a session.
 
 ###### Source
 
-[meetings/lib/enums/eventTypes.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/eventTypes.ts#L38)
+[meetings/lib/enums/eventTypes.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/eventTypes.ts#L38)
 
 ##### SESSION\_PARTICIPANT\_LEFT
 
@@ -222,7 +222,7 @@ Event type for a participant leaving a session.
 
 ###### Source
 
-[meetings/lib/enums/eventTypes.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/eventTypes.ts#L43)
+[meetings/lib/enums/eventTypes.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/eventTypes.ts#L43)
 
 ##### SESSION\_STARTED
 
@@ -232,7 +232,7 @@ Event type for the start of a session.
 
 ###### Source
 
-[meetings/lib/enums/eventTypes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/eventTypes.ts#L13)
+[meetings/lib/enums/eventTypes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/eventTypes.ts#L13)
 
 ***
 
@@ -250,7 +250,7 @@ Participants can join only after the owner has joined.
 
 ###### Source
 
-[meetings/lib/enums/joinType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/joinType.ts#L13)
+[meetings/lib/enums/joinType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/joinType.ts#L13)
 
 ##### EXPLICIT\_APPROVAL
 
@@ -260,7 +260,7 @@ Participants need explicit approval from the host to join.
 
 ###### Source
 
-[meetings/lib/enums/joinType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/joinType.ts#L18)
+[meetings/lib/enums/joinType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/joinType.ts#L18)
 
 ##### NONE
 
@@ -270,7 +270,7 @@ No approval is required for participants to join.
 
 ###### Source
 
-[meetings/lib/enums/joinType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/joinType.ts#L8)
+[meetings/lib/enums/joinType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/joinType.ts#L8)
 
 ***
 
@@ -288,7 +288,7 @@ Colored logo.
 
 ###### Source
 
-[meetings/lib/enums/logoType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/logoType.ts#L13)
+[meetings/lib/enums/logoType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/logoType.ts#L13)
 
 ##### FAVICON
 
@@ -298,7 +298,7 @@ Favicon logo.
 
 ###### Source
 
-[meetings/lib/enums/logoType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/logoType.ts#L18)
+[meetings/lib/enums/logoType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/logoType.ts#L18)
 
 ##### WHITE
 
@@ -308,7 +308,7 @@ White logo.
 
 ###### Source
 
-[meetings/lib/enums/logoType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/logoType.ts#L8)
+[meetings/lib/enums/logoType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/logoType.ts#L8)
 
 ***
 
@@ -327,7 +327,7 @@ An instant meeting is active for a limited duration.
 
 ###### Source
 
-[meetings/lib/enums/meetingType.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/meetingType.ts#L9)
+[meetings/lib/enums/meetingType.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/meetingType.ts#L9)
 
 ##### LONG\_TERM
 
@@ -338,7 +338,7 @@ A long-term meeting can last for an extended period.
 
 ###### Source
 
-[meetings/lib/enums/meetingType.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/meetingType.ts#L15)
+[meetings/lib/enums/meetingType.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/meetingType.ts#L15)
 
 ***
 
@@ -356,7 +356,7 @@ Default microphone state.
 
 ###### Source
 
-[meetings/lib/enums/microphoneState.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/microphoneState.ts#L18)
+[meetings/lib/enums/microphoneState.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/microphoneState.ts#L18)
 
 ##### OFF
 
@@ -366,7 +366,7 @@ Microphone is turned off.
 
 ###### Source
 
-[meetings/lib/enums/microphoneState.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/microphoneState.ts#L13)
+[meetings/lib/enums/microphoneState.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/microphoneState.ts#L13)
 
 ##### ON
 
@@ -376,7 +376,7 @@ Microphone is turned on.
 
 ###### Source
 
-[meetings/lib/enums/microphoneState.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/microphoneState.ts#L8)
+[meetings/lib/enums/microphoneState.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/microphoneState.ts#L8)
 
 ***
 
@@ -394,7 +394,7 @@ Recording is paused.
 
 ###### Source
 
-[meetings/lib/enums/recordingStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/recordingStatus.ts#L18)
+[meetings/lib/enums/recordingStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/recordingStatus.ts#L18)
 
 ##### STARTED
 
@@ -404,7 +404,7 @@ Recording has started.
 
 ###### Source
 
-[meetings/lib/enums/recordingStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/recordingStatus.ts#L8)
+[meetings/lib/enums/recordingStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/recordingStatus.ts#L8)
 
 ##### STOPPED
 
@@ -414,7 +414,7 @@ Recording has stopped.
 
 ###### Source
 
-[meetings/lib/enums/recordingStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/recordingStatus.ts#L13)
+[meetings/lib/enums/recordingStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/recordingStatus.ts#L13)
 
 ##### UPLOADED
 
@@ -424,7 +424,7 @@ Recording has been uploaded.
 
 ###### Source
 
-[meetings/lib/enums/recordingStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/recordingStatus.ts#L23)
+[meetings/lib/enums/recordingStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/recordingStatus.ts#L23)
 
 ***
 
@@ -442,7 +442,7 @@ Default language for the room.
 
 ###### Source
 
-[meetings/lib/enums/roomLanguage.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/roomLanguage.ts#L8)
+[meetings/lib/enums/roomLanguage.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/roomLanguage.ts#L8)
 
 ##### EN
 
@@ -452,7 +452,7 @@ English language.
 
 ###### Source
 
-[meetings/lib/enums/roomLanguage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/roomLanguage.ts#L13)
+[meetings/lib/enums/roomLanguage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/roomLanguage.ts#L13)
 
 ##### ES
 
@@ -462,7 +462,7 @@ Spanish language.
 
 ###### Source
 
-[meetings/lib/enums/roomLanguage.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/roomLanguage.ts#L23)
+[meetings/lib/enums/roomLanguage.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/roomLanguage.ts#L23)
 
 ##### HE
 
@@ -472,7 +472,7 @@ Hebrew language.
 
 ###### Source
 
-[meetings/lib/enums/roomLanguage.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/roomLanguage.ts#L18)
+[meetings/lib/enums/roomLanguage.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/roomLanguage.ts#L18)
 
 ##### IT
 
@@ -482,7 +482,7 @@ Italian language.
 
 ###### Source
 
-[meetings/lib/enums/roomLanguage.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/roomLanguage.ts#L33)
+[meetings/lib/enums/roomLanguage.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/roomLanguage.ts#L33)
 
 ##### PT
 
@@ -492,7 +492,7 @@ Portuguese language.
 
 ###### Source
 
-[meetings/lib/enums/roomLanguage.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/roomLanguage.ts#L28)
+[meetings/lib/enums/roomLanguage.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/roomLanguage.ts#L28)
 
 ***
 
@@ -510,7 +510,7 @@ Theme domain for Vonage Business Communications
 
 ###### Source
 
-[meetings/lib/enums/themeDomain.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/themeDomain.ts#L13)
+[meetings/lib/enums/themeDomain.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/themeDomain.ts#L13)
 
 ##### VCP
 
@@ -520,7 +520,7 @@ Theme domain for Vonage Cloud Platform
 
 ###### Source
 
-[meetings/lib/enums/themeDomain.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/enums/themeDomain.ts#L8)
+[meetings/lib/enums/themeDomain.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/enums/themeDomain.ts#L8)
 
 ## Classes
 
@@ -592,7 +592,7 @@ Used to keep the form boundary consistent when uploading files
 
 ###### Source
 
-[meetings/lib/meetings.ts:87](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L87)
+[meetings/lib/meetings.ts:87](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L87)
 
 ##### ROOM\_WRITE\_KEYS
 
@@ -602,7 +602,7 @@ List of properties from the room that can be written
 
 ###### Source
 
-[meetings/lib/meetings.ts:92](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L92)
+[meetings/lib/meetings.ts:92](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L92)
 
 ##### THEME\_WRITE\_KEYS
 
@@ -612,7 +612,7 @@ List of properties from the theme that can be written
 
 ###### Source
 
-[meetings/lib/meetings.ts:114](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L114)
+[meetings/lib/meetings.ts:114](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L114)
 
 ##### auth
 
@@ -640,7 +640,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[meetings/lib/meetings.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L82)
+[meetings/lib/meetings.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L82)
 
 ##### config
 
@@ -696,7 +696,7 @@ If the upload URL retrieval fails or encounters an error.
 
 ###### Source
 
-[meetings/lib/meetings.ts:765](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L765)
+[meetings/lib/meetings.ts:765](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L765)
 
 ##### \_uploadToAws()
 
@@ -726,7 +726,7 @@ If the upload fails or encounters an error.
 
 ###### Source
 
-[meetings/lib/meetings.ts:722](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L722)
+[meetings/lib/meetings.ts:722](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L722)
 
 ##### addAuthenticationToRequest()
 
@@ -788,7 +788,7 @@ console.log(`Created room with ID ${room.id}`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:245](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L245)
+[meetings/lib/meetings.ts:245](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L245)
 
 ##### createTheme()
 
@@ -824,7 +824,7 @@ console.log(`Created theme with ID ${theme.id}`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:496](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L496)
+[meetings/lib/meetings.ts:496](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L496)
 
 ##### deleteRecording()
 
@@ -855,7 +855,7 @@ console.log(`Recording with ID ${recordingId} has been deleted`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:363](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L363)
+[meetings/lib/meetings.ts:363](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L363)
 
 ##### deleteTheme()
 
@@ -890,7 +890,7 @@ console.log(`Theme with ID ${themeId} has been deleted`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:469](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L469)
+[meetings/lib/meetings.ts:469](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L469)
 
 ##### getDialInNumbers()
 
@@ -920,7 +920,7 @@ for await (const number of meetingsClient.getDialInNumbers()) {
 
 ###### Source
 
-[meetings/lib/meetings.ts:386](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L386)
+[meetings/lib/meetings.ts:386](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L386)
 
 ##### getRecording()
 
@@ -952,7 +952,7 @@ console.log(`Recording ${recording.id} ended at ${recording.endedAt}`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:306](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L306)
+[meetings/lib/meetings.ts:306](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L306)
 
 ##### getRoom()
 
@@ -986,7 +986,7 @@ console.log(`Room ${room.id} has ${room.recordings} recordings`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L218)
+[meetings/lib/meetings.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L218)
 
 ##### getRoomPage()
 
@@ -1026,7 +1026,7 @@ console.log(`There are ${resp.pageSize} meeting rooms per page`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:190](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L190)
+[meetings/lib/meetings.ts:190](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L190)
 
 ##### getRooms()
 
@@ -1062,7 +1062,7 @@ for await (const room of meetingsClient.getRooms()) {
 
 ###### Source
 
-[meetings/lib/meetings.ts:140](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L140)
+[meetings/lib/meetings.ts:140](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L140)
 
 ##### getRoomsForTheme()
 
@@ -1102,7 +1102,7 @@ for await (const room of meetingsClient.getRoomsForTheme('my-theme-id')) {
 
 ###### Source
 
-[meetings/lib/meetings.ts:564](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L564)
+[meetings/lib/meetings.ts:564](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L564)
 
 ##### getRoomsForThemePage()
 
@@ -1146,7 +1146,7 @@ console.log(`There are ${resp.pageSize} meeting rooms per page`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:613](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L613)
+[meetings/lib/meetings.ts:613](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L613)
 
 ##### getSessionRecordings()
 
@@ -1185,7 +1185,7 @@ for await (const recording of meetingsClient.getSessionRecordings('my-session-id
 
 ###### Source
 
-[meetings/lib/meetings.ts:335](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L335)
+[meetings/lib/meetings.ts:335](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L335)
 
 ##### getTheme()
 
@@ -1216,7 +1216,7 @@ console.log(`Theme ${theme.themeName} has ID ${theme.id}`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:446](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L446)
+[meetings/lib/meetings.ts:446](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L446)
 
 ##### getThemes()
 
@@ -1245,7 +1245,7 @@ for await (const theme of meetingsClient.getThemes()) {
 
 ###### Source
 
-[meetings/lib/meetings.ts:419](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L419)
+[meetings/lib/meetings.ts:419](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L419)
 
 ##### parseResponse()
 
@@ -1632,7 +1632,7 @@ console.log(`Default theme has been set`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:639](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L639)
+[meetings/lib/meetings.ts:639](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L639)
 
 ##### updateRoom()
 
@@ -1672,7 +1672,7 @@ console.log(`Updated room with ID ${room.id}`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:277](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L277)
+[meetings/lib/meetings.ts:277](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L277)
 
 ##### updateTheme()
 
@@ -1712,7 +1712,7 @@ console.log(`Updated theme with ID ${theme.id}`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:528](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L528)
+[meetings/lib/meetings.ts:528](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L528)
 
 ##### uploadIcon()
 
@@ -1765,7 +1765,7 @@ console.log(`Icon has been uploaded`);
 
 ###### Source
 
-[meetings/lib/meetings.ts:676](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/meetings.ts#L676)
+[meetings/lib/meetings.ts:676](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/meetings.ts#L676)
 
 ## Interfaces
 
@@ -1793,7 +1793,7 @@ The duration of the recording in seconds.
 
 ###### Source
 
-[meetings/lib/types/events/recordingEndedEvent.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingEndedEvent.ts#L39)
+[meetings/lib/types/events/recordingEndedEvent.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingEndedEvent.ts#L39)
 
 ##### ~~ended\_at~~
 
@@ -1807,7 +1807,7 @@ The date and time when the recording ended.
 
 ###### Source
 
-[meetings/lib/types/events/recordingEndedEvent.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingEndedEvent.ts#L34)
+[meetings/lib/types/events/recordingEndedEvent.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingEndedEvent.ts#L34)
 
 ##### ~~event~~
 
@@ -1821,7 +1821,7 @@ The type of event, which is 'recording:ended'.
 
 ###### Source
 
-[meetings/lib/types/events/recordingEndedEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingEndedEvent.ts#L14)
+[meetings/lib/types/events/recordingEndedEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingEndedEvent.ts#L14)
 
 ##### ~~recording\_id~~
 
@@ -1835,7 +1835,7 @@ The unique identifier for the recording.
 
 ###### Source
 
-[meetings/lib/types/events/recordingEndedEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingEndedEvent.ts#L19)
+[meetings/lib/types/events/recordingEndedEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingEndedEvent.ts#L19)
 
 ##### ~~session\_id~~
 
@@ -1849,7 +1849,7 @@ The unique identifier for the session associated with the recording.
 
 ###### Source
 
-[meetings/lib/types/events/recordingEndedEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingEndedEvent.ts#L24)
+[meetings/lib/types/events/recordingEndedEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingEndedEvent.ts#L24)
 
 ##### ~~started\_at~~
 
@@ -1863,7 +1863,7 @@ The date and time when the recording started.
 
 ###### Source
 
-[meetings/lib/types/events/recordingEndedEvent.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingEndedEvent.ts#L29)
+[meetings/lib/types/events/recordingEndedEvent.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingEndedEvent.ts#L29)
 
 ***
 
@@ -1891,7 +1891,7 @@ The duration of the recording in seconds.
 
 ###### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L44)
+[meetings/lib/types/events/recordingReadyEvent.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L44)
 
 ##### ~~ended\_at~~
 
@@ -1905,7 +1905,7 @@ The date and time when the recording ended.
 
 ###### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L39)
+[meetings/lib/types/events/recordingReadyEvent.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L39)
 
 ##### ~~event~~
 
@@ -1919,7 +1919,7 @@ The type of event, which is 'recording:ready'.
 
 ###### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L14)
+[meetings/lib/types/events/recordingReadyEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L14)
 
 ##### ~~recording\_id~~
 
@@ -1933,7 +1933,7 @@ The unique identifier for the recording.
 
 ###### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L19)
+[meetings/lib/types/events/recordingReadyEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L19)
 
 ##### ~~room\_id~~
 
@@ -1947,7 +1947,7 @@ The unique identifier for the room associated with the recording.
 
 ###### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L29)
+[meetings/lib/types/events/recordingReadyEvent.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L29)
 
 ##### ~~session\_id~~
 
@@ -1961,7 +1961,7 @@ The unique identifier for the session associated with the recording.
 
 ###### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L24)
+[meetings/lib/types/events/recordingReadyEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L24)
 
 ##### ~~started\_at~~
 
@@ -1975,7 +1975,7 @@ The date and time when the recording started.
 
 ###### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L34)
+[meetings/lib/types/events/recordingReadyEvent.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L34)
 
 ##### ~~url~~
 
@@ -1989,7 +1989,7 @@ The URL where the recording can be accessed.
 
 ###### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L49)
+[meetings/lib/types/events/recordingReadyEvent.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L49)
 
 ***
 
@@ -2017,7 +2017,7 @@ The type of event, which is 'recording:started'.
 
 ###### Source
 
-[meetings/lib/types/events/recordingStartedEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingStartedEvent.ts#L14)
+[meetings/lib/types/events/recordingStartedEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingStartedEvent.ts#L14)
 
 ##### ~~recording\_id~~
 
@@ -2031,7 +2031,7 @@ The unique identifier for the recording.
 
 ###### Source
 
-[meetings/lib/types/events/recordingStartedEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingStartedEvent.ts#L19)
+[meetings/lib/types/events/recordingStartedEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingStartedEvent.ts#L19)
 
 ##### ~~session\_id~~
 
@@ -2045,7 +2045,7 @@ The unique identifier for the session associated with the recording.
 
 ###### Source
 
-[meetings/lib/types/events/recordingStartedEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingStartedEvent.ts#L24)
+[meetings/lib/types/events/recordingStartedEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingStartedEvent.ts#L24)
 
 ***
 
@@ -2073,7 +2073,7 @@ The date and time when the room was created, expressed in ISO 8601 format.
 
 ###### Source
 
-[meetings/lib/types/events/roomExpiredEvent.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/roomExpiredEvent.ts#L35)
+[meetings/lib/types/events/roomExpiredEvent.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/roomExpiredEvent.ts#L35)
 
 ##### ~~event~~
 
@@ -2087,7 +2087,7 @@ The type of event, which is 'room:expired'.
 
 ###### Source
 
-[meetings/lib/types/events/roomExpiredEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/roomExpiredEvent.ts#L14)
+[meetings/lib/types/events/roomExpiredEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/roomExpiredEvent.ts#L14)
 
 ##### ~~expires\_at~~
 
@@ -2102,7 +2102,7 @@ The value must be greater than 10 minutes from now.
 
 ###### Source
 
-[meetings/lib/types/events/roomExpiredEvent.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/roomExpiredEvent.ts#L30)
+[meetings/lib/types/events/roomExpiredEvent.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/roomExpiredEvent.ts#L30)
 
 ##### ~~room\_id~~
 
@@ -2116,7 +2116,7 @@ The unique identifier for the room.
 
 ###### Source
 
-[meetings/lib/types/events/roomExpiredEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/roomExpiredEvent.ts#L19)
+[meetings/lib/types/events/roomExpiredEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/roomExpiredEvent.ts#L19)
 
 ##### ~~room\_type~~
 
@@ -2130,7 +2130,7 @@ The type of meeting associated with the room.
 
 ###### Source
 
-[meetings/lib/types/events/roomExpiredEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/roomExpiredEvent.ts#L24)
+[meetings/lib/types/events/roomExpiredEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/roomExpiredEvent.ts#L24)
 
 ***
 
@@ -2158,7 +2158,7 @@ The date and time when the session ended.
 
 ###### Source
 
-[meetings/lib/types/events/sessionEndedEvent.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionEndedEvent.ts#L34)
+[meetings/lib/types/events/sessionEndedEvent.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionEndedEvent.ts#L34)
 
 ##### ~~event~~
 
@@ -2172,7 +2172,7 @@ The type of event, which is 'session:ended'.
 
 ###### Source
 
-[meetings/lib/types/events/sessionEndedEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionEndedEvent.ts#L14)
+[meetings/lib/types/events/sessionEndedEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionEndedEvent.ts#L14)
 
 ##### ~~room\_id~~
 
@@ -2186,7 +2186,7 @@ The unique identifier for the room associated with the session.
 
 ###### Source
 
-[meetings/lib/types/events/sessionEndedEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionEndedEvent.ts#L24)
+[meetings/lib/types/events/sessionEndedEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionEndedEvent.ts#L24)
 
 ##### ~~session\_id~~
 
@@ -2200,7 +2200,7 @@ The unique identifier for the session.
 
 ###### Source
 
-[meetings/lib/types/events/sessionEndedEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionEndedEvent.ts#L19)
+[meetings/lib/types/events/sessionEndedEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionEndedEvent.ts#L19)
 
 ##### ~~started\_at~~
 
@@ -2214,7 +2214,7 @@ The date and time when the session started.
 
 ###### Source
 
-[meetings/lib/types/events/sessionEndedEvent.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionEndedEvent.ts#L29)
+[meetings/lib/types/events/sessionEndedEvent.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionEndedEvent.ts#L29)
 
 ***
 
@@ -2242,7 +2242,7 @@ The type of event, which is 'session:started'.
 
 ###### Source
 
-[meetings/lib/types/events/sessionStartedEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionStartedEvent.ts#L14)
+[meetings/lib/types/events/sessionStartedEvent.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionStartedEvent.ts#L14)
 
 ##### ~~room\_id~~
 
@@ -2256,7 +2256,7 @@ The unique identifier for the room associated with the session.
 
 ###### Source
 
-[meetings/lib/types/events/sessionStartedEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionStartedEvent.ts#L24)
+[meetings/lib/types/events/sessionStartedEvent.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionStartedEvent.ts#L24)
 
 ##### ~~session\_id~~
 
@@ -2270,7 +2270,7 @@ The unique identifier for the session.
 
 ###### Source
 
-[meetings/lib/types/events/sessionStartedEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionStartedEvent.ts#L19)
+[meetings/lib/types/events/sessionStartedEvent.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionStartedEvent.ts#L19)
 
 ##### ~~started\_at~~
 
@@ -2284,7 +2284,7 @@ The date and time when the session started.
 
 ###### Source
 
-[meetings/lib/types/events/sessionStartedEvent.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionStartedEvent.ts#L29)
+[meetings/lib/types/events/sessionStartedEvent.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionStartedEvent.ts#L29)
 
 ## Type Aliases
 
@@ -2328,7 +2328,7 @@ Indicates if whiteboard feature is available in the UI.
 
 #### Source
 
-[meetings/lib/types/availableFeatures.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/availableFeatures.ts#L4)
+[meetings/lib/types/availableFeatures.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/availableFeatures.ts#L4)
 
 ***
 
@@ -2377,7 +2377,7 @@ Determine if the whiteboard feature is available in the UI.
 
 #### Source
 
-[meetings/lib/types/response/meetingRoomResponse.ts:69](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/meetingRoomResponse.ts#L69)
+[meetings/lib/types/response/meetingRoomResponse.ts:69](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/meetingRoomResponse.ts#L69)
 
 ***
 
@@ -2414,7 +2414,7 @@ Callback URL for sessions events, overrides application-level sessions callback 
 
 #### Source
 
-[meetings/lib/types/response/meetingRoomResponse.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/meetingRoomResponse.ts#L45)
+[meetings/lib/types/response/meetingRoomResponse.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/meetingRoomResponse.ts#L45)
 
 ***
 
@@ -2446,7 +2446,7 @@ The ID of the default theme.
 
 #### Source
 
-[meetings/lib/types/response/defaultThemeResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/defaultThemeResponse.ts#L4)
+[meetings/lib/types/response/defaultThemeResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/defaultThemeResponse.ts#L4)
 
 ***
 
@@ -2478,7 +2478,7 @@ The phone number for dialing in.
 
 #### Source
 
-[meetings/lib/types/dialInNumber.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/dialInNumber.ts#L4)
+[meetings/lib/types/dialInNumber.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/dialInNumber.ts#L4)
 
 ***
 
@@ -2503,7 +2503,7 @@ The default microphone state for users in the pre-join screen of this room.
 
 #### Source
 
-[meetings/lib/types/response/meetingRoomResponse.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/meetingRoomResponse.ts#L31)
+[meetings/lib/types/response/meetingRoomResponse.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/meetingRoomResponse.ts#L31)
 
 ***
 
@@ -2637,7 +2637,7 @@ The desired language of the UI.
 
 #### Source
 
-[meetings/lib/types/meetingRoom.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/meetingRoom.ts#L14)
+[meetings/lib/types/meetingRoom.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/meetingRoom.ts#L14)
 
 ***
 
@@ -2669,7 +2669,7 @@ The total number of meeting rooms across all pages.
 
 #### Source
 
-[meetings/lib/types/response/meetingRoomPageResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/meetingRoomPageResponse.ts#L7)
+[meetings/lib/types/response/meetingRoomPageResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/meetingRoomPageResponse.ts#L7)
 
 ***
 
@@ -2701,7 +2701,7 @@ The starting identifier for filtering meeting rooms.
 
 #### Source
 
-[meetings/lib/types/meetingRoomParams.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/meetingRoomParams.ts#L4)
+[meetings/lib/types/meetingRoomParams.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/meetingRoomParams.ts#L4)
 
 ***
 
@@ -2812,7 +2812,7 @@ User interface settings for the meeting room.
 
 #### Source
 
-[meetings/lib/types/response/meetingRoomResponse.ts:117](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/meetingRoomResponse.ts#L117)
+[meetings/lib/types/response/meetingRoomResponse.ts:117](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/meetingRoomResponse.ts#L117)
 
 ***
 
@@ -2862,7 +2862,7 @@ The URL where the recording can be accessed.
 
 #### Source
 
-[meetings/lib/types/recording.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/recording.ts#L6)
+[meetings/lib/types/recording.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/recording.ts#L6)
 
 ***
 
@@ -2917,7 +2917,7 @@ The date and time when the recording started.
 
 #### Source
 
-[meetings/lib/types/events/recordingEndedEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingEndedEvent.ts#L10)
+[meetings/lib/types/events/recordingEndedEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingEndedEvent.ts#L10)
 
 ***
 
@@ -2943,7 +2943,7 @@ Indicates whether recording should be limited to the owner's screen or any share
 
 #### Source
 
-[meetings/lib/types/recordingOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/recordingOptions.ts#L4)
+[meetings/lib/types/recordingOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/recordingOptions.ts#L4)
 
 ***
 
@@ -2974,7 +2974,7 @@ Indicates whether to record only the owner's screen or any shared screen during 
 
 #### Source
 
-[meetings/lib/types/response/meetingRoomResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/meetingRoomResponse.ts#L12)
+[meetings/lib/types/response/meetingRoomResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/meetingRoomResponse.ts#L12)
 
 ***
 
@@ -3041,7 +3041,7 @@ The URL where the recording can be accessed.
 
 #### Source
 
-[meetings/lib/types/events/recordingReadyEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingReadyEvent.ts#L10)
+[meetings/lib/types/events/recordingReadyEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingReadyEvent.ts#L10)
 
 ***
 
@@ -3102,7 +3102,7 @@ The current status of the recording.
 
 #### Source
 
-[meetings/lib/types/response/recordingResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/recordingResponse.ts#L11)
+[meetings/lib/types/response/recordingResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/recordingResponse.ts#L11)
 
 ***
 
@@ -3128,7 +3128,7 @@ An array of recording responses.
 
 #### Source
 
-[meetings/lib/types/response/recordingResponsePage.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/recordingResponsePage.ts#L6)
+[meetings/lib/types/response/recordingResponsePage.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/recordingResponsePage.ts#L6)
 
 ***
 
@@ -3165,7 +3165,7 @@ The unique identifier for the session associated with the recording.
 
 #### Source
 
-[meetings/lib/types/events/recordingStartedEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/recordingStartedEvent.ts#L10)
+[meetings/lib/types/events/recordingStartedEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/recordingStartedEvent.ts#L10)
 
 ***
 
@@ -3197,7 +3197,7 @@ The callback URL for sessions events.
 
 #### Source
 
-[meetings/lib/types/roomCallbackURLS.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/roomCallbackURLS.ts#L4)
+[meetings/lib/types/roomCallbackURLS.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/roomCallbackURLS.ts#L4)
 
 ***
 
@@ -3247,7 +3247,7 @@ The type of meeting associated with the room.
 
 #### Source
 
-[meetings/lib/types/events/roomExpiredEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/roomExpiredEvent.ts#L10)
+[meetings/lib/types/events/roomExpiredEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/roomExpiredEvent.ts#L10)
 
 ***
 
@@ -3296,7 +3296,7 @@ The date and time when the session started.
 
 #### Source
 
-[meetings/lib/types/events/sessionEndedEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionEndedEvent.ts#L10)
+[meetings/lib/types/events/sessionEndedEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionEndedEvent.ts#L10)
 
 ***
 
@@ -3339,7 +3339,7 @@ The date and time when the session started.
 
 #### Source
 
-[meetings/lib/types/events/sessionStartedEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/events/sessionStartedEvent.ts#L10)
+[meetings/lib/types/events/sessionStartedEvent.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/events/sessionStartedEvent.ts#L10)
 
 ***
 
@@ -3437,7 +3437,7 @@ The name of the theme (must be unique). If null, a UUID will automatically be ge
 
 #### Source
 
-[meetings/lib/types/theme.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/theme.ts#L6)
+[meetings/lib/types/theme.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/theme.ts#L6)
 
 ***
 
@@ -3447,7 +3447,7 @@ The name of the theme (must be unique). If null, a UUID will automatically be ge
 
 #### Source
 
-[meetings/lib/types/response/themeResponse.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/themeResponse.ts#L3)
+[meetings/lib/types/response/themeResponse.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/themeResponse.ts#L3)
 
 ***
 
@@ -3472,7 +3472,7 @@ The desired language of the user interface.
 
 #### Source
 
-[meetings/lib/types/response/meetingRoomResponse.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/meetingRoomResponse.ts#L103)
+[meetings/lib/types/response/meetingRoomResponse.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/meetingRoomResponse.ts#L103)
 
 ***
 
@@ -3564,4 +3564,4 @@ The URL for the image.
 
 #### Source
 
-[meetings/lib/types/response/urlResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/meetings/lib/types/response/urlResponse.ts#L11)
+[meetings/lib/types/response/urlResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/meetings/lib/types/response/urlResponse.ts#L11)

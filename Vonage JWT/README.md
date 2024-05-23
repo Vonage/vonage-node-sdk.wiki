@@ -119,7 +119,7 @@ The value will be "business" if the owner of a phone number is a business.
 
 ###### Source
 
-[number-insights/lib/enums/CallerType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/CallerType.ts#L13)
+[number-insights/lib/enums/CallerType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/CallerType.ts#L13)
 
 ##### CONSUMER
 
@@ -129,7 +129,7 @@ The value will be "consumer" if the owner of a phone number is an individual.
 
 ###### Source
 
-[number-insights/lib/enums/CallerType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/CallerType.ts#L18)
+[number-insights/lib/enums/CallerType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/CallerType.ts#L18)
 
 ##### UNKNOWN
 
@@ -139,7 +139,7 @@ The value will be "unknown" if the information about the caller type is not avai
 
 ###### Source
 
-[number-insights/lib/enums/CallerType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/CallerType.ts#L8)
+[number-insights/lib/enums/CallerType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/CallerType.ts#L8)
 
 ***
 
@@ -157,7 +157,7 @@ The lookup operation failed.
 
 ###### Source
 
-[number-insights/lib/enums/LookupOutcome.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/LookupOutcome.ts#L18)
+[number-insights/lib/enums/LookupOutcome.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/LookupOutcome.ts#L18)
 
 ##### PARTIAL\_SUCCESS
 
@@ -167,7 +167,7 @@ The lookup operation partially succeeded.
 
 ###### Source
 
-[number-insights/lib/enums/LookupOutcome.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/LookupOutcome.ts#L13)
+[number-insights/lib/enums/LookupOutcome.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/LookupOutcome.ts#L13)
 
 ##### SUCCESS
 
@@ -177,7 +177,7 @@ The lookup operation was successful.
 
 ###### Source
 
-[number-insights/lib/enums/LookupOutcome.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/LookupOutcome.ts#L8)
+[number-insights/lib/enums/LookupOutcome.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/LookupOutcome.ts#L8)
 
 ***
 
@@ -195,7 +195,7 @@ The phone number is associated with a landline network.
 
 ###### Source
 
-[number-insights/lib/enums/NetworkType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/NetworkType.ts#L13)
+[number-insights/lib/enums/NetworkType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/NetworkType.ts#L13)
 
 ##### LANDLINE\_PREMIUM
 
@@ -205,7 +205,7 @@ The phone number is associated with a premium landline network.
 
 ###### Source
 
-[number-insights/lib/enums/NetworkType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/NetworkType.ts#L18)
+[number-insights/lib/enums/NetworkType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/NetworkType.ts#L18)
 
 ##### LANDLINE\_TOLLFREE
 
@@ -215,7 +215,7 @@ The phone number is associated with a toll-free landline network.
 
 ###### Source
 
-[number-insights/lib/enums/NetworkType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/NetworkType.ts#L23)
+[number-insights/lib/enums/NetworkType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/NetworkType.ts#L23)
 
 ##### MOBILE
 
@@ -225,7 +225,7 @@ The phone number is associated with a mobile network.
 
 ###### Source
 
-[number-insights/lib/enums/NetworkType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/NetworkType.ts#L8)
+[number-insights/lib/enums/NetworkType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/NetworkType.ts#L8)
 
 ##### PAGER
 
@@ -235,7 +235,7 @@ The phone number is associated with a pager network.
 
 ###### Source
 
-[number-insights/lib/enums/NetworkType.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/NetworkType.ts#L38)
+[number-insights/lib/enums/NetworkType.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/NetworkType.ts#L38)
 
 ##### UNKNOWN
 
@@ -245,7 +245,7 @@ The type of network associated with the phone number is unknown.
 
 ###### Source
 
-[number-insights/lib/enums/NetworkType.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/NetworkType.ts#L33)
+[number-insights/lib/enums/NetworkType.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/NetworkType.ts#L33)
 
 ##### VIRTUAL
 
@@ -255,7 +255,7 @@ The phone number is associated with a virtual network.
 
 ###### Source
 
-[number-insights/lib/enums/NetworkType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/NetworkType.ts#L28)
+[number-insights/lib/enums/NetworkType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/NetworkType.ts#L28)
 
 ***
 
@@ -273,7 +273,7 @@ The phone number's owner is absent.
 
 ###### Source
 
-[number-insights/lib/enums/Reachable.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/Reachable.ts#L23)
+[number-insights/lib/enums/Reachable.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/Reachable.ts#L23)
 
 ##### BAD\_NUMBER
 
@@ -283,7 +283,7 @@ The phone number is invalid or a bad number.
 
 ###### Source
 
-[number-insights/lib/enums/Reachable.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/Reachable.ts#L28)
+[number-insights/lib/enums/Reachable.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/Reachable.ts#L28)
 
 ##### BLACKLISTED
 
@@ -293,7 +293,7 @@ The phone number is blacklisted.
 
 ###### Source
 
-[number-insights/lib/enums/Reachable.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/Reachable.ts#L33)
+[number-insights/lib/enums/Reachable.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/Reachable.ts#L33)
 
 ##### REACHABLE
 
@@ -303,7 +303,7 @@ The phone number is reachable.
 
 ###### Source
 
-[number-insights/lib/enums/Reachable.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/Reachable.ts#L13)
+[number-insights/lib/enums/Reachable.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/Reachable.ts#L13)
 
 ##### UNDELIVERABLE
 
@@ -313,7 +313,7 @@ The phone number is undeliverable.
 
 ###### Source
 
-[number-insights/lib/enums/Reachable.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/Reachable.ts#L18)
+[number-insights/lib/enums/Reachable.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/Reachable.ts#L18)
 
 ##### UNKNOWN
 
@@ -323,7 +323,7 @@ The reachability status is unknown.
 
 ###### Source
 
-[number-insights/lib/enums/Reachable.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/Reachable.ts#L8)
+[number-insights/lib/enums/Reachable.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/Reachable.ts#L8)
 
 ***
 
@@ -341,7 +341,7 @@ The validity of the phone number is inferred.
 
 ###### Source
 
-[number-insights/lib/enums/ValidNumber.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/ValidNumber.ts#L23)
+[number-insights/lib/enums/ValidNumber.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/ValidNumber.ts#L23)
 
 ##### INFERRED\_NOT\_VALID
 
@@ -351,7 +351,7 @@ The inferred validity of the phone number is not valid.
 
 ###### Source
 
-[number-insights/lib/enums/ValidNumber.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/ValidNumber.ts#L28)
+[number-insights/lib/enums/ValidNumber.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/ValidNumber.ts#L28)
 
 ##### NOT\_VALID
 
@@ -361,7 +361,7 @@ The phone number is not valid.
 
 ###### Source
 
-[number-insights/lib/enums/ValidNumber.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/ValidNumber.ts#L18)
+[number-insights/lib/enums/ValidNumber.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/ValidNumber.ts#L18)
 
 ##### UNKNOWN
 
@@ -371,7 +371,7 @@ The validity status is unknown.
 
 ###### Source
 
-[number-insights/lib/enums/ValidNumber.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/ValidNumber.ts#L8)
+[number-insights/lib/enums/ValidNumber.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/ValidNumber.ts#L8)
 
 ##### VALID
 
@@ -381,7 +381,7 @@ The phone number is valid.
 
 ###### Source
 
-[number-insights/lib/enums/ValidNumber.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/enums/ValidNumber.ts#L13)
+[number-insights/lib/enums/ValidNumber.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/enums/ValidNumber.ts#L13)
 
 ## Classes
 
@@ -566,7 +566,7 @@ console.log(`Ths number is ${lookup.valid_number}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/number-insights.ts#L54)
+[number-insights/lib/number-insights.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/number-insights.ts#L54)
 
 ##### asyncAdvancedLookup()
 
@@ -616,7 +616,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/number-insights.ts#L94)
+[number-insights/lib/number-insights.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/number-insights.ts#L94)
 
 ##### basicLookup()
 
@@ -660,7 +660,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:132](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/number-insights.ts#L132)
+[number-insights/lib/number-insights.ts:132](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/number-insights.ts#L132)
 
 ##### parseResponse()
 
@@ -1060,7 +1060,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:169](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/number-insights.ts#L169)
+[number-insights/lib/number-insights.ts:169](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/number-insights.ts#L169)
 
 ## Type Aliases
 
@@ -1081,7 +1081,7 @@ If `true`, real-time data is included; otherwise, it's not included.
 
 #### Source
 
-[number-insights/lib/types/AdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/AdvancedLookupOptions.ts#L6)
+[number-insights/lib/types/AdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/AdvancedLookupOptions.ts#L6)
 
 ***
 
@@ -1136,7 +1136,7 @@ The validity status of the phone number, represented by a `ValidNumber` enum val
 
 #### Source
 
-[number-insights/lib/types/Responses/AdvancedResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/Responses/AdvancedResponse.ts#L18)
+[number-insights/lib/types/Responses/AdvancedResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/Responses/AdvancedResponse.ts#L18)
 
 ***
 
@@ -1156,7 +1156,7 @@ The callback URL to which the lookup response will be sent asynchronously.
 
 #### Source
 
-[number-insights/lib/types/AsyncAdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/AsyncAdvancedLookupOptions.ts#L6)
+[number-insights/lib/types/AsyncAdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/AsyncAdvancedLookupOptions.ts#L6)
 
 ***
 
@@ -1212,7 +1212,7 @@ The status code of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/AsyncAdvancedResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/Responses/AsyncAdvancedResponse.ts#L9)
+[number-insights/lib/types/Responses/AsyncAdvancedResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/Responses/AsyncAdvancedResponse.ts#L9)
 
 ***
 
@@ -1232,7 +1232,7 @@ The two-character country code for the phone number's country.
 
 #### Source
 
-[number-insights/lib/types/BasicLookupOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/BasicLookupOptions.ts#L4)
+[number-insights/lib/types/BasicLookupOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/BasicLookupOptions.ts#L4)
 
 ***
 
@@ -1305,7 +1305,7 @@ The status message of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/BasicResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/Responses/BasicResponse.ts#L8)
+[number-insights/lib/types/Responses/BasicResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/Responses/BasicResponse.ts#L8)
 
 ***
 
@@ -1348,7 +1348,7 @@ The caller's last name.
 
 #### Source
 
-[number-insights/lib/types/Responses/CallerIdentityResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/Responses/CallerIdentityResponse.ts#L10)
+[number-insights/lib/types/Responses/CallerIdentityResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/Responses/CallerIdentityResponse.ts#L10)
 
 ***
 
@@ -1391,7 +1391,7 @@ The type of network associated with the carrier.
 
 #### Source
 
-[number-insights/lib/types/Responses/CarrierInforResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/Responses/CarrierInforResponse.ts#L10)
+[number-insights/lib/types/Responses/CarrierInforResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/Responses/CarrierInforResponse.ts#L10)
 
 ***
 
@@ -1408,7 +1408,7 @@ This extends the `VetchResponse<T>` interface.
 
 #### Source
 
-[number-insights/lib/types/NumberInsightsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/NumberInsightsResponse.ts#L7)
+[number-insights/lib/types/NumberInsightsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/NumberInsightsResponse.ts#L7)
 
 ***
 
@@ -1435,7 +1435,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Source
 
-[number-insights/lib/types/Responses/RealTimeDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/Responses/RealTimeDataResponse.ts#L8)
+[number-insights/lib/types/Responses/RealTimeDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/Responses/RealTimeDataResponse.ts#L8)
 
 ***
 
@@ -1470,7 +1470,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Source
 
-[number-insights/lib/types/Responses/RoamingDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/Responses/RoamingDataResponse.ts#L8)
+[number-insights/lib/types/Responses/RoamingDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/Responses/RoamingDataResponse.ts#L8)
 
 ***
 
@@ -1491,7 +1491,7 @@ If `true`, CNAME information is included; otherwise, it's not included.
 
 #### Source
 
-[number-insights/lib/types/StandardLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/StandardLookupOptions.ts#L6)
+[number-insights/lib/types/StandardLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/StandardLookupOptions.ts#L6)
 
 ***
 
@@ -1631,4 +1631,4 @@ The status message of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/StandardResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/number-insights/lib/types/Responses/StandardResponse.ts#L14)
+[number-insights/lib/types/Responses/StandardResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/number-insights/lib/types/Responses/StandardResponse.ts#L14)

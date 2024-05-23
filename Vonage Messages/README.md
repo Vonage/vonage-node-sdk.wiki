@@ -131,7 +131,7 @@ npm run test
 
 ###### Source
 
-[messages/lib/enums/Channels.ts:2](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Channels.ts#L2)
+[messages/lib/enums/Channels.ts:2](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Channels.ts#L2)
 
 ##### MMS
 
@@ -139,7 +139,7 @@ npm run test
 
 ###### Source
 
-[messages/lib/enums/Channels.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Channels.ts#L3)
+[messages/lib/enums/Channels.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Channels.ts#L3)
 
 ##### SMS
 
@@ -147,7 +147,7 @@ npm run test
 
 ###### Source
 
-[messages/lib/enums/Channels.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Channels.ts#L4)
+[messages/lib/enums/Channels.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Channels.ts#L4)
 
 ##### VIBER
 
@@ -155,7 +155,7 @@ npm run test
 
 ###### Source
 
-[messages/lib/enums/Channels.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Channels.ts#L6)
+[messages/lib/enums/Channels.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Channels.ts#L6)
 
 ##### WHATSAPP
 
@@ -163,7 +163,7 @@ npm run test
 
 ###### Source
 
-[messages/lib/enums/Channels.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Channels.ts#L5)
+[messages/lib/enums/Channels.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Channels.ts#L5)
 
 ***
 
@@ -181,7 +181,7 @@ Represents a message tag message category.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerCategory.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerCategory.ts#L20)
+[messages/lib/enums/Messenger/MessengerCategory.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerCategory.ts#L20)
 
 ##### RESPONSE
 
@@ -191,7 +191,7 @@ Represents a response message category.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerCategory.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerCategory.ts#L10)
+[messages/lib/enums/Messenger/MessengerCategory.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerCategory.ts#L10)
 
 ##### UPDATE
 
@@ -201,7 +201,7 @@ Represents an update message category.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerCategory.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerCategory.ts#L15)
+[messages/lib/enums/Messenger/MessengerCategory.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerCategory.ts#L15)
 
 ***
 
@@ -221,7 +221,7 @@ Represents an account update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L22)
+[messages/lib/enums/Messenger/MessengerTags.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L22)
 
 ##### APPOINTMENT\_UPDATE
 
@@ -231,7 +231,7 @@ Represents an appointment update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L47)
+[messages/lib/enums/Messenger/MessengerTags.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L47)
 
 ##### CONFIRMED\_EVENT\_UPDATE
 
@@ -241,7 +241,7 @@ Represents a confirmed event update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L12)
+[messages/lib/enums/Messenger/MessengerTags.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L12)
 
 ##### FEATURE\_FUNCTIONALITY\_UPDATE
 
@@ -251,7 +251,7 @@ Represents a feature functionality update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L62)
+[messages/lib/enums/Messenger/MessengerTags.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L62)
 
 ##### GAME\_EVENT
 
@@ -261,7 +261,7 @@ Represents a game event message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L52)
+[messages/lib/enums/Messenger/MessengerTags.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L52)
 
 ##### HUMAN\_AGENT
 
@@ -271,7 +271,7 @@ Represents a message tag for human agent communication.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L27)
+[messages/lib/enums/Messenger/MessengerTags.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L27)
 
 ##### ISSUE\_RESOLUTION
 
@@ -281,7 +281,7 @@ Represents a message tag for issue resolution.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L42)
+[messages/lib/enums/Messenger/MessengerTags.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L42)
 
 ##### PAYMENT\_UPDATE
 
@@ -291,7 +291,7 @@ Represents a payment update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L72)
+[messages/lib/enums/Messenger/MessengerTags.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L72)
 
 ##### PERSONAL\_FINANCE\_UPDATE
 
@@ -301,7 +301,7 @@ Represents a personal finance update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:77](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L77)
+[messages/lib/enums/Messenger/MessengerTags.ts:77](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L77)
 
 ##### POST\_PURCHASE\_UPDATE
 
@@ -311,7 +311,7 @@ Represents a post-purchase update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L17)
+[messages/lib/enums/Messenger/MessengerTags.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L17)
 
 ##### RESERVATION\_UPDATE
 
@@ -321,7 +321,7 @@ Represents a reservation update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L37)
+[messages/lib/enums/Messenger/MessengerTags.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L37)
 
 ##### SHIPPING\_UPDATE
 
@@ -331,7 +331,7 @@ Represents a shipping update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L32)
+[messages/lib/enums/Messenger/MessengerTags.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L32)
 
 ##### TICKET\_UPDATE
 
@@ -341,7 +341,7 @@ Represents a ticket update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:67](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L67)
+[messages/lib/enums/Messenger/MessengerTags.ts:67](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L67)
 
 ##### TRANSPORTATION\_UPDATE
 
@@ -351,7 +351,7 @@ Represents a transportation update message tag.
 
 ###### Source
 
-[messages/lib/enums/Messenger/MessengerTags.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Messenger/MessengerTags.ts#L57)
+[messages/lib/enums/Messenger/MessengerTags.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Messenger/MessengerTags.ts#L57)
 
 ***
 
@@ -371,7 +371,7 @@ Represents the promotion message category.
 
 ###### Source
 
-[messages/lib/enums/Viber/ViberCategory.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Viber/ViberCategory.ts#L17)
+[messages/lib/enums/Viber/ViberCategory.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Viber/ViberCategory.ts#L17)
 
 ##### TRANSACTION
 
@@ -381,7 +381,7 @@ Represents the transaction message category.
 
 ###### Source
 
-[messages/lib/enums/Viber/ViberCategory.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/Viber/ViberCategory.ts#L12)
+[messages/lib/enums/Viber/ViberCategory.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/Viber/ViberCategory.ts#L12)
 
 ***
 
@@ -399,7 +399,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L9)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L9)
 
 ##### ALBANIAN
 
@@ -407,7 +407,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L10)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L10)
 
 ##### ARABIC
 
@@ -415,7 +415,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L11)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L11)
 
 ##### AZERBAIJANI
 
@@ -423,7 +423,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L12)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L12)
 
 ##### BENGALI
 
@@ -431,7 +431,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L13)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L13)
 
 ##### BULGARIAN
 
@@ -439,7 +439,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L14)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L14)
 
 ##### CATALAN
 
@@ -447,7 +447,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L15)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L15)
 
 ##### CHINESE\_CHN
 
@@ -455,7 +455,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L16)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L16)
 
 ##### CHINESE\_HKG
 
@@ -463,7 +463,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L17)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L17)
 
 ##### CHINESE\_TAI
 
@@ -471,7 +471,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L18)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L18)
 
 ##### CROATIAN
 
@@ -479,7 +479,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L19)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L19)
 
 ##### CZECH
 
@@ -487,7 +487,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L20)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L20)
 
 ##### DANISH
 
@@ -495,7 +495,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L21)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L21)
 
 ##### DUTCH
 
@@ -503,7 +503,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L22)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L22)
 
 ##### ENGLISH
 
@@ -511,7 +511,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L23)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L23)
 
 ##### ENGLISH\_UK
 
@@ -519,7 +519,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L24)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L24)
 
 ##### ENGLISH\_US
 
@@ -527,7 +527,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L25)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L25)
 
 ##### ESTONIAN
 
@@ -535,7 +535,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L26)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L26)
 
 ##### FILIPINO
 
@@ -543,7 +543,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L27)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L27)
 
 ##### FINNISH
 
@@ -551,7 +551,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L28)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L28)
 
 ##### FRENCH
 
@@ -559,7 +559,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L29)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L29)
 
 ##### GEORGIAN
 
@@ -567,7 +567,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L30)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L30)
 
 ##### GERMAN
 
@@ -575,7 +575,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L31)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L31)
 
 ##### GREEK
 
@@ -583,7 +583,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L32)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L32)
 
 ##### GUJARATI
 
@@ -591,7 +591,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L33)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L33)
 
 ##### HAUSA
 
@@ -599,7 +599,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L34)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L34)
 
 ##### HEBREW
 
@@ -607,7 +607,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L35)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L35)
 
 ##### HINDI
 
@@ -615,7 +615,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L36)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L36)
 
 ##### HUNGARIAN
 
@@ -623,7 +623,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L37)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L37)
 
 ##### INDONESIAN
 
@@ -631,7 +631,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L38)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L38)
 
 ##### IRISH
 
@@ -639,7 +639,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L39)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L39)
 
 ##### ITALIAN
 
@@ -647,7 +647,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L40)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L40)
 
 ##### JAPANESE
 
@@ -655,7 +655,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L41)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L41)
 
 ##### KANNADA
 
@@ -663,7 +663,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L42)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L42)
 
 ##### KAZAKH
 
@@ -671,7 +671,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L43)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L43)
 
 ##### KINYARWANDA
 
@@ -679,7 +679,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L44)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L44)
 
 ##### KOREAN
 
@@ -687,7 +687,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L45)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L45)
 
 ##### KYRGYZ\_KYRGYZSTAN
 
@@ -695,7 +695,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L46)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L46)
 
 ##### LAO
 
@@ -703,7 +703,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L47)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L47)
 
 ##### LATVIAN
 
@@ -711,7 +711,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L48)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L48)
 
 ##### LITHUANIAN
 
@@ -719,7 +719,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L49)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L49)
 
 ##### MACEDONIAN
 
@@ -727,7 +727,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L50)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L50)
 
 ##### MALAY
 
@@ -735,7 +735,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L51)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L51)
 
 ##### MALAYALAM
 
@@ -743,7 +743,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L52)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L52)
 
 ##### MARATHI
 
@@ -751,7 +751,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L53)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L53)
 
 ##### NORWEGIAN
 
@@ -759,7 +759,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L54)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L54)
 
 ##### PERSIAN
 
@@ -767,7 +767,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L55)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L55)
 
 ##### POLISH
 
@@ -775,7 +775,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:56](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L56)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:56](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L56)
 
 ##### PORTUGUESE\_BR
 
@@ -783,7 +783,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L57)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L57)
 
 ##### PORTUGUESE\_POR
 
@@ -791,7 +791,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L58)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L58)
 
 ##### PUNJABI
 
@@ -799,7 +799,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L59)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L59)
 
 ##### ROMANIAN
 
@@ -807,7 +807,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L60)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L60)
 
 ##### RUSSIAN
 
@@ -815,7 +815,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L61)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L61)
 
 ##### SERBIAN
 
@@ -823,7 +823,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L62)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L62)
 
 ##### SLOVAK
 
@@ -831,7 +831,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L63)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L63)
 
 ##### SLOVENIAN
 
@@ -839,7 +839,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:64](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L64)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:64](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L64)
 
 ##### SPANISH
 
@@ -847,7 +847,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:65](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L65)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:65](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L65)
 
 ##### SPANISH\_ARG
 
@@ -855,7 +855,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L66)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L66)
 
 ##### SPANISH\_MEX
 
@@ -863,7 +863,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L68)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L68)
 
 ##### SPANISH\_SPA
 
@@ -871,7 +871,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:67](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L67)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:67](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L67)
 
 ##### SWAHILI
 
@@ -879,7 +879,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:69](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L69)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:69](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L69)
 
 ##### SWEDISH
 
@@ -887,7 +887,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L70)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L70)
 
 ##### TAMIL
 
@@ -895,7 +895,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L71)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L71)
 
 ##### TELUGU
 
@@ -903,7 +903,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L72)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L72)
 
 ##### THAI
 
@@ -911,7 +911,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L73)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L73)
 
 ##### TURKISH
 
@@ -919,7 +919,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:74](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L74)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:74](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L74)
 
 ##### UKRAINIAN
 
@@ -927,7 +927,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:75](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L75)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:75](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L75)
 
 ##### URDU
 
@@ -935,7 +935,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:76](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L76)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:76](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L76)
 
 ##### UZBEK
 
@@ -943,7 +943,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:77](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L77)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:77](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L77)
 
 ##### VIETNAMESE
 
@@ -951,7 +951,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L78)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L78)
 
 ##### ZULU
 
@@ -959,7 +959,7 @@ These language codes are used to specify the language of WhatsApp messages.
 
 ###### Source
 
-[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L79)
+[messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/enums/WhatsApp/WhatsAppLanguageCodes.ts#L79)
 
 ***
 
@@ -1005,7 +1005,7 @@ The parameters for creating an audio message.
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L20)
+[messages/lib/classes/AbstractAudioMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L20)
 
 #### Properties
 
@@ -1019,7 +1019,7 @@ The parameters for creating an audio message.
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L13)
+[messages/lib/classes/AbstractAudioMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L13)
 
 ##### clientRef?
 
@@ -1037,7 +1037,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -1055,7 +1055,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -1063,7 +1063,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L12)
+[messages/lib/classes/AbstractAudioMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L12)
 
 ##### to
 
@@ -1081,7 +1081,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -1101,7 +1101,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -1123,7 +1123,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -1169,7 +1169,7 @@ The parameters for creating a file message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L19)
+[messages/lib/classes/AbstractFileMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L19)
 
 #### Properties
 
@@ -1189,7 +1189,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### file
 
@@ -1201,7 +1201,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L12)
+[messages/lib/classes/AbstractFileMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L12)
 
 ##### from
 
@@ -1219,7 +1219,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -1227,7 +1227,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L11)
+[messages/lib/classes/AbstractFileMessage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L11)
 
 ##### to
 
@@ -1245,7 +1245,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -1265,7 +1265,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -1287,7 +1287,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -1334,7 +1334,7 @@ The parameters for creating an image message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L20)
+[messages/lib/classes/AbstractImageMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L20)
 
 #### Properties
 
@@ -1354,7 +1354,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -1372,7 +1372,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### image
 
@@ -1384,7 +1384,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
+[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
 
 ##### messageType
 
@@ -1392,7 +1392,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
+[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
 
 ##### to
 
@@ -1410,7 +1410,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -1430,7 +1430,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -1452,7 +1452,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -1496,7 +1496,7 @@ The parameters for creating a message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L43)
+[messages/lib/classes/AbstractMessage.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L43)
 
 #### Properties
 
@@ -1512,7 +1512,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -1526,7 +1526,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### to
 
@@ -1540,7 +1540,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -1556,7 +1556,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -1574,7 +1574,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -1621,7 +1621,7 @@ The parameters for creating a text message.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L26)
+[messages/lib/classes/AbstractTextMessage.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L26)
 
 #### Properties
 
@@ -1641,7 +1641,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -1659,7 +1659,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -1669,7 +1669,7 @@ The type of message, which is 'text' for text messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
+[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
 
 ##### text
 
@@ -1683,7 +1683,7 @@ The text content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
+[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
 
 ##### to
 
@@ -1701,7 +1701,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -1721,7 +1721,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -1743,7 +1743,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -1787,7 +1787,7 @@ The parameters for creating a vCard message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVcardMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVcardMessage.ts#L27)
+[messages/lib/classes/AbstractVcardMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVcardMessage.ts#L27)
 
 #### Properties
 
@@ -1807,7 +1807,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -1825,7 +1825,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -1835,7 +1835,7 @@ The type of message, which is 'vcard' for vCard messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractVcardMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVcardMessage.ts#L15)
+[messages/lib/classes/AbstractVcardMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVcardMessage.ts#L15)
 
 ##### to
 
@@ -1853,7 +1853,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### vcard
 
@@ -1867,7 +1867,7 @@ The vCard (contact card) content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVcardMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVcardMessage.ts#L20)
+[messages/lib/classes/AbstractVcardMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVcardMessage.ts#L20)
 
 ##### webhookUrl?
 
@@ -1887,7 +1887,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -1909,7 +1909,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -1956,7 +1956,7 @@ The parameters for creating a video message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L27)
+[messages/lib/classes/AbstractVideoMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L27)
 
 #### Properties
 
@@ -1976,7 +1976,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -1994,7 +1994,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -2004,7 +2004,7 @@ The type of message, which is 'video' for video messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
+[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
 
 ##### to
 
@@ -2022,7 +2022,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### video
 
@@ -2036,7 +2036,7 @@ The video content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
+[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
 
 ##### webhookUrl?
 
@@ -2056,7 +2056,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -2078,7 +2078,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -2135,7 +2135,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/MMS/MMSAudio.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/MMS/MMSAudio.ts#L36)
+[messages/lib/classes/MMS/MMSAudio.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/MMS/MMSAudio.ts#L36)
 
 #### Properties
 
@@ -2153,7 +2153,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L13)
+[messages/lib/classes/AbstractAudioMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L13)
 
 ##### channel
 
@@ -2161,7 +2161,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/MMS/MMSAudio.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/MMS/MMSAudio.ts#L13)
+[messages/lib/classes/MMS/MMSAudio.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/MMS/MMSAudio.ts#L13)
 
 ##### clientRef?
 
@@ -2179,7 +2179,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -2197,7 +2197,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -2209,7 +2209,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L12)
+[messages/lib/classes/AbstractAudioMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L12)
 
 ##### to
 
@@ -2227,7 +2227,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -2247,7 +2247,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -2269,7 +2269,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -2327,7 +2327,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/MMS/MMSImage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/MMS/MMSImage.ts#L36)
+[messages/lib/classes/MMS/MMSImage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/MMS/MMSImage.ts#L36)
 
 #### Properties
 
@@ -2337,7 +2337,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/MMS/MMSImage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/MMS/MMSImage.ts#L13)
+[messages/lib/classes/MMS/MMSImage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/MMS/MMSImage.ts#L13)
 
 ##### clientRef?
 
@@ -2355,7 +2355,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -2373,7 +2373,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### image
 
@@ -2389,7 +2389,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
+[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
 
 ##### messageType
 
@@ -2401,7 +2401,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
+[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
 
 ##### to
 
@@ -2419,7 +2419,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -2439,7 +2439,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -2461,7 +2461,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -2519,7 +2519,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/MMS/MMSVcard.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/MMS/MMSVcard.ts#L36)
+[messages/lib/classes/MMS/MMSVcard.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/MMS/MMSVcard.ts#L36)
 
 #### Properties
 
@@ -2529,7 +2529,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/MMS/MMSVcard.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/MMS/MMSVcard.ts#L13)
+[messages/lib/classes/MMS/MMSVcard.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/MMS/MMSVcard.ts#L13)
 
 ##### clientRef?
 
@@ -2547,7 +2547,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -2565,7 +2565,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -2579,7 +2579,7 @@ The type of message, which is 'vcard' for vCard messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractVcardMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVcardMessage.ts#L15)
+[messages/lib/classes/AbstractVcardMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVcardMessage.ts#L15)
 
 ##### to
 
@@ -2597,7 +2597,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### vcard
 
@@ -2615,7 +2615,7 @@ The vCard (contact card) content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVcardMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVcardMessage.ts#L20)
+[messages/lib/classes/AbstractVcardMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVcardMessage.ts#L20)
 
 ##### webhookUrl?
 
@@ -2635,7 +2635,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -2657,7 +2657,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -2714,7 +2714,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/MMS/MMSVideo.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/MMS/MMSVideo.ts#L35)
+[messages/lib/classes/MMS/MMSVideo.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/MMS/MMSVideo.ts#L35)
 
 #### Properties
 
@@ -2724,7 +2724,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/MMS/MMSVideo.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/MMS/MMSVideo.ts#L13)
+[messages/lib/classes/MMS/MMSVideo.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/MMS/MMSVideo.ts#L13)
 
 ##### clientRef?
 
@@ -2742,7 +2742,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -2760,7 +2760,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -2774,7 +2774,7 @@ The type of message, which is 'video' for video messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
+[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
 
 ##### to
 
@@ -2792,7 +2792,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### video
 
@@ -2810,7 +2810,7 @@ The video content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
+[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
 
 ##### webhookUrl?
 
@@ -2830,7 +2830,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -2852,7 +2852,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -2954,7 +2954,7 @@ A promise that resolves to the request with added authentication.
 
 ###### Source
 
-[messages/lib/messages.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/messages.ts#L55)
+[messages/lib/messages.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/messages.ts#L55)
 
 ##### parseResponse()
 
@@ -3064,7 +3064,7 @@ A promise that resolves to a success response with a message UUID.
 
 ###### Source
 
-[messages/lib/messages.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/messages.ts#L80)
+[messages/lib/messages.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/messages.ts#L80)
 
 ##### sendDeleteRequest()
 
@@ -3447,7 +3447,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerAudio.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerAudio.ts#L43)
+[messages/lib/classes/Messenger/MessengerAudio.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerAudio.ts#L43)
 
 #### Properties
 
@@ -3465,7 +3465,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L13)
+[messages/lib/classes/AbstractAudioMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L13)
 
 ##### channel
 
@@ -3475,7 +3475,7 @@ The channel for this message (always 'messenger').
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerAudio.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerAudio.ts#L16)
+[messages/lib/classes/Messenger/MessengerAudio.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerAudio.ts#L16)
 
 ##### clientRef?
 
@@ -3493,7 +3493,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -3511,7 +3511,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -3523,7 +3523,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L12)
+[messages/lib/classes/AbstractAudioMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L12)
 
 ##### messenger
 
@@ -3537,7 +3537,7 @@ The messenger information for this message.
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerAudio.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerAudio.ts#L21)
+[messages/lib/classes/Messenger/MessengerAudio.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerAudio.ts#L21)
 
 ##### to
 
@@ -3555,7 +3555,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -3575,7 +3575,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -3597,7 +3597,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -3656,7 +3656,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerFile.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerFile.ts#L45)
+[messages/lib/classes/Messenger/MessengerFile.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerFile.ts#L45)
 
 #### Properties
 
@@ -3668,7 +3668,7 @@ The channel for this message (always 'messenger').
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerFile.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerFile.ts#L16)
+[messages/lib/classes/Messenger/MessengerFile.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerFile.ts#L16)
 
 ##### clientRef?
 
@@ -3686,7 +3686,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### file
 
@@ -3702,7 +3702,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L12)
+[messages/lib/classes/AbstractFileMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L12)
 
 ##### from
 
@@ -3720,7 +3720,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -3732,7 +3732,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L11)
+[messages/lib/classes/AbstractFileMessage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L11)
 
 ##### messenger
 
@@ -3746,7 +3746,7 @@ The messenger information for this message.
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerFile.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerFile.ts#L21)
+[messages/lib/classes/Messenger/MessengerFile.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerFile.ts#L21)
 
 ##### to
 
@@ -3764,7 +3764,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -3784,7 +3784,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -3806,7 +3806,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -3867,7 +3867,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerImage.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerImage.ts#L47)
+[messages/lib/classes/Messenger/MessengerImage.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerImage.ts#L47)
 
 #### Properties
 
@@ -3879,7 +3879,7 @@ The channel for sending the message, which is set to 'messenger'.
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerImage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerImage.ts#L19)
+[messages/lib/classes/Messenger/MessengerImage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerImage.ts#L19)
 
 ##### clientRef?
 
@@ -3897,7 +3897,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -3915,7 +3915,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### image
 
@@ -3931,7 +3931,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
+[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
 
 ##### messageType
 
@@ -3943,7 +3943,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
+[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
 
 ##### messenger
 
@@ -3957,7 +3957,7 @@ Additional Messenger-specific parameters for the image message.
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerImage.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerImage.ts#L24)
+[messages/lib/classes/Messenger/MessengerImage.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerImage.ts#L24)
 
 ##### to
 
@@ -3975,7 +3975,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -3995,7 +3995,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -4017,7 +4017,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -4072,7 +4072,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerText.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerText.ts#L42)
+[messages/lib/classes/Messenger/MessengerText.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerText.ts#L42)
 
 #### Properties
 
@@ -4084,7 +4084,7 @@ The channel for this message (always 'messenger').
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerText.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerText.ts#L16)
+[messages/lib/classes/Messenger/MessengerText.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerText.ts#L16)
 
 ##### clientRef?
 
@@ -4102,7 +4102,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -4120,7 +4120,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -4134,7 +4134,7 @@ The type of message, which is 'text' for text messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
+[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
 
 ##### messenger
 
@@ -4148,7 +4148,7 @@ The messenger information for this message.
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerText.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerText.ts#L21)
+[messages/lib/classes/Messenger/MessengerText.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerText.ts#L21)
 
 ##### text
 
@@ -4166,7 +4166,7 @@ The text content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
+[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
 
 ##### to
 
@@ -4184,7 +4184,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -4204,7 +4204,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -4226,7 +4226,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -4284,7 +4284,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerVideo.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerVideo.ts#L44)
+[messages/lib/classes/Messenger/MessengerVideo.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerVideo.ts#L44)
 
 #### Properties
 
@@ -4296,7 +4296,7 @@ The channel for this message (always 'messenger').
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerVideo.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerVideo.ts#L16)
+[messages/lib/classes/Messenger/MessengerVideo.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerVideo.ts#L16)
 
 ##### clientRef?
 
@@ -4314,7 +4314,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -4332,7 +4332,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -4346,7 +4346,7 @@ The type of message, which is 'video' for video messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
+[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
 
 ##### messenger
 
@@ -4360,7 +4360,7 @@ The messenger information for this message.
 
 ###### Source
 
-[messages/lib/classes/Messenger/MessengerVideo.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Messenger/MessengerVideo.ts#L21)
+[messages/lib/classes/Messenger/MessengerVideo.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Messenger/MessengerVideo.ts#L21)
 
 ##### to
 
@@ -4378,7 +4378,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### video
 
@@ -4396,7 +4396,7 @@ The video content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
+[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
 
 ##### webhookUrl?
 
@@ -4416,7 +4416,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -4438,7 +4438,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -4523,7 +4523,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/SMS/SMS.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/SMS/SMS.ts#L58)
+[messages/lib/classes/SMS/SMS.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/SMS/SMS.ts#L58)
 
 #### Properties
 
@@ -4533,7 +4533,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/SMS/SMS.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/SMS/SMS.ts#L13)
+[messages/lib/classes/SMS/SMS.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/SMS/SMS.ts#L13)
 
 ##### clientRef?
 
@@ -4551,7 +4551,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -4569,7 +4569,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -4583,7 +4583,7 @@ The type of message, which is 'text' for text messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
+[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
 
 ##### sms?
 
@@ -4595,7 +4595,7 @@ The type of message, which is 'text' for text messages.
 
 ###### Source
 
-[messages/lib/classes/SMS/SMS.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/SMS/SMS.ts#L15)
+[messages/lib/classes/SMS/SMS.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/SMS/SMS.ts#L15)
 
 ##### text
 
@@ -4613,7 +4613,7 @@ The text content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
+[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
 
 ##### to
 
@@ -4631,7 +4631,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -4651,7 +4651,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -4673,7 +4673,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -4736,7 +4736,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberFile.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberFile.ts#L38)
+[messages/lib/classes/Viber/ViberFile.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberFile.ts#L38)
 
 #### Properties
 
@@ -4746,7 +4746,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberFile.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberFile.ts#L10)
+[messages/lib/classes/Viber/ViberFile.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberFile.ts#L10)
 
 ##### clientRef?
 
@@ -4764,7 +4764,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### file
 
@@ -4780,7 +4780,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L12)
+[messages/lib/classes/AbstractFileMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L12)
 
 ##### from
 
@@ -4798,7 +4798,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -4810,7 +4810,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L11)
+[messages/lib/classes/AbstractFileMessage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L11)
 
 ##### to
 
@@ -4828,7 +4828,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -4848,7 +4848,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -4870,7 +4870,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -4933,7 +4933,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberImage.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberImage.ts#L43)
+[messages/lib/classes/Viber/ViberImage.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberImage.ts#L43)
 
 #### Properties
 
@@ -4943,7 +4943,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberImage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberImage.ts#L14)
+[messages/lib/classes/Viber/ViberImage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberImage.ts#L14)
 
 ##### clientRef?
 
@@ -4961,7 +4961,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -4979,7 +4979,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### image
 
@@ -4995,7 +4995,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
+[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
 
 ##### messageType
 
@@ -5007,7 +5007,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
+[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
 
 ##### to
 
@@ -5025,7 +5025,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### viberService
 
@@ -5037,7 +5037,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberImage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberImage.ts#L15)
+[messages/lib/classes/Viber/ViberImage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberImage.ts#L15)
 
 ##### webhookUrl?
 
@@ -5057,7 +5057,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -5079,7 +5079,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -5140,7 +5140,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberText.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberText.ts#L42)
+[messages/lib/classes/Viber/ViberText.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberText.ts#L42)
 
 #### Properties
 
@@ -5150,7 +5150,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberText.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberText.ts#L14)
+[messages/lib/classes/Viber/ViberText.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberText.ts#L14)
 
 ##### clientRef?
 
@@ -5168,7 +5168,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -5186,7 +5186,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -5200,7 +5200,7 @@ The type of message, which is 'text' for text messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
+[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
 
 ##### text
 
@@ -5218,7 +5218,7 @@ The text content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
+[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
 
 ##### to
 
@@ -5236,7 +5236,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### viberService
 
@@ -5248,7 +5248,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberText.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberText.ts#L15)
+[messages/lib/classes/Viber/ViberText.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberText.ts#L15)
 
 ##### webhookUrl?
 
@@ -5268,7 +5268,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -5290,7 +5290,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -5354,7 +5354,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberVideo.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberVideo.ts#L43)
+[messages/lib/classes/Viber/ViberVideo.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberVideo.ts#L43)
 
 #### Properties
 
@@ -5364,7 +5364,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberVideo.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberVideo.ts#L13)
+[messages/lib/classes/Viber/ViberVideo.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberVideo.ts#L13)
 
 ##### clientRef?
 
@@ -5382,7 +5382,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### from
 
@@ -5400,7 +5400,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -5414,7 +5414,7 @@ The type of message, which is 'video' for video messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
+[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
 
 ##### to
 
@@ -5432,7 +5432,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### viberService
 
@@ -5466,7 +5466,7 @@ The action associated with the Viber message.
 
 ###### Source
 
-[messages/lib/classes/Viber/ViberVideo.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/Viber/ViberVideo.ts#L14)
+[messages/lib/classes/Viber/ViberVideo.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/Viber/ViberVideo.ts#L14)
 
 ##### video
 
@@ -5484,7 +5484,7 @@ The video content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
+[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
 
 ##### webhookUrl?
 
@@ -5504,7 +5504,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -5526,7 +5526,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -5584,7 +5584,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppAudio.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppAudio.ts#L37)
+[messages/lib/classes/WhatsApp/WhatsAppAudio.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppAudio.ts#L37)
 
 #### Properties
 
@@ -5602,7 +5602,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L13)
+[messages/lib/classes/AbstractAudioMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L13)
 
 ##### channel
 
@@ -5610,7 +5610,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppAudio.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppAudio.ts#L13)
+[messages/lib/classes/WhatsApp/WhatsAppAudio.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppAudio.ts#L13)
 
 ##### clientRef?
 
@@ -5628,7 +5628,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### context?
 
@@ -5640,7 +5640,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppAudio.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppAudio.ts#L15)
+[messages/lib/classes/WhatsApp/WhatsAppAudio.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppAudio.ts#L15)
 
 ##### from
 
@@ -5658,7 +5658,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -5670,7 +5670,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractAudioMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractAudioMessage.ts#L12)
+[messages/lib/classes/AbstractAudioMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractAudioMessage.ts#L12)
 
 ##### to
 
@@ -5688,7 +5688,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -5708,7 +5708,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -5730,7 +5730,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -5791,7 +5791,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L47)
+[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L47)
 
 #### Properties
 
@@ -5801,7 +5801,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L17)
+[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L17)
 
 ##### clientRef?
 
@@ -5819,7 +5819,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### context?
 
@@ -5831,7 +5831,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L21)
+[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L21)
 
 ##### custom
 
@@ -5843,7 +5843,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L19)
+[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L19)
 
 ##### from
 
@@ -5861,7 +5861,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -5869,7 +5869,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L18)
+[messages/lib/classes/WhatsApp/WhatsAppCustom.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppCustom.ts#L18)
 
 ##### to
 
@@ -5887,7 +5887,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -5907,7 +5907,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -5929,7 +5929,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -5986,7 +5986,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppFile.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppFile.ts#L38)
+[messages/lib/classes/WhatsApp/WhatsAppFile.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppFile.ts#L38)
 
 #### Properties
 
@@ -5996,7 +5996,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppFile.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppFile.ts#L14)
+[messages/lib/classes/WhatsApp/WhatsAppFile.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppFile.ts#L14)
 
 ##### clientRef?
 
@@ -6014,7 +6014,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### context?
 
@@ -6026,7 +6026,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppFile.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppFile.ts#L16)
+[messages/lib/classes/WhatsApp/WhatsAppFile.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppFile.ts#L16)
 
 ##### file
 
@@ -6042,7 +6042,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L12)
+[messages/lib/classes/AbstractFileMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L12)
 
 ##### from
 
@@ -6060,7 +6060,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -6072,7 +6072,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractFileMessage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractFileMessage.ts#L11)
+[messages/lib/classes/AbstractFileMessage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractFileMessage.ts#L11)
 
 ##### to
 
@@ -6090,7 +6090,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -6110,7 +6110,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -6132,7 +6132,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -6190,7 +6190,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppImage.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppImage.ts#L37)
+[messages/lib/classes/WhatsApp/WhatsAppImage.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppImage.ts#L37)
 
 #### Properties
 
@@ -6200,7 +6200,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppImage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppImage.ts#L13)
+[messages/lib/classes/WhatsApp/WhatsAppImage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppImage.ts#L13)
 
 ##### clientRef?
 
@@ -6218,7 +6218,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### context?
 
@@ -6230,7 +6230,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppImage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppImage.ts#L15)
+[messages/lib/classes/WhatsApp/WhatsAppImage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppImage.ts#L15)
 
 ##### from
 
@@ -6248,7 +6248,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### image
 
@@ -6264,7 +6264,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
+[messages/lib/classes/AbstractImageMessage.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L13)
 
 ##### messageType
 
@@ -6276,7 +6276,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
+[messages/lib/classes/AbstractImageMessage.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractImageMessage.ts#L12)
 
 ##### to
 
@@ -6294,7 +6294,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -6314,7 +6314,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -6336,7 +6336,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -6410,7 +6410,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L62)
+[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L62)
 
 #### Properties
 
@@ -6420,7 +6420,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L18)
+[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L18)
 
 ##### clientRef?
 
@@ -6438,7 +6438,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### context?
 
@@ -6450,7 +6450,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L22)
+[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L22)
 
 ##### from
 
@@ -6468,7 +6468,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -6476,7 +6476,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L19)
+[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L19)
 
 ##### sticker
 
@@ -6488,7 +6488,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L20)
+[messages/lib/classes/WhatsApp/WhatsAppSticker.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppSticker.ts#L20)
 
 ##### to
 
@@ -6506,7 +6506,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -6526,7 +6526,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -6548,7 +6548,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -6613,7 +6613,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L54)
+[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L54)
 
 #### Properties
 
@@ -6623,7 +6623,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L18)
+[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L18)
 
 ##### clientRef?
 
@@ -6641,7 +6641,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### context?
 
@@ -6653,7 +6653,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L23)
+[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L23)
 
 ##### from
 
@@ -6671,7 +6671,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -6679,7 +6679,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L19)
+[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L19)
 
 ##### template
 
@@ -6691,7 +6691,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L21)
+[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L21)
 
 ##### to
 
@@ -6709,7 +6709,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -6729,7 +6729,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -6751,7 +6751,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ##### whatsapp
 
@@ -6763,7 +6763,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L20)
+[messages/lib/classes/WhatsApp/WhatsAppTemplate.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppTemplate.ts#L20)
 
 ***
 
@@ -6818,7 +6818,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppText.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppText.ts#L34)
+[messages/lib/classes/WhatsApp/WhatsAppText.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppText.ts#L34)
 
 #### Properties
 
@@ -6828,7 +6828,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppText.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppText.ts#L13)
+[messages/lib/classes/WhatsApp/WhatsAppText.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppText.ts#L13)
 
 ##### clientRef?
 
@@ -6846,7 +6846,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### context?
 
@@ -6858,7 +6858,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppText.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppText.ts#L15)
+[messages/lib/classes/WhatsApp/WhatsAppText.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppText.ts#L15)
 
 ##### from
 
@@ -6876,7 +6876,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -6890,7 +6890,7 @@ The type of message, which is 'text' for text messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
+[messages/lib/classes/AbstractTextMessage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L14)
 
 ##### text
 
@@ -6908,7 +6908,7 @@ The text content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
+[messages/lib/classes/AbstractTextMessage.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractTextMessage.ts#L19)
 
 ##### to
 
@@ -6926,7 +6926,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### webhookUrl?
 
@@ -6946,7 +6946,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -6968,7 +6968,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -7026,7 +7026,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppVideo.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppVideo.ts#L38)
+[messages/lib/classes/WhatsApp/WhatsAppVideo.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppVideo.ts#L38)
 
 #### Properties
 
@@ -7036,7 +7036,7 @@ console.log(`Message sent successfully with UUID ${messageUUID}`);
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppVideo.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppVideo.ts#L13)
+[messages/lib/classes/WhatsApp/WhatsAppVideo.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppVideo.ts#L13)
 
 ##### clientRef?
 
@@ -7054,7 +7054,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L20)
+[messages/lib/classes/AbstractMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L20)
 
 ##### context?
 
@@ -7066,7 +7066,7 @@ An optional client reference for the message.
 
 ###### Source
 
-[messages/lib/classes/WhatsApp/WhatsAppVideo.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/WhatsApp/WhatsAppVideo.ts#L15)
+[messages/lib/classes/WhatsApp/WhatsAppVideo.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/WhatsApp/WhatsAppVideo.ts#L15)
 
 ##### from
 
@@ -7084,7 +7084,7 @@ The sender of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L15)
+[messages/lib/classes/AbstractMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L15)
 
 ##### messageType
 
@@ -7098,7 +7098,7 @@ The type of message, which is 'video' for video messages.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
+[messages/lib/classes/AbstractVideoMessage.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L15)
 
 ##### to
 
@@ -7116,7 +7116,7 @@ The recipient of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L10)
+[messages/lib/classes/AbstractMessage.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L10)
 
 ##### video
 
@@ -7134,7 +7134,7 @@ The video content of the message.
 
 ###### Source
 
-[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
+[messages/lib/classes/AbstractVideoMessage.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractVideoMessage.ts#L20)
 
 ##### webhookUrl?
 
@@ -7154,7 +7154,7 @@ Webhook url settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L27)
+[messages/lib/classes/AbstractMessage.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L27)
 
 ##### webhookVersion?
 
@@ -7176,7 +7176,7 @@ application-level API version settings on a per-message basis.
 
 ###### Source
 
-[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/classes/AbstractMessage.ts#L36)
+[messages/lib/classes/AbstractMessage.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/classes/AbstractMessage.ts#L36)
 
 ***
 
@@ -7189,7 +7189,7 @@ parameters or configurations, including Messenger, MMS, Viber, WhatsApp, or SMS.
 
 #### Source
 
-[messages/lib/types/Channels/index.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/index.ts#L17)
+[messages/lib/types/Channels/index.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/index.ts#L17)
 
 ***
 
@@ -7210,7 +7210,7 @@ The channel through which the message will be sent, which is 'mms' for MMS.
 
 #### Source
 
-[messages/lib/types/Channels/MMS/index.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/MMS/index.ts#L30)
+[messages/lib/types/Channels/MMS/index.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/MMS/index.ts#L30)
 
 ***
 
@@ -7231,7 +7231,7 @@ The channel through which the message will be sent, which is 'messenger' for Mes
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/index.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/index.ts#L38)
+[messages/lib/types/Channels/Messenger/index.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/index.ts#L38)
 
 ***
 
@@ -7252,7 +7252,7 @@ The channel through which the message will be sent, which is 'viber' for Viber.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/index.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/index.ts#L39)
+[messages/lib/types/Channels/Viber/index.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/index.ts#L39)
 
 ***
 
@@ -7274,7 +7274,7 @@ The channel through which the message will be sent, which is 'whatsapp' for What
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/index.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/index.ts#L52)
+[messages/lib/types/Channels/WhatsApp/index.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/index.ts#L52)
 
 ***
 
@@ -7294,7 +7294,7 @@ The URL of the audio attachment.
 
 #### Source
 
-[messages/lib/types/MessageAudioType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageAudioType.ts#L4)
+[messages/lib/types/MessageAudioType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageAudioType.ts#L4)
 
 ***
 
@@ -7314,7 +7314,7 @@ The URL of the file attachment.
 
 #### Source
 
-[messages/lib/types/MessageFileType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageFileType.ts#L4)
+[messages/lib/types/MessageFileType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageFileType.ts#L4)
 
 ***
 
@@ -7334,7 +7334,7 @@ The URL of the image attachment.
 
 #### Source
 
-[messages/lib/types/MessageImageType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageImageType.ts#L4)
+[messages/lib/types/MessageImageType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageImageType.ts#L4)
 
 ***
 
@@ -7385,7 +7385,7 @@ application-level API version settings on a per-message basis.
 
 #### Source
 
-[messages/lib/types/MessageParams.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageParams.ts#L4)
+[messages/lib/types/MessageParams.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageParams.ts#L4)
 
 ***
 
@@ -7405,7 +7405,7 @@ The audio message content.
 
 #### Source
 
-[messages/lib/types/MessageParamsAudio.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageParamsAudio.ts#L7)
+[messages/lib/types/MessageParamsAudio.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageParamsAudio.ts#L7)
 
 ***
 
@@ -7425,7 +7425,7 @@ The file attachment content.
 
 #### Source
 
-[messages/lib/types/MessageParamsFile.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageParamsFile.ts#L7)
+[messages/lib/types/MessageParamsFile.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageParamsFile.ts#L7)
 
 ***
 
@@ -7445,7 +7445,7 @@ The image attachment content.
 
 #### Source
 
-[messages/lib/types/MessageParamsImage.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageParamsImage.ts#L7)
+[messages/lib/types/MessageParamsImage.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageParamsImage.ts#L7)
 
 ***
 
@@ -7465,7 +7465,7 @@ The text content of the message.
 
 #### Source
 
-[messages/lib/types/MessageParamsText.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageParamsText.ts#L6)
+[messages/lib/types/MessageParamsText.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageParamsText.ts#L6)
 
 ***
 
@@ -7477,7 +7477,7 @@ Represents the parameters for a message containing a vCard.
 
 #### Source
 
-[messages/lib/types/MessageParamsVcard.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageParamsVcard.ts#L7)
+[messages/lib/types/MessageParamsVcard.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageParamsVcard.ts#L7)
 
 ***
 
@@ -7497,7 +7497,7 @@ The video information to be included in the message.
 
 #### Source
 
-[messages/lib/types/MessageParamsVideo.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageParamsVideo.ts#L7)
+[messages/lib/types/MessageParamsVideo.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageParamsVideo.ts#L7)
 
 ***
 
@@ -7513,7 +7513,7 @@ The video information to be included in the message.
 
 #### Source
 
-[messages/lib/types/MessageSuccess.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageSuccess.ts#L1)
+[messages/lib/types/MessageSuccess.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageSuccess.ts#L1)
 
 ***
 
@@ -7540,7 +7540,7 @@ A unique identifier for the sent message.
 
 #### Source
 
-[messages/lib/types/Responses/MessageSuccessResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Responses/MessageSuccessResponse.ts#L12)
+[messages/lib/types/Responses/MessageSuccessResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Responses/MessageSuccessResponse.ts#L12)
 
 ***
 
@@ -7558,7 +7558,7 @@ Represents a vCard message type.
 
 #### Source
 
-[messages/lib/types/MessageVcardType.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageVcardType.ts#L16)
+[messages/lib/types/MessageVcardType.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageVcardType.ts#L16)
 
 ***
 
@@ -7582,7 +7582,7 @@ The URL of the vCard attachment.
 
 #### Source
 
-[messages/lib/types/MessageVcardType.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageVcardType.ts#L1)
+[messages/lib/types/MessageVcardType.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageVcardType.ts#L1)
 
 ***
 
@@ -7602,7 +7602,7 @@ The URL of the video attachment.
 
 #### Source
 
-[messages/lib/types/MessageVideoType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/MessageVideoType.ts#L4)
+[messages/lib/types/MessageVideoType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/MessageVideoType.ts#L4)
 
 ***
 
@@ -7636,7 +7636,7 @@ We recommend this value should be kept at its default or at least 30 minutes.
 
 #### Source
 
-[messages/lib/types/Channels/SMSParams.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/SMSParams.ts#L53)
+[messages/lib/types/Channels/SMSParams.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/SMSParams.ts#L53)
 
 ***
 
@@ -7680,7 +7680,7 @@ https://api.support.vonage.com/hc/en-us/sections/200622473-Country-Specific-Feat
 
 #### Source
 
-[messages/lib/types/Channels/SMSParams.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/SMSParams.ts#L18)
+[messages/lib/types/Channels/SMSParams.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/SMSParams.ts#L18)
 
 ***
 
@@ -7695,7 +7695,7 @@ Use the corresponding Type for the specific message type you want to send.
 
 #### Source
 
-[messages/lib/types/SendMessageParams.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/SendMessageParams.ts#L15)
+[messages/lib/types/SendMessageParams.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/SendMessageParams.ts#L15)
 
 ***
 
@@ -7713,7 +7713,7 @@ The UUID of the message being replied to/quoted.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppParams.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppParams.ts#L3)
+[messages/lib/types/Channels/WhatsApp/WhatsAppParams.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppParams.ts#L3)
 
 ***
 
@@ -7729,7 +7729,7 @@ Represents a custom WhatsApp message type with arbitrary properties.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppCustomType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppCustomType.ts#L6)
+[messages/lib/types/Channels/WhatsApp/WhatsAppCustomType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppCustomType.ts#L6)
 
 ***
 
@@ -7765,7 +7765,7 @@ name or caption are included, the file name will be parsed from the url.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppFileParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppFileParams.ts#L9)
+[messages/lib/types/Channels/WhatsApp/WhatsAppFileParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppFileParams.ts#L9)
 
 ***
 
@@ -7786,7 +7786,7 @@ message's content
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppParams.ts#L10)
+[messages/lib/types/Channels/WhatsApp/WhatsAppParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppParams.ts#L10)
 
 ***
 
@@ -7812,7 +7812,7 @@ The policy type, which is set to 'deterministic'.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppPolicyType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppPolicyType.ts#L8)
+[messages/lib/types/Channels/WhatsApp/WhatsAppPolicyType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppPolicyType.ts#L8)
 
 ***
 
@@ -7832,7 +7832,7 @@ The ID of the WhatsApp sticker.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppStickerIdType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppStickerIdType.ts#L6)
+[messages/lib/types/Channels/WhatsApp/WhatsAppStickerIdType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppStickerIdType.ts#L6)
 
 ***
 
@@ -7852,7 +7852,7 @@ The URL of the WhatsApp sticker.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppStickerUrlType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppStickerUrlType.ts#L6)
+[messages/lib/types/Channels/WhatsApp/WhatsAppStickerUrlType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppStickerUrlType.ts#L6)
 
 ***
 
@@ -7878,7 +7878,7 @@ An array of parameters for the WhatsApp template.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppTemplateType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppTemplateType.ts#L6)
+[messages/lib/types/Channels/WhatsApp/WhatsAppTemplateType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppTemplateType.ts#L6)
 
 ## Parameters
 
@@ -7890,7 +7890,7 @@ Represents a union type that can be any of the MMS-specific message parameters.
 
 #### Source
 
-[messages/lib/types/Channels/MMS/index.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/MMS/index.ts#L18)
+[messages/lib/types/Channels/MMS/index.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/MMS/index.ts#L18)
 
 ***
 
@@ -7903,7 +7903,7 @@ parameters or MessengerType.
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/index.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/index.ts#L25)
+[messages/lib/types/Channels/Messenger/index.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/index.ts#L25)
 
 ***
 
@@ -7916,7 +7916,7 @@ parameters or configurations.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/index.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/index.ts#L24)
+[messages/lib/types/Channels/Viber/index.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/index.ts#L24)
 
 ***
 
@@ -7929,7 +7929,7 @@ parameters or configurations.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/index.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/index.ts#L34)
+[messages/lib/types/Channels/WhatsApp/index.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/index.ts#L34)
 
 ***
 
@@ -7944,7 +7944,7 @@ defined in `MessageAudioType`. It is used when creating an audio message for the
 
 #### Source
 
-[messages/lib/types/Channels/MMS/MMSAudioParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/MMS/MMSAudioParams.ts#L13)
+[messages/lib/types/Channels/MMS/MMSAudioParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/MMS/MMSAudioParams.ts#L13)
 
 ***
 
@@ -7959,7 +7959,7 @@ defined in `MessageImageType`. It is used when creating an image message for the
 
 #### Source
 
-[messages/lib/types/Channels/MMS/MMSImageParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/MMS/MMSImageParams.ts#L13)
+[messages/lib/types/Channels/MMS/MMSImageParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/MMS/MMSImageParams.ts#L13)
 
 ***
 
@@ -7974,7 +7974,7 @@ defined in `MessageVcardType`. It is used when creating a vCard message for the 
 
 #### Source
 
-[messages/lib/types/Channels/MMS/MMSVcardParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/MMS/MMSVcardParams.ts#L13)
+[messages/lib/types/Channels/MMS/MMSVcardParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/MMS/MMSVcardParams.ts#L13)
 
 ***
 
@@ -7989,7 +7989,7 @@ defined in `MessageVideoType`. It is used when creating a video message for the 
 
 #### Source
 
-[messages/lib/types/Channels/MMS/MMSVideoParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/MMS/MMSVideoParams.ts#L13)
+[messages/lib/types/Channels/MMS/MMSVideoParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/MMS/MMSVideoParams.ts#L13)
 
 ***
 
@@ -8002,7 +8002,7 @@ Combines parameters from both MessengerParams and MessageParamsAudio.
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/MessengerAudioParams.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/MessengerAudioParams.ts#L11)
+[messages/lib/types/Channels/Messenger/MessengerAudioParams.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/MessengerAudioParams.ts#L11)
 
 ***
 
@@ -8020,7 +8020,7 @@ Represents parameters for sending a file message via the Messenger platform.
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/MessengerFileParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/MessengerFileParams.ts#L10)
+[messages/lib/types/Channels/Messenger/MessengerFileParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/MessengerFileParams.ts#L10)
 
 ***
 
@@ -8033,7 +8033,7 @@ Combines parameters from both MessengerParams and MessageParamsImage.
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/MessengerImageParams.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/MessengerImageParams.ts#L11)
+[messages/lib/types/Channels/Messenger/MessengerImageParams.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/MessengerImageParams.ts#L11)
 
 ***
 
@@ -8051,7 +8051,7 @@ Represents parameters specific to the Messenger platform.
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/MessengerParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/MessengerParams.ts#L9)
+[messages/lib/types/Channels/Messenger/MessengerParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/MessengerParams.ts#L9)
 
 ***
 
@@ -8063,7 +8063,7 @@ Represents parameters for sending a text message via the Messenger platform.
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/MessengerTextParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/MessengerTextParams.ts#L10)
+[messages/lib/types/Channels/Messenger/MessengerTextParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/MessengerTextParams.ts#L10)
 
 ***
 
@@ -8089,7 +8089,7 @@ An optional tag describing the type and relevance of the 1:1 communication betwe
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/MessengerType.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/MessengerType.ts#L9)
+[messages/lib/types/Channels/Messenger/MessengerType.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/MessengerType.ts#L9)
 
 ***
 
@@ -8101,7 +8101,7 @@ Represents parameters for sending a video message via the Messenger platform.
 
 #### Source
 
-[messages/lib/types/Channels/Messenger/MessengerVideoParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Messenger/MessengerVideoParams.ts#L10)
+[messages/lib/types/Channels/Messenger/MessengerVideoParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Messenger/MessengerVideoParams.ts#L10)
 
 ***
 
@@ -8128,7 +8128,7 @@ It is based on the `MessageParamsText` type.
 
 #### Source
 
-[messages/lib/types/Channels/SMSParams.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/SMSParams.ts#L16)
+[messages/lib/types/Channels/SMSParams.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/SMSParams.ts#L16)
 
 ***
 
@@ -8154,7 +8154,7 @@ The URL to be opened when the action is triggered.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/ViberAction.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/ViberAction.ts#L7)
+[messages/lib/types/Channels/Viber/ViberAction.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/ViberAction.ts#L7)
 
 ***
 
@@ -8174,7 +8174,7 @@ The action associated with the Viber message.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/ViberActionParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/ViberActionParams.ts#L9)
+[messages/lib/types/Channels/Viber/ViberActionParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/ViberActionParams.ts#L9)
 
 ***
 
@@ -8200,7 +8200,7 @@ The name and extension of the file.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/ViberFileParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/ViberFileParams.ts#L10)
+[messages/lib/types/Channels/Viber/ViberFileParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/ViberFileParams.ts#L10)
 
 ***
 
@@ -8220,7 +8220,7 @@ The Viber action parameters for sending the image.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/ViberImageParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/ViberImageParams.ts#L10)
+[messages/lib/types/Channels/Viber/ViberImageParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/ViberImageParams.ts#L10)
 
 ***
 
@@ -8255,7 +8255,7 @@ To find out more, please visit the product page.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/ViberService.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/ViberService.ts#L9)
+[messages/lib/types/Channels/Viber/ViberService.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/ViberService.ts#L9)
 
 ***
 
@@ -8281,7 +8281,7 @@ The Viber service and action parameters for the message.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/ViberTextParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/ViberTextParams.ts#L10)
+[messages/lib/types/Channels/Viber/ViberTextParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/ViberTextParams.ts#L10)
 
 ***
 
@@ -8339,7 +8339,7 @@ The URL of the video attachment.
 
 #### Source
 
-[messages/lib/types/Channels/Viber/ViberVideoParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/Viber/ViberVideoParams.ts#L10)
+[messages/lib/types/Channels/Viber/ViberVideoParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/Viber/ViberVideoParams.ts#L10)
 
 ***
 
@@ -8351,7 +8351,7 @@ Represents parameters for sending an audio message via WhatsApp.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppAudioParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppAudioParams.ts#L10)
+[messages/lib/types/Channels/WhatsApp/WhatsAppAudioParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppAudioParams.ts#L10)
 
 ***
 
@@ -8371,7 +8371,7 @@ The custom WhatsApp message type.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppCustomParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppCustomParams.ts#L10)
+[messages/lib/types/Channels/WhatsApp/WhatsAppCustomParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppCustomParams.ts#L10)
 
 ***
 
@@ -8383,7 +8383,7 @@ Represents a WhatsApp image message type.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppImageParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppImageParams.ts#L10)
+[messages/lib/types/Channels/WhatsApp/WhatsAppImageParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppImageParams.ts#L10)
 
 ***
 
@@ -8403,7 +8403,7 @@ The sticker to be sent, which can be either a sticker ID or a sticker URL.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppStickerParams.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppStickerParams.ts#L11)
+[messages/lib/types/Channels/WhatsApp/WhatsAppStickerParams.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppStickerParams.ts#L11)
 
 ***
 
@@ -8429,7 +8429,7 @@ WhatsApp policy type for the template message.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppTemplateParams.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppTemplateParams.ts#L11)
+[messages/lib/types/Channels/WhatsApp/WhatsAppTemplateParams.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppTemplateParams.ts#L11)
 
 ***
 
@@ -8441,7 +8441,7 @@ Represents a text message type for WhatsApp.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppTextParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppTextParams.ts#L10)
+[messages/lib/types/Channels/WhatsApp/WhatsAppTextParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppTextParams.ts#L10)
 
 ***
 
@@ -8453,7 +8453,7 @@ Represents a video message type for WhatsApp.
 
 #### Source
 
-[messages/lib/types/Channels/WhatsApp/WhatsAppVideoParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Channels/WhatsApp/WhatsAppVideoParams.ts#L10)
+[messages/lib/types/Channels/WhatsApp/WhatsAppVideoParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Channels/WhatsApp/WhatsAppVideoParams.ts#L10)
 
 ## Requests
 
@@ -8520,7 +8520,7 @@ The recipient's phone number or identifier.
 
 #### Source
 
-[messages/lib/types/Requests/MMSAudioRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MMSAudioRequest.ts#L11)
+[messages/lib/types/Requests/MMSAudioRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MMSAudioRequest.ts#L11)
 
 ***
 
@@ -8587,7 +8587,7 @@ The recipient's phone number or identifier.
 
 #### Source
 
-[messages/lib/types/Requests/MMSImageRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MMSImageRequest.ts#L11)
+[messages/lib/types/Requests/MMSImageRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MMSImageRequest.ts#L11)
 
 ***
 
@@ -8648,7 +8648,7 @@ The URL of the vCard file to be sent in the message.
 
 #### Source
 
-[messages/lib/types/Requests/MMSVcardRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MMSVcardRequest.ts#L11)
+[messages/lib/types/Requests/MMSVcardRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MMSVcardRequest.ts#L11)
 
 ***
 
@@ -8715,7 +8715,7 @@ The URL of the video file to be sent in the message.
 
 #### Source
 
-[messages/lib/types/Requests/MMSVideoRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MMSVideoRequest.ts#L11)
+[messages/lib/types/Requests/MMSVideoRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MMSVideoRequest.ts#L11)
 
 ***
 
@@ -8782,7 +8782,7 @@ The recipient of the message.
 
 #### Source
 
-[messages/lib/types/Requests/MessengerAudioRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MessengerAudioRequest.ts#L13)
+[messages/lib/types/Requests/MessengerAudioRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MessengerAudioRequest.ts#L13)
 
 ***
 
@@ -8849,7 +8849,7 @@ The recipient of the message.
 
 #### Source
 
-[messages/lib/types/Requests/MessengerFileRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MessengerFileRequest.ts#L13)
+[messages/lib/types/Requests/MessengerFileRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MessengerFileRequest.ts#L13)
 
 ***
 
@@ -8916,7 +8916,7 @@ The recipient of the message.
 
 #### Source
 
-[messages/lib/types/Requests/MessengerImageRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MessengerImageRequest.ts#L13)
+[messages/lib/types/Requests/MessengerImageRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MessengerImageRequest.ts#L13)
 
 ***
 
@@ -8977,7 +8977,7 @@ The recipient's phone number or identifier.
 
 #### Source
 
-[messages/lib/types/Requests/MessengerTextRequest.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MessengerTextRequest.ts#L12)
+[messages/lib/types/Requests/MessengerTextRequest.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MessengerTextRequest.ts#L12)
 
 ***
 
@@ -9044,7 +9044,7 @@ The URL of the video to be sent in the message.
 
 #### Source
 
-[messages/lib/types/Requests/MessengerVideoRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/MessengerVideoRequest.ts#L13)
+[messages/lib/types/Requests/MessengerVideoRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/MessengerVideoRequest.ts#L13)
 
 ***
 
@@ -9135,7 +9135,7 @@ The recipient's phone number.
 
 #### Source
 
-[messages/lib/types/Requests/SMSMessageRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/SMSMessageRequest.ts#L11)
+[messages/lib/types/Requests/SMSMessageRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/SMSMessageRequest.ts#L11)
 
 ***
 
@@ -9208,7 +9208,7 @@ The Viber service configuration.
 
 #### Source
 
-[messages/lib/types/Requests/ViberFileRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/ViberFileRequest.ts#L13)
+[messages/lib/types/Requests/ViberFileRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/ViberFileRequest.ts#L13)
 
 ***
 
@@ -9281,7 +9281,7 @@ The Viber service configuration.
 
 #### Source
 
-[messages/lib/types/Requests/ViberImageRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/ViberImageRequest.ts#L13)
+[messages/lib/types/Requests/ViberImageRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/ViberImageRequest.ts#L13)
 
 ***
 
@@ -9342,7 +9342,7 @@ The Viber service configuration.
 
 #### Source
 
-[messages/lib/types/Requests/ViberTextRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/ViberTextRequest.ts#L13)
+[messages/lib/types/Requests/ViberTextRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/ViberTextRequest.ts#L13)
 
 ***
 
@@ -9421,7 +9421,7 @@ The URL of the video.
 
 #### Source
 
-[messages/lib/types/Requests/ViberVideoRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/ViberVideoRequest.ts#L13)
+[messages/lib/types/Requests/ViberVideoRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/ViberVideoRequest.ts#L13)
 
 ***
 
@@ -9482,7 +9482,7 @@ The recipient's identifier.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppAudioRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppAudioRequest.ts#L11)
+[messages/lib/types/Requests/WhatsAppAudioRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppAudioRequest.ts#L11)
 
 ***
 
@@ -9537,7 +9537,7 @@ The recipient's identifier.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppCustomRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppCustomRequest.ts#L11)
+[messages/lib/types/Requests/WhatsAppCustomRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppCustomRequest.ts#L11)
 
 ***
 
@@ -9604,7 +9604,7 @@ The recipient's identifier.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppFileRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppFileRequest.ts#L11)
+[messages/lib/types/Requests/WhatsAppFileRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppFileRequest.ts#L11)
 
 ***
 
@@ -9671,7 +9671,7 @@ The recipient's identifier.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppImageRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppImageRequest.ts#L11)
+[messages/lib/types/Requests/WhatsAppImageRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppImageRequest.ts#L11)
 
 ***
 
@@ -9732,7 +9732,7 @@ The recipient's identifier.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppStickerIdRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppStickerIdRequest.ts#L11)
+[messages/lib/types/Requests/WhatsAppStickerIdRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppStickerIdRequest.ts#L11)
 
 ***
 
@@ -9793,7 +9793,7 @@ The recipient's identifier.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppStickerUrlRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppStickerUrlRequest.ts#L11)
+[messages/lib/types/Requests/WhatsAppStickerUrlRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppStickerUrlRequest.ts#L11)
 
 ***
 
@@ -9854,7 +9854,7 @@ The policy and locale settings for sending the WhatsApp template message.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppTemplateRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppTemplateRequest.ts#L13)
+[messages/lib/types/Requests/WhatsAppTemplateRequest.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppTemplateRequest.ts#L13)
 
 ***
 
@@ -9909,7 +9909,7 @@ The recipient's identifier.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppTextRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppTextRequest.ts#L11)
+[messages/lib/types/Requests/WhatsAppTextRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppTextRequest.ts#L11)
 
 ***
 
@@ -9976,4 +9976,4 @@ The URL of the video.
 
 #### Source
 
-[messages/lib/types/Requests/WhatsAppVideoRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/messages/lib/types/Requests/WhatsAppVideoRequest.ts#L11)
+[messages/lib/types/Requests/WhatsAppVideoRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/messages/lib/types/Requests/WhatsAppVideoRequest.ts#L11)

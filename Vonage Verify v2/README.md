@@ -91,7 +91,7 @@ Email channel for verification.
 
 ###### Source
 
-[verify2/lib/enums/channels.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/channels.ts#L28)
+[verify2/lib/enums/channels.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/channels.ts#L28)
 
 ##### SMS
 
@@ -101,7 +101,7 @@ SMS channel for verification.
 
 ###### Source
 
-[verify2/lib/enums/channels.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/channels.ts#L8)
+[verify2/lib/enums/channels.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/channels.ts#L8)
 
 ##### VOICE
 
@@ -111,7 +111,7 @@ Voice channel for verification.
 
 ###### Source
 
-[verify2/lib/enums/channels.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/channels.ts#L23)
+[verify2/lib/enums/channels.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/channels.ts#L23)
 
 ##### WHATSAPP
 
@@ -121,7 +121,7 @@ WhatsApp channel for verification.
 
 ###### Source
 
-[verify2/lib/enums/channels.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/channels.ts#L13)
+[verify2/lib/enums/channels.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/channels.ts#L13)
 
 ##### WHATSAPP\_INTERACTIVE
 
@@ -131,7 +131,7 @@ Interactive WhatsApp channel for verification.
 
 ###### Source
 
-[verify2/lib/enums/channels.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/channels.ts#L18)
+[verify2/lib/enums/channels.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/channels.ts#L18)
 
 ***
 
@@ -149,7 +149,7 @@ The event has been completed successfully.
 
 ###### Source
 
-[verify2/lib/enums/eventStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/eventStatus.ts#L8)
+[verify2/lib/enums/eventStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/eventStatus.ts#L8)
 
 ##### FAILED
 
@@ -159,7 +159,7 @@ The event has failed.
 
 ###### Source
 
-[verify2/lib/enums/eventStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/eventStatus.ts#L13)
+[verify2/lib/enums/eventStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/eventStatus.ts#L13)
 
 ##### REJECTED
 
@@ -169,7 +169,7 @@ The event has been rejected.
 
 ###### Source
 
-[verify2/lib/enums/eventStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/eventStatus.ts#L23)
+[verify2/lib/enums/eventStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/eventStatus.ts#L23)
 
 ##### USER\_REJECTED
 
@@ -179,7 +179,7 @@ The user has rejected the event.
 
 ###### Source
 
-[verify2/lib/enums/eventStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/eventStatus.ts#L18)
+[verify2/lib/enums/eventStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/eventStatus.ts#L18)
 
 ***
 
@@ -197,7 +197,7 @@ The verification request has been completed successfully.
 
 ###### Source
 
-[verify2/lib/enums/requestStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/requestStatus.ts#L8)
+[verify2/lib/enums/requestStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/requestStatus.ts#L8)
 
 ##### EXPIRED
 
@@ -207,7 +207,7 @@ The verification request has expired.
 
 ###### Source
 
-[verify2/lib/enums/requestStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/requestStatus.ts#L18)
+[verify2/lib/enums/requestStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/requestStatus.ts#L18)
 
 ##### FAILED
 
@@ -217,7 +217,7 @@ The verification request has failed.
 
 ###### Source
 
-[verify2/lib/enums/requestStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/requestStatus.ts#L13)
+[verify2/lib/enums/requestStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/requestStatus.ts#L13)
 
 ***
 
@@ -235,7 +235,7 @@ The workflow step has been completed successfully.
 
 ###### Source
 
-[verify2/lib/enums/requestWorkflowsStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L13)
+[verify2/lib/enums/requestWorkflowsStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L13)
 
 ##### EXPIRED
 
@@ -245,7 +245,7 @@ The workflow step has expired.
 
 ###### Source
 
-[verify2/lib/enums/requestWorkflowsStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L23)
+[verify2/lib/enums/requestWorkflowsStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L23)
 
 ##### FAILED
 
@@ -255,7 +255,7 @@ The workflow step has failed.
 
 ###### Source
 
-[verify2/lib/enums/requestWorkflowsStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L18)
+[verify2/lib/enums/requestWorkflowsStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L18)
 
 ##### UNUSED
 
@@ -265,7 +265,7 @@ The workflow step is unused.
 
 ###### Source
 
-[verify2/lib/enums/requestWorkflowsStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L8)
+[verify2/lib/enums/requestWorkflowsStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L8)
 
 ##### USER\_REJECTED
 
@@ -275,7 +275,7 @@ The user has rejected the workflow step.
 
 ###### Source
 
-[verify2/lib/enums/requestWorkflowsStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L28)
+[verify2/lib/enums/requestWorkflowsStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L28)
 
 ***
 
@@ -293,7 +293,7 @@ An action is pending for Silent Authentication.
 
 ###### Source
 
-[verify2/lib/enums/silentAuthStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/silentAuthStatus.ts#L28)
+[verify2/lib/enums/silentAuthStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/silentAuthStatus.ts#L28)
 
 ##### COMPLETED
 
@@ -303,7 +303,7 @@ Silent Authentication has been completed successfully.
 
 ###### Source
 
-[verify2/lib/enums/silentAuthStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/silentAuthStatus.ts#L8)
+[verify2/lib/enums/silentAuthStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/silentAuthStatus.ts#L8)
 
 ##### EXPIRED
 
@@ -313,7 +313,7 @@ Silent Authentication has expired.
 
 ###### Source
 
-[verify2/lib/enums/silentAuthStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/silentAuthStatus.ts#L23)
+[verify2/lib/enums/silentAuthStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/silentAuthStatus.ts#L23)
 
 ##### FAILED
 
@@ -323,7 +323,7 @@ Silent Authentication has failed.
 
 ###### Source
 
-[verify2/lib/enums/silentAuthStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/silentAuthStatus.ts#L13)
+[verify2/lib/enums/silentAuthStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/silentAuthStatus.ts#L13)
 
 ##### USER\_REJECTED
 
@@ -333,7 +333,7 @@ The user has rejected Silent Authentication.
 
 ###### Source
 
-[verify2/lib/enums/silentAuthStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/silentAuthStatus.ts#L18)
+[verify2/lib/enums/silentAuthStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/silentAuthStatus.ts#L18)
 
 ***
 
@@ -351,7 +351,7 @@ Silent Authentication channel for verification.
 
 ###### Source
 
-[verify2/lib/enums/channels.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/channels.ts#L38)
+[verify2/lib/enums/channels.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/channels.ts#L38)
 
 ***
 
@@ -369,7 +369,7 @@ German (Germany) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L43)
+[verify2/lib/enums/verifyLocale.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L43)
 
 ##### EN\_GB
 
@@ -379,7 +379,7 @@ English (United Kingdom) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L13)
+[verify2/lib/enums/verifyLocale.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L13)
 
 ##### EN\_US
 
@@ -389,7 +389,7 @@ English (United States) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L8)
+[verify2/lib/enums/verifyLocale.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L8)
 
 ##### ES\_ES
 
@@ -399,7 +399,7 @@ Spanish (Spain) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L18)
+[verify2/lib/enums/verifyLocale.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L18)
 
 ##### ES\_MX
 
@@ -409,7 +409,7 @@ Spanish (Mexico) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L23)
+[verify2/lib/enums/verifyLocale.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L23)
 
 ##### ES\_US
 
@@ -419,7 +419,7 @@ Spanish (United States) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L28)
+[verify2/lib/enums/verifyLocale.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L28)
 
 ##### FR\_FR
 
@@ -429,7 +429,7 @@ French (France) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L38)
+[verify2/lib/enums/verifyLocale.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L38)
 
 ##### HI\_IN
 
@@ -439,7 +439,7 @@ Hindi (India) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L53)
+[verify2/lib/enums/verifyLocale.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L53)
 
 ##### ID\_ID
 
@@ -449,7 +449,7 @@ Indonesian (Indonesia) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L68)
+[verify2/lib/enums/verifyLocale.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L68)
 
 ##### IT\_IT
 
@@ -459,7 +459,7 @@ Italian (Italy) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L33)
+[verify2/lib/enums/verifyLocale.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L33)
 
 ##### PT\_BR
 
@@ -469,7 +469,7 @@ Portuguese (Brazil) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L58)
+[verify2/lib/enums/verifyLocale.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L58)
 
 ##### PT\_PT
 
@@ -479,7 +479,7 @@ Portuguese (Portugal) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L63)
+[verify2/lib/enums/verifyLocale.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L63)
 
 ##### RU\_RU
 
@@ -489,7 +489,7 @@ Russian (Russia) locale.
 
 ###### Source
 
-[verify2/lib/enums/verifyLocale.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyLocale.ts#L48)
+[verify2/lib/enums/verifyLocale.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyLocale.ts#L48)
 
 ## Classes
 
@@ -559,7 +559,7 @@ The authentication type used for this client (JWT).
 
 ###### Source
 
-[verify2/lib/verify2.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/verify2.ts#L16)
+[verify2/lib/verify2.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/verify2.ts#L16)
 
 ##### config
 
@@ -637,7 +637,7 @@ The ID of the verification request to cancel.
 
 ###### Source
 
-[verify2/lib/verify2.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/verify2.ts#L59)
+[verify2/lib/verify2.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/verify2.ts#L59)
 
 ##### checkCode()
 
@@ -663,7 +663,7 @@ The status of the verification code check.
 
 ###### Source
 
-[verify2/lib/verify2.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/verify2.ts#L43)
+[verify2/lib/verify2.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/verify2.ts#L43)
 
 ##### newRequest()
 
@@ -686,7 +686,7 @@ A `Request` object containing the request ID.
 
 ###### Source
 
-[verify2/lib/verify2.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/verify2.ts#L25)
+[verify2/lib/verify2.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/verify2.ts#L25)
 
 ##### parseResponse()
 
@@ -1062,7 +1062,7 @@ The code to be checked against the verification request.
 
 #### Source
 
-[verify2/lib/types/checkCodeRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/checkCodeRequest.ts#L4)
+[verify2/lib/types/checkCodeRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/checkCodeRequest.ts#L4)
 
 ***
 
@@ -1088,7 +1088,7 @@ The status of the verification request.
 
 #### Source
 
-[verify2/lib/types/checkRequestResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/checkRequestResponse.ts#L4)
+[verify2/lib/types/checkRequestResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/checkRequestResponse.ts#L4)
 
 ***
 
@@ -1120,7 +1120,7 @@ The recipient's email address where the verification code will be sent.
 
 #### Source
 
-[verify2/lib/types/emailWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/emailWorkflow.ts#L6)
+[verify2/lib/types/emailWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/emailWorkflow.ts#L6)
 
 ***
 
@@ -1177,7 +1177,7 @@ The type of response for the event.
 
 #### Source
 
-[verify2/lib/types/eventCallback.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/eventCallback.ts#L6)
+[verify2/lib/types/eventCallback.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/eventCallback.ts#L6)
 
 ***
 
@@ -1203,7 +1203,7 @@ The unique identifier for the request.
 
 #### Source
 
-[verify2/lib/types/request.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/request.ts#L4)
+[verify2/lib/types/request.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/request.ts#L4)
 
 ***
 
@@ -1256,7 +1256,7 @@ An array of workflow details for the verification request.
 
 #### Source
 
-[verify2/lib/types/requestStatusCallback.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/requestStatusCallback.ts#L8)
+[verify2/lib/types/requestStatusCallback.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/requestStatusCallback.ts#L8)
 
 ***
 
@@ -1288,7 +1288,7 @@ The status of this workflow step within the verification request.
 
 #### Source
 
-[verify2/lib/types/requestStatusCallbackWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/requestStatusCallbackWorkflow.ts#L6)
+[verify2/lib/types/requestStatusCallbackWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/requestStatusCallbackWorkflow.ts#L6)
 
 ***
 
@@ -1345,7 +1345,7 @@ in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/smsWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/smsWorkflow.ts#L6)
+[verify2/lib/types/smsWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/smsWorkflow.ts#L6)
 
 ***
 
@@ -1369,7 +1369,7 @@ in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/verifcationRequest.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/verifcationRequest.ts#L9)
+[verify2/lib/types/verifcationRequest.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/verifcationRequest.ts#L9)
 
 ***
 
@@ -1381,7 +1381,7 @@ Type alias for the Silent Authentication channel.
 
 #### Source
 
-[verify2/lib/enums/channels.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/channels.ts#L44)
+[verify2/lib/enums/channels.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/channels.ts#L44)
 
 ***
 
@@ -1444,7 +1444,7 @@ The type of response for the Silent Authentication event.
 
 #### Source
 
-[verify2/lib/types/silentAuthCallback.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/silentAuthCallback.ts#L6)
+[verify2/lib/types/silentAuthCallback.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/silentAuthCallback.ts#L6)
 
 ***
 
@@ -1476,7 +1476,7 @@ The target identifier for Silent Authentication.
 
 #### Source
 
-[verify2/lib/types/silentAuthWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/silentAuthWorkflow.ts#L6)
+[verify2/lib/types/silentAuthWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/silentAuthWorkflow.ts#L6)
 
 ***
 
@@ -1492,7 +1492,7 @@ The target identifier for Silent Authentication.
 
 #### Source
 
-[verify2/lib/types/verifcationRequest.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/verifcationRequest.ts#L17)
+[verify2/lib/types/verifcationRequest.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/verifcationRequest.ts#L17)
 
 ***
 
@@ -1559,7 +1559,7 @@ channel workflow.
 
 #### Source
 
-[verify2/lib/types/verifcationRequest.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/verifcationRequest.ts#L24)
+[verify2/lib/types/verifcationRequest.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/verifcationRequest.ts#L24)
 
 ***
 
@@ -1626,7 +1626,7 @@ channel workflow.
 
 #### Source
 
-[verify2/lib/types/verifcationRequestParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/verifcationRequestParams.ts#L13)
+[verify2/lib/types/verifcationRequestParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/verifcationRequestParams.ts#L13)
 
 ***
 
@@ -1652,7 +1652,7 @@ The unique identifier for the verification request.
 
 #### Source
 
-[verify2/lib/types/verificationResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/verificationResponse.ts#L4)
+[verify2/lib/types/verificationResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/verificationResponse.ts#L4)
 
 ***
 
@@ -1678,7 +1678,7 @@ Indicates that the verification request has expired.
 
 #### Source
 
-[verify2/lib/enums/verifyErrors.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/enums/verifyErrors.ts#L6)
+[verify2/lib/enums/verifyErrors.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/enums/verifyErrors.ts#L6)
 
 ***
 
@@ -1705,7 +1705,7 @@ in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/voiceWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/voiceWorkflow.ts#L6)
+[verify2/lib/types/voiceWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/voiceWorkflow.ts#L6)
 
 ***
 
@@ -1733,7 +1733,7 @@ typically in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/whatsAppInteractiveWorkflow.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/whatsAppInteractiveWorkflow.ts#L7)
+[verify2/lib/types/whatsAppInteractiveWorkflow.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/whatsAppInteractiveWorkflow.ts#L7)
 
 ***
 
@@ -1767,4 +1767,4 @@ typically in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/whatsAppWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/verify2/lib/types/whatsAppWorkflow.ts#L6)
+[verify2/lib/types/whatsAppWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c26d5c333e8057697a03c5fb06fe31f3c5a566e8/packages/verify2/lib/types/whatsAppWorkflow.ts#L6)
