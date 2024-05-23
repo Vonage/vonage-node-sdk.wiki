@@ -121,7 +121,7 @@ Class 0: Flash SMS.
 
 ###### Source
 
-[packages/sms/lib/enums/MessageClassEnum.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/MessageClassEnum.ts#L10)
+[packages/sms/lib/enums/MessageClassEnum.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/MessageClassEnum.ts#L10)
 
 ##### NUMBER\_1
 
@@ -131,7 +131,7 @@ Class 1: Immediate display (user should be able to read the message instantly).
 
 ###### Source
 
-[packages/sms/lib/enums/MessageClassEnum.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/MessageClassEnum.ts#L15)
+[packages/sms/lib/enums/MessageClassEnum.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/MessageClassEnum.ts#L15)
 
 ##### NUMBER\_2
 
@@ -141,7 +141,7 @@ Class 2: Mobile equipment-to-mobile equipment (ME-to-ME) communication.
 
 ###### Source
 
-[packages/sms/lib/enums/MessageClassEnum.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/MessageClassEnum.ts#L20)
+[packages/sms/lib/enums/MessageClassEnum.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/MessageClassEnum.ts#L20)
 
 ##### NUMBER\_3
 
@@ -151,7 +151,7 @@ Class 3: SIM card-based storage.
 
 ###### Source
 
-[packages/sms/lib/enums/MessageClassEnum.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/MessageClassEnum.ts#L25)
+[packages/sms/lib/enums/MessageClassEnum.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/MessageClassEnum.ts#L25)
 
 ***
 
@@ -176,7 +176,7 @@ Account Not Enabled For HTTP: Account is not provisioned for the SMS API.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L68)
+[packages/sms/lib/enums/SMSStatus.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L68)
 
 ##### BARRED\_NUMBER
 
@@ -186,7 +186,7 @@ Barred Number: The number you're trying to send messages to is blocklisted.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L48)
+[packages/sms/lib/enums/SMSStatus.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L48)
 
 ##### INTERNAL\_ERROR
 
@@ -196,7 +196,7 @@ Internal Error: An error occurred while processing the message.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L38)
+[packages/sms/lib/enums/SMSStatus.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L38)
 
 ##### INVALID\_CALLBACK\_URL
 
@@ -206,7 +206,7 @@ Invalid Callback URL: Callback URL is too long or contains illegal characters.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L93)
+[packages/sms/lib/enums/SMSStatus.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L93)
 
 ##### INVALID\_CREDENTIALS
 
@@ -216,7 +216,7 @@ Invalid Credentials: API key and/or secret are incorrect, invalid, or disabled.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L33)
+[packages/sms/lib/enums/SMSStatus.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L33)
 
 ##### INVALID\_MESSAGE
 
@@ -226,7 +226,7 @@ Invalid Message: The platform was unable to process the message.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L43)
+[packages/sms/lib/enums/SMSStatus.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L43)
 
 ##### INVALID\_NETWORK\_CODE
 
@@ -236,7 +236,7 @@ Invalid Network Code: Network code is unrecognized or doesn't match the destinat
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L88)
+[packages/sms/lib/enums/SMSStatus.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L88)
 
 ##### INVALID\_PARAM
 
@@ -246,7 +246,7 @@ Invalid Parameter: The value of one or more parameters is invalid.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L28)
+[packages/sms/lib/enums/SMSStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L28)
 
 ##### INVALID\_SENDER\_ADDRESS
 
@@ -256,7 +256,7 @@ Invalid Sender Address: Using a non-authorized sender ID in the 'from' field.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L83)
+[packages/sms/lib/enums/SMSStatus.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L83)
 
 ##### INVALID\_SIGNATURE
 
@@ -266,7 +266,7 @@ Invalid Signature: The supplied signature could not be verified.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L78)
+[packages/sms/lib/enums/SMSStatus.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L78)
 
 ##### MESSAGE\_TOO\_LONG
 
@@ -276,7 +276,7 @@ Message Too Long: Message length exceeds the maximum allowed.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L73)
+[packages/sms/lib/enums/SMSStatus.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L73)
 
 ##### MISSING\_REQUIRED\_PARAM
 
@@ -286,7 +286,7 @@ Missing Required Parameter: One or more required parameters are missing.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L23)
+[packages/sms/lib/enums/SMSStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L23)
 
 ##### NON\_WHITELISTED\_DESTINATION
 
@@ -298,7 +298,7 @@ pre-approved destination list.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L100)
+[packages/sms/lib/enums/SMSStatus.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L100)
 
 ##### NUMBER\_DEACTIVATED
 
@@ -308,7 +308,7 @@ Number Deactivated: The number you're trying to send messages to is deactivated.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:110](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L110)
+[packages/sms/lib/enums/SMSStatus.ts:110](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L110)
 
 ##### PARTNER\_ACCOUNT\_BARRED
 
@@ -318,7 +318,7 @@ Partner Account Barred: Your Vonage account has been suspended.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L53)
+[packages/sms/lib/enums/SMSStatus.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L53)
 
 ##### PARTNER\_QUOTA\_VIOLATION
 
@@ -328,7 +328,7 @@ Partner Quota Violation: Insufficient credit to send the message.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L58)
+[packages/sms/lib/enums/SMSStatus.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L58)
 
 ##### SIGNATURE\_AND\_API\_SECRET\_DISALLOWED
 
@@ -338,7 +338,7 @@ Signature And API Secret Disallowed: A signed request may not present an API sec
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L105)
+[packages/sms/lib/enums/SMSStatus.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L105)
 
 ##### SUCCESS
 
@@ -348,7 +348,7 @@ Success: The message was sent successfully.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L13)
+[packages/sms/lib/enums/SMSStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L13)
 
 ##### THROTTLED
 
@@ -358,7 +358,7 @@ Throttled: Sending SMS faster than the account limit.
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L18)
+[packages/sms/lib/enums/SMSStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L18)
 
 ##### TOO\_MANY\_EXISTING\_BINDS
 
@@ -368,7 +368,7 @@ Too Many Existing Binds: Number of simultaneous connections exceeds account allo
 
 ###### Source
 
-[packages/sms/lib/enums/SMSStatus.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/SMSStatus.ts#L63)
+[packages/sms/lib/enums/SMSStatus.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/SMSStatus.ts#L63)
 
 ***
 
@@ -388,7 +388,7 @@ Binary: The message body is in binary format.
 
 ###### Source
 
-[packages/sms/lib/enums/TypeEnum.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/TypeEnum.ts#L15)
+[packages/sms/lib/enums/TypeEnum.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/TypeEnum.ts#L15)
 
 ##### TEXT
 
@@ -398,7 +398,7 @@ Text: The message body contains standard text.
 
 ###### Source
 
-[packages/sms/lib/enums/TypeEnum.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/TypeEnum.ts#L10)
+[packages/sms/lib/enums/TypeEnum.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/TypeEnum.ts#L10)
 
 ##### UNICODE
 
@@ -408,7 +408,7 @@ Unicode: The message body is URL-encoded Unicode, valid for various character se
 
 ###### Source
 
-[packages/sms/lib/enums/TypeEnum.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/TypeEnum.ts#L20)
+[packages/sms/lib/enums/TypeEnum.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/TypeEnum.ts#L20)
 
 ## Classes
 
@@ -446,7 +446,7 @@ The response containing details about the failed SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/MessageSendAllFailure.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/MessageSendAllFailure.ts#L15)
+[packages/sms/lib/classes/Error/MessageSendAllFailure.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/MessageSendAllFailure.ts#L15)
 
 #### Properties
 
@@ -486,7 +486,7 @@ The response containing details about the SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L13)
+[packages/sms/lib/classes/Error/SMSFailure.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L13)
 
 ##### stack?
 
@@ -560,7 +560,7 @@ An array of failed messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L40)
+[packages/sms/lib/classes/Error/SMSFailure.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L40)
 
 ##### getMessages()
 
@@ -580,7 +580,7 @@ An array of all messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L31)
+[packages/sms/lib/classes/Error/SMSFailure.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L31)
 
 ##### getResponse()
 
@@ -600,7 +600,7 @@ The original response containing details about the SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L51)
+[packages/sms/lib/classes/Error/SMSFailure.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L51)
 
 ##### getSuccessfulMessages()
 
@@ -620,7 +620,7 @@ An array of successfully sent messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L60)
+[packages/sms/lib/classes/Error/SMSFailure.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L60)
 
 ##### captureStackTrace()
 
@@ -682,7 +682,7 @@ The response containing details about the partially failed SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/MessageSendPartialFailure.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/MessageSendPartialFailure.ts#L15)
+[packages/sms/lib/classes/Error/MessageSendPartialFailure.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/MessageSendPartialFailure.ts#L15)
 
 #### Properties
 
@@ -722,7 +722,7 @@ The response containing details about the SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L13)
+[packages/sms/lib/classes/Error/SMSFailure.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L13)
 
 ##### stack?
 
@@ -796,7 +796,7 @@ An array of failed messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L40)
+[packages/sms/lib/classes/Error/SMSFailure.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L40)
 
 ##### getMessages()
 
@@ -816,7 +816,7 @@ An array of all messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L31)
+[packages/sms/lib/classes/Error/SMSFailure.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L31)
 
 ##### getResponse()
 
@@ -836,7 +836,7 @@ The original response containing details about the SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L51)
+[packages/sms/lib/classes/Error/SMSFailure.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L51)
 
 ##### getSuccessfulMessages()
 
@@ -856,7 +856,7 @@ An array of successfully sent messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L60)
+[packages/sms/lib/classes/Error/SMSFailure.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L60)
 
 ##### captureStackTrace()
 
@@ -986,7 +986,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[packages/sms/lib/sms.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/sms.ts#L48)
+[packages/sms/lib/sms.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/sms.ts#L48)
 
 ##### config
 
@@ -1171,7 +1171,7 @@ console.log(`Number of messages sent: ${response.messageCount}`););
 
 ###### Source
 
-[packages/sms/lib/sms.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/sms.ts#L68)
+[packages/sms/lib/sms.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/sms.ts#L68)
 
 ##### sendDeleteRequest()
 
@@ -1499,7 +1499,7 @@ sms.verifySignature(
 
 ###### Source
 
-[packages/sms/lib/sms.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/sms.ts#L129)
+[packages/sms/lib/sms.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/sms.ts#L129)
 
 ***
 
@@ -1546,7 +1546,7 @@ The response containing details about the SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L21)
+[packages/sms/lib/classes/Error/SMSFailure.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L21)
 
 #### Properties
 
@@ -1582,7 +1582,7 @@ The response containing details about the SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L13)
+[packages/sms/lib/classes/Error/SMSFailure.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L13)
 
 ##### stack?
 
@@ -1652,7 +1652,7 @@ An array of failed messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L40)
+[packages/sms/lib/classes/Error/SMSFailure.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L40)
 
 ##### getMessages()
 
@@ -1668,7 +1668,7 @@ An array of all messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L31)
+[packages/sms/lib/classes/Error/SMSFailure.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L31)
 
 ##### getResponse()
 
@@ -1684,7 +1684,7 @@ The original response containing details about the SMS messages.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L51)
+[packages/sms/lib/classes/Error/SMSFailure.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L51)
 
 ##### getSuccessfulMessages()
 
@@ -1700,7 +1700,7 @@ An array of successfully sent messages in the response.
 
 ###### Source
 
-[packages/sms/lib/classes/Error/SMSFailure.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/classes/Error/SMSFailure.ts#L60)
+[packages/sms/lib/classes/Error/SMSFailure.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/classes/Error/SMSFailure.ts#L60)
 
 ##### captureStackTrace()
 
@@ -1824,7 +1824,7 @@ The SenderID set in the 'from' field of the request (optional).
 
 #### Source
 
-[packages/sms/lib/types/Responses/DeliveryReceipt.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/Responses/DeliveryReceipt.ts#L6)
+[packages/sms/lib/types/Responses/DeliveryReceipt.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/Responses/DeliveryReceipt.ts#L6)
 
 ***
 
@@ -1852,7 +1852,7 @@ The status code indicating the error (optional).
 
 #### Source
 
-[packages/sms/lib/types/ErrorMessage.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/ErrorMessage.ts#L6)
+[packages/sms/lib/types/ErrorMessage.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/ErrorMessage.ts#L6)
 
 ***
 
@@ -1964,7 +1964,7 @@ The hex encoded User Data Header, if the type is binary.
 
 #### Source
 
-[packages/sms/lib/types/InboundMessage.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/InboundMessage.ts#L8)
+[packages/sms/lib/types/InboundMessage.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/InboundMessage.ts#L8)
 
 ***
 
@@ -2010,7 +2010,7 @@ Your estimated remaining balance after sending the SMS (optional).
 
 #### Source
 
-[packages/sms/lib/types/Message.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/Message.ts#L8)
+[packages/sms/lib/types/Message.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/Message.ts#L8)
 
 ***
 
@@ -2040,7 +2040,7 @@ A label for the error code, if provided (optional).
 
 #### Source
 
-[packages/sms/lib/types/Responses/SMSEmptyResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/Responses/SMSEmptyResponse.ts#L6)
+[packages/sms/lib/types/Responses/SMSEmptyResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/Responses/SMSEmptyResponse.ts#L6)
 
 ***
 
@@ -2058,7 +2058,7 @@ Use `SMSResponse` instead.
 
 #### Source
 
-[packages/sms/lib/types/Responses/SMSGeneralResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/Responses/SMSGeneralResponse.ts#L10)
+[packages/sms/lib/types/Responses/SMSGeneralResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/Responses/SMSGeneralResponse.ts#L10)
 
 ***
 
@@ -2122,7 +2122,7 @@ The recipient's phone number in E.164 format.
 
 #### Source
 
-[packages/sms/lib/types/Responses/SMSMessageResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/Responses/SMSMessageResponse.ts#L7)
+[packages/sms/lib/types/Responses/SMSMessageResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/Responses/SMSMessageResponse.ts#L7)
 
 ***
 
@@ -2151,7 +2151,7 @@ An array of messages, which can include both valid messages and error messages.
 
 #### Source
 
-[packages/sms/lib/types/SMSMessages.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/SMSMessages.ts#L13)
+[packages/sms/lib/types/SMSMessages.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/SMSMessages.ts#L13)
 
 ***
 
@@ -2276,7 +2276,7 @@ The validity period of the message (optional).
 
 #### Source
 
-[packages/sms/lib/types/SMSParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/SMSParams.ts#L9)
+[packages/sms/lib/types/SMSParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/SMSParams.ts#L9)
 
 ***
 
@@ -2389,7 +2389,7 @@ Custom Hex-encoded User Data Header (optional).
 
 #### Source
 
-[packages/sms/lib/types/Requests/SMSRequestBody.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/Requests/SMSRequestBody.ts#L8)
+[packages/sms/lib/types/Requests/SMSRequestBody.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/Requests/SMSRequestBody.ts#L8)
 
 ***
 
@@ -2417,7 +2417,7 @@ An array of SMS message responses or SMS error message responses.
 
 #### Source
 
-[packages/sms/lib/types/Responses/SMSResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/Responses/SMSResponse.ts#L9)
+[packages/sms/lib/types/Responses/SMSResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/Responses/SMSResponse.ts#L9)
 
 ***
 
@@ -2435,7 +2435,7 @@ Use `SMSResponse` instead.
 
 #### Source
 
-[packages/sms/lib/types/Responses/SendSMSResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/types/Responses/SendSMSResponse.ts#L10)
+[packages/sms/lib/types/Responses/SendSMSResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/types/Responses/SendSMSResponse.ts#L10)
 
 ## Variables
 
@@ -2475,4 +2475,4 @@ Tab-separated values collection format.
 
 #### Source
 
-[packages/sms/lib/enums/CollectionFormats.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/sms/lib/enums/CollectionFormats.ts#L6)
+[packages/sms/lib/enums/CollectionFormats.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/sms/lib/enums/CollectionFormats.ts#L6)

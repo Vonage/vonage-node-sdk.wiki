@@ -152,7 +152,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:9
 
 ###### Source
 
-[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/media.ts#L33)
+[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/media.ts#L33)
 
 ##### config
 
@@ -228,7 +228,7 @@ await mediaClient.deleteMediaItem('my-media-id');
 
 ###### Source
 
-[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/media.ts#L172)
+[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/media.ts#L172)
 
 ##### getMediaItem()
 
@@ -261,7 +261,7 @@ console.log(`  - Description: ${media.description}`);
 
 ###### Source
 
-[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/media.ts#L120)
+[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/media.ts#L120)
 
 ##### getMediaPage()
 
@@ -294,7 +294,7 @@ console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 
 ###### Source
 
-[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/media.ts#L93)
+[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/media.ts#L93)
 
 ##### listAllMediaItems()
 
@@ -336,7 +336,7 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 
 ###### Source
 
-[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/media.ts#L61)
+[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/media.ts#L61)
 
 ##### sendDeleteRequest()
 
@@ -575,7 +575,7 @@ await mediaClient.updateMediaItem(media);
 
 ###### Source
 
-[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/media.ts#L144)
+[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/media.ts#L144)
 
 ## Type Aliases
 
@@ -686,7 +686,7 @@ An optional title for the media file.
 
 #### Source
 
-[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/types/mediaItem.ts#L4)
+[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/types/mediaItem.ts#L4)
 
 ***
 
@@ -771,7 +771,7 @@ The amount of records returned in this response.
 
 #### Source
 
-[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 ***
 
@@ -875,7 +875,7 @@ The number of times the file has been downloaded.
 
 #### Source
 
-[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 ***
 
@@ -919,4 +919,4 @@ Retrieve results created on or after this timestamp.
 
 #### Source
 
-[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/media/lib/types/mediaParameters.ts#L4)
+[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/media/lib/types/mediaParameters.ts#L4)

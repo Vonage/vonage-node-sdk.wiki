@@ -131,7 +131,7 @@ Secret Rotation operation.
 
 ###### Source
 
-[audit/lib/enums.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L63)
+[audit/lib/enums.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L63)
 
 ##### ACCOUNT\_SECRET\_DELETE
 
@@ -141,7 +141,7 @@ Secret Rotation operation.
 
 ###### Source
 
-[audit/lib/enums.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L58)
+[audit/lib/enums.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L58)
 
 ##### ACCOUNT\_UPDATE\_SETTINGS\_API
 
@@ -151,7 +151,7 @@ Account Settings updated via API.
 
 ###### Source
 
-[audit/lib/enums.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L73)
+[audit/lib/enums.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L73)
 
 ##### ACCOUNT\_UPDATE\_SPAMMER
 
@@ -161,7 +161,7 @@ Account Settings updated via API.
 
 ###### Source
 
-[audit/lib/enums.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L68)
+[audit/lib/enums.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L68)
 
 ##### APP\_CREATE
 
@@ -171,7 +171,7 @@ App created.
 
 ###### Source
 
-[audit/lib/enums.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L103)
+[audit/lib/enums.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L103)
 
 ##### APP\_DELETE
 
@@ -181,7 +181,7 @@ App deleted.
 
 ###### Source
 
-[audit/lib/enums.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L113)
+[audit/lib/enums.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L113)
 
 ##### APP\_DISABLE
 
@@ -191,7 +191,7 @@ App disabled.
 
 ###### Source
 
-[audit/lib/enums.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L118)
+[audit/lib/enums.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L118)
 
 ##### APP\_ENABLE
 
@@ -201,7 +201,7 @@ App enabled.
 
 ###### Source
 
-[audit/lib/enums.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L123)
+[audit/lib/enums.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L123)
 
 ##### APP\_UPDATE
 
@@ -211,7 +211,7 @@ App updated.
 
 ###### Source
 
-[audit/lib/enums.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L108)
+[audit/lib/enums.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L108)
 
 ##### AUTORELOAD\_DISABLE
 
@@ -221,7 +221,7 @@ Automatic reload disabled.
 
 ###### Source
 
-[audit/lib/enums.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L148)
+[audit/lib/enums.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L148)
 
 ##### AUTORELOAD\_ENABLE
 
@@ -231,7 +231,7 @@ Automatic reload enabled.
 
 ###### Source
 
-[audit/lib/enums.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L138)
+[audit/lib/enums.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L138)
 
 ##### AUTORELOAD\_UPDATE
 
@@ -241,7 +241,7 @@ Automatic reload settings updated.
 
 ###### Source
 
-[audit/lib/enums.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L143)
+[audit/lib/enums.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L143)
 
 ##### IP\_WHITELIST\_CREATE
 
@@ -251,7 +251,7 @@ Whitelist IP added.
 
 ###### Source
 
-[audit/lib/enums.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L128)
+[audit/lib/enums.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L128)
 
 ##### IP\_WHITELIST\_DELETE
 
@@ -261,7 +261,7 @@ Whitelist IP deleted.
 
 ###### Source
 
-[audit/lib/enums.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L133)
+[audit/lib/enums.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L133)
 
 ##### NUMBER\_ASSIGN
 
@@ -271,7 +271,7 @@ Number assigned.
 
 ###### Source
 
-[audit/lib/enums.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L78)
+[audit/lib/enums.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L78)
 
 ##### NUMBER\_LINKED
 
@@ -281,7 +281,7 @@ Number linked to Vonage application.
 
 ###### Source
 
-[audit/lib/enums.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L93)
+[audit/lib/enums.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L93)
 
 ##### NUMBER\_RELEASE
 
@@ -291,7 +291,7 @@ Number released.
 
 ###### Source
 
-[audit/lib/enums.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L88)
+[audit/lib/enums.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L88)
 
 ##### NUMBER\_UNLINKED
 
@@ -301,7 +301,7 @@ Number unlinked from Vonage application.
 
 ###### Source
 
-[audit/lib/enums.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L98)
+[audit/lib/enums.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L98)
 
 ##### NUMBER\_UPDATED
 
@@ -311,7 +311,7 @@ Number updated.
 
 ###### Source
 
-[audit/lib/enums.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L83)
+[audit/lib/enums.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L83)
 
 ##### USER\_API\_KEYS\_UPDATE
 
@@ -321,7 +321,7 @@ Sub-accounts for user updated.
 
 ###### Source
 
-[audit/lib/enums.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L53)
+[audit/lib/enums.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L53)
 
 ##### USER\_BILLING\_UPDATE
 
@@ -331,7 +331,7 @@ User billing updated.
 
 ###### Source
 
-[audit/lib/enums.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L28)
+[audit/lib/enums.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L28)
 
 ##### USER\_CREATE
 
@@ -341,7 +341,7 @@ User created.
 
 ###### Source
 
-[audit/lib/enums.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L33)
+[audit/lib/enums.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L33)
 
 ##### USER\_LOGIN
 
@@ -351,7 +351,7 @@ User login (Premium Support only).
 
 ###### Source
 
-[audit/lib/enums.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L38)
+[audit/lib/enums.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L38)
 
 ##### USER\_LOGOUT
 
@@ -361,7 +361,7 @@ User logout (Premium Support only).
 
 ###### Source
 
-[audit/lib/enums.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L43)
+[audit/lib/enums.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L43)
 
 ##### USER\_PRODUCT\_SEARCH
 
@@ -371,7 +371,7 @@ Relates to searching for CDRs or logs in Dashboard.
 
 ###### Source
 
-[audit/lib/enums.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L48)
+[audit/lib/enums.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L48)
 
 ##### USER\_STATUS
 
@@ -381,7 +381,7 @@ User status updated.
 
 ###### Source
 
-[audit/lib/enums.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L18)
+[audit/lib/enums.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L18)
 
 ##### USER\_UPDATE
 
@@ -391,7 +391,7 @@ User updated.
 
 ###### Source
 
-[audit/lib/enums.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/enums.ts#L23)
+[audit/lib/enums.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/enums.ts#L23)
 
 ## Classes
 
@@ -459,7 +459,7 @@ server-client/dist/client.d.ts:30
 
 ###### Source
 
-[audit/lib/audit.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/audit.ts#L30)
+[audit/lib/audit.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/audit.ts#L30)
 
 ##### auth
 
@@ -487,7 +487,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[audit/lib/audit.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/audit.ts#L33)
+[audit/lib/audit.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/audit.ts#L33)
 
 ##### config
 
@@ -574,7 +574,7 @@ console.log(auditEvent.id);
 
 ###### Source
 
-[audit/lib/audit.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/audit.ts#L105)
+[audit/lib/audit.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/audit.ts#L105)
 
 ##### getEvents()
 
@@ -624,7 +624,7 @@ for await (const event of auditEvents) {
 
 ###### Source
 
-[audit/lib/audit.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/audit.ts#L68)
+[audit/lib/audit.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/audit.ts#L68)
 
 ##### parseResponse()
 
@@ -1054,7 +1054,7 @@ The ID of the user that the audit event is associated with.
 
 #### Source
 
-[audit/lib/types/auditEvent.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/types/auditEvent.ts#L5)
+[audit/lib/types/auditEvent.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/types/auditEvent.ts#L5)
 
 ***
 
@@ -1095,7 +1095,7 @@ Information about the pagination and page details.
 
 #### Source
 
-[audit/lib/types/auditEventListResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/types/auditEventListResponse.ts#L12)
+[audit/lib/types/auditEventListResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/types/auditEventListResponse.ts#L12)
 
 ***
 
@@ -1133,7 +1133,7 @@ The total number of pages available.
 
 #### Source
 
-[audit/lib/types/auditEventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/types/auditEventPage.ts#L4)
+[audit/lib/types/auditEventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/types/auditEventPage.ts#L4)
 
 ***
 
@@ -1194,7 +1194,7 @@ The ID of the user that the audit event is associated with.
 
 #### Source
 
-[audit/lib/types/auditEventResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/types/auditEventResponse.ts#L11)
+[audit/lib/types/auditEventResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/types/auditEventResponse.ts#L11)
 
 ***
 
@@ -1244,7 +1244,7 @@ The number of items per page.
 
 #### Source
 
-[audit/lib/types/auditParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/types/auditParams.ts#L6)
+[audit/lib/types/auditParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/types/auditParams.ts#L6)
 
 ***
 
@@ -1262,4 +1262,4 @@ this is not used
 
 #### Source
 
-[audit/lib/types/auditResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5310f76130e668a805c96ee2a6870ee78d806029/packages/audit/lib/types/auditResponse.ts#L6)
+[audit/lib/types/auditResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/da77deb34c4aaf1fecd25cecc1167f765b73b343/packages/audit/lib/types/auditResponse.ts#L6)
