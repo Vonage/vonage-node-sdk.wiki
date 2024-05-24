@@ -1,0 +1,1933 @@
+[**Vonage Proactive connect**](index.md) • **Docs**
+
+***
+
+[Documentation](../packages.md) / Vonage Proactive connect
+
+# Vonage Proactive connect
+
+## Enumerations
+
+### EventTypes
+
+Enumeration representing different event types.
+
+#### Enumeration Members
+
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `ACTION_CALL_FAILED` | `"action-call-failed"` | Event type: Action call failed. |
+| `ACTION_CALL_INFO` | `"action-call-info"` | Event type: Action call info. |
+| `ACTION_CALL_SUCCEEDED` | `"action-call-succeeded"` | Event type: Action call succeeded. |
+| `RECIPIENT_RESPONSE` | `"recipient-response"` | Event type: Recipient response. |
+| `RUN_ITEMS_EXCLUDED` | `"run-items-excluded"` | Event type: Run items excluded. |
+| `RUN_ITEMS_READY` | `"run-items-ready"` | Event type: Run items ready. |
+| `RUN_ITEMS_TOTAL` | `"run-items-total"` | Event type: Run items total. |
+| `RUN_ITEM_FAILED` | `"run-item-failed"` | Event type: Run item failed. |
+| `RUN_ITEM_SKIPPED` | `"run-item-skipped"` | Event type: Run item skipped. |
+| `RUN_ITEM_SUBMITTED` | `"run-item-submitted"` | Event type: Run item submitted. |
+
+***
+
+### SortOrder
+
+Enumeration representing sorting order.
+
+#### Enumeration Members
+
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `ASC` | `"asc"` | Ascending order. |
+| `DESC` | `"desc"` | Descending order. |
+
+***
+
+### SyncStatus
+
+Enumeration representing synchronization status between the list content (items) and its data source.
+
+#### Enumeration Members
+
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `CANCELLED` | `"cancelled"` | Synchronization is cancelled. |
+| `CLEARING` | `"clearing"` | Data is being cleared. |
+| `COMPLETED` | `"completed"` | Synchronization is completed. |
+| `CONFIGURED` | `"configured"` | Configuration is complete. |
+| `FAILED` | `"failed"` | Synchronization has failed. |
+| `FETCHING` | `"fetching"` | Data is being fetched. |
+| `PAUSED` | `"paused"` | Synchronization is paused. |
+
+## Classes
+
+### ProactiveConnect
+
+Represents an API client for interacting with the Vonage Proactive Connect
+API. This client provides methods for managing lists, list items, and
+performing import/export operations.
+
+#### Extends
+
+- [`Client`](../Vonage%20Server%20Client/globals.md#client)
+
+#### Constructors
+
+##### new ProactiveConnect()
+
+```ts
+new ProactiveConnect(credentials, options?): ProactiveConnect
+```
+
+Creates a new instance of the Client.
+
+###### Parameters
+
+• **credentials**: [`AuthInterface`](../Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth/globals.md#authparams)
+
+The authentication credentials or an authentication instance.
+
+• **options?**: [`ConfigParams`](../Vonage%20Server%20Client/globals.md#configparams)
+
+Optional configuration settings for the client.
+
+###### Returns
+
+[`ProactiveConnect`](globals.md#proactiveconnect)
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client/globals.md#constructors)
+
+###### Source
+
+server-client/dist/client.d.ts:30
+
+#### Properties
+
+##### FORM\_BOUNDARY
+
+```ts
+FORM_BOUNDARY: string = '-------------------------Vonage-Node_SDK';
+```
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L35)
+
+##### auth
+
+```ts
+protected auth: AuthInterface;
+```
+
+The authentication instance responsible for generating authentication headers and query parameters.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client/globals.md#auth)
+
+###### Source
+
+server-client/dist/client.d.ts:19
+
+##### authType
+
+```ts
+protected authType: AuthenticationType = AuthenticationType.JWT;
+```
+
+The type of authentication used for the client's requests.
+
+###### Overrides
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client/globals.md#authtype)
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L37)
+
+##### config
+
+```ts
+protected config: ConfigParams;
+```
+
+Configuration settings for the client, including default hosts for various services and other request settings.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client/globals.md#config)
+
+###### Source
+
+server-client/dist/client.d.ts:23
+
+##### LIST\_WRITE\_KEYS
+
+```ts
+static LIST_WRITE_KEYS: string[];
+```
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L39)
+
+##### transformers
+
+```ts
+static transformers: __module;
+```
+
+Static property containing utility transformers.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client/globals.md#transformers)
+
+###### Source
+
+server-client/dist/client.d.ts:11
+
+#### Methods
+
+##### addAuthenticationToRequest()
+
+```ts
+addAuthenticationToRequest(request): Promise<VetchOptions>
+```
+
+Adds the appropriate authentication headers or parameters to the request based on the authentication type.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](../Vonage%20Vetch/globals.md#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](../Vonage%20Vetch/globals.md#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client/globals.md#addauthenticationtorequest)
+
+###### Source
+
+server-client/dist/client.d.ts:37
+
+##### clearList()
+
+```ts
+clearList(listId): Promise<true>
+```
+
+Clears all data from an existing list in the Vonage Proactive Connect API by its unique identifier.
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list to clear.
+
+###### Returns
+
+`Promise`\<`true`\>
+
+A promise that resolves to `true` if the list is successfully cleared.
+
+###### Throws
+
+If there's an issue with the API request or the list clearing fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L142)
+
+##### createList()
+
+```ts
+createList(list): Promise<List>
+```
+
+Creates a new list in the Vonage Proactive Connect API.
+
+###### Parameters
+
+• **list**: [`List`](globals.md#list)
+
+The list object representing the list to be created.
+
+###### Returns
+
+`Promise`\<[`List`](globals.md#list)\>
+
+A promise that resolves to the newly created list.
+
+###### Throws
+
+If there's an issue with the API request or the list creation fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L80)
+
+##### createListItem()
+
+```ts
+createListItem<T>(listId, item): Promise<ListItem<T>>
+```
+
+Creates a new list item in a specific list of the Vonage Proactive Connect API.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list to add the item to.
+
+• **item**: [`ListItem`](globals.md#listitemdatatype)\<`T`\>
+
+The list item object representing the item to be created.
+
+###### Returns
+
+`Promise`\<[`ListItem`](globals.md#listitemdatatype)\<`T`\>\>
+
+A promise that resolves to the newly created list item.
+
+###### Throws
+
+If there's an issue with the API request or the list item creation fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:185](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L185)
+
+##### deleteList()
+
+```ts
+deleteList(listId): Promise<true>
+```
+
+Updates an existing list in the Vonage Proactive Connect API by its unique identifier.
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list to update.
+
+###### Returns
+
+`Promise`\<`true`\>
+
+A promise that resolves to the updated list.
+
+###### Throws
+
+If there's an issue with the API request or the list update fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:127](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L127)
+
+##### deleteListItem()
+
+```ts
+deleteListItem(listId, itemId): Promise<true>
+```
+
+Deletes a specific list item by its unique identifier from a list in the Vonage Proactive Connect API.
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list containing the item to delete.
+
+• **itemId**: `string`
+
+The unique identifier of the list item to delete.
+
+###### Returns
+
+`Promise`\<`true`\>
+
+A promise that resolves to `true` if the list item is successfully deleted.
+
+###### Throws
+
+If there's an issue with the API request or the list item deletion fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:253](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L253)
+
+##### downloadListItems()
+
+```ts
+downloadListItems(listId, file): Promise<true>
+```
+
+Downloads a file containing all list items from a specific list in the Vonage Proactive Connect API.
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list to download items from.
+
+• **file**: `string`
+
+The path to the file where the list items will be saved.
+
+###### Returns
+
+`Promise`\<`true`\>
+
+A promise that resolves to `true` if the list items are successfully downloaded and saved to the file.
+
+###### Throws
+
+If there's an issue with the API request or the file download fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:269](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L269)
+
+##### findAllListItems()
+
+```ts
+findAllListItems<T>(listId, params): AsyncGenerator<ListItem<T>, void & ListItem<T>, undefined>
+```
+
+Retrieves all list items from a specific list in the Vonage Proactive Connect API.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list to retrieve items from.
+
+• **params**: [`FindListItemParams`](globals.md#findlistitemparams)= `{}`
+
+Optional parameters for pagination and filtering.
+
+###### Returns
+
+`AsyncGenerator`\<[`ListItem`](globals.md#listitemdatatype)\<`T`\>, `void` & [`ListItem`](globals.md#listitemdatatype)\<`T`\>, `undefined`\>
+
+An async generator that yields list items as they are retrieved.
+
+###### Throws
+
+If there's an issue with the API request.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:158](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L158)
+
+##### findAllLists()
+
+```ts
+findAllLists(params): AsyncGenerator<List, void & List, undefined>
+```
+
+Retrieves all lists available in the Vonage Proactive Connect API.
+
+###### Parameters
+
+• **params**: [`FindListParams`](globals.md#findlistparams)= `{}`
+
+Optional parameters for pagination and filtering.
+
+###### Returns
+
+`AsyncGenerator`\<[`List`](globals.md#list), `void` & [`List`](globals.md#list), `undefined`\>
+
+An async generator that yields lists as they are retrieved.
+
+###### Throws
+
+If there's an issue with the API request.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L55)
+
+##### getListById()
+
+```ts
+getListById(listId): Promise<List>
+```
+
+Retrieves a list by its unique identifier from the Vonage Proactive Connect API.
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list to retrieve.
+
+###### Returns
+
+`Promise`\<[`List`](globals.md#list)\>
+
+A promise that resolves to the retrieved list.
+
+###### Throws
+
+If there's an issue with the API request or the list retrieval fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L100)
+
+##### getListItemById()
+
+```ts
+getListItemById<T>(listId, itemId): Promise<ListItem<T>>
+```
+
+Retrieves a specific list item by its unique identifier from a list in the Vonage Proactive Connect API.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list containing the item.
+
+• **itemId**: `string`
+
+The unique identifier of the list item to retrieve.
+
+###### Returns
+
+`Promise`\<[`ListItem`](globals.md#listitemdatatype)\<`T`\>\>
+
+A promise that resolves to the retrieved list item.
+
+###### Throws
+
+If there's an issue with the API request or the list item retrieval fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:208](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L208)
+
+##### importListItems()
+
+```ts
+importListItems(listId, file): Promise<ImportFileResponse>
+```
+
+Imports list items from a CSV file into a specific list in the Vonage Proactive Connect API.
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list to import items into.
+
+• **file**: `string`
+
+The path to the CSV file containing the list items to import.
+
+###### Returns
+
+`Promise`\<[`ImportFileResponse`](globals.md#importfileresponse)\>
+
+A promise that resolves to an import response containing details on the number of items inserted, updated, and deleted.
+
+###### Throws
+
+If there's an issue with the API request or the import process fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:287](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L287)
+
+##### parseResponse()
+
+```ts
+protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
+```
+
+Parses the response based on its content type.
+
+###### Type parameters
+
+• **T**
+
+The expected type of the parsed response data.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](../Vonage%20Vetch/globals.md#vetchoptions)
+
+The request options.
+
+• **response**: `Response`
+
+The raw response from the request.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The parsed response.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client/globals.md#parseresponse)
+
+###### Source
+
+server-client/dist/client.d.ts:134
+
+##### prepareBody()
+
+```ts
+protected prepareBody(request): undefined | string
+```
+
+Prepares the body for the request based on the content type.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](../Vonage%20Vetch/globals.md#vetchoptions)
+
+The request options.
+
+###### Returns
+
+`undefined` \| `string`
+
+- The prepared request body as a string or undefined.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client/globals.md#preparebody)
+
+###### Source
+
+server-client/dist/client.d.ts:124
+
+##### prepareRequest()
+
+```ts
+protected prepareRequest(request): Promise<VetchOptions>
+```
+
+Prepares the request with necessary headers, authentication, and query parameters.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](../Vonage%20Vetch/globals.md#vetchoptions)
+
+The initial request options.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](../Vonage%20Vetch/globals.md#vetchoptions)\>
+
+- The modified request options.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client/globals.md#preparerequest)
+
+###### Source
+
+server-client/dist/client.d.ts:117
+
+##### sendDeleteRequest()
+
+```ts
+sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
+```
+
+Sends a DELETE request to the specified URL.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **url**: `string`
+
+The URL endpoint for the DELETE request.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The response from the DELETE request.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client/globals.md#senddeleterequest)
+
+###### Source
+
+server-client/dist/client.d.ts:44
+
+##### sendFormSubmitRequest()
+
+```ts
+sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
+
+Sends a POST request with form data to the specified URL.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **url**: `string`
+
+The URL endpoint for the POST request.
+
+• **payload?**: `Record`\<`string`, `string`\>
+
+Optional payload containing form data to send with the POST request.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The response from the POST request.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client/globals.md#sendformsubmitrequest)
+
+###### Source
+
+server-client/dist/client.d.ts:52
+
+##### sendGetRequest()
+
+```ts
+sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
+```
+
+Sends a GET request to the specified URL with optional query parameters.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **url**: `string`
+
+The URL endpoint for the GET request.
+
+• **queryParams?**
+
+Optional query parameters to append to the URL. These should be compatible with Node's URLSearchParams.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The response from the GET request.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client/globals.md#sendgetrequest)
+
+###### Source
+
+server-client/dist/client.d.ts:60
+
+##### sendPatchRequest()
+
+```ts
+sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
+
+Sends a PATCH request to the specified URL with an optional payload.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **url**: `string`
+
+The URL endpoint for the PATCH request.
+
+• **payload?**
+
+Optional payload to be sent as the body of the PATCH request.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The response from the PATCH request.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client/globals.md#sendpatchrequest)
+
+###### Source
+
+server-client/dist/client.d.ts:70
+
+##### sendPostRequest()
+
+```ts
+sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
+
+Sends a POST request to the specified URL with an optional payload.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **url**: `string`
+
+The URL endpoint for the POST request.
+
+• **payload?**
+
+Optional payload to be sent as the body of the POST request.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The response from the POST request.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client/globals.md#sendpostrequest)
+
+###### Source
+
+server-client/dist/client.d.ts:80
+
+##### sendPutRequest()
+
+```ts
+sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
+
+Sends a PUT request to the specified URL with an optional payload.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **url**: `string`
+
+The URL endpoint for the PUT request.
+
+• **payload?**
+
+Optional payload to be sent as the body of the PUT request.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The response from the PUT request.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client/globals.md#sendputrequest)
+
+###### Source
+
+server-client/dist/client.d.ts:90
+
+##### sendRequest()
+
+```ts
+sendRequest<T>(request): Promise<VetchResponse<T>>
+```
+
+Sends a request adding necessary headers, handling authentication, and parsing the response.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **request**: [`VetchOptions`](../Vonage%20Vetch/globals.md#vetchoptions)
+
+The options defining the request, including URL, method, headers, and data.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The parsed response from the request.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client/globals.md#sendrequest)
+
+###### Source
+
+server-client/dist/client.d.ts:110
+
+##### sendRequestWithData()
+
+```ts
+sendRequestWithData<T>(
+   method, 
+   url, 
+payload?): Promise<VetchResponse<T>>
+```
+
+Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **method**: `POST` \| `PUT` \| `PATCH`
+
+The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
+
+• **url**: `string`
+
+The URL endpoint for the request.
+
+• **payload?**
+
+Optional payload to be sent as the body of the request, JSON-encoded.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](../Vonage%20Vetch/globals.md#vetchresponset)\<`T`\>\>
+
+- The response from the request.
+
+###### Inherited from
+
+[`Client`](../Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client/globals.md#sendrequestwithdata)
+
+###### Source
+
+server-client/dist/client.d.ts:101
+
+##### updateList()
+
+```ts
+updateList(listId, list): Promise<List>
+```
+
+###### Parameters
+
+• **listId**: `string`
+
+• **list**: [`List`](globals.md#list)
+
+###### Returns
+
+`Promise`\<[`List`](globals.md#list)\>
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:107](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L107)
+
+##### updateListItem()
+
+```ts
+updateListItem<T>(
+   listId, 
+   itemId, 
+item): Promise<ListItem<T>>
+```
+
+Updates an existing list item in a specific list of the Vonage Proactive Connect API by its unique identifier.
+
+###### Type parameters
+
+• **T**
+
+###### Parameters
+
+• **listId**: `string`
+
+The unique identifier of the list containing the item.
+
+• **itemId**: `string`
+
+The unique identifier of the list item to update.
+
+• **item**: [`ListItem`](globals.md#listitemdatatype)\<`T`\>
+
+The list item object representing the updated item.
+
+###### Returns
+
+`Promise`\<[`ListItem`](globals.md#listitemdatatype)\<`T`\>\>
+
+A promise that resolves to the updated list item.
+
+###### Throws
+
+If there's an issue with the API request or the list item update fails.
+
+###### Source
+
+[proactive-connect/lib/proactiveConnect.ts:229](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/proactiveConnect.ts#L229)
+
+## Type Aliases
+
+### Event
+
+```ts
+type Event: object;
+```
+
+Represents an event that captures various activities or changes in the
+system, such as changes to user subscribe status, the creation of a new
+list based on a response, the invocation of a chat bot agent, or the
+triggering of certain analytics.
+
+#### Type declaration
+
+##### data
+
+```ts
+data: unknown;
+```
+
+The data associated with the event (unknown type).
+
+##### id
+
+```ts
+id: string;
+```
+
+The unique identifier for the event.
+
+##### jobId
+
+```ts
+jobId: string;
+```
+
+The unique identifier for the job related to the event.
+
+##### occurredAt
+
+```ts
+occurredAt: string;
+```
+
+The date and time when the event occurred.
+
+##### recipientId
+
+```ts
+recipientId: string;
+```
+
+The string identifier of a recipient, such as an email or phone number.
+
+##### runId
+
+```ts
+runId: string;
+```
+
+The unique identifier for the run related to the event.
+
+##### srcCtx
+
+```ts
+srcCtx: string;
+```
+
+The name of the segment or matcher related to the event.
+
+##### type
+
+```ts
+type: EventTypes;
+```
+
+The type of the event, which should be one of the values from the 'EventTypes' enum.
+
+#### Source
+
+[proactive-connect/lib/types/event.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/event.ts#L9)
+
+***
+
+### FindListItemParams
+
+```ts
+type FindListItemParams: object;
+```
+
+Represents parameters for finding list items.
+
+#### Type declaration
+
+##### order?
+
+```ts
+optional order: SortOrder;
+```
+
+The sorting order for the list items.
+Should be one of the values from the 'SortOrder' enum (ASC or DESC).
+
+##### page?
+
+```ts
+optional page: number;
+```
+
+The page number for pagination.
+
+##### pageSize?
+
+```ts
+optional pageSize: number;
+```
+
+The number of items per page for pagination.
+
+#### Source
+
+[proactive-connect/lib/types/findListItemParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/findListItemParams.ts#L6)
+
+***
+
+### FindListParams
+
+```ts
+type FindListParams: object;
+```
+
+Represents parameters for finding lists.
+
+#### Type declaration
+
+##### order?
+
+```ts
+optional order: SortOrder;
+```
+
+The sorting order for the lists.
+Should be one of the values from the 'SortOrder' enum (ASC or DESC).
+
+##### page?
+
+```ts
+optional page: number;
+```
+
+The page number for pagination.
+
+##### pageSize?
+
+```ts
+optional pageSize: number;
+```
+
+The number of lists per page for pagination.
+
+#### Source
+
+[proactive-connect/lib/types/findListParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/findListParams.ts#L6)
+
+***
+
+### ImportFileResponse
+
+```ts
+type ImportFileResponse: object;
+```
+
+Represents the response when importing data from a file.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### deleted?
+
+```ts
+optional deleted: number;
+```
+
+The number of items deleted during the import process.
+
+##### inserted?
+
+```ts
+optional inserted: number;
+```
+
+The number of items successfully inserted during the import process.
+
+##### updated?
+
+```ts
+optional updated: number;
+```
+
+The number of items updated during the import process.
+
+#### Source
+
+[proactive-connect/lib/types/responses/importFileResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/responses/importFileResponse.ts#L7)
+
+***
+
+### List
+
+```ts
+type List: object;
+```
+
+Represents a list with associated metadata and synchronization details.
+
+#### Type declaration
+
+##### attributes?
+
+```ts
+optional attributes: ListAttribute[];
+```
+
+An array of attributes associated with the list (optional).
+
+##### createdAt
+
+```ts
+createdAt: string;
+```
+
+The creation date and time of the list.
+
+##### datasource?
+
+```ts
+optional datasource: ListSalesForceDataSource | ListManualDatasource;
+```
+
+The data source for the list, which can be either a Salesforce data source
+or a manual data source.
+
+##### description?
+
+```ts
+optional description: string;
+```
+
+The description of the list (optional).
+
+##### id
+
+```ts
+id: string;
+```
+
+The unique identifier for the list.
+
+##### itemsCount
+
+```ts
+itemsCount: number;
+```
+
+The number of items in the list.
+
+##### name
+
+```ts
+name: string;
+```
+
+The name of the list.
+
+##### syncStatus
+
+```ts
+syncStatus: ListSyncStatus;
+```
+
+The synchronization status of the list.
+
+##### tags?
+
+```ts
+optional tags: string[];
+```
+
+An array of tags associated with the list (optional).
+
+##### updatedAt
+
+```ts
+updatedAt: string;
+```
+
+The last update date and time of the list.
+
+#### Source
+
+[proactive-connect/lib/types/list.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/list.ts#L9)
+
+***
+
+### ListAttribute
+
+```ts
+type ListAttribute: object;
+```
+
+Represents an attribute associated with a list.
+
+#### Type declaration
+
+##### alias?
+
+```ts
+optional alias: string;
+```
+
+An optional alias for the attribute.
+
+##### key?
+
+```ts
+optional key: boolean;
+```
+
+Indicates whether the attribute is a key attribute (optional).
+Set to `true` if this attribute should be used as a key to correlate lists.
+
+##### name
+
+```ts
+name: string;
+```
+
+The name of the attribute.
+
+#### Source
+
+[proactive-connect/lib/types/listAttribute.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/listAttribute.ts#L4)
+
+***
+
+### ListItem\<DataType\>
+
+```ts
+type ListItem<DataType>: object;
+```
+
+Represents an item within a list, with associated metadata and data of a generic type.
+
+#### Type parameters
+
+• **DataType**
+
+The type of data associated with the list item.
+
+#### Type declaration
+
+##### createdAt?
+
+```ts
+optional createdAt: string;
+```
+
+The creation date and time of the list item (optional).
+
+##### data
+
+```ts
+data: DataType;
+```
+
+The data associated with the list item.
+
+##### id
+
+```ts
+id: string;
+```
+
+The unique identifier for the list item.
+
+##### listId
+
+```ts
+listId: string;
+```
+
+The unique identifier of the list to which this item belongs.
+
+##### updatedAt?
+
+```ts
+optional updatedAt: string;
+```
+
+The last update date and time of the list item (optional).
+
+#### Source
+
+[proactive-connect/lib/types/listItem.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/listItem.ts#L5)
+
+***
+
+### ListItemPageResponse\<DataType\>
+
+```ts
+type ListItemPageResponse<DataType>: object & APILinks;
+```
+
+Represents a paginated response containing a list of items with associated metadata.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### \_embedded
+
+```ts
+_embedded: object;
+```
+
+An embedded object containing an array of list items and their associated data.
+
+##### \_embedded.items
+
+```ts
+items: ListItemResponse<DataType>[];
+```
+
+An array of list item responses with associated data.
+
+##### order
+
+```ts
+order: SortOrder;
+```
+
+The sorting order applied to the list items.
+
+##### page
+
+```ts
+page: number;
+```
+
+The page number of the current page.
+
+##### page\_size
+
+```ts
+page_size: number;
+```
+
+The number of items per page.
+
+##### total\_items
+
+```ts
+total_items: number;
+```
+
+The total number of items across all pages.
+
+##### total\_pages
+
+```ts
+total_pages: number;
+```
+
+The total number of pages.
+
+#### Type parameters
+
+• **DataType**
+
+The type of data associated with the list items.
+
+#### Source
+
+[proactive-connect/lib/types/responses/listItemPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/responses/listItemPageResponse.ts#L12)
+
+***
+
+### ListItemResponse\<DataType\>
+
+```ts
+type ListItemResponse<DataType>: Omit<ListItem<DataType>, "createdAt" | "updatedAt" | "listId"> & object & APILinks;
+```
+
+Represents a response object for a list item with associated data.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### created\_at
+
+```ts
+created_at: string;
+```
+
+The creation date and time of the list item.
+
+##### list\_id
+
+```ts
+list_id: string;
+```
+
+The unique identifier of the list to which this item belongs.
+
+##### updated\_at
+
+```ts
+updated_at: string;
+```
+
+The last update date and time of the list item.
+
+#### Type parameters
+
+• **DataType**
+
+The type of data associated with the list item.
+
+#### Source
+
+[proactive-connect/lib/types/responses/listItemResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/responses/listItemResponse.ts#L11)
+
+***
+
+### ListManualDatasource
+
+```ts
+type ListManualDatasource: object;
+```
+
+Represents a manual data source for a list.
+
+#### Type declaration
+
+##### type
+
+```ts
+type: "manual";
+```
+
+The type of the data source, which is always 'manual'.
+
+#### Source
+
+[proactive-connect/lib/types/listManualDatasource.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/listManualDatasource.ts#L4)
+
+***
+
+### ListPageResponse
+
+```ts
+type ListPageResponse: object & APILinks;
+```
+
+Represents a paginated response containing a list of lists with associated metadata.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### \_embedded
+
+```ts
+_embedded: object;
+```
+
+An embedded object containing an array of list responses with associated metadata.
+
+##### \_embedded.lists
+
+```ts
+lists: ListResponse[];
+```
+
+An array of list responses with associated metadata.
+
+##### order
+
+```ts
+order: SortOrder;
+```
+
+The sorting order applied to the lists.
+
+##### page
+
+```ts
+page: number;
+```
+
+The page number of the current page.
+
+##### page\_size
+
+```ts
+page_size: number;
+```
+
+The number of lists per page.
+
+##### total\_items
+
+```ts
+total_items: number;
+```
+
+The total number of lists across all pages.
+
+##### total\_pages
+
+```ts
+total_pages: number;
+```
+
+The total number of pages.
+
+#### Source
+
+[proactive-connect/lib/types/responses/listPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/responses/listPageResponse.ts#L11)
+
+***
+
+### ListResponse
+
+```ts
+type ListResponse: Omit<List, "createdAt" | "updatedAt" | "itemsCount"> & object & APILinks;
+```
+
+Represents a response object for a list with associated metadata and synchronization details.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### created\_at
+
+```ts
+created_at: string;
+```
+
+The creation date and time of the list.
+
+##### datasource?
+
+```ts
+optional datasource: ListManualDatasource | SaleForceDataSourceResponse;
+```
+
+The data source for the list, which can be either a manual data source or a Salesforce data source.
+
+##### items\_count
+
+```ts
+items_count: number;
+```
+
+The number of items in the list.
+
+##### sync\_status
+
+```ts
+sync_status: SyncStatusResponse;
+```
+
+The synchronization status of the list.
+
+##### updated\_at
+
+```ts
+updated_at: string;
+```
+
+The last update date and time of the list.
+
+#### Source
+
+[proactive-connect/lib/types/responses/listResponse.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/responses/listResponse.ts#L50)
+
+***
+
+### ListSalesForceDataSource
+
+```ts
+type ListSalesForceDataSource: object;
+```
+
+Represents a Salesforce data source for a list.
+
+#### Type declaration
+
+##### integrationId
+
+```ts
+integrationId: string;
+```
+
+The integration ID defining Salesforce credentials to use for this data source.
+
+##### soql
+
+```ts
+soql: string;
+```
+
+The SOQL query defining which data to fetch from Salesforce.
+
+##### type
+
+```ts
+type: "salesforce";
+```
+
+The type of the data source, which is always 'salesforce'.
+
+#### Source
+
+[proactive-connect/lib/types/listSalesForceDataSource.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/listSalesForceDataSource.ts#L4)
+
+***
+
+### ListSyncStatus
+
+```ts
+type ListSyncStatus: object;
+```
+
+Represents the synchronization status of a list.
+
+#### Type declaration
+
+##### dataModified
+
+```ts
+dataModified: boolean;
+```
+
+Indicates whether one or more list items were added, removed, and/or modified since the latest sync.
+
+##### details?
+
+```ts
+optional details: string;
+```
+
+Additional details on the synchronization status (optional).
+
+##### dirty
+
+```ts
+dirty: boolean;
+```
+
+Indicates whether the list content or metadata were modified since the last sync.
+
+##### metadataModified
+
+```ts
+metadataModified: boolean;
+```
+
+Indicates whether the list metadata (definition) is modified since the latest sync.
+
+##### value
+
+```ts
+value: SyncStatus;
+```
+
+The synchronization status value, which should be one of the values from the 'SyncStatus' enum.
+
+#### Source
+
+[proactive-connect/lib/types/listSyncStatus.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/listSyncStatus.ts#L6)
+
+***
+
+### SaleForceDataSourceRequest
+
+```ts
+type SaleForceDataSourceRequest: Omit<ListSalesForceDataSource, "integrationId"> & object;
+```
+
+Represents a response object for a Salesforce data source with modified integration ID.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### integration\_id
+
+```ts
+integration_id: string;
+```
+
+The integration ID defining Salesforce credentials to use for this data source.
+
+#### Source
+
+[proactive-connect/lib/types/requests/writeListRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/requests/writeListRequest.ts#L11)
+
+***
+
+### SaleForceDataSourceResponse
+
+```ts
+type SaleForceDataSourceResponse: Omit<ListSalesForceDataSource, "integrationId"> & object;
+```
+
+Represents a response object for a Salesforce data source with modified integration ID.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### integration\_id
+
+```ts
+integration_id: string;
+```
+
+The integration ID defining Salesforce credentials to use for this data source.
+
+#### Source
+
+[proactive-connect/lib/types/responses/listResponse.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/responses/listResponse.ts#L34)
+
+***
+
+### SyncStatusResponse
+
+```ts
+type SyncStatusResponse: Omit<ListSyncStatus, "metadataModified" | "dataModified"> & object;
+```
+
+Represents a response object for synchronization status with modified metadata and data flags.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### data\_modified
+
+```ts
+data_modified: boolean;
+```
+
+Indicates whether one or more list items were added, removed, and/or modified since the latest sync.
+
+##### metadata\_modified
+
+```ts
+metadata_modified: boolean;
+```
+
+Indicates whether the list metadata (definition) is modified since the latest sync.
+
+#### Source
+
+[proactive-connect/lib/types/responses/listResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/responses/listResponse.ts#L13)
+
+***
+
+### WriteListRequest
+
+```ts
+type WriteListRequest: Pick<List, "name" | "description" | "tags" | "attributes"> & object;
+```
+
+Represents a request object for creating or updating a list with associated metadata.
+
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
+#### Type declaration
+
+##### datasource?
+
+```ts
+optional datasource: ListManualDatasource | SaleForceDataSourceRequest;
+```
+
+The data source for the list, which can be either a manual data source or a Salesforce data source.
+
+#### Source
+
+[proactive-connect/lib/types/requests/writeListRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/proactive-connect/lib/types/requests/writeListRequest.ts#L27)

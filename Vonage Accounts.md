@@ -1,111 +1,10 @@
-**Vonage Accounts** • **Docs**
+[**Vonage Accounts**](index.md) • **Docs**
 
 ***
 
-[Documentation](../README.md) / Vonage Accounts
+[Documentation](./HOME.md) / Vonage Accounts
 
-# Vonage Accounts SDK for Node.js
-
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/vonage/vonage-node-sdk/ci.yml?branch=3.x) [![Codecov](https://img.shields.io/codecov/c/github/vonage/vonage-node-sdk?label=Codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/Vonage/vonage-server-sdk) ![Latest Release](https://img.shields.io/npm/v/@vonage/accounts?label=%40vonage%2Faccounts&style=flat-square) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg?style=flat-square)](../../CODE_OF_CONDUCT.md) [![License](https://img.shields.io/npm/l/@vonage/accounts?label=License&style=flat-square)][license]
-
-<img src="https://developer.nexmo.com/images/logos/vbc-logo.svg" height="48px" alt="Vonage" />
-
-This is the Vonage Account SDK for Node.js for use with [Vonage APIs](https://www.vonage.com/). To use it you will need a Vonage account. Sign up [for free at vonage.com][signup].
-
-For full API documentation refer to [developer.vonage.com](https://developer.vonage.com/).
-
-If you are updating from V2 to V3, please check the migration guide found [here](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/accounts/v2_TO_v3_MIGRATION_GUIDE.md)
-
-* [Installation](#installation)
-* [Usage](#usage)
-* [Promises](#promises)
-* [Testing](#testing)
-
-## Installation
-
-We recommend using this SDK as part of the overall [`@vonage/server-sdk` package](https://github.com/vonage/vonage-node-sdk). Please see the main package for installation.
-
-You can also use this SDK standalone if you only need access to just the Accounts API.
-
-### With NPM
-
-```bash
-npm install @vonage/accounts
-```
-
-### With Yarn
-
-```bash
-yarn add @vonage/accounts
-```
-
-## Usage
-
-### As part of the Vonage Server SDK
-
-If you are using this SDK as part of the Vonage Server SDK, you can access it as the `accounts` property off of the client that you instantiate.
-
-```js
-const { Vonage } = require('@vonage/server-sdk');
-
-const vonage = new Vonage(
-  {
-    apiKey: API_KEY,
-    apiSecret: API_SECRET,
-    privateKey: PRIVATE_KEY_PATH,
-    signatureSecret: SIGNATURE_SECRET,
-    signatureMethod: SIGNATURE_METHOD
-  },
-  options
-);
-
-const balance = await vonage.accounts.getBalance();
-```
-
-### Standalone
-
-The SDK can be used standalone from the main [Vonage Server SDK for Node.js](https://github.com/vonage/vonage-node-sdk) if you only need to use the Account APIs. All you need to do is `require('@vonage/account')`, and use the returned object to create your own client.
-
-```js
-const { Auth } = require('@vonage/auth');
-const { Accounts } = require('@vonage/account');
-
-const credentials = new Auth({
-  apiKey: API_KEY,
-  apiSecret: API_SECRET,
-});
-
-const options = {}
-
-const accountClient = new Accounts(credentials, options);
-```
-
-`credentials` is any option from [`@vonage/auth`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/auth/README.md#options),
-and `options` is any option from [`@vonage/server-client`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/server-client/README.md#options)
-
-## Promises
-
-Most methods that interact with the Vonage API uses Promises. You can either
-resolve these yourself, or use `await` to wait for a response.
-
-```js
-const balance = await accountClient.getBalance();
-
-accountClient.getBalance()
-  .then(resp => console.log(resp))
-  .catch(err => console.error(err));
-```
-
-## Testing
-
-Run:
-
-```bash
-npm run test
-```
-
-[signup]: https://dashboard.nexmo.com/sign-up?utm_source=DEV_REL&utm_medium=github&utm_campaign=node-server-sdk
-[license]: ../../LICENSE.txt
+# Vonage Accounts
 
 ## Classes
 
@@ -146,33 +45,35 @@ const accountClient = vonage.account;
 
 #### Extends
 
-- [`Client`](../Vonage%20Server%20Client/README.md#client)
+- [`Client`](./Vonage%20Server%20Client.md#client)
 
 #### Constructors
 
 ##### new Accounts()
 
-> **new Accounts**(`credentials`, `options`?): [`Accounts`](README.md#accounts)
+```ts
+new Accounts(credentials, options?): Accounts
+```
 
 Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface) \| [`AuthParams`](../Vonage%20Auth/README.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
 
 Optional configuration settings for the client.
 
 ###### Returns
 
-[`Accounts`](README.md#accounts)
+[`Accounts`](./Vonage%20Accounts.md)
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`constructor`](../Vonage%20Server%20Client/README.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
 
 ###### Source
 
@@ -182,13 +83,15 @@ server-client/dist/client.d.ts:30
 
 ##### auth
 
-> `protected` **auth**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface)
+```ts
+protected auth: AuthInterface;
+```
 
 The authentication instance responsible for generating authentication headers and query parameters.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`auth`](../Vonage%20Server%20Client/README.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
 
 ###### Source
 
@@ -196,29 +99,33 @@ server-client/dist/client.d.ts:19
 
 ##### authType
 
-> `protected` **authType**: [`AuthenticationType`](../Vonage%20Server%20Client/README.md#authenticationtype) = `AuthenticationType.QUERY_KEY_SECRET`
+```ts
+protected authType: AuthenticationType = AuthenticationType.QUERY_KEY_SECRET;
+```
 
 ###### See
 
-[Client.authType](../Vonage%20Messages/README.md#authtype)
+[Client.authType](./Vonage%20Messages.md#authtype)
 
 ###### Overrides
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`authType`](../Vonage%20Server%20Client/README.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
 
 ###### Source
 
-[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/accounts.ts#L44)
+[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/accounts.ts#L44)
 
 ##### config
 
-> `protected` **config**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+```ts
+protected config: ConfigParams;
+```
 
 Configuration settings for the client, including default hosts for various services and other request settings.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`config`](../Vonage%20Server%20Client/README.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
 
 ###### Source
 
@@ -226,13 +133,15 @@ server-client/dist/client.d.ts:23
 
 ##### transformers
 
-> `static` **transformers**: `__module`
+```ts
+static transformers: __module;
+```
 
 Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`transformers`](../Vonage%20Server%20Client/README.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
 
 ###### Source
 
@@ -242,25 +151,27 @@ server-client/dist/client.d.ts:11
 
 ##### addAuthenticationToRequest()
 
-> **addAuthenticationToRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+addAuthenticationToRequest(request): Promise<VetchOptions>
+```
 
 Adds the appropriate authentication headers or parameters to the request based on the authentication type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client/README.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
 
 ###### Source
 
@@ -268,13 +179,15 @@ server-client/dist/client.d.ts:37
 
 ##### getBalance()
 
-> **getBalance**(): `Promise`\<[`GetBalanceResponse`](README.md#getbalanceresponse)\>
+```ts
+getBalance(): Promise<GetBalanceResponse>
+```
 
 Retrieves the current balance of the Vonage API account.
 
 ###### Returns
 
-`Promise`\<[`GetBalanceResponse`](README.md#getbalanceresponse)\>
+`Promise`\<[`GetBalanceResponse`](./Vonage%20Accounts.md)\>
 
 The current balance of the account in EUR.
 
@@ -293,11 +206,13 @@ console.log(`Auto-reload is ${balance.autoReload ? 'enabled' : 'disabled'}`);
 
 ###### Source
 
-[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/accounts.ts#L58)
+[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/accounts.ts#L58)
 
 ##### parseResponse()
 
-> `protected` **parseResponse**\<`T`\>(`request`, `response`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
+```
 
 Parses the response based on its content type.
 
@@ -309,7 +224,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -319,13 +234,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`parseResponse`](../Vonage%20Server%20Client/README.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
 
 ###### Source
 
@@ -333,13 +248,15 @@ server-client/dist/client.d.ts:134
 
 ##### prepareBody()
 
-> `protected` **prepareBody**(`request`): `undefined` \| `string`
+```ts
+protected prepareBody(request): undefined | string
+```
 
 Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -351,7 +268,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareBody`](../Vonage%20Server%20Client/README.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
 
 ###### Source
 
@@ -359,25 +276,27 @@ server-client/dist/client.d.ts:124
 
 ##### prepareRequest()
 
-> `protected` **prepareRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+protected prepareRequest(request): Promise<VetchOptions>
+```
 
 Prepares the request with necessary headers, authentication, and query parameters.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareRequest`](../Vonage%20Server%20Client/README.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
 
 ###### Source
 
@@ -385,7 +304,9 @@ server-client/dist/client.d.ts:117
 
 ##### sendDeleteRequest()
 
-> **sendDeleteRequest**\<`T`\>(`url`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
+```
 
 Sends a DELETE request to the specified URL.
 
@@ -401,13 +322,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client/README.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
 
 ###### Source
 
@@ -415,7 +336,9 @@ server-client/dist/client.d.ts:44
 
 ##### sendFormSubmitRequest()
 
-> **sendFormSubmitRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request with form data to the specified URL.
 
@@ -435,13 +358,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client/README.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
 
 ###### Source
 
@@ -449,7 +372,9 @@ server-client/dist/client.d.ts:52
 
 ##### sendGetRequest()
 
-> **sendGetRequest**\<`T`\>(`url`, `queryParams`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
+```
 
 Sends a GET request to the specified URL with optional query parameters.
 
@@ -469,13 +394,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendGetRequest`](../Vonage%20Server%20Client/README.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
 
 ###### Source
 
@@ -483,7 +408,9 @@ server-client/dist/client.d.ts:60
 
 ##### sendPatchRequest()
 
-> **sendPatchRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PATCH request to the specified URL with an optional payload.
 
@@ -503,13 +430,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client/README.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
 
 ###### Source
 
@@ -517,7 +444,9 @@ server-client/dist/client.d.ts:70
 
 ##### sendPostRequest()
 
-> **sendPostRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request to the specified URL with an optional payload.
 
@@ -537,13 +466,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPostRequest`](../Vonage%20Server%20Client/README.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
 
 ###### Source
 
@@ -551,7 +480,9 @@ server-client/dist/client.d.ts:80
 
 ##### sendPutRequest()
 
-> **sendPutRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PUT request to the specified URL with an optional payload.
 
@@ -571,13 +502,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPutRequest`](../Vonage%20Server%20Client/README.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
 
 ###### Source
 
@@ -585,7 +516,9 @@ server-client/dist/client.d.ts:90
 
 ##### sendRequest()
 
-> **sendRequest**\<`T`\>(`request`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequest<T>(request): Promise<VetchResponse<T>>
+```
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
@@ -595,19 +528,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequest`](../Vonage%20Server%20Client/README.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
 
 ###### Source
 
@@ -615,7 +548,12 @@ server-client/dist/client.d.ts:110
 
 ##### sendRequestWithData()
 
-> **sendRequestWithData**\<`T`\>(`method`, `url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequestWithData<T>(
+   method, 
+   url, 
+payload?): Promise<VetchResponse<T>>
+```
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
@@ -625,7 +563,7 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 ###### Parameters
 
-• **method**: [`POST`](../Vonage%20Vetch/README.md#post) \| [`PUT`](../Vonage%20Vetch/README.md#put) \| [`PATCH`](../Vonage%20Vetch/README.md#patch)
+• **method**: `POST` \| `PUT` \| `PATCH`
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
@@ -639,13 +577,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client/README.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
 
 ###### Source
 
@@ -653,7 +591,9 @@ server-client/dist/client.d.ts:101
 
 ##### topUpBalance()
 
-> **topUpBalance**(`trx`): `Promise`\<[`TopUpBalanceResponse`](README.md#topupbalanceresponse)\>
+```ts
+topUpBalance(trx): Promise<TopUpBalanceResponse>
+```
 
 Tops up the account balance when auto-reload is enabled.
 The top-up amount corresponds to the amount added when auto-reload was enabled.
@@ -666,7 +606,7 @@ The transaction reference for the balance addition and auto-reload activation.
 
 ###### Returns
 
-`Promise`\<[`TopUpBalanceResponse`](README.md#topupbalanceresponse)\>
+`Promise`\<[`TopUpBalanceResponse`](./Vonage%20Accounts.md)\>
 
 Response indicating the success of the operation.
 
@@ -688,11 +628,13 @@ if (response['error-code'] === '200') {
 
 ###### Source
 
-[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/accounts.ts#L83)
+[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/accounts.ts#L83)
 
 ##### updateAccountCallbacks()
 
-> **updateAccountCallbacks**(`callbacks`): `Promise`\<[`AccountUpdateResponse`](README.md#accountupdateresponse)\>
+```ts
+updateAccountCallbacks(callbacks): Promise<AccountUpdateResponse>
+```
 
 Updates the default webhook URLs associated with the account for:
 - Inbound SMS messages
@@ -700,13 +642,13 @@ Updates the default webhook URLs associated with the account for:
 
 ###### Parameters
 
-• **callbacks**: [`AccountCallbacks`](README.md#accountcallbacks)
+• **callbacks**: [`AccountCallbacks`](./Vonage%20Accounts.md)
 
 The new callback URLs for the account.
 
 ###### Returns
 
-`Promise`\<[`AccountUpdateResponse`](README.md#accountupdateresponse)\>
+`Promise`\<[`AccountUpdateResponse`](./Vonage%20Accounts.md)\>
 
 Details of the updated or current settings.
 
@@ -731,7 +673,7 @@ for (const [key, value] of Object.entries(response)) {
 
 ###### Source
 
-[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/accounts.ts#L112)
+[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/accounts.ts#L112)
 
 ***
 
@@ -760,33 +702,35 @@ const secretClient = new Secrets({
 
 #### Extends
 
-- [`Client`](../Vonage%20Server%20Client/README.md#client)
+- [`Client`](./Vonage%20Server%20Client.md#client)
 
 #### Constructors
 
 ##### new Secrets()
 
-> **new Secrets**(`credentials`, `options`?): [`Secrets`](README.md#secrets)
+```ts
+new Secrets(credentials, options?): Secrets
+```
 
 Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface) \| [`AuthParams`](../Vonage%20Auth/README.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
 
 Optional configuration settings for the client.
 
 ###### Returns
 
-[`Secrets`](README.md#secrets)
+[`Secrets`](./Vonage%20Accounts.md)
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`constructor`](../Vonage%20Server%20Client/README.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
 
 ###### Source
 
@@ -796,13 +740,15 @@ server-client/dist/client.d.ts:30
 
 ##### auth
 
-> `protected` **auth**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface)
+```ts
+protected auth: AuthInterface;
+```
 
 The authentication instance responsible for generating authentication headers and query parameters.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`auth`](../Vonage%20Server%20Client/README.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
 
 ###### Source
 
@@ -810,27 +756,31 @@ server-client/dist/client.d.ts:19
 
 ##### authType
 
-> `protected` **authType**: [`AuthenticationType`](../Vonage%20Server%20Client/README.md#authenticationtype) = `AuthenticationType.BASIC`
+```ts
+protected authType: AuthenticationType = AuthenticationType.BASIC;
+```
 
 The type of authentication used for the client's requests.
 
 ###### Overrides
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`authType`](../Vonage%20Server%20Client/README.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
 
 ###### Source
 
-[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/secrets.ts#L26)
+[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/secrets.ts#L26)
 
 ##### config
 
-> `protected` **config**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+```ts
+protected config: ConfigParams;
+```
 
 Configuration settings for the client, including default hosts for various services and other request settings.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`config`](../Vonage%20Server%20Client/README.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
 
 ###### Source
 
@@ -838,13 +788,15 @@ server-client/dist/client.d.ts:23
 
 ##### transformers
 
-> `static` **transformers**: `__module`
+```ts
+static transformers: __module;
+```
 
 Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`transformers`](../Vonage%20Server%20Client/README.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
 
 ###### Source
 
@@ -854,25 +806,27 @@ server-client/dist/client.d.ts:11
 
 ##### addAuthenticationToRequest()
 
-> **addAuthenticationToRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+addAuthenticationToRequest(request): Promise<VetchOptions>
+```
 
 Adds the appropriate authentication headers or parameters to the request based on the authentication type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client/README.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
 
 ###### Source
 
@@ -880,7 +834,9 @@ server-client/dist/client.d.ts:37
 
 ##### createSecret()
 
-> **createSecret**(`apiKey`, `secret`): `Promise`\<[`APISecretResponse`](README.md#apisecretresponse)\>
+```ts
+createSecret(apiKey, secret): Promise<APISecretResponse>
+```
 
 Create a new API secret for a given API key.
 
@@ -901,7 +857,7 @@ The new secret. It must follow the provided rules:
 
 ###### Returns
 
-`Promise`\<[`APISecretResponse`](README.md#apisecretresponse)\>
+`Promise`\<[`APISecretResponse`](./Vonage%20Accounts.md)\>
 
 A promise that resolves to an object representing the created API secret.
 
@@ -918,11 +874,13 @@ console.log(`Created secret with ID ${id}`);
 
 ###### Source
 
-[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/secrets.ts#L49)
+[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/secrets.ts#L49)
 
 ##### deleteSecret()
 
-> **deleteSecret**(`apiKey`, `id`): `Promise`\<`void`\>
+```ts
+deleteSecret(apiKey, id): Promise<void>
+```
 
 Revoke (delete) an existing API secret for a given API key.
 
@@ -950,11 +908,13 @@ await secretClient.deleteSecret('my-api-key', 'my-secret-id');
 
 ###### Source
 
-[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/secrets.ts#L70)
+[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/secrets.ts#L70)
 
 ##### getSecret()
 
-> **getSecret**(`apiKey`, `id`): `Promise`\<[`APISecretResponse`](README.md#apisecretresponse)\>
+```ts
+getSecret(apiKey, id): Promise<APISecretResponse>
+```
 
 Retrieve the details of a specific API secret for a given API key.
 
@@ -970,7 +930,7 @@ The ID of the API secret to retrieve.
 
 ###### Returns
 
-`Promise`\<[`APISecretResponse`](README.md#apisecretresponse)\>
+`Promise`\<[`APISecretResponse`](./Vonage%20Accounts.md)\>
 
 A promise that resolves to an object representing the API secret.
 
@@ -983,11 +943,13 @@ console.log(`Secret with ID ${id} has been retrieved`);
 
 ###### Source
 
-[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/secrets.ts#L88)
+[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/secrets.ts#L88)
 
 ##### listSecrets()
 
-> **listSecrets**(`apiKey`): `Promise`\<[`ListAPISecretsResponse`](README.md#listapisecretsresponse)\>
+```ts
+listSecrets(apiKey): Promise<ListAPISecretsResponse>
+```
 
 List all the secrets associated with a particular API key.
 
@@ -999,7 +961,7 @@ The API key for which to list secrets.
 
 ###### Returns
 
-`Promise`\<[`ListAPISecretsResponse`](README.md#listapisecretsresponse)\>
+`Promise`\<[`ListAPISecretsResponse`](./Vonage%20Accounts.md)\>
 
 A promise that resolves to an object containing a list of API secrets.
 
@@ -1015,11 +977,13 @@ for (const secret of response._embedded.secrets) {
 
 ###### Source
 
-[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/secrets.ts#L112)
+[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/secrets.ts#L112)
 
 ##### parseResponse()
 
-> `protected` **parseResponse**\<`T`\>(`request`, `response`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
+```
 
 Parses the response based on its content type.
 
@@ -1031,7 +995,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -1041,13 +1005,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`parseResponse`](../Vonage%20Server%20Client/README.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
 
 ###### Source
 
@@ -1055,13 +1019,15 @@ server-client/dist/client.d.ts:134
 
 ##### prepareBody()
 
-> `protected` **prepareBody**(`request`): `undefined` \| `string`
+```ts
+protected prepareBody(request): undefined | string
+```
 
 Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -1073,7 +1039,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareBody`](../Vonage%20Server%20Client/README.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
 
 ###### Source
 
@@ -1081,25 +1047,27 @@ server-client/dist/client.d.ts:124
 
 ##### prepareRequest()
 
-> `protected` **prepareRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+protected prepareRequest(request): Promise<VetchOptions>
+```
 
 Prepares the request with necessary headers, authentication, and query parameters.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareRequest`](../Vonage%20Server%20Client/README.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
 
 ###### Source
 
@@ -1107,7 +1075,9 @@ server-client/dist/client.d.ts:117
 
 ##### sendDeleteRequest()
 
-> **sendDeleteRequest**\<`T`\>(`url`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
+```
 
 Sends a DELETE request to the specified URL.
 
@@ -1123,13 +1093,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client/README.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
 
 ###### Source
 
@@ -1137,7 +1107,9 @@ server-client/dist/client.d.ts:44
 
 ##### sendFormSubmitRequest()
 
-> **sendFormSubmitRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request with form data to the specified URL.
 
@@ -1157,13 +1129,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client/README.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
 
 ###### Source
 
@@ -1171,7 +1143,9 @@ server-client/dist/client.d.ts:52
 
 ##### sendGetRequest()
 
-> **sendGetRequest**\<`T`\>(`url`, `queryParams`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
+```
 
 Sends a GET request to the specified URL with optional query parameters.
 
@@ -1191,13 +1165,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendGetRequest`](../Vonage%20Server%20Client/README.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
 
 ###### Source
 
@@ -1205,7 +1179,9 @@ server-client/dist/client.d.ts:60
 
 ##### sendPatchRequest()
 
-> **sendPatchRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PATCH request to the specified URL with an optional payload.
 
@@ -1225,13 +1201,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client/README.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
 
 ###### Source
 
@@ -1239,7 +1215,9 @@ server-client/dist/client.d.ts:70
 
 ##### sendPostRequest()
 
-> **sendPostRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request to the specified URL with an optional payload.
 
@@ -1259,13 +1237,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPostRequest`](../Vonage%20Server%20Client/README.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
 
 ###### Source
 
@@ -1273,7 +1251,9 @@ server-client/dist/client.d.ts:80
 
 ##### sendPutRequest()
 
-> **sendPutRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PUT request to the specified URL with an optional payload.
 
@@ -1293,13 +1273,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPutRequest`](../Vonage%20Server%20Client/README.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
 
 ###### Source
 
@@ -1307,7 +1287,9 @@ server-client/dist/client.d.ts:90
 
 ##### sendRequest()
 
-> **sendRequest**\<`T`\>(`request`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequest<T>(request): Promise<VetchResponse<T>>
+```
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
@@ -1317,19 +1299,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequest`](../Vonage%20Server%20Client/README.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
 
 ###### Source
 
@@ -1337,7 +1319,12 @@ server-client/dist/client.d.ts:110
 
 ##### sendRequestWithData()
 
-> **sendRequestWithData**\<`T`\>(`method`, `url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequestWithData<T>(
+   method, 
+   url, 
+payload?): Promise<VetchResponse<T>>
+```
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
@@ -1347,7 +1334,7 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 ###### Parameters
 
-• **method**: [`POST`](../Vonage%20Vetch/README.md#post) \| [`PUT`](../Vonage%20Vetch/README.md#put) \| [`PATCH`](../Vonage%20Vetch/README.md#patch)
+• **method**: `POST` \| `PUT` \| `PATCH`
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
@@ -1361,13 +1348,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client/README.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
 
 ###### Source
 
@@ -1377,7 +1364,9 @@ server-client/dist/client.d.ts:101
 
 ### APISecretResponse
 
-> **APISecretResponse**: [`APILinks`](../Vonage%20Server%20Client/README.md#apilinks) & `object`
+```ts
+type APISecretResponse: APILinks & object;
+```
 
 Represents the response structure for an individual API secret.
 
@@ -1389,31 +1378,37 @@ for a single API secret.
 
 #### See
 
-[APILinks](../Vonage%20Server%20Client/README.md#apilinks)
+[APILinks](./Vonage%20Server%20Client.md#apilinks)
 
 #### Type declaration
 
 ##### created\_at
 
-> **created\_at**: `string`
+```ts
+created_at: string;
+```
 
 The timestamp indicating when the API secret was created.
 
 ##### id
 
-> **id**: `string`
+```ts
+id: string;
+```
 
 The unique identifier for the API secret.
 
 #### Source
 
-[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
+[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
 
 ***
 
 ### AccountCallbacks
 
-> **AccountCallbacks**: `object`
+```ts
+type AccountCallbacks: object;
+```
 
 Represents the callbacks associated with an account.
 
@@ -1421,7 +1416,9 @@ Represents the callbacks associated with an account.
 
 ##### drCallBackUrl?
 
-> `optional` **drCallBackUrl**: `string`
+```ts
+optional drCallBackUrl: string;
+```
 
 The webhook URL that Vonage makes a request to when a
 delivery receipt is available for an SMS sent by one of your Vonage numbers.
@@ -1432,7 +1429,9 @@ Send an empty string to unset this value.
 
 ##### moCallBackUrl?
 
-> `optional` **moCallBackUrl**: `string`
+```ts
+optional moCallBackUrl: string;
+```
 
 The default webhook URL for inbound SMS. If an SMS is received at a Vonage
 number that does not have its own inboud SMS webhook configured, Vonage
@@ -1444,13 +1443,15 @@ Send an empty string to unset this value.
 
 #### Source
 
-[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/types/AccountCallbacks.ts#L4)
+[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/types/AccountCallbacks.ts#L4)
 
 ***
 
 ### AccountUpdateResponse
 
-> **AccountUpdateResponse**: `object`
+```ts
+type AccountUpdateResponse: object;
+```
 
 Represents the response structure when updating account settings.
 
@@ -1462,43 +1463,55 @@ Settings were updated if supplied; the details of the current settings are inclu
 
 ##### dr-callback-url
 
-> **dr-callback-url**: `string`
+```ts
+dr-callback-url: string;
+```
 
 The current or updated delivery receipt webhook URI.
 
 ##### max-calls-per-second
 
-> **max-calls-per-second**: `number`
+```ts
+max-calls-per-second: number;
+```
 
 The maximum number of API calls per second.
 
 ##### max-inbound-request
 
-> **max-inbound-request**: `number`
+```ts
+max-inbound-request: number;
+```
 
 The maximum number of inbound messages per second.
 
 ##### max-outbound-request
 
-> **max-outbound-request**: `number`
+```ts
+max-outbound-request: number;
+```
 
 The maximum number of outbound messages per second.
 
 ##### mo-callback-url
 
-> **mo-callback-url**: `string`
+```ts
+mo-callback-url: string;
+```
 
 The current or updated inbound message webhook URI.
 
 #### Source
 
-[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
+[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
 
 ***
 
 ### GetBalanceResponse
 
-> **GetBalanceResponse**: `object`
+```ts
+type GetBalanceResponse: object;
+```
 
 Represents the response structure when querying for account balance.
 
@@ -1506,25 +1519,31 @@ Represents the response structure when querying for account balance.
 
 ##### autoReload
 
-> **autoReload**: `boolean`
+```ts
+autoReload: boolean;
+```
 
 Indicates if the auto-reload feature is enabled.
 
 ##### value
 
-> **value**: `number`
+```ts
+value: number;
+```
 
 The current balance value.
 
 #### Source
 
-[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
+[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
 
 ***
 
 ### ListAPISecretsResponse
 
-> **ListAPISecretsResponse**: [`APILinks`](../Vonage%20Server%20Client/README.md#apilinks) & `object`
+```ts
+type ListAPISecretsResponse: APILinks & object;
+```
 
 Represents the response structure when listing API secrets.
 
@@ -1540,29 +1559,35 @@ parameters to these API endpoints.
 
 ##### \_embedded
 
-> **\_embedded**: `object`
+```ts
+_embedded: object;
+```
 
 Contains the embedded secrets information.
 
 ##### \_embedded.secrets
 
-> **secrets**: [`APISecretResponse`](README.md#apisecretresponse)[]
+```ts
+secrets: APISecretResponse[];
+```
 
 An array of API secrets.
 
 ###### See
 
-[APISecretResponse](README.md#apisecretresponse)
+[APISecretResponse](./Vonage%20Accounts.md)
 
 #### Source
 
-[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
+[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
 
 ***
 
 ### TopUpBalanceResponse
 
-> **TopUpBalanceResponse**: `object`
+```ts
+type TopUpBalanceResponse: object;
+```
 
 Represents the response structure when performing a top-up operation for account balance.
 
@@ -1579,16 +1604,20 @@ may occur.
 
 ##### error-code
 
-> **error-code**: `string`
+```ts
+error-code: string;
+```
 
 The code associated with any potential errors during the top-up process.
 
 ##### error-code-label
 
-> **error-code-label**: `string`
+```ts
+error-code-label: string;
+```
 
 A descriptive label for the error code.
 
 #### Source
 
-[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)
+[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)

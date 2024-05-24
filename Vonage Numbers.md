@@ -1,106 +1,10 @@
-**Vonage Numbers** • **Docs**
+[**Vonage Numbers**](index.md) • **Docs**
 
 ***
 
-[Documentation](../README.md) / Vonage Numbers
+[Documentation](./HOME.md) / Vonage Numbers
 
-# Vonage Number SDK for Node.js
-
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/vonage/vonage-node-sdk/ci.yml?branch=3.x) [![Codecov](https://img.shields.io/codecov/c/github/vonage/vonage-node-sdk?label=Codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/Vonage/vonage-server-sdk) ![Latest Release](https://img.shields.io/npm/v/@vonage/numbers?label=%40vonage%2Fnumbers&style=flat-square) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg?style=flat-square)](../../CODE_OF_CONDUCT.md) [![License](https://img.shields.io/npm/l/@vonage/accounts?label=License&style=flat-square)][license]
-
-<img src="https://developer.nexmo.com/images/logos/vbc-logo.svg" height="48px" alt="Vonage" />
-
-This is the Vonage Number SDK for Node.js for use with [Vonage APIs](https://www.vonage.com/). To use it you will need a Vonage account. Sign up [for free at vonage.com][signup].
-
-For full API documentation refer to [developer.nexmo.com](https://developer.nexmo.com/).
-
-If you are updating from V2 to V3, please check the migration guide found [here](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/numbers/v2_TO_v3_MIGRATION_GUIDE.md)
-
-* [Installation](#installation)
-* [Usage](#usage)
-* [Promises](#promises)
-* [Testing](#testing)
-
-## Installation
-
-We recommend using this SDK as part of the overall [`@vonage/server-sdk` package](https://github.com/vonage/vonage-node-sdk). Please see the main package for installation.
-
-You can also use this SDK standalone if you only need access to just the Numbers API.
-
-### With NPM
-
-```bash
-npm install @vonage/numbers
-```
-
-### With Yarn
-
-```bash
-yarn add @vonage/numbers
-```
-
-## Usage
-
-### As part of the Vonage Server SDK
-
-If you are using this SDK as part of the Vonage Server SDK, you can access it as the `numbers` property off of the client that you instantiate.
-
-```js
-const { Vonage, Auth } = require('@vonage/server-sdk');
-
-const credentials = new Auth({
-  apiKey: API_KEY,
-  apiSecret: API_SECRET
-});
-const options = {};
-const vonage = new Vonage(credentials, options);
-
-vonage.numbers.getAvailableNumbers()
-  .then(resp => console.log(resp))
-  .catch(err => console.error(err));
-```
-
-### Standalone
-
-The SDK can be used standalone from the main [Vonage Server SDK for Node.js](https://github.com/vonage/vonage-node-sdk) if you only need to use the Numbers API. All you need to do is `require('@vonage/numbers')`, and use the returned object to create your own client.
-
-```js
-const { Auth } = require('@vonage/auth');
-const { Numbers } = require('@vonage/numbers');
-
-const credentials = new Auth({
-  apiKey: API_KEY,
-  apiSecret: API_SECRET
-});
-const options = {};
-
-const numbersClient = new Numbers(credentials, options);
-```
-
-Where `credentials` is any option from [`@vonage/auth`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/auth/README.md#options), and `options` is any option from [`@vonage/server-client`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/server-client/README.md#options)
-
-## Promises
-
-Most methods that interact with the Vonage API uses Promises. You can either resolve these yourself, or use `await` to wait for a response.
-
-```js
-const resp = await vonage.numbers.basicLookup(PHONE_NUMBER)
-
-vonage.numbers.getAvailableNumbers()
-  .then(resp => console.log(resp))
-  .catch(err => console.error(err));
-```
-
-## Testing
-
-Run:
-
-```bash
-npm run test
-```
-
-[signup]: https://dashboard.nexmo.com/sign-up?utm_source=DEV_REL&utm_medium=github&utm_campaign=node-server-sdk
-[license]: ../../LICENSE.txt
+# Vonage Numbers
 
 ## Enumerations
 
@@ -110,35 +14,11 @@ Enumeration of features for a virtual number.
 
 #### Enumeration Members
 
-##### MMS
-
-> **MMS**: `"MMS"`
-
-Supports Multimedia Messaging Service (MMS).
-
-###### Source
-
-[numbers/lib/enums/Feature.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/Feature.ts#L8)
-
-##### SMS
-
-> **SMS**: `"SMS"`
-
-Supports Short Message Service (SMS).
-
-###### Source
-
-[numbers/lib/enums/Feature.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/Feature.ts#L13)
-
-##### VOICE
-
-> **VOICE**: `"VOICE"`
-
-Supports Voice calling.
-
-###### Source
-
-[numbers/lib/enums/Feature.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/Feature.ts#L18)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `MMS` | `"MMS"` | Supports Multimedia Messaging Service (MMS). |
+| `SMS` | `"SMS"` | Supports Short Message Service (SMS). |
+| `VOICE` | `"VOICE"` | Supports Voice calling. |
 
 ***
 
@@ -148,35 +28,11 @@ Enumeration of line types for virtual numbers.
 
 #### Enumeration Members
 
-##### LANDLINE
-
-> **LANDLINE**: `"landline"`
-
-Landline type.
-
-###### Source
-
-[numbers/lib/enums/LineType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/LineType.ts#L8)
-
-##### LANDLINE\_TOLL\_FREE
-
-> **LANDLINE\_TOLL\_FREE**: `"landline-toll-free"`
-
-Landline toll-free type.
-
-###### Source
-
-[numbers/lib/enums/LineType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/LineType.ts#L18)
-
-##### MOBILE\_LVN
-
-> **MOBILE\_LVN**: `"mobile-lvn"`
-
-Mobile LVN (Local Virtual Number) type.
-
-###### Source
-
-[numbers/lib/enums/LineType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/LineType.ts#L13)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `LANDLINE` | `"landline"` | Landline type. |
+| `LANDLINE_TOLL_FREE` | `"landline-toll-free"` | Landline toll-free type. |
+| `MOBILE_LVN` | `"mobile-lvn"` | Mobile LVN (Local Virtual Number) type. |
 
 ***
 
@@ -186,15 +42,9 @@ Enumeration of messages callback types.
 
 #### Enumeration Members
 
-##### App
-
-> **App**: `"app"`
-
-Callback type for an application.
-
-###### Source
-
-[numbers/lib/enums/MessagesCallbackTypeEnum.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/MessagesCallbackTypeEnum.ts#L8)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `App` | `"app"` | Callback type for an application. |
 
 ***
 
@@ -204,35 +54,11 @@ Enumeration of search patterns.
 
 #### Enumeration Members
 
-##### CONTAINS
-
-> **CONTAINS**: `1`
-
-Indicates a search for values that contain the given pattern.
-
-###### Source
-
-[numbers/lib/enums/SearchPattern.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/SearchPattern.ts#L13)
-
-##### ENDS\_WITH
-
-> **ENDS\_WITH**: `2`
-
-Indicates a search for values that end with the given pattern.
-
-###### Source
-
-[numbers/lib/enums/SearchPattern.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/SearchPattern.ts#L18)
-
-##### START\_WITH
-
-> **START\_WITH**: `0`
-
-Indicates a search for values that start with the given pattern.
-
-###### Source
-
-[numbers/lib/enums/SearchPattern.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/SearchPattern.ts#L8)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `CONTAINS` | `1` | Indicates a search for values that contain the given pattern. |
+| `ENDS_WITH` | `2` | Indicates a search for values that end with the given pattern. |
+| `START_WITH` | `0` | Indicates a search for values that start with the given pattern. |
 
 ***
 
@@ -242,35 +68,11 @@ Enumeration of voice callback types.
 
 #### Enumeration Members
 
-##### App
-
-> **App**: `"app"`
-
-Callback type for an application.
-
-###### Source
-
-[numbers/lib/enums/VoiceCallbackTypeEnum.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L18)
-
-##### Sip
-
-> **Sip**: `"sip"`
-
-Callback type for SIP.
-
-###### Source
-
-[numbers/lib/enums/VoiceCallbackTypeEnum.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L8)
-
-##### Tel
-
-> **Tel**: `"tel"`
-
-Callback type for telephone (tel).
-
-###### Source
-
-[numbers/lib/enums/VoiceCallbackTypeEnum.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L13)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `App` | `"app"` | Callback type for an application. |
+| `Sip` | `"sip"` | Callback type for SIP. |
+| `Tel` | `"tel"` | Callback type for telephone (tel). |
 
 ## Classes
 
@@ -306,33 +108,35 @@ const numbersClient = vonage.numbers;
 
 #### Extends
 
-- [`Client`](../Vonage%20Server%20Client/README.md#client)
+- [`Client`](./Vonage%20Server%20Client.md#client)
 
 #### Constructors
 
 ##### new Numbers()
 
-> **new Numbers**(`credentials`, `options`?): [`Numbers`](README.md#numbers)
+```ts
+new Numbers(credentials, options?): Numbers
+```
 
 Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthParams`](../Vonage%20Auth/README.md#authparams) \| [`AuthInterface`](../Vonage%20Auth/README.md#authinterface)
+• **credentials**: [`AuthParams`](./Vonage%20Auth/globals.md#authparams) \| [`AuthInterface`](../Vonage%20Auth.md#authinterface)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
 
 Optional configuration settings for the client.
 
 ###### Returns
 
-[`Numbers`](README.md#numbers)
+[`Numbers`](./Vonage%20Numbers.md)
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`constructor`](../Vonage%20Server%20Client/README.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
 
 ###### Source
 
@@ -342,13 +146,15 @@ server-client/dist/client.d.ts:30
 
 ##### auth
 
-> `protected` **auth**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface)
+```ts
+protected auth: AuthInterface;
+```
 
 The authentication instance responsible for generating authentication headers and query parameters.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`auth`](../Vonage%20Server%20Client/README.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
 
 ###### Source
 
@@ -356,27 +162,31 @@ server-client/dist/client.d.ts:19
 
 ##### authType
 
-> `protected` **authType**: [`AuthenticationType`](../Vonage%20Server%20Client/README.md#authenticationtype) = `AuthenticationType.QUERY_KEY_SECRET`
+```ts
+protected authType: AuthenticationType = AuthenticationType.QUERY_KEY_SECRET;
+```
 
 The type of authentication used for the client's requests.
 
 ###### Overrides
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`authType`](../Vonage%20Server%20Client/README.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
 
 ###### Source
 
-[numbers/lib/numbers.ts:124](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/numbers.ts#L124)
+[numbers/lib/numbers.ts:124](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/numbers.ts#L124)
 
 ##### config
 
-> `protected` **config**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+```ts
+protected config: ConfigParams;
+```
 
 Configuration settings for the client, including default hosts for various services and other request settings.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`config`](../Vonage%20Server%20Client/README.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
 
 ###### Source
 
@@ -384,13 +194,15 @@ server-client/dist/client.d.ts:23
 
 ##### transformers
 
-> `static` **transformers**: `__module`
+```ts
+static transformers: __module;
+```
 
 Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`transformers`](../Vonage%20Server%20Client/README.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
 
 ###### Source
 
@@ -400,25 +212,27 @@ server-client/dist/client.d.ts:11
 
 ##### addAuthenticationToRequest()
 
-> **addAuthenticationToRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+addAuthenticationToRequest(request): Promise<VetchOptions>
+```
 
 Adds the appropriate authentication headers or parameters to the request based on the authentication type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client/README.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
 
 ###### Source
 
@@ -426,19 +240,21 @@ server-client/dist/client.d.ts:37
 
 ##### buyNumber()
 
-> **buyNumber**(`params`): `Promise`\<[`NumbersEmptyResponse`](README.md#numbersemptyresponse)\>
+```ts
+buyNumber(params): Promise<NumbersEmptyResponse>
+```
 
 Buy a phone number.
 
 ###### Parameters
 
-• **params**: [`NumbersParams`](README.md#numbersparams)
+• **params**: [`NumbersParams`](./Vonage%20Numbers.md)
 
 The parameters for buying a number.
 
 ###### Returns
 
-`Promise`\<[`NumbersEmptyResponse`](README.md#numbersemptyresponse)\>
+`Promise`\<[`NumbersEmptyResponse`](./Vonage%20Numbers.md)\>
 
 A promise that resolves to an empty response or an error response.
 
@@ -461,23 +277,25 @@ if (resp.errorCode) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/numbers.ts#L148)
+[numbers/lib/numbers.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/numbers.ts#L148)
 
 ##### cancelNumber()
 
-> **cancelNumber**(`params`): `Promise`\<[`NumbersEmptyResponse`](README.md#numbersemptyresponse)\>
+```ts
+cancelNumber(params): Promise<NumbersEmptyResponse>
+```
 
 Cancel a phone number.
 
 ###### Parameters
 
-• **params**: [`NumbersParams`](README.md#numbersparams)
+• **params**: [`NumbersParams`](./Vonage%20Numbers.md)
 
 The parameters for canceling a number.
 
 ###### Returns
 
-`Promise`\<[`NumbersEmptyResponse`](README.md#numbersemptyresponse)\>
+`Promise`\<[`NumbersEmptyResponse`](./Vonage%20Numbers.md)\>
 
 A promise that resolves to an empty response or an error response.
 
@@ -500,23 +318,25 @@ if (resp.errorCode) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:184](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/numbers.ts#L184)
+[numbers/lib/numbers.ts:184](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/numbers.ts#L184)
 
 ##### getAvailableNumbers()
 
-> **getAvailableNumbers**(`filter`): `Promise`\<[`NumbersAvailableList`](README.md#numbersavailablelist)\>
+```ts
+getAvailableNumbers(filter): Promise<NumbersAvailableList>
+```
 
 Retrieves a list of available phone numbers based on the provided filter criteria.
 
 ###### Parameters
 
-• **filter**: [`NumbersSearchFilter`](README.md#numberssearchfilter)
+• **filter**: [`NumbersSearchFilter`](./Vonage%20Numbers.md)
 
 The filter criteria for searching available numbers.
 
 ###### Returns
 
-`Promise`\<[`NumbersAvailableList`](README.md#numbersavailablelist)\>
+`Promise`\<[`NumbersAvailableList`](./Vonage%20Numbers.md)\>
 
 A promise that resolves to a list of available phone numbers or an error response.
 
@@ -542,23 +362,25 @@ for (const number of resp.numbers) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:222](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/numbers.ts#L222)
+[numbers/lib/numbers.ts:222](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/numbers.ts#L222)
 
 ##### getOwnedNumbers()
 
-> **getOwnedNumbers**(`filter`?): `Promise`\<[`NumbersOwnedList`](README.md#numbersownedlist)\>
+```ts
+getOwnedNumbers(filter?): Promise<NumbersOwnedList>
+```
 
 Retrieves a list of owned phone numbers based on the provided filter criteria.
 
 ###### Parameters
 
-• **filter?**: [`NumbersOwnedFilter`](README.md#numbersownedfilter)
+• **filter?**: [`NumbersOwnedFilter`](./Vonage%20Numbers.md)
 
 The filter criteria for searching owned numbers.
 
 ###### Returns
 
-`Promise`\<[`NumbersOwnedList`](README.md#numbersownedlist)\>
+`Promise`\<[`NumbersOwnedList`](./Vonage%20Numbers.md)\>
 
 A promise that resolves to a list of owned phone numbers or an error response.
 
@@ -576,11 +398,13 @@ for (const number of resp.numbers) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:264](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/numbers.ts#L264)
+[numbers/lib/numbers.ts:264](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/numbers.ts#L264)
 
 ##### parseResponse()
 
-> `protected` **parseResponse**\<`T`\>(`request`, `response`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
+```
 
 Parses the response based on its content type.
 
@@ -592,7 +416,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -602,13 +426,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`parseResponse`](../Vonage%20Server%20Client/README.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
 
 ###### Source
 
@@ -616,13 +440,15 @@ server-client/dist/client.d.ts:134
 
 ##### prepareBody()
 
-> `protected` **prepareBody**(`request`): `undefined` \| `string`
+```ts
+protected prepareBody(request): undefined | string
+```
 
 Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -634,7 +460,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareBody`](../Vonage%20Server%20Client/README.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
 
 ###### Source
 
@@ -642,25 +468,27 @@ server-client/dist/client.d.ts:124
 
 ##### prepareRequest()
 
-> `protected` **prepareRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+protected prepareRequest(request): Promise<VetchOptions>
+```
 
 Prepares the request with necessary headers, authentication, and query parameters.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareRequest`](../Vonage%20Server%20Client/README.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
 
 ###### Source
 
@@ -668,7 +496,9 @@ server-client/dist/client.d.ts:117
 
 ##### sendDeleteRequest()
 
-> **sendDeleteRequest**\<`T`\>(`url`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
+```
 
 Sends a DELETE request to the specified URL.
 
@@ -684,13 +514,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client/README.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
 
 ###### Source
 
@@ -698,7 +528,9 @@ server-client/dist/client.d.ts:44
 
 ##### sendFormSubmitRequest()
 
-> **sendFormSubmitRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request with form data to the specified URL.
 
@@ -718,13 +550,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client/README.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
 
 ###### Source
 
@@ -732,7 +564,9 @@ server-client/dist/client.d.ts:52
 
 ##### sendGetRequest()
 
-> **sendGetRequest**\<`T`\>(`url`, `queryParams`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
+```
 
 Sends a GET request to the specified URL with optional query parameters.
 
@@ -752,13 +586,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendGetRequest`](../Vonage%20Server%20Client/README.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
 
 ###### Source
 
@@ -766,7 +600,9 @@ server-client/dist/client.d.ts:60
 
 ##### sendPatchRequest()
 
-> **sendPatchRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PATCH request to the specified URL with an optional payload.
 
@@ -786,13 +622,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client/README.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
 
 ###### Source
 
@@ -800,7 +636,9 @@ server-client/dist/client.d.ts:70
 
 ##### sendPostRequest()
 
-> **sendPostRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request to the specified URL with an optional payload.
 
@@ -820,13 +658,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPostRequest`](../Vonage%20Server%20Client/README.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
 
 ###### Source
 
@@ -834,7 +672,9 @@ server-client/dist/client.d.ts:80
 
 ##### sendPutRequest()
 
-> **sendPutRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PUT request to the specified URL with an optional payload.
 
@@ -854,13 +694,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPutRequest`](../Vonage%20Server%20Client/README.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
 
 ###### Source
 
@@ -868,7 +708,9 @@ server-client/dist/client.d.ts:90
 
 ##### sendRequest()
 
-> **sendRequest**\<`T`\>(`request`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequest<T>(request): Promise<VetchResponse<T>>
+```
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
@@ -878,19 +720,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequest`](../Vonage%20Server%20Client/README.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
 
 ###### Source
 
@@ -898,7 +740,12 @@ server-client/dist/client.d.ts:110
 
 ##### sendRequestWithData()
 
-> **sendRequestWithData**\<`T`\>(`method`, `url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequestWithData<T>(
+   method, 
+   url, 
+payload?): Promise<VetchResponse<T>>
+```
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
@@ -908,7 +755,7 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 ###### Parameters
 
-• **method**: [`POST`](../Vonage%20Vetch/README.md#post) \| [`PUT`](../Vonage%20Vetch/README.md#put) \| [`PATCH`](../Vonage%20Vetch/README.md#patch)
+• **method**: `POST` \| `PUT` \| `PATCH`
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
@@ -922,13 +769,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client/README.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
 
 ###### Source
 
@@ -936,19 +783,21 @@ server-client/dist/client.d.ts:101
 
 ##### updateNumber()
 
-> **updateNumber**(`params`?): `Promise`\<[`NumbersEmptyResponse`](README.md#numbersemptyresponse)\>
+```ts
+updateNumber(params?): Promise<NumbersEmptyResponse>
+```
 
 Updates the settings of a phone number.
 
 ###### Parameters
 
-• **params?**: [`NumbersUpdateParams`](README.md#numbersupdateparams)
+• **params?**: [`NumbersUpdateParams`](./Vonage%20Numbers.md)
 
 The parameters for updating a phone number.
 
 ###### Returns
 
-`Promise`\<[`NumbersEmptyResponse`](README.md#numbersemptyresponse)\>
+`Promise`\<[`NumbersEmptyResponse`](./Vonage%20Numbers.md)\>
 
 A promise that resolves to an empty response or an error response.
 
@@ -971,25 +820,278 @@ if (resp.errorCode) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:300](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/numbers.ts#L300)
+[numbers/lib/numbers.ts:300](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/numbers.ts#L300)
 
 ## Type Aliases
 
 ### Country
 
-> **Country**: `"AD"` \| `"AE"` \| `"AF"` \| `"AG"` \| `"AI"` \| `"AL"` \| `"AM"` \| `"AO"` \| `"AQ"` \| `"AR"` \| `"AS"` \| `"AT"` \| `"AU"` \| `"AW"` \| `"AX"` \| `"AZ"` \| `"BA"` \| `"BB"` \| `"BD"` \| `"BE"` \| `"BF"` \| `"BG"` \| `"BH"` \| `"BI"` \| `"BJ"` \| `"BL"` \| `"BM"` \| `"BN"` \| `"BO"` \| `"BQ"` \| `"BR"` \| `"BS"` \| `"BT"` \| `"BV"` \| `"BW"` \| `"BY"` \| `"BZ"` \| `"CA"` \| `"CC"` \| `"CD"` \| `"CF"` \| `"CG"` \| `"CH"` \| `"CI"` \| `"CK"` \| `"CL"` \| `"CM"` \| `"CN"` \| `"CO"` \| `"CR"` \| `"CU"` \| `"CV"` \| `"CW"` \| `"CX"` \| `"CY"` \| `"CZ"` \| `"DE"` \| `"DJ"` \| `"DK"` \| `"DM"` \| `"DO"` \| `"DZ"` \| `"EC"` \| `"EE"` \| `"EG"` \| `"EH"` \| `"ER"` \| `"ES"` \| `"ET"` \| `"FI"` \| `"FJ"` \| `"FK"` \| `"FM"` \| `"FO"` \| `"FR"` \| `"GA"` \| `"GB"` \| `"GD"` \| `"GE"` \| `"GF"` \| `"GG"` \| `"GH"` \| `"GI"` \| `"GL"` \| `"GM"` \| `"GN"` \| `"GP"` \| `"GQ"` \| `"GR"` \| `"GS"` \| `"GT"` \| `"GU"` \| `"GW"` \| `"GY"` \| `"HK"` \| `"HM"` \| `"HN"` \| `"HR"` \| `"HT"` \| `"HU"` \| `"ID"` \| `"IE"` \| `"IL"` \| `"IM"` \| `"IN"` \| `"IO"` \| `"IQ"` \| `"IR"` \| `"IS"` \| `"IT"` \| `"JE"` \| `"JM"` \| `"JO"` \| `"JP"` \| `"KE"` \| `"KG"` \| `"KH"` \| `"KI"` \| `"KM"` \| `"KN"` \| `"KP"` \| `"KR"` \| `"KW"` \| `"KY"` \| `"KZ"` \| `"LA"` \| `"LB"` \| `"LC"` \| `"LI"` \| `"LK"` \| `"LR"` \| `"LS"` \| `"LT"` \| `"LU"` \| `"LV"` \| `"LY"` \| `"MA"` \| `"MC"` \| `"MD"` \| `"ME"` \| `"MF"` \| `"MG"` \| `"MH"` \| `"MK"` \| `"ML"` \| `"MM"` \| `"MN"` \| `"MO"` \| `"MP"` \| `"MQ"` \| `"MR"` \| `"MS"` \| `"MT"` \| `"MU"` \| `"MV"` \| `"MW"` \| `"MX"` \| `"MY"` \| `"MZ"` \| `"NA"` \| `"NC"` \| `"NE"` \| `"NF"` \| `"NG"` \| `"NI"` \| `"NL"` \| `"NO"` \| `"NP"` \| `"NR"` \| `"NU"` \| `"NZ"` \| `"OM"` \| `"PA"` \| `"PE"` \| `"PF"` \| `"PG"` \| `"PH"` \| `"PK"` \| `"PL"` \| `"PM"` \| `"PN"` \| `"PR"` \| `"PS"` \| `"PT"` \| `"PW"` \| `"PY"` \| `"QA"` \| `"RE"` \| `"RO"` \| `"RS"` \| `"RU"` \| `"RW"` \| `"SA"` \| `"SB"` \| `"SC"` \| `"SD"` \| `"SE"` \| `"SG"` \| `"SH"` \| `"SI"` \| `"SJ"` \| `"SK"` \| `"SL"` \| `"SM"` \| `"SN"` \| `"SO"` \| `"SR"` \| `"SS"` \| `"ST"` \| `"SV"` \| `"SX"` \| `"SY"` \| `"SZ"` \| `"TC"` \| `"TD"` \| `"TF"` \| `"TG"` \| `"TH"` \| `"TJ"` \| `"TK"` \| `"TL"` \| `"TM"` \| `"TN"` \| `"TO"` \| `"TR"` \| `"TT"` \| `"TV"` \| `"TW"` \| `"TZ"` \| `"UA"` \| `"UG"` \| `"US"` \| `"UY"` \| `"UZ"` \| `"VA"` \| `"VC"` \| `"VE"` \| `"VG"` \| `"VI"` \| `"VN"` \| `"VU"` \| `"WF"` \| `"WS"` \| `"YE"` \| `"YT"` \| `"ZA"` \| `"ZM"` \| `"ZW"` \| `string`
+```ts
+type Country: 
+  | "AD"
+  | "AE"
+  | "AF"
+  | "AG"
+  | "AI"
+  | "AL"
+  | "AM"
+  | "AO"
+  | "AQ"
+  | "AR"
+  | "AS"
+  | "AT"
+  | "AU"
+  | "AW"
+  | "AX"
+  | "AZ"
+  | "BA"
+  | "BB"
+  | "BD"
+  | "BE"
+  | "BF"
+  | "BG"
+  | "BH"
+  | "BI"
+  | "BJ"
+  | "BL"
+  | "BM"
+  | "BN"
+  | "BO"
+  | "BQ"
+  | "BR"
+  | "BS"
+  | "BT"
+  | "BV"
+  | "BW"
+  | "BY"
+  | "BZ"
+  | "CA"
+  | "CC"
+  | "CD"
+  | "CF"
+  | "CG"
+  | "CH"
+  | "CI"
+  | "CK"
+  | "CL"
+  | "CM"
+  | "CN"
+  | "CO"
+  | "CR"
+  | "CU"
+  | "CV"
+  | "CW"
+  | "CX"
+  | "CY"
+  | "CZ"
+  | "DE"
+  | "DJ"
+  | "DK"
+  | "DM"
+  | "DO"
+  | "DZ"
+  | "EC"
+  | "EE"
+  | "EG"
+  | "EH"
+  | "ER"
+  | "ES"
+  | "ET"
+  | "FI"
+  | "FJ"
+  | "FK"
+  | "FM"
+  | "FO"
+  | "FR"
+  | "GA"
+  | "GB"
+  | "GD"
+  | "GE"
+  | "GF"
+  | "GG"
+  | "GH"
+  | "GI"
+  | "GL"
+  | "GM"
+  | "GN"
+  | "GP"
+  | "GQ"
+  | "GR"
+  | "GS"
+  | "GT"
+  | "GU"
+  | "GW"
+  | "GY"
+  | "HK"
+  | "HM"
+  | "HN"
+  | "HR"
+  | "HT"
+  | "HU"
+  | "ID"
+  | "IE"
+  | "IL"
+  | "IM"
+  | "IN"
+  | "IO"
+  | "IQ"
+  | "IR"
+  | "IS"
+  | "IT"
+  | "JE"
+  | "JM"
+  | "JO"
+  | "JP"
+  | "KE"
+  | "KG"
+  | "KH"
+  | "KI"
+  | "KM"
+  | "KN"
+  | "KP"
+  | "KR"
+  | "KW"
+  | "KY"
+  | "KZ"
+  | "LA"
+  | "LB"
+  | "LC"
+  | "LI"
+  | "LK"
+  | "LR"
+  | "LS"
+  | "LT"
+  | "LU"
+  | "LV"
+  | "LY"
+  | "MA"
+  | "MC"
+  | "MD"
+  | "ME"
+  | "MF"
+  | "MG"
+  | "MH"
+  | "MK"
+  | "ML"
+  | "MM"
+  | "MN"
+  | "MO"
+  | "MP"
+  | "MQ"
+  | "MR"
+  | "MS"
+  | "MT"
+  | "MU"
+  | "MV"
+  | "MW"
+  | "MX"
+  | "MY"
+  | "MZ"
+  | "NA"
+  | "NC"
+  | "NE"
+  | "NF"
+  | "NG"
+  | "NI"
+  | "NL"
+  | "NO"
+  | "NP"
+  | "NR"
+  | "NU"
+  | "NZ"
+  | "OM"
+  | "PA"
+  | "PE"
+  | "PF"
+  | "PG"
+  | "PH"
+  | "PK"
+  | "PL"
+  | "PM"
+  | "PN"
+  | "PR"
+  | "PS"
+  | "PT"
+  | "PW"
+  | "PY"
+  | "QA"
+  | "RE"
+  | "RO"
+  | "RS"
+  | "RU"
+  | "RW"
+  | "SA"
+  | "SB"
+  | "SC"
+  | "SD"
+  | "SE"
+  | "SG"
+  | "SH"
+  | "SI"
+  | "SJ"
+  | "SK"
+  | "SL"
+  | "SM"
+  | "SN"
+  | "SO"
+  | "SR"
+  | "SS"
+  | "ST"
+  | "SV"
+  | "SX"
+  | "SY"
+  | "SZ"
+  | "TC"
+  | "TD"
+  | "TF"
+  | "TG"
+  | "TH"
+  | "TJ"
+  | "TK"
+  | "TL"
+  | "TM"
+  | "TN"
+  | "TO"
+  | "TR"
+  | "TT"
+  | "TV"
+  | "TW"
+  | "TZ"
+  | "UA"
+  | "UG"
+  | "US"
+  | "UY"
+  | "UZ"
+  | "VA"
+  | "VC"
+  | "VE"
+  | "VG"
+  | "VI"
+  | "VN"
+  | "VU"
+  | "WF"
+  | "WS"
+  | "YE"
+  | "YT"
+  | "ZA"
+  | "ZM"
+  | "ZW"
+  | string;
+```
 
 ISO 3166-1 alpha-2 country codes.
 
 #### Source
 
-[numbers/lib/types/Country.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/Country.ts#L4)
+[numbers/lib/types/Country.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/Country.ts#L4)
 
 ***
 
 ### NumbersAvailableList
 
-> **NumbersAvailableList**: `object`
+```ts
+type NumbersAvailableList: object;
+```
 
 Represents a list of available numbers.
 
@@ -997,25 +1099,31 @@ Represents a list of available numbers.
 
 ##### count?
 
-> `optional` **count**: `number`
+```ts
+optional count: number;
+```
 
 The total count of available numbers.
 
 ##### numbers?
 
-> `optional` **numbers**: [`NumbersAvailableNumber`](README.md#numbersavailablenumber)[]
+```ts
+optional numbers: NumbersAvailableNumber[];
+```
 
 An array of available numbers and their details.
 
 #### Source
 
-[numbers/lib/types/NumbersAvailableList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersAvailableList.ts#L6)
+[numbers/lib/types/NumbersAvailableList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersAvailableList.ts#L6)
 
 ***
 
 ### NumbersAvailableNumber
 
-> **NumbersAvailableNumber**: `object`
+```ts
+type NumbersAvailableNumber: object;
+```
 
 Represents an available phone number with its details.
 
@@ -1023,48 +1131,60 @@ Represents an available phone number with its details.
 
 ##### cost?
 
-> `optional` **cost**: `string`
+```ts
+optional cost: string;
+```
 
 The cost associated with the phone number.
 Example: "$10.00".
 
 ##### country?
 
-> `optional` **country**: [`Country`](README.md#country)
+```ts
+optional country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### features?
 
-> `optional` **features**: [`Feature`](README.md#feature)[]
+```ts
+optional features: Feature[];
+```
 
 The capabilities/features of the phone number, such as SMS, VOICE, or MMS.
 Example: ["SMS", "VOICE"].
 
 ##### msisdn?
 
-> `optional` **msisdn**: `string`
+```ts
+optional msisdn: string;
+```
 
 An available inbound virtual phone number.
 Example: "447700900000".
 
 ##### type?
 
-> `optional` **type**: [`LineType`](README.md#linetype)
+```ts
+optional type: LineType;
+```
 
 The type of phone number.
 Example: "mobile-lvn" or "landline".
 
 #### Source
 
-[numbers/lib/types/NumbersAvailableNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersAvailableNumber.ts#L7)
+[numbers/lib/types/NumbersAvailableNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersAvailableNumber.ts#L7)
 
 ***
 
 ### ~~NumbersClassParameters~~
 
-> **NumbersClassParameters**: [`AuthParams`](../Vonage%20Auth/README.md#authparams) & [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions) & `object`
+```ts
+type NumbersClassParameters: AuthParams & VetchOptions & object;
+```
 
 Represents the parameters for configuring the NumbersClass.
 
@@ -1076,19 +1196,23 @@ This is no longer in use
 
 ##### ~~auth?~~
 
-> `optional` **auth**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface)
+```ts
+optional auth: AuthInterface;
+```
 
 The authentication configuration.
 
 #### Source
 
-[numbers/lib/types/NumbersClassParameters.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersClassParameters.ts#L9)
+[numbers/lib/types/NumbersClassParameters.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersClassParameters.ts#L9)
 
 ***
 
 ### NumbersEmptyResponse
 
-> **NumbersEmptyResponse**: `object`
+```ts
+type NumbersEmptyResponse: object;
+```
 
 Represents a response with optional error code and label for empty number-related operations.
 
@@ -1096,41 +1220,51 @@ Represents a response with optional error code and label for empty number-relate
 
 ##### error-code?
 
-> `optional` **error-code**: `200` \| `401` \| `number`
+```ts
+optional error-code: 200 | 401 | number;
+```
 
 The error code, if an error occurred during the operation.
 Example: "E001".
 
 ##### error-code-label?
 
-> `optional` **error-code-label**: `string`
+```ts
+optional error-code-label: string;
+```
 
 A human-readable label or description of the error code.
 Example: "Invalid request."
 
 ##### errorCode?
 
-> `optional` **errorCode**: `string`
+```ts
+optional errorCode: string;
+```
 
 The error code, if an error occurred during the operation.
 Example: "E001".
 
 ##### errorCodeLabel?
 
-> `optional` **errorCodeLabel**: `string`
+```ts
+optional errorCodeLabel: string;
+```
 
 A human-readable label or description of the error code.
 Example: "Invalid request."
 
 #### Source
 
-[numbers/lib/types/NumbersEmptyResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersEmptyResponse.ts#L4)
+[numbers/lib/types/NumbersEmptyResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersEmptyResponse.ts#L4)
 
 ***
 
 ### NumbersOwnedFilter
 
-> **NumbersOwnedFilter**: `object`
+```ts
+type NumbersOwnedFilter: object;
+```
 
 Represents filters for searching owned numbers.
 
@@ -1138,58 +1272,74 @@ Represents filters for searching owned numbers.
 
 ##### applicationId?
 
-> `optional` **applicationId**: `string`
+```ts
+optional applicationId: string;
+```
 
 An Application ID.
 Example: "aaaaaaaa-bbbb-cccc-dddd-0123456789ab".
 
 ##### country?
 
-> `optional` **country**: [`Country`](README.md#country)
+```ts
+optional country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### hasApplication?
 
-> `optional` **hasApplication**: `boolean`
+```ts
+optional hasApplication: boolean;
+```
 
 Indicates whether numbers have an associated application.
 
 ##### index?
 
-> `optional` **index**: `number`
+```ts
+optional index: number;
+```
 
 The starting index for paginated results.
 
 ##### pattern?
 
-> `optional` **pattern**: `string`
+```ts
+optional pattern: string;
+```
 
 A pattern to filter numbers.
 
 ##### searchPattern?
 
-> `optional` **searchPattern**: [`SearchPattern`](README.md#searchpattern)
+```ts
+optional searchPattern: SearchPattern;
+```
 
 The search pattern type.
 Example: SearchPattern.START_WITH.
 
 ##### size?
 
-> `optional` **size**: `number`
+```ts
+optional size: number;
+```
 
 The maximum number of results to return.
 
 #### Source
 
-[numbers/lib/types/NumbersOwnedFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersOwnedFilter.ts#L7)
+[numbers/lib/types/NumbersOwnedFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersOwnedFilter.ts#L7)
 
 ***
 
 ### NumbersOwnedList
 
-> **NumbersOwnedList**: `object`
+```ts
+type NumbersOwnedList: object;
+```
 
 Represents a list of owned numbers.
 
@@ -1197,25 +1347,31 @@ Represents a list of owned numbers.
 
 ##### count?
 
-> `optional` **count**: `number`
+```ts
+optional count: number;
+```
 
 The total count of owned numbers.
 
 ##### numbers?
 
-> `optional` **numbers**: [`NumbersOwnedNumber`](README.md#numbersownednumber)[]
+```ts
+optional numbers: NumbersOwnedNumber[];
+```
 
 An array of owned numbers and their details.
 
 #### Source
 
-[numbers/lib/types/NumbersOwnedList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersOwnedList.ts#L6)
+[numbers/lib/types/NumbersOwnedList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersOwnedList.ts#L6)
 
 ***
 
 ### NumbersOwnedNumber
 
-> **NumbersOwnedNumber**: `object`
+```ts
+type NumbersOwnedNumber: object;
+```
 
 Represents an owned phone number with its details.
 
@@ -1223,76 +1379,96 @@ Represents an owned phone number with its details.
 
 ##### country?
 
-> `optional` **country**: [`Country`](README.md#country)
+```ts
+optional country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### features?
 
-> `optional` **features**: [`Feature`](README.md#feature)[]
+```ts
+optional features: Feature[];
+```
 
 The capabilities/features of the phone number, such as SMS, VOICE, or MMS.
 Example: ["SMS", "VOICE"].
 
 ##### messagesCallbackType?
 
-> `optional` **messagesCallbackType**: `string`
+```ts
+optional messagesCallbackType: string;
+```
 
 The type of messages callback for the number.
 Example: "app".
 
 ##### messagesCallbackValue?
 
-> `optional` **messagesCallbackValue**: `string`
+```ts
+optional messagesCallbackValue: string;
+```
 
 The value associated with the messages callback.
 Example: "aaaaaaaa-bbbb-cccc-dddd-0123456789ab".
 
 ##### moHttpUrl?
 
-> `optional` **moHttpUrl**: `string`
+```ts
+optional moHttpUrl: string;
+```
 
 The URL of the webhook endpoint that handles inbound messages for the number.
 Example: "https://example.com/webhooks/inbound-sms".
 
 ##### msisdn?
 
-> `optional` **msisdn**: `string`
+```ts
+optional msisdn: string;
+```
 
 The owned phone number.
 Example: "447700900000".
 
 ##### type?
 
-> `optional` **type**: [`LineType`](README.md#linetype)
+```ts
+optional type: LineType;
+```
 
 The type of phone number.
 Example: "mobile-lvn" or "landline".
 
 ##### voiceCallbackType?
 
-> `optional` **voiceCallbackType**: `string`
+```ts
+optional voiceCallbackType: string;
+```
 
 The type of voice callback for the number.
 Example: "app" or "sip".
 
 ##### voiceCallbackValue?
 
-> `optional` **voiceCallbackValue**: `string`
+```ts
+optional voiceCallbackValue: string;
+```
 
 The value associated with the voice callback.
 Example: "aaaaaaaa-bbbb-cccc-dddd-0123456789ab".
 
 #### Source
 
-[numbers/lib/types/NumbersOwnedNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersOwnedNumber.ts#L7)
+[numbers/lib/types/NumbersOwnedNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersOwnedNumber.ts#L7)
 
 ***
 
 ### NumbersParams
 
-> **NumbersParams**: `object`
+```ts
+type NumbersParams: object;
+```
 
 Represents parameters for configuring a phone number.
 
@@ -1300,33 +1476,41 @@ Represents parameters for configuring a phone number.
 
 ##### country
 
-> **country**: [`Country`](README.md#country)
+```ts
+country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### msisdn
 
-> **msisdn**: `string`
+```ts
+msisdn: string;
+```
 
 The phone number.
 Example: "447700900000".
 
 ##### targetApiKey?
 
-> `optional` **targetApiKey**: `string`
+```ts
+optional targetApiKey: string;
+```
 
 An optional target API key.
 
 #### Source
 
-[numbers/lib/types/NumbersParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersParams.ts#L6)
+[numbers/lib/types/NumbersParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersParams.ts#L6)
 
 ***
 
 ### NumbersQueryOwnedFilter
 
-> **NumbersQueryOwnedFilter**: `object`
+```ts
+type NumbersQueryOwnedFilter: object;
+```
 
 Represents filters for querying owned numbers.
 
@@ -1334,58 +1518,74 @@ Represents filters for querying owned numbers.
 
 ##### application\_id?
 
-> `optional` **application\_id**: `string`
+```ts
+optional application_id: string;
+```
 
 An Application ID.
 Example: "aaaaaaaa-bbbb-cccc-dddd-0123456789ab".
 
 ##### country?
 
-> `optional` **country**: [`Country`](README.md#country)
+```ts
+optional country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### has\_application?
 
-> `optional` **has\_application**: `boolean`
+```ts
+optional has_application: boolean;
+```
 
 Indicates whether numbers have an associated application.
 
 ##### index?
 
-> `optional` **index**: `number`
+```ts
+optional index: number;
+```
 
 The starting index for paginated results.
 
 ##### pattern?
 
-> `optional` **pattern**: `string`
+```ts
+optional pattern: string;
+```
 
 A pattern to filter numbers.
 
 ##### search\_pattern?
 
-> `optional` **search\_pattern**: `number`
+```ts
+optional search_pattern: number;
+```
 
 The search pattern type.
 Example: 0 for "START_WITH".
 
 ##### size?
 
-> `optional` **size**: `number`
+```ts
+optional size: number;
+```
 
 The maximum number of results to return.
 
 #### Source
 
-[numbers/lib/types/NumbersQueryOwnedFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersQueryOwnedFilter.ts#L6)
+[numbers/lib/types/NumbersQueryOwnedFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersQueryOwnedFilter.ts#L6)
 
 ***
 
 ### NumbersQueryParams
 
-> **NumbersQueryParams**: `object`
+```ts
+type NumbersQueryParams: object;
+```
 
 Represents parameters for querying phone numbers.
 
@@ -1393,33 +1593,41 @@ Represents parameters for querying phone numbers.
 
 ##### country
 
-> **country**: [`Country`](README.md#country)
+```ts
+country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### msisdn
 
-> **msisdn**: `string`
+```ts
+msisdn: string;
+```
 
 The phone number.
 Example: "447700900000".
 
 ##### target\_api\_key?
 
-> `optional` **target\_api\_key**: `string`
+```ts
+optional target_api_key: string;
+```
 
 An optional target API key.
 
 #### Source
 
-[numbers/lib/types/NumbersQueryParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersQueryParams.ts#L6)
+[numbers/lib/types/NumbersQueryParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersQueryParams.ts#L6)
 
 ***
 
 ### NumbersQuerySearchFilter
 
-> **NumbersQuerySearchFilter**: `object`
+```ts
+type NumbersQuerySearchFilter: object;
+```
 
 Represents filters for searching phone numbers.
 
@@ -1427,45 +1635,57 @@ Represents filters for searching phone numbers.
 
 ##### country?
 
-> `optional` **country**: [`Country`](README.md#country)
+```ts
+optional country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### index?
 
-> `optional` **index**: `number`
+```ts
+optional index: number;
+```
 
 The starting index for paginated results.
 
 ##### pattern?
 
-> `optional` **pattern**: `string`
+```ts
+optional pattern: string;
+```
 
 A pattern to filter numbers.
 
 ##### search\_pattern?
 
-> `optional` **search\_pattern**: `number`
+```ts
+optional search_pattern: number;
+```
 
 The search pattern type.
 Example: 0 for "START_WITH".
 
 ##### size?
 
-> `optional` **size**: `number`
+```ts
+optional size: number;
+```
 
 The maximum number of results to return.
 
 #### Source
 
-[numbers/lib/types/NumbersQuerySearchFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersQuerySearchFilter.ts#L6)
+[numbers/lib/types/NumbersQuerySearchFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersQuerySearchFilter.ts#L6)
 
 ***
 
 ### NumbersQueryUpdateParams
 
-> **NumbersQueryUpdateParams**: `object`
+```ts
+type NumbersQueryUpdateParams: object;
+```
 
 Represents parameters for updating phone number settings.
 
@@ -1473,21 +1693,27 @@ Represents parameters for updating phone number settings.
 
 ##### app\_id?
 
-> `optional` **app\_id**: `string`
+```ts
+optional app_id: string;
+```
 
 An Application ID.
 Example: "aaaaaaaa-bbbb-cccc-dddd-0123456789ab".
 
 ##### country
 
-> **country**: [`Country`](README.md#country)
+```ts
+country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### ~~messagesCallbackType?~~
 
-> `optional` **messagesCallbackType**: [`MessagesCallbackTypeEnum`](README.md#messagescallbacktypeenum)
+```ts
+optional messagesCallbackType: MessagesCallbackTypeEnum;
+```
 
 The messages callback type.
 
@@ -1495,7 +1721,9 @@ The messages callback type.
 
 ##### ~~messagesCallbackValue?~~
 
-> `optional` **messagesCallbackValue**: `string`
+```ts
+optional messagesCallbackValue: string;
+```
 
 The messages callback value.
 
@@ -1503,50 +1731,64 @@ The messages callback value.
 
 ##### moHttpUrl?
 
-> `optional` **moHttpUrl**: `string`
+```ts
+optional moHttpUrl: string;
+```
 
 The HTTP URL for handling MO (Mobile Originated) messages.
 
 ##### moSmppSysType?
 
-> `optional` **moSmppSysType**: `string`
+```ts
+optional moSmppSysType: string;
+```
 
 The SMPP system type for MO (Mobile Originated) messages.
 
 ##### msisdn
 
-> **msisdn**: `string`
+```ts
+msisdn: string;
+```
 
 The phone number.
 Example: "447700900000".
 
 ##### voiceCallbackType?
 
-> `optional` **voiceCallbackType**: [`VoiceCallbackTypeEnum`](README.md#voicecallbacktypeenum)
+```ts
+optional voiceCallbackType: VoiceCallbackTypeEnum;
+```
 
 The voice callback type.
 
 ##### voiceCallbackValue?
 
-> `optional` **voiceCallbackValue**: `string`
+```ts
+optional voiceCallbackValue: string;
+```
 
 The voice callback value.
 
 ##### voiceStatusCallback?
 
-> `optional` **voiceStatusCallback**: `string`
+```ts
+optional voiceStatusCallback: string;
+```
 
 The voice status callback URL.
 
 #### Source
 
-[numbers/lib/types/NumbersQueryUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersQueryUpdateParams.ts#L7)
+[numbers/lib/types/NumbersQueryUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersQueryUpdateParams.ts#L7)
 
 ***
 
 ### NumbersResponse\<T\>
 
-> **NumbersResponse**\<`T`\>: [`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>
+```ts
+type NumbersResponse<T>: VetchResponse<T>;
+```
 
 Represents a response for phone numbers.
 
@@ -1558,13 +1800,15 @@ The type of the response data.
 
 #### Source
 
-[numbers/lib/types/NumbersResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersResponse.ts#L7)
+[numbers/lib/types/NumbersResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersResponse.ts#L7)
 
 ***
 
 ### NumbersSearchFilter
 
-> **NumbersSearchFilter**: `object`
+```ts
+type NumbersSearchFilter: object;
+```
 
 Represents filters for searching phone numbers.
 
@@ -1572,57 +1816,73 @@ Represents filters for searching phone numbers.
 
 ##### country
 
-> **country**: [`Country`](README.md#country)
+```ts
+country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### features?
 
-> `optional` **features**: [`Feature`](README.md#feature)[]
+```ts
+optional features: Feature[];
+```
 
 The capabilities or features of the number.
 
 ##### index?
 
-> `optional` **index**: `number`
+```ts
+optional index: number;
+```
 
 The starting index for paginated results.
 
 ##### pattern?
 
-> `optional` **pattern**: `string`
+```ts
+optional pattern: string;
+```
 
 A pattern to filter numbers.
 
 ##### searchPattern?
 
-> `optional` **searchPattern**: [`SearchPattern`](README.md#searchpattern)
+```ts
+optional searchPattern: SearchPattern;
+```
 
 The search pattern type.
 Example: 0 for "START_WITH".
 
 ##### size?
 
-> `optional` **size**: `number`
+```ts
+optional size: number;
+```
 
 The maximum number of results to return.
 
 ##### type?
 
-> `optional` **type**: [`LineType`](README.md#linetype)
+```ts
+optional type: LineType;
+```
 
 The type of the phone number.
 
 #### Source
 
-[numbers/lib/types/NumbersSearchFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersSearchFilter.ts#L7)
+[numbers/lib/types/NumbersSearchFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersSearchFilter.ts#L7)
 
 ***
 
 ### NumbersSearchSimple
 
-> **NumbersSearchSimple**: `object`
+```ts
+type NumbersSearchSimple: object;
+```
 
 Represents simple search options for phone numbers.
 
@@ -1630,31 +1890,39 @@ Represents simple search options for phone numbers.
 
 ##### contains?
 
-> `optional` **contains**: `string`
+```ts
+optional contains: string;
+```
 
 Filter numbers that contain a specific string.
 
 ##### endsWith?
 
-> `optional` **endsWith**: `string`
+```ts
+optional endsWith: string;
+```
 
 Filter numbers that end with a specific string.
 
 ##### startsWith?
 
-> `optional` **startsWith**: `string`
+```ts
+optional startsWith: string;
+```
 
 Filter numbers that start with a specific string.
 
 #### Source
 
-[numbers/lib/types/NumbersSearchSimple.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersSearchSimple.ts#L4)
+[numbers/lib/types/NumbersSearchSimple.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersSearchSimple.ts#L4)
 
 ***
 
 ### NumbersUpdateParams
 
-> **NumbersUpdateParams**: `object`
+```ts
+type NumbersUpdateParams: object;
+```
 
 Represents parameters for updating phone numbers.
 
@@ -1662,13 +1930,17 @@ Represents parameters for updating phone numbers.
 
 ##### appId?
 
-> `optional` **appId**: `string`
+```ts
+optional appId: string;
+```
 
 The application ID associated with the phone number.
 
 ##### ~~applicationId?~~
 
-> `optional` **applicationId**: `string`
+```ts
+optional applicationId: string;
+```
 
 The application ID associated with the phone number.
 
@@ -1678,14 +1950,18 @@ Please use app_id
 
 ##### country
 
-> **country**: [`Country`](README.md#country)
+```ts
+country: Country;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 Example: "US" for the United States.
 
 ##### ~~messagesCallbackType?~~
 
-> `optional` **messagesCallbackType**: [`MessagesCallbackTypeEnum`](README.md#messagescallbacktypeenum)
+```ts
+optional messagesCallbackType: MessagesCallbackTypeEnum;
+```
 
 The type of messages callback: "app".
 
@@ -1695,7 +1971,9 @@ Use voiceCallbackType instead.
 
 ##### ~~messagesCallbackValue?~~
 
-> `optional` **messagesCallbackValue**: `string`
+```ts
+optional messagesCallbackValue: string;
+```
 
 The value for messages callback.
 
@@ -1705,41 +1983,53 @@ Use voiceCallbackValue instead.
 
 ##### moHttpUrl?
 
-> `optional` **moHttpUrl**: `string`
+```ts
+optional moHttpUrl: string;
+```
 
 The URL of the webhook endpoint that handles inbound messages.
 
 ##### moSmppSysType?
 
-> `optional` **moSmppSysType**: `string`
+```ts
+optional moSmppSysType: string;
+```
 
 The system type for SMPP MO messages.
 
 ##### msisdn
 
-> **msisdn**: `string`
+```ts
+msisdn: string;
+```
 
 The phone number in E.164 format.
 Example: "+1234567890".
 
 ##### voiceCallbackType?
 
-> `optional` **voiceCallbackType**: [`VoiceCallbackTypeEnum`](README.md#voicecallbacktypeenum)
+```ts
+optional voiceCallbackType: VoiceCallbackTypeEnum;
+```
 
 The type of voice callback: "sip", "tel", or "app".
 
 ##### voiceCallbackValue?
 
-> `optional` **voiceCallbackValue**: `string`
+```ts
+optional voiceCallbackValue: string;
+```
 
 The value for voice callback.
 
 ##### voiceStatusCallback?
 
-> `optional` **voiceStatusCallback**: `string`
+```ts
+optional voiceStatusCallback: string;
+```
 
 The URL of the voice status callback.
 
 #### Source
 
-[numbers/lib/types/NumbersUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/numbers/lib/types/NumbersUpdateParams.ts#L7)
+[numbers/lib/types/NumbersUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/numbers/lib/types/NumbersUpdateParams.ts#L7)

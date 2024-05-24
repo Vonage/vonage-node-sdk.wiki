@@ -1,79 +1,10 @@
-**Vonage Media** • **Docs**
+[**Vonage Media**](index.md) • **Docs**
 
 ***
 
-[Documentation](../README.md) / Vonage Media
+[Documentation](./HOME.md) / Vonage Media
 
-# Vonage Media SDK for Node.js
-
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/vonage/vonage-node-sdk/ci.yml?branch=3.x) [![Codecov](https://img.shields.io/codecov/c/github/vonage/vonage-node-sdk?label=Codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/Vonage/vonage-server-sdk) ![Latest Release](https://img.shields.io/npm/v/@vonage/media?label=%40vonage%2Fmedia&style=flat-square) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg?style=flat-square)](../../CODE_OF_CONDUCT.md) [![License](https://img.shields.io/npm/l/@vonage/accounts?label=License&style=flat-square)][license]
-
-<img src="https://developer.nexmo.com/images/logos/vbc-logo.svg" height="48px" alt="Vonage" />
-
-This is the Vonage Media SDK for Node.js for use with [Vonage APIs](https://www.vonage.com/). To use it you will need a Vonage account. Sign up [for free at vonage.com][signup].
-
-For full API documentation refer to [developer.vonage.com](https://developer.vonage.com/).
-
--   [Installation](#installation)
--   [Usage](#usage)
--   [Promises](#promises)
--   [Testing](#testing)
-
-## Installation
-
-### With NPM
-
-```bash
-npm install @vonage/media
-```
-
-### With Yarn
-
-```bash
-yarn add @vonage/media
-```
-
-## Usage
-
-Unlike the other SDK's this package is not included in the [Vonage Server SDK for Node.js](https://github.com/vonage/vonage-node-sdk)
-
-```js
-const { Auth } = require('@vonage/auth')
-const { Media } = require('@vonage/media')
-
-const credentials = new Auth({
-  applicationId: APP_ID,
-  privateKey: PRIAVTE_KEY,
-})
-const options = {}
-const mediaClient = new Media(credentials, options)
-```
-
-Where `credentials` is any option from [`@vonage/auth`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/auth/README.md#options), and `options` is any option from [`@vonage/server-client`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/server-client/README.md#options)
-
-## Promises
-
-Most methods that interact with the Vonage API uses Promises. You can either resolve these yourself, or use `await` to wait for a response.
-
-```js
-const resp = await mediaClient.listMediaItem()
-
-mediaClient
-  .listMedia()
-  .then((resp) => console.log(resp))
-  .catch((err) => console.error(err))
-```
-
-## Testing
-
-Run:
-
-```bash
-npm run test
-```
-
-[signup]: https://dashboard.nexmo.com/sign-up?utm_source=DEV_REL&utm_medium=github&utm_campaign=node-server-sdk
-[license]: ../../LICENSE.txt
+# Vonage Media
 
 ## Classes
 
@@ -108,7 +39,9 @@ const mediaClient = new Media({
 
 ##### new Media()
 
-> **new Media**(`credentials`, `options`?): [`Media`](README.md#media)
+```ts
+new Media(credentials, options?): Media
+```
 
 ###### Parameters
 
@@ -118,7 +51,7 @@ const mediaClient = new Media({
 
 ###### Returns
 
-[`Media`](README.md#media)
+[`Media`](./Vonage%20Media.md)
 
 ###### Inherited from
 
@@ -132,7 +65,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:11
 
 ##### auth
 
-> `protected` **auth**: `AuthInterface`
+```ts
+protected auth: AuthInterface;
+```
 
 ###### Inherited from
 
@@ -144,7 +79,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:9
 
 ##### authType
 
-> `protected` **authType**: `AuthenticationType` = `AuthenticationType.JWT`
+```ts
+protected authType: AuthenticationType = AuthenticationType.JWT;
+```
 
 ###### Overrides
 
@@ -152,11 +89,13 @@ node\_modules/@vonage/server-client/dist/client.d.ts:9
 
 ###### Source
 
-[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/media.ts#L33)
+[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/media.ts#L33)
 
 ##### config
 
-> `protected` **config**: `ConfigParams`
+```ts
+protected config: ConfigParams;
+```
 
 ###### Inherited from
 
@@ -168,7 +107,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:10
 
 ##### transformers
 
-> `static` **transformers**: `__module`
+```ts
+static transformers: __module;
+```
 
 ###### Inherited from
 
@@ -182,15 +123,17 @@ node\_modules/@vonage/server-client/dist/client.d.ts:7
 
 ##### addAuthenticationToRequest()
 
-> **addAuthenticationToRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+addAuthenticationToRequest(request): Promise<VetchOptions>
+```
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 ###### Inherited from
 
@@ -202,7 +145,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:12
 
 ##### deleteMediaItem()
 
-> **deleteMediaItem**(`mediaId`): `Promise`\<`void`\>
+```ts
+deleteMediaItem(mediaId): Promise<void>
+```
 
 Deletes a specific media item by its unique identifier.
 
@@ -228,11 +173,13 @@ await mediaClient.deleteMediaItem('my-media-id');
 
 ###### Source
 
-[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/media.ts#L172)
+[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/media.ts#L172)
 
 ##### getMediaItem()
 
-> **getMediaItem**(`mediaId`): `Promise`\<[`MediaItem`](README.md#mediaitem)\>
+```ts
+getMediaItem(mediaId): Promise<MediaItem>
+```
 
 Retrieves information about a specific media item by its unique identifier.
 
@@ -244,9 +191,9 @@ The unique identifier of the media item.
 
 ###### Returns
 
-`Promise`\<[`MediaItem`](README.md#mediaitem)\>
+`Promise`\<[`MediaItem`](./Vonage%20Media.md)\>
 
-A promise that resolves to a [MediaItem](README.md#mediaitem) object representing the retrieved media item.
+A promise that resolves to a [MediaItem](./Vonage%20Media.md) object representing the retrieved media item.
 
 ###### Example
 
@@ -261,25 +208,27 @@ console.log(`  - Description: ${media.description}`);
 
 ###### Source
 
-[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/media.ts#L120)
+[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/media.ts#L120)
 
 ##### getMediaPage()
 
-> **getMediaPage**(`params`): `Promise`\<[`MediaItemPageResponse`](README.md#mediaitempageresponse)\>
+```ts
+getMediaPage(params): Promise<MediaItemPageResponse>
+```
 
 Retrieves a page of media items based on the specified parameters.
 
 ###### Parameters
 
-• **params**: [`MediaParameters`](README.md#mediaparameters)= `{}`
+• **params**: [`MediaParameters`](./Vonage%20Media.md)= `{}`
 
 Optional parameters for customizing the media page request.
 
 ###### Returns
 
-`Promise`\<[`MediaItemPageResponse`](README.md#mediaitempageresponse)\>
+`Promise`\<[`MediaItemPageResponse`](./Vonage%20Media.md)\>
 
-A promise that resolves to a [MediaItemPageResponse](README.md#mediaitempageresponse) object representing the page of media items.
+A promise that resolves to a [MediaItemPageResponse](./Vonage%20Media.md) object representing the page of media items.
 
 ###### Example
 
@@ -294,25 +243,27 @@ console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 
 ###### Source
 
-[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/media.ts#L93)
+[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/media.ts#L93)
 
 ##### listAllMediaItems()
 
-> **listAllMediaItems**(`params`): `AsyncGenerator`\<[`MediaItem`](README.md#mediaitem), `void` & [`MediaItem`](README.md#mediaitem), `undefined`\>
+```ts
+listAllMediaItems(params): AsyncGenerator<MediaItem, void & MediaItem, undefined>
+```
 
 Retrieves a paginated list of media items, yielding each item sequentially.
 
 ###### Parameters
 
-• **params**: [`MediaParameters`](README.md#mediaparameters)= `{}`
+• **params**: [`MediaParameters`](./Vonage%20Media.md)= `{}`
 
 Optional parameters for customizing the media list request.
 
 ###### Returns
 
-`AsyncGenerator`\<[`MediaItem`](README.md#mediaitem), `void` & [`MediaItem`](README.md#mediaitem), `undefined`\>
+`AsyncGenerator`\<[`MediaItem`](./Vonage%20Media.md), `undefined`\>
 
-An asynchronous generator that yields [MediaItem](README.md#mediaitem) objects.
+An asynchronous generator that yields [MediaItem](./Vonage%20Media.md) objects.
 
 ###### Examples
 
@@ -336,11 +287,13 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 
 ###### Source
 
-[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/media.ts#L61)
+[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/media.ts#L61)
 
 ##### sendDeleteRequest()
 
-> **sendDeleteRequest**\<`T`\>(`url`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
+```
 
 ###### Type parameters
 
@@ -352,7 +305,7 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 ###### Inherited from
 
@@ -364,7 +317,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:13
 
 ##### sendFormSubmitRequest()
 
-> **sendFormSubmitRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 ###### Type parameters
 
@@ -378,7 +333,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:13
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 ###### Inherited from
 
@@ -390,7 +345,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:14
 
 ##### sendGetRequest()
 
-> **sendGetRequest**\<`T`\>(`url`, `queryParams`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
+```
 
 ###### Type parameters
 
@@ -404,7 +361,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:14
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 ###### Inherited from
 
@@ -416,7 +373,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:17
 
 ##### sendPatchRequest()
 
-> **sendPatchRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 ###### Type parameters
 
@@ -430,7 +389,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:17
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 ###### Inherited from
 
@@ -442,7 +401,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:20
 
 ##### sendPostRequest()
 
-> **sendPostRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 ###### Type parameters
 
@@ -456,7 +417,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:20
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 ###### Inherited from
 
@@ -468,7 +429,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:23
 
 ##### sendPutRequest()
 
-> **sendPutRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 ###### Type parameters
 
@@ -482,7 +445,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:23
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 ###### Inherited from
 
@@ -494,7 +457,9 @@ node\_modules/@vonage/server-client/dist/client.d.ts:26
 
 ##### sendRequest()
 
-> **sendRequest**\<`T`\>(`request`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequest<T>(request): Promise<VetchResponse<T>>
+```
 
 ###### Type parameters
 
@@ -502,11 +467,11 @@ node\_modules/@vonage/server-client/dist/client.d.ts:26
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 ###### Inherited from
 
@@ -518,7 +483,12 @@ node\_modules/@vonage/server-client/dist/client.d.ts:32
 
 ##### sendRequestWithData()
 
-> **sendRequestWithData**\<`T`\>(`method`, `url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequestWithData<T>(
+   method, 
+   url, 
+payload?): Promise<VetchResponse<T>>
+```
 
 ###### Type parameters
 
@@ -526,7 +496,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:32
 
 ###### Parameters
 
-• **method**: [`HTTPMethods`](../Vonage%20Vetch/README.md#httpmethods)
+• **method**: [`HTTPMethods`](./Vonage%20Vetch.md#httpmethods)
 
 • **url**: `string`
 
@@ -534,7 +504,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:32
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 ###### Inherited from
 
@@ -546,13 +516,15 @@ node\_modules/@vonage/server-client/dist/client.d.ts:29
 
 ##### updateMediaItem()
 
-> **updateMediaItem**(`media`): `Promise`\<`void`\>
+```ts
+updateMediaItem(media): Promise<void>
+```
 
 Updates the information of a specific media item based on the provided data.
 
 ###### Parameters
 
-• **media**: [`MediaItem`](README.md#mediaitem)
+• **media**: [`MediaItem`](./Vonage%20Media.md)
 
 The updated media item data.
 
@@ -575,13 +547,15 @@ await mediaClient.updateMediaItem(media);
 
 ###### Source
 
-[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/media.ts#L144)
+[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/media.ts#L144)
 
 ## Type Aliases
 
 ### MediaItem
 
-> **MediaItem**: `object`
+```ts
+type MediaItem: object;
+```
 
 Represents a media item.
 
@@ -589,110 +563,144 @@ Represents a media item.
 
 ##### accountId
 
-> **accountId**: `string`
+```ts
+accountId: string;
+```
 
 The ID of your Nexmo account. This is the same as your API key.
 
 ##### description?
 
-> `optional` **description**: `string`
+```ts
+optional description: string;
+```
 
 An optional description of the media file.
 
 ##### etag
 
-> **etag**: `string`
+```ts
+etag: string;
+```
 
 An identifier for the content. This will change if the content of the file has been changed
 (i.e., if you upload a new version of the file). For more information, see Wikipedia: HTTP ETag.
 
 ##### id
 
-> **id**: `string`
+```ts
+id: string;
+```
 
 A UUID representing the object.
 
 ##### maxDownloadsAllowed
 
-> **maxDownloadsAllowed**: `number`
+```ts
+maxDownloadsAllowed: number;
+```
 
 The maximum number of times the file may be downloaded.
 
 ##### mediaSize
 
-> **mediaSize**: `number`
+```ts
+mediaSize: number;
+```
 
 The size of the file in bytes.
 
 ##### metadataPrimary
 
-> **metadataPrimary**: `string`
+```ts
+metadataPrimary: string;
+```
 
 A user-set string containing metadata about the media file.
 
 ##### metadataSecondary
 
-> **metadataSecondary**: `string`
+```ts
+metadataSecondary: string;
+```
 
 A user-set string containing further metadata about the media file.
 
 ##### mimeType
 
-> **mimeType**: `string`
+```ts
+mimeType: string;
+```
 
 The IETF MIME type of the file.
 
 ##### originalFileName
 
-> **originalFileName**: `string`
+```ts
+originalFileName: string;
+```
 
 The filename of the object as it was originally uploaded.
 
 ##### public
 
-> **public**: `boolean`
+```ts
+public: boolean;
+```
 
 Whether the item is available for download without authentication.
 
 ##### storeId
 
-> **storeId**: `string`
+```ts
+storeId: string;
+```
 
 An internal identifier of how the file is stored.
 
 ##### timeCreated
 
-> **timeCreated**: `string`
+```ts
+timeCreated: string;
+```
 
 A timestamp for the time that the file was created.
 
 ##### timeLastUpdated
 
-> **timeLastUpdated**: `string`
+```ts
+timeLastUpdated: string;
+```
 
 A timestamp for the time that the file was last modified.
 
 ##### timesDownloaded
 
-> **timesDownloaded**: `number`
+```ts
+timesDownloaded: number;
+```
 
 The number of times the file has been downloaded.
 
 ##### title?
 
-> `optional` **title**: `string`
+```ts
+optional title: string;
+```
 
 An optional title for the media file.
 
 #### Source
 
-[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/types/mediaItem.ts#L4)
+[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/types/mediaItem.ts#L4)
 
 ***
 
 ### MediaItemPageResponse
 
-> **MediaItemPageResponse**: `object`
+```ts
+type MediaItemPageResponse: object;
+```
 
 Represents the response data for a page of media items.
 
@@ -705,17 +713,23 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### \_embedded
 
-> **\_embedded**: `object`
+```ts
+_embedded: object;
+```
 
 A collection of media items.
 
 ##### \_embedded.media
 
-> **media**: [`MediaItemResponse`](README.md#mediaitemresponse)[]
+```ts
+media: MediaItemResponse[];
+```
 
 ##### \_links
 
-> **\_links**: `object` & `APILinks`
+```ts
+_links: object & APILinks;
+```
 
 Links to navigate through pages.
 
@@ -723,61 +737,79 @@ Links to navigate through pages.
 
 ###### first?
 
-> `optional` **first**: `APILink`
+```ts
+optional first: APILink;
+```
 
 Link to the first page.
 
 ###### last?
 
-> `optional` **last**: `APILink`
+```ts
+optional last: APILink;
+```
 
 Link to the last page.
 
 ###### next?
 
-> `optional` **next**: `APILink`
+```ts
+optional next: APILink;
+```
 
 Link to the next page.
 
 ###### prev?
 
-> `optional` **prev**: `APILink`
+```ts
+optional prev: APILink;
+```
 
 Link to the previous page.
 
 ###### start?
 
-> `optional` **start**: `APILink`
+```ts
+optional start: APILink;
+```
 
 Link to the start page.
 
 ##### count
 
-> **count**: `number`
+```ts
+count: number;
+```
 
 The total number of records returned by your request.
 
 ##### page\_index
 
-> **page\_index**: `number`
+```ts
+page_index: number;
+```
 
 The page_index used in your request.
 
 ##### page\_size
 
-> **page\_size**: `number`
+```ts
+page_size: number;
+```
 
 The amount of records returned in this response.
 
 #### Source
 
-[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 ***
 
 ### MediaItemResponse
 
-> **MediaItemResponse**: `object`
+```ts
+type MediaItemResponse: object;
+```
 
 Represents the response data for a media item.
 
@@ -790,98 +822,128 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### accountId
 
-> **accountId**: `string`
+```ts
+accountId: string;
+```
 
 The ID of your Nexmo account. This is the same as your API key.
 
 ##### etag
 
-> **etag**: `string`
+```ts
+etag: string;
+```
 
 An identifier for the content. This will change if the content of the file has been changed
 (i.e., if you upload a new version of the file). For more information, see Wikipedia: HTTP ETag.
 
 ##### id
 
-> **id**: `string`
+```ts
+id: string;
+```
 
 A UUID representing the object.
 
 ##### maxDownloadsAllowed
 
-> **maxDownloadsAllowed**: `number`
+```ts
+maxDownloadsAllowed: number;
+```
 
 The maximum number of times the file may be downloaded.
 
 ##### mediaSize
 
-> **mediaSize**: `number`
+```ts
+mediaSize: number;
+```
 
 The size of the file in bytes.
 
 ##### metadataPrimary
 
-> **metadataPrimary**: `string`
+```ts
+metadataPrimary: string;
+```
 
 A user-set string containing metadata about the media file.
 
 ##### metadataSecondary
 
-> **metadataSecondary**: `string`
+```ts
+metadataSecondary: string;
+```
 
 A user-set string containing further metadata about the media file.
 
 ##### mimeType
 
-> **mimeType**: `string`
+```ts
+mimeType: string;
+```
 
 The IETF MIME type of the file.
 
 ##### originalFileName
 
-> **originalFileName**: `string`
+```ts
+originalFileName: string;
+```
 
 The filename of the object as it was originally uploaded.
 
 ##### public
 
-> **public**: `boolean`
+```ts
+public: boolean;
+```
 
 Whether the item is available for download without authentication.
 
 ##### storeId
 
-> **storeId**: `string`
+```ts
+storeId: string;
+```
 
 An internal identifier of how the file is stored.
 
 ##### timeCreated
 
-> **timeCreated**: `string`
+```ts
+timeCreated: string;
+```
 
 A timestamp for the time that the file was created.
 
 ##### timeLastUpdated
 
-> **timeLastUpdated**: `string`
+```ts
+timeLastUpdated: string;
+```
 
 A timestamp for the time that the file was last modified.
 
 ##### timesDownloaded
 
-> **timesDownloaded**: `number`
+```ts
+timesDownloaded: number;
+```
 
 The number of times the file has been downloaded.
 
 #### Source
 
-[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 ***
 
 ### MediaParameters
 
-> **MediaParameters**: `object`
+```ts
+type MediaParameters: object;
+```
 
 Represents parameters for querying media items.
 
@@ -889,34 +951,44 @@ Represents parameters for querying media items.
 
 ##### endTime?
 
-> `optional` **endTime**: `string`
+```ts
+optional endTime: string;
+```
 
 Retrieve results created on or before this timestamp.
 
 ##### order?
 
-> `optional` **order**: `"ascending"` \| `"descending"`
+```ts
+optional order: "ascending" | "descending";
+```
 
 The order of search results. Must be one of 'ascending' or 'descending'.
 
 ##### pageIndex?
 
-> `optional` **pageIndex**: `number`
+```ts
+optional pageIndex: number;
+```
 
 Which page to retrieve in pagination.
 
 ##### pageSize?
 
-> `optional` **pageSize**: `number`
+```ts
+optional pageSize: number;
+```
 
 How many items at most per page.
 
 ##### startTime?
 
-> `optional` **startTime**: `string`
+```ts
+optional startTime: string;
+```
 
 Retrieve results created on or after this timestamp.
 
 #### Source
 
-[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/media/lib/types/mediaParameters.ts#L4)
+[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/media/lib/types/mediaParameters.ts#L4)

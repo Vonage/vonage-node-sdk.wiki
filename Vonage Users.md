@@ -1,80 +1,10 @@
-**Vonage Users** • **Docs**
+[**Vonage Users**](index.md) • **Docs**
 
 ***
 
-[Documentation](../README.md) / Vonage Users
+[Documentation](./HOME.md) / Vonage Users
 
-# Vonage Users SDK for Node.js
-
-![GitHub Workflow Status (branch)](https://img.shields.io/github/actions/workflow/status/Vonage/vonage-node-sdk/ci.yml?branch=3.x) [![Codecov](https://img.shields.io/codecov/c/github/vonage/vonage-node-sdk?label=Codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/Vonage/vonage-server-sdk) ![Latest Release](https://img.shields.io/github/v/release/vonage/vonage-node-sdk?logo=npm&style=flat-square) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg?style=flat-square)](../../CODE_OF_CONDUCT.md) [![License](https://img.shields.io/npm/l/@vonage/server-sdk?label=License&style=flat-square)](../../LICENSE.TXT)
-
-<img src="https://developer.nexmo.com/images/logos/vbc-logo.svg" height="48px" alt="Vonage" />
-
-This is the Vonage Users SDK for Node.js for use with [Vonage APIs](https://www.vonage.com/). To use it you will need a Vonage account. Sign up [for free][signup] at vonage.com.
-
-For full API documentation refer to [developer.nexmo.com](https://developer.nexmo.com/).
-
-* [Installation](#installation)
-* [Usage](#usage)
-* [Promises](#promises)
-
-## Installation
-
-### With NPM
-
-```bash
-npm install @vonage/users
-```
-
-### With Yarn
-
-```bash
-yarn add @vonage/users
-```
-
-## Usage
-
-The SDK can be used standalone from the main [Vonage Server SDK for Node.js](https://github.com/vonage/vonage-node-sdk)
-if you only need to use the Users API. All you need to do
-is `require('@vonage/users')`, and use the returned object to create your own
-client.
-
-```js
-const {Auth} = require('@vonage/auth');
-const {User} = require('@vonage/user');
-
-const usersClient = new User(new Auth({
-  apiKey: API_KEY,
-  apiSecret: API_SECRET,
-  applicationId: APP_ID,
-  privateKey: PRIVATE_KEY_PATH,
-}), options);
-```
-
-## Promises
-
-Most methods that interact with the Vonage API uses Promises. You can either resolve these yourself, or use `await` to
-wait for a response.
-
-```js
-const resp = await usersClient.getUser(USER_ID);
-
-usersClient.getUser(USER_ID)
-  .then(resp => console.log(resp))
-  .catch(err => console.error(err));
-```
-
-## Testing
-
-Run:
-
-```bash
-npm run test
-```
-
-[signup]: https://dashboard.nexmo.com/sign-up?utm_source=DEV_REL&utm_medium=github&utm_campaign=node-server-sdk
-
-[license]: https://github.com/Vonage/vonage-node-sdk/blob/3.x/LICENSE.txt
+# Vonage Users
 
 ## Enumerations
 
@@ -84,25 +14,10 @@ Enum representing the sorting order.
 
 #### Enumeration Members
 
-##### ASC
-
-> **ASC**: `"ASC"`
-
-Ascending order.
-
-###### Source
-
-[users/lib/enums/userSort.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/enums/userSort.ts#L8)
-
-##### DESC
-
-> **DESC**: `"DESC"`
-
-Descending order.
-
-###### Source
-
-[users/lib/enums/userSort.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/enums/userSort.ts#L13)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `ASC` | `"ASC"` | Ascending order. |
+| `DESC` | `"DESC"` | Descending order. |
 
 ## Classes
 
@@ -116,33 +31,35 @@ this class performs the necessary key transformations to work with
 
 #### Extends
 
-- [`Client`](../Vonage%20Server%20Client/README.md#client)
+- [`Client`](./Vonage%20Server%20Client.md#client)
 
 #### Constructors
 
 ##### new Users()
 
-> **new Users**(`credentials`, `options`?): [`Users`](README.md#users)
+```ts
+new Users(credentials, options?): Users
+```
 
 Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface) \| [`AuthParams`](../Vonage%20Auth/README.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
 
 Optional configuration settings for the client.
 
 ###### Returns
 
-[`Users`](README.md#users)
+[`Users`](./Vonage%20Users.md)
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`constructor`](../Vonage%20Server%20Client/README.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
 
 ###### Source
 
@@ -152,13 +69,15 @@ server-client/dist/client.d.ts:30
 
 ##### auth
 
-> `protected` **auth**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface)
+```ts
+protected auth: AuthInterface;
+```
 
 The authentication instance responsible for generating authentication headers and query parameters.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`auth`](../Vonage%20Server%20Client/README.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
 
 ###### Source
 
@@ -166,27 +85,31 @@ server-client/dist/client.d.ts:19
 
 ##### authType
 
-> `protected` **authType**: [`AuthenticationType`](../Vonage%20Server%20Client/README.md#authenticationtype) = `AuthenticationType.JWT`
+```ts
+protected authType: AuthenticationType = AuthenticationType.JWT;
+```
 
 The type of authentication used for the client's requests.
 
 ###### Overrides
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`authType`](../Vonage%20Server%20Client/README.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
 
 ###### Source
 
-[users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/user.ts#L94)
+[users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/user.ts#L94)
 
 ##### config
 
-> `protected` **config**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+```ts
+protected config: ConfigParams;
+```
 
 Configuration settings for the client, including default hosts for various services and other request settings.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`config`](../Vonage%20Server%20Client/README.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
 
 ###### Source
 
@@ -194,13 +117,15 @@ server-client/dist/client.d.ts:23
 
 ##### transformers
 
-> `static` **transformers**: `__module`
+```ts
+static transformers: __module;
+```
 
 Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`transformers`](../Vonage%20Server%20Client/README.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
 
 ###### Source
 
@@ -210,25 +135,27 @@ server-client/dist/client.d.ts:11
 
 ##### addAuthenticationToRequest()
 
-> **addAuthenticationToRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+addAuthenticationToRequest(request): Promise<VetchOptions>
+```
 
 Adds the appropriate authentication headers or parameters to the request based on the authentication type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client/README.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
 
 ###### Source
 
@@ -236,19 +163,21 @@ server-client/dist/client.d.ts:37
 
 ##### createUser()
 
-> **createUser**(`user`): `Promise`\<[`UserType`](README.md#usertype)\>
+```ts
+createUser(user): Promise<UserType>
+```
 
 Creates a new user with the provided user data.
 
 ###### Parameters
 
-• **user**: [`UserType`](README.md#usertype)
+• **user**: [`UserType`](./Vonage%20Users.md)
 
 The user data to create a new user.
 
 ###### Returns
 
-`Promise`\<[`UserType`](README.md#usertype)\>
+`Promise`\<[`UserType`](./Vonage%20Users.md)\>
 
 A Promise that resolves to the newly created user.
 
@@ -258,11 +187,13 @@ If there is an issue with the request or response.
 
 ###### Source
 
-[users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/user.ts#L152)
+[users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/user.ts#L152)
 
 ##### deleteUser()
 
-> **deleteUser**(`userId`): `Promise`\<`void`\>
+```ts
+deleteUser(userId): Promise<void>
+```
 
 Deletes the user with the specified user ID.
 
@@ -284,11 +215,13 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/user.ts#L199)
+[users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/user.ts#L199)
 
 ##### getUser()
 
-> **getUser**(`userId`): `Promise`\<[`UserType`](README.md#usertype)\>
+```ts
+getUser(userId): Promise<UserType>
+```
 
 Retrieves user information for the specified user ID.
 
@@ -300,7 +233,7 @@ The unique identifier of the user to retrieve.
 
 ###### Returns
 
-`Promise`\<[`UserType`](README.md#usertype)\>
+`Promise`\<[`UserType`](./Vonage%20Users.md)\>
 
 A Promise that resolves to the user information for the specified user ID.
 
@@ -310,23 +243,25 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/user.ts#L168)
+[users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/user.ts#L168)
 
 ##### getUserPage()
 
-> **getUserPage**(`params`?): `Promise`\<[`UserPageResponse`](README.md#userpageresponse)\>
+```ts
+getUserPage(params?): Promise<UserPageResponse>
+```
 
 Retrieves a page of users based on the provided parameters, such as pagination and filtering.
 
 ###### Parameters
 
-• **params?**: [`UserListParameters`](README.md#userlistparameters)= `{}`
+• **params?**: [`UserListParameters`](./Vonage%20Users.md)= `{}`
 
 Optional parameters to filter and paginate the list of users.
 
 ###### Returns
 
-`Promise`\<[`UserPageResponse`](README.md#userpageresponse)\>
+`Promise`\<[`UserPageResponse`](./Vonage%20Users.md)\>
 
 A Promise that resolves to a UserPageResponse object containing the user page data.
 
@@ -336,33 +271,37 @@ If there is an issue with the request or response.
 
 ###### Source
 
-[users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/user.ts#L134)
+[users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/user.ts#L134)
 
 ##### listAllUsers()
 
-> **listAllUsers**(`params`): `AsyncGenerator`\<[`UserType`](README.md#usertype), `void` & [`UserType`](README.md#usertype), `undefined`\>
+```ts
+listAllUsers(params): AsyncGenerator<UserType, void & UserType, undefined>
+```
 
 Retrieves a list of users, optionally paginated, based on the provided parameters.
 
 ###### Parameters
 
-• **params**: [`UserListParameters`](README.md#userlistparameters)= `{}`
+• **params**: [`UserListParameters`](./Vonage%20Users.md)= `{}`
 
 Optional parameters to filter and paginate the list of users.
 
 ###### Returns
 
-`AsyncGenerator`\<[`UserType`](README.md#usertype), `void` & [`UserType`](README.md#usertype), `undefined`\>
+`AsyncGenerator`\<[`UserType`](./Vonage%20Users.md), `undefined`\>
 
 An async generator that yields user objects.
 
 ###### Source
 
-[users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/user.ts#L102)
+[users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/user.ts#L102)
 
 ##### parseResponse()
 
-> `protected` **parseResponse**\<`T`\>(`request`, `response`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
+```
 
 Parses the response based on its content type.
 
@@ -374,7 +313,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -384,13 +323,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`parseResponse`](../Vonage%20Server%20Client/README.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
 
 ###### Source
 
@@ -398,13 +337,15 @@ server-client/dist/client.d.ts:134
 
 ##### prepareBody()
 
-> `protected` **prepareBody**(`request`): `undefined` \| `string`
+```ts
+protected prepareBody(request): undefined | string
+```
 
 Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -416,7 +357,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareBody`](../Vonage%20Server%20Client/README.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
 
 ###### Source
 
@@ -424,25 +365,27 @@ server-client/dist/client.d.ts:124
 
 ##### prepareRequest()
 
-> `protected` **prepareRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+protected prepareRequest(request): Promise<VetchOptions>
+```
 
 Prepares the request with necessary headers, authentication, and query parameters.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareRequest`](../Vonage%20Server%20Client/README.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
 
 ###### Source
 
@@ -450,7 +393,9 @@ server-client/dist/client.d.ts:117
 
 ##### sendDeleteRequest()
 
-> **sendDeleteRequest**\<`T`\>(`url`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
+```
 
 Sends a DELETE request to the specified URL.
 
@@ -466,13 +411,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client/README.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
 
 ###### Source
 
@@ -480,7 +425,9 @@ server-client/dist/client.d.ts:44
 
 ##### sendFormSubmitRequest()
 
-> **sendFormSubmitRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request with form data to the specified URL.
 
@@ -500,13 +447,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client/README.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
 
 ###### Source
 
@@ -514,7 +461,9 @@ server-client/dist/client.d.ts:52
 
 ##### sendGetRequest()
 
-> **sendGetRequest**\<`T`\>(`url`, `queryParams`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
+```
 
 Sends a GET request to the specified URL with optional query parameters.
 
@@ -534,13 +483,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendGetRequest`](../Vonage%20Server%20Client/README.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
 
 ###### Source
 
@@ -548,7 +497,9 @@ server-client/dist/client.d.ts:60
 
 ##### sendPatchRequest()
 
-> **sendPatchRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PATCH request to the specified URL with an optional payload.
 
@@ -568,13 +519,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client/README.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
 
 ###### Source
 
@@ -582,7 +533,9 @@ server-client/dist/client.d.ts:70
 
 ##### sendPostRequest()
 
-> **sendPostRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request to the specified URL with an optional payload.
 
@@ -602,13 +555,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPostRequest`](../Vonage%20Server%20Client/README.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
 
 ###### Source
 
@@ -616,7 +569,9 @@ server-client/dist/client.d.ts:80
 
 ##### sendPutRequest()
 
-> **sendPutRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PUT request to the specified URL with an optional payload.
 
@@ -636,13 +591,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPutRequest`](../Vonage%20Server%20Client/README.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
 
 ###### Source
 
@@ -650,7 +605,9 @@ server-client/dist/client.d.ts:90
 
 ##### sendRequest()
 
-> **sendRequest**\<`T`\>(`request`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequest<T>(request): Promise<VetchResponse<T>>
+```
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
@@ -660,19 +617,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequest`](../Vonage%20Server%20Client/README.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
 
 ###### Source
 
@@ -680,7 +637,12 @@ server-client/dist/client.d.ts:110
 
 ##### sendRequestWithData()
 
-> **sendRequestWithData**\<`T`\>(`method`, `url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequestWithData<T>(
+   method, 
+   url, 
+payload?): Promise<VetchResponse<T>>
+```
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
@@ -690,7 +652,7 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 ###### Parameters
 
-• **method**: [`POST`](../Vonage%20Vetch/README.md#post) \| [`PUT`](../Vonage%20Vetch/README.md#put) \| [`PATCH`](../Vonage%20Vetch/README.md#patch)
+• **method**: `POST` \| `PUT` \| `PATCH`
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
@@ -704,13 +666,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client/README.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
 
 ###### Source
 
@@ -718,19 +680,21 @@ server-client/dist/client.d.ts:101
 
 ##### updateUser()
 
-> **updateUser**(`user`): `Promise`\<[`UserType`](README.md#usertype)\>
+```ts
+updateUser(user): Promise<UserType>
+```
 
 Updates the user information for the specified user.
 
 ###### Parameters
 
-• **user**: [`UserType`](README.md#usertype)
+• **user**: [`UserType`](./Vonage%20Users.md)
 
 The user object containing the updated information.
 
 ###### Returns
 
-`Promise`\<[`UserType`](README.md#usertype)\>
+`Promise`\<[`UserType`](./Vonage%20Users.md)\>
 
 A Promise that resolves to the updated user information.
 
@@ -740,13 +704,15 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/user.ts#L183)
+[users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/user.ts#L183)
 
 ## Type Aliases
 
 ### MessengerChannel
 
-> **MessengerChannel**: `object`
+```ts
+type MessengerChannel: object;
+```
 
 Represents a Messenger channel with an ID.
 
@@ -754,19 +720,23 @@ Represents a Messenger channel with an ID.
 
 ##### id
 
-> **id**: `string`
+```ts
+id: string;
+```
 
 The unique ID associated with the Messenger channel.
 
 #### Source
 
-[users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/messengerChannel.ts#L4)
+[users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/messengerChannel.ts#L4)
 
 ***
 
 ### MmsChannel
 
-> **MmsChannel**: `object`
+```ts
+type MmsChannel: object;
+```
 
 Represents an MMS (Multimedia Messaging Service) channel with a phone number.
 
@@ -774,19 +744,23 @@ Represents an MMS (Multimedia Messaging Service) channel with a phone number.
 
 ##### number
 
-> **number**: `string`
+```ts
+number: string;
+```
 
 The phone number associated with the MMS channel.
 
 #### Source
 
-[users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/mmsChannel.ts#L4)
+[users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/mmsChannel.ts#L4)
 
 ***
 
 ### PstnChannel
 
-> **PstnChannel**: `object`
+```ts
+type PstnChannel: object;
+```
 
 Represents a PSTN (Public Switched Telephone Network) channel with a phone number.
 
@@ -794,19 +768,23 @@ Represents a PSTN (Public Switched Telephone Network) channel with a phone numbe
 
 ##### number
 
-> **number**: `number`
+```ts
+number: number;
+```
 
 The phone number associated with the PSTN channel.
 
 #### Source
 
-[users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/pstnChannel.ts#L4)
+[users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/pstnChannel.ts#L4)
 
 ***
 
 ### SipChannel
 
-> **SipChannel**: `object`
+```ts
+type SipChannel: object;
+```
 
 Represents a SIP (Session Initiation Protocol) channel with the URI, username, and password.
 
@@ -814,31 +792,39 @@ Represents a SIP (Session Initiation Protocol) channel with the URI, username, a
 
 ##### password
 
-> **password**: `string`
+```ts
+password: string;
+```
 
 The password for authentication with the SIP channel.
 
 ##### uri
 
-> **uri**: `string`
+```ts
+uri: string;
+```
 
 The SIP URI associated with the channel.
 
 ##### username
 
-> **username**: `string`
+```ts
+username: string;
+```
 
 The username for authentication with the SIP channel.
 
 #### Source
 
-[users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/sipChannel.ts#L4)
+[users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/sipChannel.ts#L4)
 
 ***
 
 ### SmsChannel
 
-> **SmsChannel**: `object`
+```ts
+type SmsChannel: object;
+```
 
 Represents an SMS (Short Message Service) channel with a phone number.
 
@@ -846,19 +832,23 @@ Represents an SMS (Short Message Service) channel with a phone number.
 
 ##### number
 
-> **number**: `string`
+```ts
+number: string;
+```
 
 The phone number associated with the SMS channel.
 
 #### Source
 
-[users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/smsChannel.ts#L4)
+[users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/smsChannel.ts#L4)
 
 ***
 
 ### UserChannelsRequest
 
-> **UserChannelsRequest**: `object` & `Omit`\<`Pick`\<[`UserType`](README.md#usertype), `"channels"`\>, `"websocket"`\>
+```ts
+type UserChannelsRequest: object & Omit<Pick<UserType, "channels">, "websocket">;
+```
 
 Represents a request to create or update a user's channels.
 
@@ -871,19 +861,23 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### websocket
 
-> **websocket**: [`WebSocketChannelRequest`](README.md#websocketchannelrequest)[]
+```ts
+websocket: WebSocketChannelRequest[];
+```
 
 An array of WebSocket channel requests.
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/requests/userRequest.ts#L27)
+[users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/requests/userRequest.ts#L27)
 
 ***
 
 ### UserListParameters
 
-> **UserListParameters**: `object`
+```ts
+type UserListParameters: object;
+```
 
 Parameters for listing users.
 
@@ -891,7 +885,9 @@ Parameters for listing users.
 
 ##### cursor?
 
-> `optional` **cursor**: `string`
+```ts
+optional cursor: string;
+```
 
 The cursor to start returning results from. You are not expected to provide this manually,
 but to follow the URL provided in _links.next.href or _links.prev.href in the response which contains a cursor
@@ -899,32 +895,40 @@ value.
 
 ##### name?
 
-> `optional` **name**: `string`
+```ts
+optional name: string;
+```
 
 Unique name for a user. Example: 'my_user_name'.
 
 ##### order?
 
-> `optional` **order**: [`SortOrder`](README.md#sortorder)
+```ts
+optional order: SortOrder;
+```
 
 The sorting order for the records. Must be one of: 'ASC' (Ascending) or 'DESC' (Descending).
 
 ##### pageSize?
 
-> `optional` **pageSize**: `number`
+```ts
+optional pageSize: number;
+```
 
 The number of records to return in the response. Minimum: 1, Maximum: 100, Default: 10.
 Example: 10
 
 #### Source
 
-[users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/parameters/userListParameters.ts#L6)
+[users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/parameters/userListParameters.ts#L6)
 
 ***
 
 ### UserPageResponse
 
-> **UserPageResponse**: `object` & [`APILinks`](../Vonage%20Server%20Client/README.md#apilinks)
+```ts
+type UserPageResponse: object & APILinks;
+```
 
 Represents a page response containing a list of users.
 
@@ -937,29 +941,37 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### \_embedded
 
-> **\_embedded**: `object`
+```ts
+_embedded: object;
+```
 
 An object containing an array of user responses.
 
 ##### \_embedded.users
 
-> **users**: [`UserResponse`](README.md#userresponse)[]
+```ts
+users: UserResponse[];
+```
 
 ##### page\_size
 
-> **page\_size**: `number`
+```ts
+page_size: number;
+```
 
 The number of records returned in this response.
 
 #### Source
 
-[users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/responses/userPageResponse.ts#L11)
+[users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/responses/userPageResponse.ts#L11)
 
 ***
 
 ### UserPropertiesRequest
 
-> **UserPropertiesRequest**: `object`
+```ts
+type UserPropertiesRequest: object;
+```
 
 Represents a request to create or update a user's properties.
 
@@ -972,7 +984,9 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### custom\_data
 
-> **custom\_data**: `Record`\<`string`, `string`\>
+```ts
+custom_data: Record<string, string>;
+```
 
 Custom key-value pairs associated with the user.
 
@@ -982,13 +996,15 @@ Data here will not have their properties transformed
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/requests/userRequest.ts#L11)
+[users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/requests/userRequest.ts#L11)
 
 ***
 
 ### UserRequest
 
-> **UserRequest**: `object` & `Omit`\<[`UserType`](README.md#usertype), `"imageUrl"` \| `"properties"`\>
+```ts
+type UserRequest: object & Omit<UserType, "imageUrl" | "properties">;
+```
 
 Represents a request to create or update a user.
 
@@ -1001,31 +1017,39 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### channels
 
-> **channels**: [`UserChannelsRequest`](README.md#userchannelsrequest)
+```ts
+channels: UserChannelsRequest;
+```
 
 Channels for communication, specifically WebSocket channels.
 
 ##### image\_url
 
-> **image\_url**: `string`
+```ts
+image_url: string;
+```
 
 The URL of the user's image.
 
 ##### properties
 
-> **properties**: [`UserPropertiesRequest`](README.md#userpropertiesrequest)
+```ts
+properties: UserPropertiesRequest;
+```
 
 User properties including custom data.
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/requests/userRequest.ts#L41)
+[users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/requests/userRequest.ts#L41)
 
 ***
 
 ### UserResponse
 
-> **UserResponse**: [`UserRequest`](README.md#userrequest) & [`APILinks`](../Vonage%20Server%20Client/README.md#apilinks)
+```ts
+type UserResponse: UserRequest & APILinks;
+```
 
 Represents a response containing user information.
 
@@ -1036,13 +1060,15 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Source
 
-[users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/responses/userResponse.ts#L11)
+[users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/responses/userResponse.ts#L11)
 
 ***
 
 ### UserType
 
-> **UserType**: `object`
+```ts
+type UserType: object;
+```
 
 Represents a user with various properties and communication channels.
 
@@ -1050,109 +1076,143 @@ Represents a user with various properties and communication channels.
 
 ##### channels?
 
-> `optional` **channels**: `object`
+```ts
+optional channels: object;
+```
 
 Communication channels associated with the user.
 
 ##### channels.messenger?
 
-> `optional` **messenger**: [`MessengerChannel`](README.md#messengerchannel)[]
+```ts
+optional messenger: MessengerChannel[];
+```
 
 Messenger channels.
 
 ##### channels.mms?
 
-> `optional` **mms**: [`MmsChannel`](README.md#mmschannel)[]
+```ts
+optional mms: MmsChannel[];
+```
 
 MMS (Multimedia Messaging Service) channels.
 
 ##### channels.pstn?
 
-> `optional` **pstn**: [`PstnChannel`](README.md#pstnchannel)[]
+```ts
+optional pstn: PstnChannel[];
+```
 
 PSTN (Public Switched Telephone Network) channels.
 
 ##### channels.sip?
 
-> `optional` **sip**: [`SipChannel`](README.md#sipchannel)[]
+```ts
+optional sip: SipChannel[];
+```
 
 SIP (Session Initiation Protocol) channels.
 
 ##### channels.sms?
 
-> `optional` **sms**: [`SmsChannel`](README.md#smschannel)[]
+```ts
+optional sms: SmsChannel[];
+```
 
 SMS (Short Message Service) channels.
 
 ##### channels.vbc?
 
-> `optional` **vbc**: [`VbcChannel`](README.md#vbcchannel)[]
+```ts
+optional vbc: VbcChannel[];
+```
 
 VBC (Voice Business Communication) channels.
 
 ##### channels.viber?
 
-> `optional` **viber**: [`ViberChannel`](README.md#viberchannel)[]
+```ts
+optional viber: ViberChannel[];
+```
 
 Viber channels.
 
 ##### channels.websocket?
 
-> `optional` **websocket**: [`WebsocketChannel`](README.md#websocketchannel)[]
+```ts
+optional websocket: WebsocketChannel[];
+```
 
 WebSocket channels.
 
 ##### channels.whatsapp?
 
-> `optional` **whatsapp**: [`WhatsappChannel`](README.md#whatsappchannel)[]
+```ts
+optional whatsapp: WhatsappChannel[];
+```
 
 WhatsApp channels.
 
 ##### displayName?
 
-> `optional` **displayName**: `string`
+```ts
+optional displayName: string;
+```
 
 The display name of the user.
 
 ##### id?
 
-> `optional` **id**: `string`
+```ts
+optional id: string;
+```
 
 The unique ID associated with the user.
 
 ##### imageUrl?
 
-> `optional` **imageUrl**: `string`
+```ts
+optional imageUrl: string;
+```
 
 The URL of the user's image.
 
 ##### name?
 
-> `optional` **name**: `string`
+```ts
+optional name: string;
+```
 
 The name of the user.
 
 ##### properties?
 
-> `optional` **properties**: `object`
+```ts
+optional properties: object;
+```
 
 Custom data associated with the user.
 
 ##### properties.customData
 
-> **customData**: `Record`\<`string`, `string`\>
+```ts
+customData: Record<string, string>;
+```
 
 Custom key-value pairs for user data.
 
 #### Source
 
-[users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/userType.ts#L14)
+[users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/userType.ts#L14)
 
 ***
 
 ### VbcChannel
 
-> **VbcChannel**: `object`
+```ts
+type VbcChannel: object;
+```
 
 Represents a VBC (Voice Business Communication) channel with an extension.
 
@@ -1160,19 +1220,23 @@ Represents a VBC (Voice Business Communication) channel with an extension.
 
 ##### extension
 
-> **extension**: `string`
+```ts
+extension: string;
+```
 
 The extension associated with the VBC channel.
 
 #### Source
 
-[users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/vbcChannel.ts#L4)
+[users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/vbcChannel.ts#L4)
 
 ***
 
 ### ViberChannel
 
-> **ViberChannel**: `object`
+```ts
+type ViberChannel: object;
+```
 
 Represents a Viber channel with a phone number.
 
@@ -1180,19 +1244,23 @@ Represents a Viber channel with a phone number.
 
 ##### number
 
-> **number**: `string`
+```ts
+number: string;
+```
 
 The phone number associated with the Viber channel.
 
 #### Source
 
-[users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/viberChannel.ts#L4)
+[users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/viberChannel.ts#L4)
 
 ***
 
 ### WebSocketChannelRequest
 
-> **WebSocketChannelRequest**: `object` & `Omit`\<[`WebsocketChannel`](README.md#websocketchannel), `"contentType"`\>
+```ts
+type WebSocketChannelRequest: object & Omit<WebsocketChannel, "contentType">;
+```
 
 Represents a request to create or update a WebSocket channel.
 
@@ -1205,19 +1273,23 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### content-type
 
-> **content-type**: `string`
+```ts
+content-type: string;
+```
 
 The content type associated with the WebSocket channel.
 
 #### Source
 
-[users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
+[users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
 
 ***
 
 ### WebSocketChannelResponse
 
-> **WebSocketChannelResponse**: `object` & `Omit`\<[`WebsocketChannel`](README.md#websocketchannel), `"contentType"`\>
+```ts
+type WebSocketChannelResponse: object & Omit<WebsocketChannel, "contentType">;
+```
 
 Represents a response containing WebSocket channel information.
 
@@ -1230,19 +1302,23 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### content-type
 
-> **content-type**: `string`
+```ts
+content-type: string;
+```
 
 The content type associated with the WebSocket channel.
 
 #### Source
 
-[users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
+[users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
 
 ***
 
 ### WebsocketChannel
 
-> **WebsocketChannel**: `object`
+```ts
+type WebsocketChannel: object;
+```
 
 Represents a WebSocket channel configuration.
 
@@ -1250,31 +1326,39 @@ Represents a WebSocket channel configuration.
 
 ##### contentType?
 
-> `optional` **contentType**: `string`
+```ts
+optional contentType: string;
+```
 
 Optional content type for WebSocket channel data.
 
 ##### headers?
 
-> `optional` **headers**: `Record`\<`string`, `string`\>
+```ts
+optional headers: Record<string, string>;
+```
 
 Optional headers for WebSocket channel configuration.
 
 ##### uri
 
-> **uri**: `string`
+```ts
+uri: string;
+```
 
 The WebSocket URI for the channel.
 
 #### Source
 
-[users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/websocketChannel.ts#L4)
+[users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/websocketChannel.ts#L4)
 
 ***
 
 ### WhatsappChannel
 
-> **WhatsappChannel**: `object`
+```ts
+type WhatsappChannel: object;
+```
 
 Represents a WhatsApp channel with a phone number.
 
@@ -1282,10 +1366,12 @@ Represents a WhatsApp channel with a phone number.
 
 ##### number
 
-> **number**: `string`
+```ts
+number: string;
+```
 
 The phone number associated with the WhatsApp channel.
 
 #### Source
 
-[users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/users/lib/types/whatsappChannel.ts#L4)
+[users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/users/lib/types/whatsappChannel.ts#L4)

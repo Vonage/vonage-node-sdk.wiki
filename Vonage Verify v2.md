@@ -1,79 +1,10 @@
-**Vonage Verify v2** • **Docs**
+[**Vonage Verify v2**](index.md) • **Docs**
 
 ***
 
-[Documentation](../README.md) / Vonage Verify v2
+[Documentation](./HOME.md) / Vonage Verify v2
 
-# Vonage Verify SDK for Node.js
-
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/vonage/vonage-node-sdk/ci.yml?branch=3.x) [![Codecov](https://img.shields.io/codecov/c/github/vonage/vonage-node-sdk?label=Codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/Vonage/vonage-server-sdk) ![Latest Release](https://img.shields.io/npm/v/@vonage/verify2?label=%40vonage%2Fverify2&style=flat-square) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg?style=flat-square)](../../CODE_OF_CONDUCT.md) [![License](https://img.shields.io/npm/l/@vonage/accounts?label=License&style=flat-square)][license]
-
-<img src="https://developer.nexmo.com/images/logos/vbc-logo.svg" height="48px" alt="Vonage" />
-
-This is the Vonage Verify (for version 2) SDK for Node.js for use with [Vonage APIs](https://www.vonage.com/). To use it you will need a Vonage account. Sign up [for free at vonage.com][signup].
-
-For full API documentation refer to [developer.vonage.com](https://developer.vonage.com/).
-
--   [Installation](#installation)
--   [Usage](#usage)
--   [Promises](#promises)
--   [Testing](#testing)
-
-## Installation
-
-### With NPM
-
-```bash
-npm install @vonage/verify2
-```
-
-### With Yarn
-
-```bash
-yarn add @vonage/verify2
-```
-
-## Usage
-
-Unlike the other SDK's this package is not include in the [Vonage Server SDK for Node.js](https://github.com/vonage/vonage-node-sdk)
-
-```js
-const { Auth } = require('@vonage/auth')
-const { Verify2 } = require('@vonage/verify2')
-
-const credentials = new Auth({
-  applicationId: APP_ID,
-  privateKey: PRIAVTE_KEY,
-})
-const options = {}
-const verifyClient = new Verify2(credentials, options)
-```
-
-Where `credentials` is any option from [`@vonage/auth`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/auth/README.md#options), and `options` is any option from [`@vonage/server-client`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/server-client/README.md#options)
-
-## Promises
-
-Most methods that interact with the Vonage API uses Promises. You can either resolve these yourself, or use `await` to wait for a response.
-
-```js
-const resp = await verifyClient.checkCode(VERIFY_REQUEST_ID, CODE)
-
-vonage.verify2
-  .checkCode(VERIFY_REQUEST_ID, CODE)
-  .then((resp) => console.log(resp))
-  .catch((err) => console.error(err))
-```
-
-## Testing
-
-Run:
-
-```bash
-npm run test
-```
-
-[signup]: https://dashboard.nexmo.com/sign-up?utm_source=DEV_REL&utm_medium=github&utm_campaign=node-server-sdk
-[license]: ../../LICENSE.txt
+# Vonage Verify v2
 
 ## Enumerations
 
@@ -83,55 +14,13 @@ Enum representing different communication channels for verification.
 
 #### Enumeration Members
 
-##### EMAIL
-
-> **EMAIL**: `"email"`
-
-Email channel for verification.
-
-###### Source
-
-[verify2/lib/enums/channels.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/channels.ts#L28)
-
-##### SMS
-
-> **SMS**: `"sms"`
-
-SMS channel for verification.
-
-###### Source
-
-[verify2/lib/enums/channels.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/channels.ts#L8)
-
-##### VOICE
-
-> **VOICE**: `"voice"`
-
-Voice channel for verification.
-
-###### Source
-
-[verify2/lib/enums/channels.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/channels.ts#L23)
-
-##### WHATSAPP
-
-> **WHATSAPP**: `"whatsapp"`
-
-WhatsApp channel for verification.
-
-###### Source
-
-[verify2/lib/enums/channels.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/channels.ts#L13)
-
-##### WHATSAPP\_INTERACTIVE
-
-> **WHATSAPP\_INTERACTIVE**: `"whatsapp_interactive"`
-
-Interactive WhatsApp channel for verification.
-
-###### Source
-
-[verify2/lib/enums/channels.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/channels.ts#L18)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `EMAIL` | `"email"` | Email channel for verification. |
+| `SMS` | `"sms"` | SMS channel for verification. |
+| `VOICE` | `"voice"` | Voice channel for verification. |
+| `WHATSAPP` | `"whatsapp"` | WhatsApp channel for verification. |
+| `WHATSAPP_INTERACTIVE` | `"whatsapp_interactive"` | Interactive WhatsApp channel for verification. |
 
 ***
 
@@ -141,45 +30,12 @@ Enum representing the status of an event in the verification process.
 
 #### Enumeration Members
 
-##### COMPLETED
-
-> **COMPLETED**: `"completed"`
-
-The event has been completed successfully.
-
-###### Source
-
-[verify2/lib/enums/eventStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/eventStatus.ts#L8)
-
-##### FAILED
-
-> **FAILED**: `"failed"`
-
-The event has failed.
-
-###### Source
-
-[verify2/lib/enums/eventStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/eventStatus.ts#L13)
-
-##### REJECTED
-
-> **REJECTED**: `"rejected"`
-
-The event has been rejected.
-
-###### Source
-
-[verify2/lib/enums/eventStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/eventStatus.ts#L23)
-
-##### USER\_REJECTED
-
-> **USER\_REJECTED**: `"user_rejected"`
-
-The user has rejected the event.
-
-###### Source
-
-[verify2/lib/enums/eventStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/eventStatus.ts#L18)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `COMPLETED` | `"completed"` | The event has been completed successfully. |
+| `FAILED` | `"failed"` | The event has failed. |
+| `REJECTED` | `"rejected"` | The event has been rejected. |
+| `USER_REJECTED` | `"user_rejected"` | The user has rejected the event. |
 
 ***
 
@@ -189,35 +45,11 @@ Enum representing the status of a verification request.
 
 #### Enumeration Members
 
-##### COMPLETED
-
-> **COMPLETED**: `"completed"`
-
-The verification request has been completed successfully.
-
-###### Source
-
-[verify2/lib/enums/requestStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/requestStatus.ts#L8)
-
-##### EXPIRED
-
-> **EXPIRED**: `"expired"`
-
-The verification request has expired.
-
-###### Source
-
-[verify2/lib/enums/requestStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/requestStatus.ts#L18)
-
-##### FAILED
-
-> **FAILED**: `"failed"`
-
-The verification request has failed.
-
-###### Source
-
-[verify2/lib/enums/requestStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/requestStatus.ts#L13)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `COMPLETED` | `"completed"` | The verification request has been completed successfully. |
+| `EXPIRED` | `"expired"` | The verification request has expired. |
+| `FAILED` | `"failed"` | The verification request has failed. |
 
 ***
 
@@ -227,55 +59,13 @@ Enum representing the status of a verification request workflow step.
 
 #### Enumeration Members
 
-##### COMPLETED
-
-> **COMPLETED**: `"completed"`
-
-The workflow step has been completed successfully.
-
-###### Source
-
-[verify2/lib/enums/requestWorkflowsStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L13)
-
-##### EXPIRED
-
-> **EXPIRED**: `"expired"`
-
-The workflow step has expired.
-
-###### Source
-
-[verify2/lib/enums/requestWorkflowsStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L23)
-
-##### FAILED
-
-> **FAILED**: `"failed"`
-
-The workflow step has failed.
-
-###### Source
-
-[verify2/lib/enums/requestWorkflowsStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L18)
-
-##### UNUSED
-
-> **UNUSED**: `"unused"`
-
-The workflow step is unused.
-
-###### Source
-
-[verify2/lib/enums/requestWorkflowsStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L8)
-
-##### USER\_REJECTED
-
-> **USER\_REJECTED**: `"user_rejected"`
-
-The user has rejected the workflow step.
-
-###### Source
-
-[verify2/lib/enums/requestWorkflowsStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/requestWorkflowsStatus.ts#L28)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `COMPLETED` | `"completed"` | The workflow step has been completed successfully. |
+| `EXPIRED` | `"expired"` | The workflow step has expired. |
+| `FAILED` | `"failed"` | The workflow step has failed. |
+| `UNUSED` | `"unused"` | The workflow step is unused. |
+| `USER_REJECTED` | `"user_rejected"` | The user has rejected the workflow step. |
 
 ***
 
@@ -285,55 +75,13 @@ Enum representing the status of Silent Authentication.
 
 #### Enumeration Members
 
-##### ACTION\_PENDING
-
-> **ACTION\_PENDING**: `"action_pending"`
-
-An action is pending for Silent Authentication.
-
-###### Source
-
-[verify2/lib/enums/silentAuthStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/silentAuthStatus.ts#L28)
-
-##### COMPLETED
-
-> **COMPLETED**: `"completed"`
-
-Silent Authentication has been completed successfully.
-
-###### Source
-
-[verify2/lib/enums/silentAuthStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/silentAuthStatus.ts#L8)
-
-##### EXPIRED
-
-> **EXPIRED**: `"expired"`
-
-Silent Authentication has expired.
-
-###### Source
-
-[verify2/lib/enums/silentAuthStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/silentAuthStatus.ts#L23)
-
-##### FAILED
-
-> **FAILED**: `"failed"`
-
-Silent Authentication has failed.
-
-###### Source
-
-[verify2/lib/enums/silentAuthStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/silentAuthStatus.ts#L13)
-
-##### USER\_REJECTED
-
-> **USER\_REJECTED**: `"user_rejected"`
-
-The user has rejected Silent Authentication.
-
-###### Source
-
-[verify2/lib/enums/silentAuthStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/silentAuthStatus.ts#L18)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `ACTION_PENDING` | `"action_pending"` | An action is pending for Silent Authentication. |
+| `COMPLETED` | `"completed"` | Silent Authentication has been completed successfully. |
+| `EXPIRED` | `"expired"` | Silent Authentication has expired. |
+| `FAILED` | `"failed"` | Silent Authentication has failed. |
+| `USER_REJECTED` | `"user_rejected"` | The user has rejected Silent Authentication. |
 
 ***
 
@@ -343,15 +91,9 @@ Enum representing the Silent Authentication channel.
 
 #### Enumeration Members
 
-##### SILENT\_AUTH
-
-> **SILENT\_AUTH**: `"silent_auth"`
-
-Silent Authentication channel for verification.
-
-###### Source
-
-[verify2/lib/enums/channels.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/channels.ts#L38)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `SILENT_AUTH` | `"silent_auth"` | Silent Authentication channel for verification. |
 
 ***
 
@@ -361,135 +103,21 @@ Enum representing different locales for verification.
 
 #### Enumeration Members
 
-##### DE\_DE
-
-> **DE\_DE**: `"de-de"`
-
-German (Germany) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L43)
-
-##### EN\_GB
-
-> **EN\_GB**: `"en-gb"`
-
-English (United Kingdom) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L13)
-
-##### EN\_US
-
-> **EN\_US**: `"en-us"`
-
-English (United States) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L8)
-
-##### ES\_ES
-
-> **ES\_ES**: `"es-es"`
-
-Spanish (Spain) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L18)
-
-##### ES\_MX
-
-> **ES\_MX**: `"es-mx"`
-
-Spanish (Mexico) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L23)
-
-##### ES\_US
-
-> **ES\_US**: `"es-us"`
-
-Spanish (United States) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L28)
-
-##### FR\_FR
-
-> **FR\_FR**: `"fr-fr"`
-
-French (France) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L38)
-
-##### HI\_IN
-
-> **HI\_IN**: `"hi-in"`
-
-Hindi (India) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L53)
-
-##### ID\_ID
-
-> **ID\_ID**: `"id-id"`
-
-Indonesian (Indonesia) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L68)
-
-##### IT\_IT
-
-> **IT\_IT**: `"it-it"`
-
-Italian (Italy) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L33)
-
-##### PT\_BR
-
-> **PT\_BR**: `"pt-br"`
-
-Portuguese (Brazil) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L58)
-
-##### PT\_PT
-
-> **PT\_PT**: `"pt-pt"`
-
-Portuguese (Portugal) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L63)
-
-##### RU\_RU
-
-> **RU\_RU**: `"ru-ru"`
-
-Russian (Russia) locale.
-
-###### Source
-
-[verify2/lib/enums/verifyLocale.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyLocale.ts#L48)
+| Enumeration Member | Value | Description |
+| :------ | :------ | :------ |
+| `DE_DE` | `"de-de"` | German (Germany) locale. |
+| `EN_GB` | `"en-gb"` | English (United Kingdom) locale. |
+| `EN_US` | `"en-us"` | English (United States) locale. |
+| `ES_ES` | `"es-es"` | Spanish (Spain) locale. |
+| `ES_MX` | `"es-mx"` | Spanish (Mexico) locale. |
+| `ES_US` | `"es-us"` | Spanish (United States) locale. |
+| `FR_FR` | `"fr-fr"` | French (France) locale. |
+| `HI_IN` | `"hi-in"` | Hindi (India) locale. |
+| `ID_ID` | `"id-id"` | Indonesian (Indonesia) locale. |
+| `IT_IT` | `"it-it"` | Italian (Italy) locale. |
+| `PT_BR` | `"pt-br"` | Portuguese (Brazil) locale. |
+| `PT_PT` | `"pt-pt"` | Portuguese (Portugal) locale. |
+| `RU_RU` | `"ru-ru"` | Russian (Russia) locale. |
 
 ## Classes
 
@@ -499,33 +127,35 @@ A class for interacting with the Vonage Verify API (Version 2).
 
 #### Extends
 
-- [`Client`](../Vonage%20Server%20Client/README.md#client)
+- [`Client`](./Vonage%20Server%20Client.md#client)
 
 #### Constructors
 
 ##### new Verify2()
 
-> **new Verify2**(`credentials`, `options`?): [`Verify2`](README.md#verify2)
+```ts
+new Verify2(credentials, options?): Verify2
+```
 
 Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface) \| [`AuthParams`](../Vonage%20Auth/README.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
 
 Optional configuration settings for the client.
 
 ###### Returns
 
-[`Verify2`](README.md#verify2)
+[`Verify2`](./Vonage%20Verify%20v2.md)
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`constructor`](../Vonage%20Server%20Client/README.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
 
 ###### Source
 
@@ -535,13 +165,15 @@ server-client/dist/client.d.ts:30
 
 ##### auth
 
-> `protected` **auth**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface)
+```ts
+protected auth: AuthInterface;
+```
 
 The authentication instance responsible for generating authentication headers and query parameters.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`auth`](../Vonage%20Server%20Client/README.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
 
 ###### Source
 
@@ -549,27 +181,31 @@ server-client/dist/client.d.ts:19
 
 ##### authType
 
-> `protected` **authType**: [`AuthenticationType`](../Vonage%20Server%20Client/README.md#authenticationtype) = `AuthenticationType.JWT`
+```ts
+protected authType: AuthenticationType = AuthenticationType.JWT;
+```
 
 The authentication type used for this client (JWT).
 
 ###### Overrides
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`authType`](../Vonage%20Server%20Client/README.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
 
 ###### Source
 
-[verify2/lib/verify2.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/verify2.ts#L16)
+[verify2/lib/verify2.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/verify2.ts#L16)
 
 ##### config
 
-> `protected` **config**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+```ts
+protected config: ConfigParams;
+```
 
 Configuration settings for the client, including default hosts for various services and other request settings.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`config`](../Vonage%20Server%20Client/README.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
 
 ###### Source
 
@@ -577,13 +213,15 @@ server-client/dist/client.d.ts:23
 
 ##### transformers
 
-> `static` **transformers**: `__module`
+```ts
+static transformers: __module;
+```
 
 Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`transformers`](../Vonage%20Server%20Client/README.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
 
 ###### Source
 
@@ -593,25 +231,27 @@ server-client/dist/client.d.ts:11
 
 ##### addAuthenticationToRequest()
 
-> **addAuthenticationToRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+addAuthenticationToRequest(request): Promise<VetchOptions>
+```
 
 Adds the appropriate authentication headers or parameters to the request based on the authentication type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client/README.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
 
 ###### Source
 
@@ -619,7 +259,9 @@ server-client/dist/client.d.ts:37
 
 ##### cancel()
 
-> **cancel**(`requestId`): `Promise`\<`boolean`\>
+```ts
+cancel(requestId): Promise<boolean>
+```
 
 Cancels a verification request.
 
@@ -637,11 +279,13 @@ The ID of the verification request to cancel.
 
 ###### Source
 
-[verify2/lib/verify2.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/verify2.ts#L59)
+[verify2/lib/verify2.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/verify2.ts#L59)
 
 ##### checkCode()
 
-> **checkCode**(`requestId`, `code`): `Promise`\<`string`\>
+```ts
+checkCode(requestId, code): Promise<string>
+```
 
 Checks a verification code against a verification request.
 
@@ -663,34 +307,38 @@ The status of the verification code check.
 
 ###### Source
 
-[verify2/lib/verify2.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/verify2.ts#L43)
+[verify2/lib/verify2.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/verify2.ts#L43)
 
 ##### newRequest()
 
-> **newRequest**(`params`): `Promise`\<[`Request`](README.md#request)\>
+```ts
+newRequest(params): Promise<Request>
+```
 
 Creates a new verification request.
 
 ###### Parameters
 
-• **params**: [`VerificationRequestParams`](README.md#verificationrequestparams)
+• **params**: [`VerificationRequestParams`](./Vonage%20Verify%20v2.md)
 
 The parameters for the
  verification request.
 
 ###### Returns
 
-`Promise`\<[`Request`](README.md#request)\>
+`Promise`\<[`Request`](./Vonage%20Verify%20v2.md)\>
 
 A `Request` object containing the request ID.
 
 ###### Source
 
-[verify2/lib/verify2.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/verify2.ts#L25)
+[verify2/lib/verify2.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/verify2.ts#L25)
 
 ##### parseResponse()
 
-> `protected` **parseResponse**\<`T`\>(`request`, `response`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
+```
 
 Parses the response based on its content type.
 
@@ -702,7 +350,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -712,13 +360,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`parseResponse`](../Vonage%20Server%20Client/README.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
 
 ###### Source
 
@@ -726,13 +374,15 @@ server-client/dist/client.d.ts:134
 
 ##### prepareBody()
 
-> `protected` **prepareBody**(`request`): `undefined` \| `string`
+```ts
+protected prepareBody(request): undefined | string
+```
 
 Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -744,7 +394,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareBody`](../Vonage%20Server%20Client/README.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
 
 ###### Source
 
@@ -752,25 +402,27 @@ server-client/dist/client.d.ts:124
 
 ##### prepareRequest()
 
-> `protected` **prepareRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+protected prepareRequest(request): Promise<VetchOptions>
+```
 
 Prepares the request with necessary headers, authentication, and query parameters.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareRequest`](../Vonage%20Server%20Client/README.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
 
 ###### Source
 
@@ -778,7 +430,9 @@ server-client/dist/client.d.ts:117
 
 ##### sendDeleteRequest()
 
-> **sendDeleteRequest**\<`T`\>(`url`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
+```
 
 Sends a DELETE request to the specified URL.
 
@@ -794,13 +448,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client/README.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
 
 ###### Source
 
@@ -808,7 +462,9 @@ server-client/dist/client.d.ts:44
 
 ##### sendFormSubmitRequest()
 
-> **sendFormSubmitRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request with form data to the specified URL.
 
@@ -828,13 +484,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client/README.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
 
 ###### Source
 
@@ -842,7 +498,9 @@ server-client/dist/client.d.ts:52
 
 ##### sendGetRequest()
 
-> **sendGetRequest**\<`T`\>(`url`, `queryParams`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
+```
 
 Sends a GET request to the specified URL with optional query parameters.
 
@@ -862,13 +520,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendGetRequest`](../Vonage%20Server%20Client/README.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
 
 ###### Source
 
@@ -876,7 +534,9 @@ server-client/dist/client.d.ts:60
 
 ##### sendPatchRequest()
 
-> **sendPatchRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PATCH request to the specified URL with an optional payload.
 
@@ -896,13 +556,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client/README.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
 
 ###### Source
 
@@ -910,7 +570,9 @@ server-client/dist/client.d.ts:70
 
 ##### sendPostRequest()
 
-> **sendPostRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request to the specified URL with an optional payload.
 
@@ -930,13 +592,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPostRequest`](../Vonage%20Server%20Client/README.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
 
 ###### Source
 
@@ -944,7 +606,9 @@ server-client/dist/client.d.ts:80
 
 ##### sendPutRequest()
 
-> **sendPutRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PUT request to the specified URL with an optional payload.
 
@@ -964,13 +628,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPutRequest`](../Vonage%20Server%20Client/README.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
 
 ###### Source
 
@@ -978,7 +642,9 @@ server-client/dist/client.d.ts:90
 
 ##### sendRequest()
 
-> **sendRequest**\<`T`\>(`request`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequest<T>(request): Promise<VetchResponse<T>>
+```
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
@@ -988,19 +654,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequest`](../Vonage%20Server%20Client/README.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
 
 ###### Source
 
@@ -1008,7 +674,12 @@ server-client/dist/client.d.ts:110
 
 ##### sendRequestWithData()
 
-> **sendRequestWithData**\<`T`\>(`method`, `url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequestWithData<T>(
+   method, 
+   url, 
+payload?): Promise<VetchResponse<T>>
+```
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
@@ -1018,7 +689,7 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 ###### Parameters
 
-• **method**: [`POST`](../Vonage%20Vetch/README.md#post) \| [`PUT`](../Vonage%20Vetch/README.md#put) \| [`PATCH`](../Vonage%20Vetch/README.md#patch)
+• **method**: `POST` \| `PUT` \| `PATCH`
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
@@ -1032,13 +703,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client/README.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
 
 ###### Source
 
@@ -1048,7 +719,9 @@ server-client/dist/client.d.ts:101
 
 ### CheckCodeRequest
 
-> **CheckCodeRequest**: `object`
+```ts
+type CheckCodeRequest: object;
+```
 
 Represents a request to check a code against a verification request.
 
@@ -1056,19 +729,23 @@ Represents a request to check a code against a verification request.
 
 ##### code
 
-> **code**: `string`
+```ts
+code: string;
+```
 
 The code to be checked against the verification request.
 
 #### Source
 
-[verify2/lib/types/checkCodeRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/checkCodeRequest.ts#L4)
+[verify2/lib/types/checkCodeRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/checkCodeRequest.ts#L4)
 
 ***
 
 ### CheckRequestResponse
 
-> **CheckRequestResponse**: `object`
+```ts
+type CheckRequestResponse: object;
+```
 
 Represents the response for checking a code against a verification request.
 
@@ -1076,25 +753,31 @@ Represents the response for checking a code against a verification request.
 
 ##### request\_id
 
-> **request\_id**: `string`
+```ts
+request_id: string;
+```
 
 The ID of the verification request.
 
 ##### status
 
-> **status**: `string`
+```ts
+status: string;
+```
 
 The status of the verification request.
 
 #### Source
 
-[verify2/lib/types/checkRequestResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/checkRequestResponse.ts#L4)
+[verify2/lib/types/checkRequestResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/checkRequestResponse.ts#L4)
 
 ***
 
 ### EmailWorkflow
 
-> **EmailWorkflow**: `object`
+```ts
+type EmailWorkflow: object;
+```
 
 Represents a workflow for sending a verification code via email.
 
@@ -1102,31 +785,39 @@ Represents a workflow for sending a verification code via email.
 
 ##### channel
 
-> **channel**: [`EMAIL`](README.md#email)
+```ts
+channel: Channels.EMAIL;
+```
 
 The communication channel for sending the verification code.
 
 ##### from?
 
-> `optional` **from**: `string`
+```ts
+optional from: string;
+```
 
 (Optional) The sender's email address for the verification email.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The recipient's email address where the verification code will be sent.
 
 #### Source
 
-[verify2/lib/types/emailWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/emailWorkflow.ts#L6)
+[verify2/lib/types/emailWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/emailWorkflow.ts#L6)
 
 ***
 
 ### EventCallback
 
-> **EventCallback**: `object`
+```ts
+type EventCallback: object;
+```
 
 Represents an event callback received for a verification request.
 
@@ -1134,56 +825,72 @@ Represents an event callback received for a verification request.
 
 ##### channel
 
-> **channel**: [`Channels`](README.md#channels)
+```ts
+channel: Channels;
+```
 
 The communication channel for the verification request.
 
 ##### client\_ref?
 
-> `optional` **client\_ref**: `string`
+```ts
+optional client_ref: string;
+```
 
 (Optional) The client reference given in the original Verify request.
 
 ##### finalized\_at
 
-> **finalized\_at**: `string`
+```ts
+finalized_at: string;
+```
 
 The date and time when the verification request was completed
 in ISO 8601 format.
 
 ##### request\_id
 
-> **request\_id**: `string`
+```ts
+request_id: string;
+```
 
 The ID of the verification request associated with the event.
 
 ##### status
 
-> **status**: [`EventStatus`](README.md#eventstatus)
+```ts
+status: EventStatus;
+```
 
 The status of the event.
 
 ##### triggerd\_at
 
-> **triggerd\_at**: `string`
+```ts
+triggerd_at: string;
+```
 
 The date and time when the event was triggered in ISO 8601 format.
 
 ##### type
 
-> **type**: `string`
+```ts
+type: string;
+```
 
 The type of response for the event.
 
 #### Source
 
-[verify2/lib/types/eventCallback.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/eventCallback.ts#L6)
+[verify2/lib/types/eventCallback.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/eventCallback.ts#L6)
 
 ***
 
 ### Request
 
-> **Request**: `object`
+```ts
+type Request: object;
+```
 
 Represents a request object with a unique request ID.
 
@@ -1191,25 +898,31 @@ Represents a request object with a unique request ID.
 
 ##### checkUrl?
 
-> `optional` **checkUrl**: `string`
+```ts
+optional checkUrl: string;
+```
 
 The URL to check the status of the request.
 
 ##### requestId
 
-> **requestId**: `string`
+```ts
+requestId: string;
+```
 
 The unique identifier for the request.
 
 #### Source
 
-[verify2/lib/types/request.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/request.ts#L4)
+[verify2/lib/types/request.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/request.ts#L4)
 
 ***
 
 ### RequestStatusCallback
 
-> **RequestStatusCallback**: `object`
+```ts
+type RequestStatusCallback: object;
+```
 
 Represents a callback received for the status update of a
 verification request.
@@ -1218,51 +931,65 @@ verification request.
 
 ##### channel\_timeout
 
-> **channel\_timeout**: `number`
+```ts
+channel_timeout: number;
+```
 
 The number of seconds before the current step in the verification
 request times out.
 
 ##### request\_id
 
-> **request\_id**: `string`
+```ts
+request_id: string;
+```
 
 The ID of the verification request associated with the callback.
 
 ##### status
 
-> **status**: [`RequestStatus`](README.md#requeststatus)
+```ts
+status: RequestStatus;
+```
 
 The status of the verification request.
 
 ##### submitted\_at
 
-> **submitted\_at**: `string`
+```ts
+submitted_at: string;
+```
 
 The date and time when the verification request was submitted
 in ISO 8601 format.
 
 ##### type
 
-> **type**: `string`
+```ts
+type: string;
+```
 
 The type of response for the callback.
 
 ##### workflow
 
-> **workflow**: [`RequestStatusCallbackWorkflow`](README.md#requeststatuscallbackworkflow)[]
+```ts
+workflow: RequestStatusCallbackWorkflow[];
+```
 
 An array of workflow details for the verification request.
 
 #### Source
 
-[verify2/lib/types/requestStatusCallback.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/requestStatusCallback.ts#L8)
+[verify2/lib/types/requestStatusCallback.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/requestStatusCallback.ts#L8)
 
 ***
 
 ### RequestStatusCallbackWorkflow
 
-> **RequestStatusCallbackWorkflow**: `object`
+```ts
+type RequestStatusCallbackWorkflow: object;
+```
 
 Represents a workflow step within a verification request's status callback.
 
@@ -1270,31 +997,39 @@ Represents a workflow step within a verification request's status callback.
 
 ##### channel
 
-> **channel**: [`Channels`](README.md#channels)
+```ts
+channel: Channels;
+```
 
 The communication channel associated with this workflow step.
 
 ##### initiated\_at
 
-> **initiated\_at**: `string`
+```ts
+initiated_at: string;
+```
 
 The date and time when this workflow step was initiated in ISO 8601 format.
 
 ##### status
 
-> **status**: [`RequestWorkflowStatus`](README.md#requestworkflowstatus)
+```ts
+status: RequestWorkflowStatus;
+```
 
 The status of this workflow step within the verification request.
 
 #### Source
 
-[verify2/lib/types/requestStatusCallbackWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/requestStatusCallbackWorkflow.ts#L6)
+[verify2/lib/types/requestStatusCallbackWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/requestStatusCallbackWorkflow.ts#L6)
 
 ***
 
 ### SMSWorkflow
 
-> **SMSWorkflow**: `object`
+```ts
+type SMSWorkflow: object;
+```
 
 Represents a workflow for sending a verification code via SMS.
 
@@ -1302,31 +1037,41 @@ Represents a workflow for sending a verification code via SMS.
 
 ##### appHash?
 
-> `optional` **appHash**: `string`
+```ts
+optional appHash: string;
+```
 
 (Optional) An application-specific hash value for the SMS workflow.
 
 ##### channel
 
-> **channel**: [`SMS`](README.md#sms)
+```ts
+channel: Channels.SMS;
+```
 
 The communication channel for sending the verification code.
 
 ##### contentId?
 
-> `optional` **contentId**: `string`
+```ts
+optional contentId: string;
+```
 
 Optional value corresponding to a TemplateID for SMS delivery using Indian Carriers
 
 ##### entityId?
 
-> `optional` **entityId**: `string`
+```ts
+optional entityId: string;
+```
 
 Optional PEID required for SMS delivery using Indian Carriers
 
 ##### from?
 
-> `optional` **from**: `string`
+```ts
+optional from: string;
+```
 
 An optional sender number, in the E.164 format.
 Don't use a leading + or 00 when entering a phone number, start with the
@@ -1338,56 +1083,70 @@ If no from number is given, the request will default to the brand.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The recipient's phone number where the verification code will be sent,
 in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/smsWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/smsWorkflow.ts#L6)
+[verify2/lib/types/smsWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/smsWorkflow.ts#L6)
 
 ***
 
 ### SMSWorkflowRequest
 
-> **SMSWorkflowRequest**: `object` & `Omit`\<[`SMSWorkflow`](README.md#smsworkflow), `"appHash"`\>
+```ts
+type SMSWorkflowRequest: object & Omit<SMSWorkflow, "appHash">;
+```
 
 #### Type declaration
 
 ##### app\_hash?
 
-> `optional` **app\_hash**: `string`
+```ts
+optional app_hash: string;
+```
 
 ##### content\_id?
 
-> `optional` **content\_id**: `string`
+```ts
+optional content_id: string;
+```
 
 ##### entity\_id?
 
-> `optional` **entity\_id**: `string`
+```ts
+optional entity_id: string;
+```
 
 #### Source
 
-[verify2/lib/types/verifcationRequest.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/verifcationRequest.ts#L9)
+[verify2/lib/types/verifcationRequest.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/verifcationRequest.ts#L9)
 
 ***
 
 ### SilenAuthChannel
 
-> **SilenAuthChannel**: [`SilentAuthChannel`](README.md#silentauthchannel)
+```ts
+type SilenAuthChannel: SilentAuthChannel;
+```
 
 Type alias for the Silent Authentication channel.
 
 #### Source
 
-[verify2/lib/enums/channels.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/channels.ts#L44)
+[verify2/lib/enums/channels.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/enums/channels.ts#L44)
 
 ***
 
 ### SilentAuthCallback
 
-> **SilentAuthCallback**: `object`
+```ts
+type SilentAuthCallback: object;
+```
 
 Represents a callback received for Silent Authentication.
 
@@ -1395,62 +1154,80 @@ Represents a callback received for Silent Authentication.
 
 ##### action
 
-> **action**: `object`
+```ts
+action: object;
+```
 
 Information about the action in the Silent Authentication event.
 
 ##### action.check\_url
 
-> **check\_url**: `string`
+```ts
+check_url: string;
+```
 
 The URL for Silent Authentication Verify workflow completion.
 
 ##### action.type
 
-> **type**: `"check"`
+```ts
+type: "check";
+```
 
 The type of action, which is 'check' for Silent Authentication.
 
 ##### channel
 
-> **channel**: [`SILENT_AUTH`](README.md#silent_auth)
+```ts
+channel: SilentAuthChannel.SILENT_AUTH;
+```
 
 The communication channel for Silent Authentication (always 'silent_auth').
 
 ##### request\_id
 
-> **request\_id**: `string`
+```ts
+request_id: string;
+```
 
 The ID of the Silent Authentication request associated with the callback.
 
 ##### status
 
-> **status**: [`SilenAuthStatus`](README.md#silenauthstatus)
+```ts
+status: SilenAuthStatus;
+```
 
 The status of the Silent Authentication event.
 
 ##### triggerd\_at
 
-> **triggerd\_at**: `string`
+```ts
+triggerd_at: string;
+```
 
 The date and time when the Silent Authentication event was triggered
 in ISO 8601 format.
 
 ##### type
 
-> **type**: `string`
+```ts
+type: string;
+```
 
 The type of response for the Silent Authentication event.
 
 #### Source
 
-[verify2/lib/types/silentAuthCallback.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/silentAuthCallback.ts#L6)
+[verify2/lib/types/silentAuthCallback.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/silentAuthCallback.ts#L6)
 
 ***
 
 ### SilentAuthWorkflow
 
-> **SilentAuthWorkflow**: `object`
+```ts
+type SilentAuthWorkflow: object;
+```
 
 Represents a workflow for Silent Authentication.
 
@@ -1458,47 +1235,59 @@ Represents a workflow for Silent Authentication.
 
 ##### channel
 
-> **channel**: [`SilentAuthChannel`](README.md#silentauthchannel)
+```ts
+channel: SilentAuthChannel;
+```
 
 The communication channel for Silent Authentication.
 
 ##### redirectUrl
 
-> **redirectUrl**: `string`
+```ts
+redirectUrl: string;
+```
 
 The redirect URL for Silent Authentication.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The target identifier for Silent Authentication.
 
 #### Source
 
-[verify2/lib/types/silentAuthWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/silentAuthWorkflow.ts#L6)
+[verify2/lib/types/silentAuthWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/silentAuthWorkflow.ts#L6)
 
 ***
 
 ### SilentAuthWorkflowRequest
 
-> **SilentAuthWorkflowRequest**: `object` & `Omit`\<[`SilentAuthWorkflow`](README.md#silentauthworkflow), `"redirectUrl"`\>
+```ts
+type SilentAuthWorkflowRequest: object & Omit<SilentAuthWorkflow, "redirectUrl">;
+```
 
 #### Type declaration
 
 ##### redirect\_url
 
-> **redirect\_url**: `string`
+```ts
+redirect_url: string;
+```
 
 #### Source
 
-[verify2/lib/types/verifcationRequest.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/verifcationRequest.ts#L17)
+[verify2/lib/types/verifcationRequest.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/verifcationRequest.ts#L17)
 
 ***
 
 ### VerificationRequest
 
-> **VerificationRequest**: `object`
+```ts
+type VerificationRequest: object;
+```
 
 Represents a verification request for sending verification codes via
 different communication channels.
@@ -1507,51 +1296,80 @@ different communication channels.
 
 ##### brand
 
-> **brand**: `string`
+```ts
+brand: string;
+```
 
 The brand associated with the verification request.
 
 ##### channel\_timeout?
 
-> `optional` **channel\_timeout**: `number`
+```ts
+optional channel_timeout: number;
+```
 
 (Optional) The timeout duration for the verification channel in seconds.
 
 ##### client\_ref?
 
-> `optional` **client\_ref**: `string`
+```ts
+optional client_ref: string;
+```
 
 (Optional) The client reference associated with the verification request.
 
 ##### code?
 
-> `optional` **code**: `string`
+```ts
+optional code: string;
+```
 
 (Optional) The verification code to be sent.
 
 ##### code\_length?
 
-> `optional` **code\_length**: `4` \| `5` \| `6` \| `7` \| `8` \| `9` \| `10`
+```ts
+optional code_length: 
+  | 4
+  | 5
+  | 6
+  | 7
+  | 8
+  | 9
+  | 10;
+```
 
 (Optional) The length of the verification code, if not provided,
 defaults to 4 digits.
 
 ##### fraud\_check?
 
-> `optional` **fraud\_check**: `boolean`
+```ts
+optional fraud_check: boolean;
+```
 
 (Optional) Indicates whether fraud checking is enabled for the
 verification request.
 
 ##### locale?
 
-> `optional` **locale**: [`VerifyLocale`](README.md#verifylocale) \| `string`
+```ts
+optional locale: VerifyLocale | string;
+```
 
 (Optional) The locale for the verification request.
 
 ##### workflow
 
-> **workflow**: ([`EmailWorkflow`](README.md#emailworkflow) \| [`SMSWorkflowRequest`](README.md#smsworkflowrequest) \| [`SilentAuthWorkflowRequest`](README.md#silentauthworkflowrequest) \| [`VoiceWorkflow`](README.md#voiceworkflow) \| [`WhatsAppInteractiveWorkflow`](README.md#whatsappinteractiveworkflow) \| [`WhatsAppWorkflow`](README.md#whatsappworkflow))[]
+```ts
+workflow: (
+  | EmailWorkflow
+  | SMSWorkflowRequest
+  | SilentAuthWorkflowRequest
+  | VoiceWorkflow
+  | WhatsAppInteractiveWorkflow
+  | WhatsAppWorkflow)[];
+```
 
 An array of workflow configurations for sending verification codes via
 different channels. Each element in the array corresponds to a specific
@@ -1559,13 +1377,15 @@ channel workflow.
 
 #### Source
 
-[verify2/lib/types/verifcationRequest.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/verifcationRequest.ts#L24)
+[verify2/lib/types/verifcationRequest.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/verifcationRequest.ts#L24)
 
 ***
 
 ### VerificationRequestParams
 
-> **VerificationRequestParams**: `object`
+```ts
+type VerificationRequestParams: object;
+```
 
 Represents parameters for creating a verification request for sending
 verification codes via different communication channels.
@@ -1574,51 +1394,80 @@ verification codes via different communication channels.
 
 ##### brand
 
-> **brand**: `string`
+```ts
+brand: string;
+```
 
 The brand associated with the verification request.
 
 ##### channelTimeout?
 
-> `optional` **channelTimeout**: `number`
+```ts
+optional channelTimeout: number;
+```
 
 (Optional) The timeout duration for the verification channel in seconds.
 
 ##### clientRef?
 
-> `optional` **clientRef**: `string`
+```ts
+optional clientRef: string;
+```
 
 (Optional) The client reference associated with the verification request.
 
 ##### code?
 
-> `optional` **code**: `string`
+```ts
+optional code: string;
+```
 
 (Optional) The verification code to be sent.
 
 ##### codeLength?
 
-> `optional` **codeLength**: `4` \| `5` \| `6` \| `7` \| `8` \| `9` \| `10`
+```ts
+optional codeLength: 
+  | 4
+  | 5
+  | 6
+  | 7
+  | 8
+  | 9
+  | 10;
+```
 
 (Optional) The length of the verification code, if not provided,
 defaults to 4 digits.
 
 ##### fraudCheck?
 
-> `optional` **fraudCheck**: `boolean`
+```ts
+optional fraudCheck: boolean;
+```
 
 (Optional) Indicates whether fraud checking is enabled for the
 verification request.
 
 ##### locale?
 
-> `optional` **locale**: [`VerifyLocale`](README.md#verifylocale) \| `string`
+```ts
+optional locale: VerifyLocale | string;
+```
 
 (Optional) The locale for the verification request.
 
 ##### workflow
 
-> **workflow**: ([`EmailWorkflow`](README.md#emailworkflow) \| [`SMSWorkflow`](README.md#smsworkflow) \| [`SilentAuthWorkflow`](README.md#silentauthworkflow) \| [`VoiceWorkflow`](README.md#voiceworkflow) \| [`WhatsAppInteractiveWorkflow`](README.md#whatsappinteractiveworkflow) \| [`WhatsAppWorkflow`](README.md#whatsappworkflow))[]
+```ts
+workflow: (
+  | EmailWorkflow
+  | SMSWorkflow
+  | SilentAuthWorkflow
+  | VoiceWorkflow
+  | WhatsAppInteractiveWorkflow
+  | WhatsAppWorkflow)[];
+```
 
 An array of workflow configurations for sending verification codes via
 different channels. Each element in the array corresponds to a specific
@@ -1626,13 +1475,15 @@ channel workflow.
 
 #### Source
 
-[verify2/lib/types/verifcationRequestParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/verifcationRequestParams.ts#L13)
+[verify2/lib/types/verifcationRequestParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/verifcationRequestParams.ts#L13)
 
 ***
 
 ### VerificationResponse
 
-> **VerificationResponse**: `object`
+```ts
+type VerificationResponse: object;
+```
 
 Represents a response for a verification request.
 
@@ -1640,25 +1491,31 @@ Represents a response for a verification request.
 
 ##### check\_url?
 
-> `optional` **check\_url**: `string`
+```ts
+optional check_url: string;
+```
 
 The URL for checking the status of the verification request.
 
 ##### request\_id
 
-> **request\_id**: `string`
+```ts
+request_id: string;
+```
 
 The unique identifier for the verification request.
 
 #### Source
 
-[verify2/lib/types/verificationResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/verificationResponse.ts#L4)
+[verify2/lib/types/verificationResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/verificationResponse.ts#L4)
 
 ***
 
 ### VerifyErrors
 
-> **VerifyErrors**: `object` & [`GenericErrors`](../Vonage%20Server%20Client/README.md#genericerrors)
+```ts
+type VerifyErrors: object & GenericErrors;
+```
 
 Type representing possible errors related to verification requests.
 
@@ -1666,25 +1523,31 @@ Type representing possible errors related to verification requests.
 
 ##### CONFLICT
 
-> **CONFLICT**: `"conflict"`
+```ts
+CONFLICT: "conflict";
+```
 
 Indicates a conflict error in the verification request.
 
 ##### EXPIRED
 
-> **EXPIRED**: `"expired"`
+```ts
+EXPIRED: "expired";
+```
 
 Indicates that the verification request has expired.
 
 #### Source
 
-[verify2/lib/enums/verifyErrors.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/enums/verifyErrors.ts#L6)
+[verify2/lib/enums/verifyErrors.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/enums/verifyErrors.ts#L6)
 
 ***
 
 ### VoiceWorkflow
 
-> **VoiceWorkflow**: `object`
+```ts
+type VoiceWorkflow: object;
+```
 
 Represents a workflow for sending a verification code via voice call.
 
@@ -1692,26 +1555,32 @@ Represents a workflow for sending a verification code via voice call.
 
 ##### channel
 
-> **channel**: [`VOICE`](README.md#voice)
+```ts
+channel: Channels.VOICE;
+```
 
 The communication channel for sending the verification code.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The recipient's phone number where the verification code will be sent,
 in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/voiceWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/voiceWorkflow.ts#L6)
+[verify2/lib/types/voiceWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/voiceWorkflow.ts#L6)
 
 ***
 
 ### WhatsAppInteractiveWorkflow
 
-> **WhatsAppInteractiveWorkflow**: `object`
+```ts
+type WhatsAppInteractiveWorkflow: object;
+```
 
 Represents a workflow for sending a verification code via interactive
 WhatsApp.
@@ -1720,26 +1589,32 @@ WhatsApp.
 
 ##### channel
 
-> **channel**: [`WHATSAPP_INTERACTIVE`](README.md#whatsapp_interactive)
+```ts
+channel: Channels.WHATSAPP_INTERACTIVE;
+```
 
 The communication channel for sending the verification code.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The recipient's phone number where the verification code will be sent,
 typically in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/whatsAppInteractiveWorkflow.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/whatsAppInteractiveWorkflow.ts#L7)
+[verify2/lib/types/whatsAppInteractiveWorkflow.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/whatsAppInteractiveWorkflow.ts#L7)
 
 ***
 
 ### WhatsAppWorkflow
 
-> **WhatsAppWorkflow**: `object`
+```ts
+type WhatsAppWorkflow: object;
+```
 
 Represents a workflow for sending a verification code via WhatsApp.
 
@@ -1747,24 +1622,30 @@ Represents a workflow for sending a verification code via WhatsApp.
 
 ##### channel
 
-> **channel**: [`WHATSAPP`](README.md#whatsapp)
+```ts
+channel: Channels.WHATSAPP;
+```
 
 The communication channel for sending the verification code.
 
 ##### from?
 
-> `optional` **from**: `string`
+```ts
+optional from: string;
+```
 
 (Optional) The sender's phone number or identifier for the WhatsApp
 message.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The recipient's phone number where the verification code will be sent,
 typically in the E.164 format.
 
 #### Source
 
-[verify2/lib/types/whatsAppWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/verify2/lib/types/whatsAppWorkflow.ts#L6)
+[verify2/lib/types/whatsAppWorkflow.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/verify2/lib/types/whatsAppWorkflow.ts#L6)

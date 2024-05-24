@@ -1,79 +1,10 @@
-**Vonage Subaccounts** • **Docs**
+[**Vonage Subaccounts**](index.md) • **Docs**
 
 ***
 
-[Documentation](../README.md) / Vonage Subaccounts
+[Documentation](./HOME.md) / Vonage Subaccounts
 
-# Vonage Sub Accounts SDK for Node.js
-
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/vonage/vonage-node-sdk/ci.yml?branch=3.x) [![Codecov](https://img.shields.io/codecov/c/github/vonage/vonage-node-sdk?label=Codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/Vonage/vonage-server-sdk) ![Latest Release](https://img.shields.io/npm/v/@vonage/subaccounts?label=%40vonage%2Fsubaccounts&style=flat-square) [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg?style=flat-square)](../../CODE_OF_CONDUCT.md) [![License](https://img.shields.io/npm/l/@vonage/accounts?label=License&style=flat-square)][license]
-
-<img src="https://developer.nexmo.com/images/logos/vbc-logo.svg" height="48px" alt="Vonage" />
-
-This is the Vonage Sub Accounts SDK for Node.js for use with [Vonage APIs](https://www.vonage.com/). To use it you will need a Vonage account. Sign up [for free at vonage.com][signup].
-
-For full API documentation refer to [developer.vonage.com](https://developer.vonage.com/).
-
--   [Installation](#installation)
--   [Usage](#usage)
--   [Promises](#promises)
--   [Testing](#testing)
-
-## Installation
-
-### With NPM
-
-```bash
-npm install @vonage/subaccounts
-```
-
-### With Yarn
-
-```bash
-yarn add @vonage/subaccounts
-```
-
-## Usage
-
-Unlike the other SDK's this package is not include in the [Vonage Server SDK for Node.js](https://github.com/vonage/vonage-node-sdk)
-
-```js
-const { Auth } = require('@vonage/auth')
-const { SubAccounts } = require('@vonage/subaccounts')
-
-const credentials = new Auth({
-  applicationId: APP_ID,
-  privateKey: PRIAVTE_KEY,
-})
-const options = {}
-const subAccountClient = new SubAccounts(credentials, options)
-```
-
-Where `credentials` is any option from [`@vonage/auth`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/auth/README.md#options), and `options` is any option from [`@vonage/server-client`](https://github.com/Vonage/vonage-node-sdk/blob/3.x/packages/server-client/README.md#options)
-
-## Promises
-
-Most methods that interact with the Vonage API uses Promises. You can either resolve these yourself, or use `await` to wait for a response.
-
-```js
-const resp = await subAccountClient.listSubAccounts()
-
-subAccountClient
-  .listSubAccounts()
-  .then((resp) => console.log(resp))
-  .catch((err) => console.error(err))
-```
-
-## Testing
-
-Run:
-
-```bash
-npm run test
-```
-
-[signup]: https://dashboard.nexmo.com/sign-up?utm_source=DEV_REL&utm_medium=github&utm_campaign=node-server-sdk
-[license]: ../../LICENSE.txt
+# Vonage Subaccounts
 
 ## Classes
 
@@ -84,33 +15,35 @@ for managing subaccounts, credit transfers, balance transfers, and number transf
 
 #### Extends
 
-- [`Client`](../Vonage%20Server%20Client/README.md#client)
+- [`Client`](./Vonage%20Server%20Client.md#client)
 
 #### Constructors
 
 ##### new SubAccounts()
 
-> **new SubAccounts**(`credentials`, `options`?): [`SubAccounts`](README.md#subaccounts)
+```ts
+new SubAccounts(credentials, options?): SubAccounts
+```
 
 Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface) \| [`AuthParams`](../Vonage%20Auth/README.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
 
 Optional configuration settings for the client.
 
 ###### Returns
 
-[`SubAccounts`](README.md#subaccounts)
+[`SubAccounts`](./Vonage%20Subaccounts.md)
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`constructor`](../Vonage%20Server%20Client/README.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
 
 ###### Source
 
@@ -120,13 +53,15 @@ server-client/dist/client.d.ts:30
 
 ##### auth
 
-> `protected` **auth**: [`AuthInterface`](../Vonage%20Auth/README.md#authinterface)
+```ts
+protected auth: AuthInterface;
+```
 
 The authentication instance responsible for generating authentication headers and query parameters.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`auth`](../Vonage%20Server%20Client/README.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
 
 ###### Source
 
@@ -134,27 +69,31 @@ server-client/dist/client.d.ts:19
 
 ##### authType
 
-> `protected` **authType**: [`AuthenticationType`](../Vonage%20Server%20Client/README.md#authenticationtype) = `AuthenticationType.BASIC`
+```ts
+protected authType: AuthenticationType = AuthenticationType.BASIC;
+```
 
 The type of authentication used for the client's requests.
 
 ###### Overrides
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`authType`](../Vonage%20Server%20Client/README.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L30)
+[subaccounts/lib/subaccount.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L30)
 
 ##### config
 
-> `protected` **config**: [`ConfigParams`](../Vonage%20Server%20Client/README.md#configparams)
+```ts
+protected config: ConfigParams;
+```
 
 Configuration settings for the client, including default hosts for various services and other request settings.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`config`](../Vonage%20Server%20Client/README.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
 
 ###### Source
 
@@ -162,13 +101,15 @@ server-client/dist/client.d.ts:23
 
 ##### transformers
 
-> `static` **transformers**: `__module`
+```ts
+static transformers: __module;
+```
 
 Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`transformers`](../Vonage%20Server%20Client/README.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
 
 ###### Source
 
@@ -178,25 +119,27 @@ server-client/dist/client.d.ts:11
 
 ##### addAuthenticationToRequest()
 
-> **addAuthenticationToRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+addAuthenticationToRequest(request): Promise<VetchOptions>
+```
 
 Adds the appropriate authentication headers or parameters to the request based on the authentication type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client/README.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
 
 ###### Source
 
@@ -204,45 +147,51 @@ server-client/dist/client.d.ts:37
 
 ##### createSubAccount()
 
-> **createSubAccount**(`subAccount`): `Promise`\<[`SubAccount`](README.md#subaccount-1)\>
+```ts
+createSubAccount(subAccount): Promise<SubAccount>
+```
 
 Creates a new subaccount under the primary account.
 
 ###### Parameters
 
-• **subAccount**: [`SubAccountCreateParameters`](README.md#subaccountcreateparameters)
+• **subAccount**: [`SubAccountCreateParameters`](./Vonage%20Subaccounts.md)
 
 The parameters for creating the subaccount.
 
 ###### Returns
 
-`Promise`\<[`SubAccount`](README.md#subaccount-1)\>
+`Promise`\<[`SubAccount`](./Vonage%20Subaccounts.md)\>
 
 A promise that resolves to the created subaccount information.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L73)
+[subaccounts/lib/subaccount.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L73)
 
 ##### getPrimaryAccount()
 
-> **getPrimaryAccount**(): `Promise`\<[`Account`](README.md#account)\>
+```ts
+getPrimaryAccount(): Promise<Account>
+```
 
 Retrieves information about the primary account associated with the subaccounts.
 
 ###### Returns
 
-`Promise`\<[`Account`](README.md#account)\>
+`Promise`\<[`Account`](./Vonage%20Subaccounts.md)\>
 
 A promise that resolves to information about the primary account.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L60)
+[subaccounts/lib/subaccount.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L60)
 
 ##### getSubAccount()
 
-> **getSubAccount**(`subAccountId`): `Promise`\<[`SubAccount`](README.md#subaccount-1)\>
+```ts
+getSubAccount(subAccountId): Promise<SubAccount>
+```
 
 Retrieves information about a specific subaccount by its ID.
 
@@ -254,93 +203,103 @@ The ID of the subaccount to retrieve.
 
 ###### Returns
 
-`Promise`\<[`SubAccount`](README.md#subaccount-1)\>
+`Promise`\<[`SubAccount`](./Vonage%20Subaccounts.md)\>
 
 A promise that resolves to the subaccount information.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:90](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L90)
+[subaccounts/lib/subaccount.ts:90](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L90)
 
 ##### getSubAccountPage()
 
-> **getSubAccountPage**(): `Promise`\<[`SubAccountResponsePage`](README.md#subaccountresponsepage)\>
+```ts
+getSubAccountPage(): Promise<SubAccountResponsePage>
+```
 
 Retrieves a page of subaccounts associated with the primary account.
 
 ###### Returns
 
-`Promise`\<[`SubAccountResponsePage`](README.md#subaccountresponsepage)\>
+`Promise`\<[`SubAccountResponsePage`](./Vonage%20Subaccounts.md)\>
 
 A promise that resolves to a page of subaccount information.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L37)
+[subaccounts/lib/subaccount.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L37)
 
 ##### listBalanceTransfers()
 
-> **listBalanceTransfers**(`params`): `Promise`\<[`BalanceTransfer`](README.md#balancetransfer)[]\>
+```ts
+listBalanceTransfers(params): Promise<BalanceTransfer[]>
+```
 
 Retrieves a list of balance transfers that have taken place for a primary account within a specified time period.
 
 ###### Parameters
 
-• **params**: [`BalanceTransferListParameters`](README.md#balancetransferlistparameters)
+• **params**: [`BalanceTransferListParameters`](./Vonage%20Subaccounts.md)
 
 The parameters for filtering balance transfers.
 
 ###### Returns
 
-`Promise`\<[`BalanceTransfer`](README.md#balancetransfer)[]\>
+`Promise`\<[`BalanceTransfer`](./Vonage%20Subaccounts.md)[]\>
 
 A promise that resolves to an array of balance transfer information.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:159](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L159)
+[subaccounts/lib/subaccount.ts:159](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L159)
 
 ##### listCreditTransfers()
 
-> **listCreditTransfers**(`params`): `Promise`\<[`CreditTransfer`](README.md#credittransfer)[]\>
+```ts
+listCreditTransfers(params): Promise<CreditTransfer[]>
+```
 
 Retrieves a list of credit transfers that have taken place for a primary account within a specified time period.
 
 ###### Parameters
 
-• **params**: [`CreditTransferListParameters`](README.md#credittransferlistparameters)
+• **params**: [`CreditTransferListParameters`](./Vonage%20Subaccounts.md)
 
 The parameters for filtering the list of credit transfers.
 
 ###### Returns
 
-`Promise`\<[`CreditTransfer`](README.md#credittransfer)[]\>
+`Promise`\<[`CreditTransfer`](./Vonage%20Subaccounts.md)[]\>
 
 A promise that resolves to an array of credit transfer information.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L123)
+[subaccounts/lib/subaccount.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L123)
 
 ##### listSubAccounts()
 
-> **listSubAccounts**(): `Promise`\<[`SubAccount`](README.md#subaccount-1)[]\>
+```ts
+listSubAccounts(): Promise<SubAccount[]>
+```
 
 Retrieves a list of subaccounts associated with the primary account.
 
 ###### Returns
 
-`Promise`\<[`SubAccount`](README.md#subaccount-1)[]\>
+`Promise`\<[`SubAccount`](./Vonage%20Subaccounts.md)[]\>
 
 A promise that resolves to an array of subaccount information.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L50)
+[subaccounts/lib/subaccount.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L50)
 
 ##### parseResponse()
 
-> `protected` **parseResponse**\<`T`\>(`request`, `response`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
+```
 
 Parses the response based on its content type.
 
@@ -352,7 +311,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -362,13 +321,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`parseResponse`](../Vonage%20Server%20Client/README.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
 
 ###### Source
 
@@ -376,13 +335,15 @@ server-client/dist/client.d.ts:134
 
 ##### prepareBody()
 
-> `protected` **prepareBody**(`request`): `undefined` \| `string`
+```ts
+protected prepareBody(request): undefined | string
+```
 
 Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The request options.
 
@@ -394,7 +355,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareBody`](../Vonage%20Server%20Client/README.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
 
 ###### Source
 
@@ -402,25 +363,27 @@ server-client/dist/client.d.ts:124
 
 ##### prepareRequest()
 
-> `protected` **prepareRequest**(`request`): `Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+```ts
+protected prepareRequest(request): Promise<VetchOptions>
+```
 
 Prepares the request with necessary headers, authentication, and query parameters.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`prepareRequest`](../Vonage%20Server%20Client/README.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
 
 ###### Source
 
@@ -428,7 +391,9 @@ server-client/dist/client.d.ts:117
 
 ##### sendDeleteRequest()
 
-> **sendDeleteRequest**\<`T`\>(`url`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
+```
 
 Sends a DELETE request to the specified URL.
 
@@ -444,13 +409,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client/README.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
 
 ###### Source
 
@@ -458,7 +423,9 @@ server-client/dist/client.d.ts:44
 
 ##### sendFormSubmitRequest()
 
-> **sendFormSubmitRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request with form data to the specified URL.
 
@@ -478,13 +445,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client/README.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
 
 ###### Source
 
@@ -492,7 +459,9 @@ server-client/dist/client.d.ts:52
 
 ##### sendGetRequest()
 
-> **sendGetRequest**\<`T`\>(`url`, `queryParams`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
+```
 
 Sends a GET request to the specified URL with optional query parameters.
 
@@ -512,13 +481,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendGetRequest`](../Vonage%20Server%20Client/README.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
 
 ###### Source
 
@@ -526,7 +495,9 @@ server-client/dist/client.d.ts:60
 
 ##### sendPatchRequest()
 
-> **sendPatchRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PATCH request to the specified URL with an optional payload.
 
@@ -546,13 +517,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client/README.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
 
 ###### Source
 
@@ -560,7 +531,9 @@ server-client/dist/client.d.ts:70
 
 ##### sendPostRequest()
 
-> **sendPostRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a POST request to the specified URL with an optional payload.
 
@@ -580,13 +553,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPostRequest`](../Vonage%20Server%20Client/README.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
 
 ###### Source
 
@@ -594,7 +567,9 @@ server-client/dist/client.d.ts:80
 
 ##### sendPutRequest()
 
-> **sendPutRequest**\<`T`\>(`url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
+```
 
 Sends a PUT request to the specified URL with an optional payload.
 
@@ -614,13 +589,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendPutRequest`](../Vonage%20Server%20Client/README.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
 
 ###### Source
 
@@ -628,7 +603,9 @@ server-client/dist/client.d.ts:90
 
 ##### sendRequest()
 
-> **sendRequest**\<`T`\>(`request`): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequest<T>(request): Promise<VetchResponse<T>>
+```
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
@@ -638,19 +615,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](../Vonage%20Vetch/README.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequest`](../Vonage%20Server%20Client/README.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
 
 ###### Source
 
@@ -658,7 +635,12 @@ server-client/dist/client.d.ts:110
 
 ##### sendRequestWithData()
 
-> **sendRequestWithData**\<`T`\>(`method`, `url`, `payload`?): `Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+```ts
+sendRequestWithData<T>(
+   method, 
+   url, 
+payload?): Promise<VetchResponse<T>>
+```
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
@@ -668,7 +650,7 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 ###### Parameters
 
-• **method**: [`POST`](../Vonage%20Vetch/README.md#post) \| [`PUT`](../Vonage%20Vetch/README.md#put) \| [`PATCH`](../Vonage%20Vetch/README.md#patch)
+• **method**: `POST` \| `PUT` \| `PATCH`
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
@@ -682,13 +664,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](../Vonage%20Vetch/README.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](../Vonage%20Server%20Client/README.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client/README.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
 
 ###### Source
 
@@ -696,73 +678,81 @@ server-client/dist/client.d.ts:101
 
 ##### transferBalance()
 
-> **transferBalance**(`params`): `Promise`\<[`BalanceTransfer`](README.md#balancetransfer)\>
+```ts
+transferBalance(params): Promise<BalanceTransfer>
+```
 
 Transfers balance between a primary account and one of its subaccounts.
 
 ###### Parameters
 
-• **params**: [`BalanceTransferParameters`](README.md#balancetransferparameters)
+• **params**: [`BalanceTransferParameters`](./Vonage%20Subaccounts.md)
 
 The parameters for the balance transfer.
 
 ###### Returns
 
-`Promise`\<[`BalanceTransfer`](README.md#balancetransfer)\>
+`Promise`\<[`BalanceTransfer`](./Vonage%20Subaccounts.md)\>
 
 A promise that resolves to the details of the balance transfer.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L178)
+[subaccounts/lib/subaccount.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L178)
 
 ##### transferCredit()
 
-> **transferCredit**(`params`): `Promise`\<[`CreditTransfer`](README.md#credittransfer)\>
+```ts
+transferCredit(params): Promise<CreditTransfer>
+```
 
 Transfers credit limit between a primary account and one of its subaccounts.
 
 ###### Parameters
 
-• **params**: [`CreditTransferParameters`](README.md#credittransferparameters)
+• **params**: [`CreditTransferParameters`](./Vonage%20Subaccounts.md)
 
 The parameters for transferring credit.
 
 ###### Returns
 
-`Promise`\<[`CreditTransfer`](README.md#credittransfer)\>
+`Promise`\<[`CreditTransfer`](./Vonage%20Subaccounts.md)\>
 
 A promise that resolves to information about the credit transfer.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L142)
+[subaccounts/lib/subaccount.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L142)
 
 ##### transferNumber()
 
-> **transferNumber**(`params`): `Promise`\<[`NumberTransfer`](README.md#numbertransfer)\>
+```ts
+transferNumber(params): Promise<NumberTransfer>
+```
 
 Transfers a phone number from one account to another.
 
 ###### Parameters
 
-• **params**: [`NumberTransfer`](README.md#numbertransfer)
+• **params**: [`NumberTransfer`](./Vonage%20Subaccounts.md)
 
 The parameters for the number transfer.
 
 ###### Returns
 
-`Promise`\<[`NumberTransfer`](README.md#numbertransfer)\>
+`Promise`\<[`NumberTransfer`](./Vonage%20Subaccounts.md)\>
 
 A promise that resolves to the details of the number transfer.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:197](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L197)
+[subaccounts/lib/subaccount.ts:197](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L197)
 
 ##### updateSubAccount()
 
-> **updateSubAccount**(`subAccountId`, `params`): `Promise`\<[`SubAccount`](README.md#subaccount-1)\>
+```ts
+updateSubAccount(subAccountId, params): Promise<SubAccount>
+```
 
 Modifies one or more properties of a specific subaccount.
 
@@ -772,25 +762,27 @@ Modifies one or more properties of a specific subaccount.
 
 The ID of the subaccount to modify.
 
-• **params**: [`SubAccountModifyParameters`](README.md#subaccountmodifyparameters)
+• **params**: [`SubAccountModifyParameters`](./Vonage%20Subaccounts.md)
 
 The parameters for modifying the subaccount.
 
 ###### Returns
 
-`Promise`\<[`SubAccount`](README.md#subaccount-1)\>
+`Promise`\<[`SubAccount`](./Vonage%20Subaccounts.md)\>
 
 A promise that resolves to the modified subaccount information.
 
 ###### Source
 
-[subaccounts/lib/subaccount.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/subaccount.ts#L105)
+[subaccounts/lib/subaccount.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/subaccount.ts#L105)
 
 ## Type Aliases
 
 ### Account
 
-> **Account**: `object`
+```ts
+type Account: object;
+```
 
 Type definition representing an account, which includes properties such as
 `apiKey`, `name`, `createdAt`, `suspended`, `balance`, and `creditLimit`.
@@ -799,49 +791,68 @@ Type definition representing an account, which includes properties such as
 
 ##### apiKey
 
-> **apiKey**: `string`
+```ts
+apiKey: string;
+```
 
 The API key associated with the account.
 
 ##### balance
 
-> **balance**: `number`
+```ts
+balance: number;
+```
 
 The balance of the account.
 
 ##### createdAt
 
-> **createdAt**: `string`
+```ts
+createdAt: string;
+```
 
 The creation date and time of the account.
 
 ##### creditLimit
 
-> **creditLimit**: `number`
+```ts
+creditLimit: number;
+```
 
 The credit limit of the account.
 
 ##### name
 
-> **name**: `string`
+```ts
+name: string;
+```
 
 The name of the account.
 
 ##### suspended
 
-> **suspended**: `boolean`
+```ts
+suspended: boolean;
+```
 
 The suspension status of the account.
 
 #### Source
 
-[subaccounts/lib/types/account.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/account.ts#L5)
+[subaccounts/lib/types/account.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/account.ts#L5)
 
 ***
 
 ### AccountResponse
 
-> **AccountResponse**: `object` & `Omit`\<[`SubAccount`](README.md#subaccount-1), `"apiKey"` \| `"primaryAccountApiKey"` \| `"usePrimaryAccountBalance"` \| `"createdAt"` \| `"creditLimit"`\>
+```ts
+type AccountResponse: object & Omit<SubAccount, 
+  | "apiKey"
+  | "primaryAccountApiKey"
+  | "usePrimaryAccountBalance"
+  | "createdAt"
+| "creditLimit">;
+```
 
 Type definition for the response representing an account, which includes
 properties such as `api_key`, `created_at`, `balance`, and `credit_limit`.
@@ -857,37 +868,47 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### api\_key
 
-> **api\_key**: `string`
+```ts
+api_key: string;
+```
 
 The API key associated with the account.
 
 ##### balance
 
-> **balance**: `number`
+```ts
+balance: number;
+```
 
 The balance of the account.
 
 ##### created\_at
 
-> **created\_at**: `string`
+```ts
+created_at: string;
+```
 
 The creation date and time of the account.
 
 ##### credit\_limit
 
-> **credit\_limit**: `number`
+```ts
+credit_limit: number;
+```
 
 The credit limit of the account.
 
 #### Source
 
-[subaccounts/lib/types/responses/accountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/responses/accountResponse.ts#L13)
+[subaccounts/lib/types/responses/accountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/responses/accountResponse.ts#L13)
 
 ***
 
 ### BalanceTransfer
 
-> **BalanceTransfer**: `object`
+```ts
+type BalanceTransfer: object;
+```
 
 Type definition representing a balance transfer, which includes properties
 such as `balanceTransferId`, `amount`, `from`, `to`, `reference`, and `createdAt`.
@@ -896,49 +917,63 @@ such as `balanceTransferId`, `amount`, `from`, `to`, `reference`, and `createdAt
 
 ##### amount
 
-> **amount**: `number`
+```ts
+amount: number;
+```
 
 The amount of the balance transfer.
 
 ##### balanceTransferId
 
-> **balanceTransferId**: `string`
+```ts
+balanceTransferId: string;
+```
 
 The unique identifier for the balance transfer.
 
 ##### createdAt
 
-> **createdAt**: `string`
+```ts
+createdAt: string;
+```
 
 The date and time when the balance transfer was executed.
 
 ##### from
 
-> **from**: `string`
+```ts
+from: string;
+```
 
 The source account from which the balance is transferred.
 
 ##### reference
 
-> **reference**: `string`
+```ts
+reference: string;
+```
 
 A reference for the balance transfer.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The destination account to which the balance is transferred.
 
 #### Source
 
-[subaccounts/lib/types/balanceTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/balanceTransfer.ts#L5)
+[subaccounts/lib/types/balanceTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/balanceTransfer.ts#L5)
 
 ***
 
 ### BalanceTransferListParameters
 
-> **BalanceTransferListParameters**: `object`
+```ts
+type BalanceTransferListParameters: object;
+```
 
 Type definition for parameters used to retrieve a list of balance transfers for a primary account.
 
@@ -946,31 +981,39 @@ Type definition for parameters used to retrieve a list of balance transfers for 
 
 ##### endDate?
 
-> `optional` **endDate**: `string`
+```ts
+optional endDate: string;
+```
 
 The end date of the retrieval period. If absent, all transfers until now are returned.
 
 ##### startDate
 
-> **startDate**: `string`
+```ts
+startDate: string;
+```
 
 The start date of the retrieval period.
 
 ##### subaccount?
 
-> `optional` **subaccount**: `string`
+```ts
+optional subaccount: string;
+```
 
 Subaccount to filter by. You may send this multiple times to filter on multiple subaccounts.
 
 #### Source
 
-[subaccounts/lib/types/parameters/balanceTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/parameters/balanceTransferListParameters.ts#L4)
+[subaccounts/lib/types/parameters/balanceTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/parameters/balanceTransferListParameters.ts#L4)
 
 ***
 
 ### BalanceTransferPageResponse
 
-> **BalanceTransferPageResponse**: `object` & [`APILinks`](../Vonage%20Server%20Client/README.md#apilinks)
+```ts
+type BalanceTransferPageResponse: object & APILinks;
+```
 
 Type definition for the response representing a page of balance transfers,
 which includes an array of `balance_transfers` and APILinks.
@@ -984,23 +1027,29 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### \_embedded
 
-> **\_embedded**: `object`
+```ts
+_embedded: object;
+```
 
 An object containing an array of `balance_transfers`.
 
 ##### \_embedded.balance\_transfers
 
-> **balance\_transfers**: [`BalanceTransferResponse`](README.md#balancetransferresponse)[]
+```ts
+balance_transfers: BalanceTransferResponse[];
+```
 
 #### Source
 
-[subaccounts/lib/types/responses/balanceTransferPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/responses/balanceTransferPageResponse.ts#L12)
+[subaccounts/lib/types/responses/balanceTransferPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/responses/balanceTransferPageResponse.ts#L12)
 
 ***
 
 ### BalanceTransferParameters
 
-> **BalanceTransferParameters**: `object`
+```ts
+type BalanceTransferParameters: object;
+```
 
 Type definition for parameters used to transfer balance between accounts.
 
@@ -1008,37 +1057,47 @@ Type definition for parameters used to transfer balance between accounts.
 
 ##### amount
 
-> **amount**: `string`
+```ts
+amount: string;
+```
 
 The amount of balance to transfer.
 
 ##### from
 
-> **from**: `string`
+```ts
+from: string;
+```
 
 The account ID from which the balance is transferred.
 
 ##### reference?
 
-> `optional` **reference**: `string`
+```ts
+optional reference: string;
+```
 
 (Optional) A reference for the balance transfer.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The account ID to which the balance is transferred.
 
 #### Source
 
-[subaccounts/lib/types/parameters/balanceTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/parameters/balanceTransferParameters.ts#L4)
+[subaccounts/lib/types/parameters/balanceTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/parameters/balanceTransferParameters.ts#L4)
 
 ***
 
 ### BalanceTransferResponse
 
-> **BalanceTransferResponse**: `object` & `Omit`\<[`BalanceTransfer`](README.md#balancetransfer), `"balanceTransferId"` \| `"createdAt"`\>
+```ts
+type BalanceTransferResponse: object & Omit<BalanceTransfer, "balanceTransferId" | "createdAt">;
+```
 
 Type definition for the response representing a balance transfer, which includes properties such as
 `balance_transfer_id` and `created_at`. This type combines properties from the balance transfer response with the
@@ -1053,25 +1112,31 @@ transform the keys into `camelCase`.
 
 ##### balance\_transfer\_id
 
-> **balance\_transfer\_id**: `string`
+```ts
+balance_transfer_id: string;
+```
 
 The unique identifier for the balance transfer.
 
 ##### created\_at
 
-> **created\_at**: `string`
+```ts
+created_at: string;
+```
 
 The date and time when the balance transfer was executed.
 
 #### Source
 
-[subaccounts/lib/types/responses/balanceTransferResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/responses/balanceTransferResponse.ts#L12)
+[subaccounts/lib/types/responses/balanceTransferResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/responses/balanceTransferResponse.ts#L12)
 
 ***
 
 ### CreditTransfer
 
-> **CreditTransfer**: `object`
+```ts
+type CreditTransfer: object;
+```
 
 Type definition representing a credit transfer, which includes properties such as `creditTransferId`, `amount`,
 `from`, `to`, `reference`, and `createdAt`.
@@ -1080,49 +1145,63 @@ Type definition representing a credit transfer, which includes properties such a
 
 ##### amount
 
-> **amount**: `number`
+```ts
+amount: number;
+```
 
 The amount of the credit transfer.
 
 ##### createdAt
 
-> **createdAt**: `string`
+```ts
+createdAt: string;
+```
 
 The date and time when the credit transfer was executed.
 
 ##### creditTransferId
 
-> **creditTransferId**: `string`
+```ts
+creditTransferId: string;
+```
 
 The unique identifier for the credit transfer.
 
 ##### from
 
-> **from**: `string`
+```ts
+from: string;
+```
 
 The source account from which the credit is transferred.
 
 ##### reference
 
-> **reference**: `string`
+```ts
+reference: string;
+```
 
 A reference for the credit transfer.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The destination account to which the credit is transferred.
 
 #### Source
 
-[subaccounts/lib/types/creditTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/creditTransfer.ts#L5)
+[subaccounts/lib/types/creditTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/creditTransfer.ts#L5)
 
 ***
 
 ### CreditTransferListParameters
 
-> **CreditTransferListParameters**: `object`
+```ts
+type CreditTransferListParameters: object;
+```
 
 Type definition for parameters used to retrieve a list of credit transfers for a primary account.
 
@@ -1130,31 +1209,39 @@ Type definition for parameters used to retrieve a list of credit transfers for a
 
 ##### endDate?
 
-> `optional` **endDate**: `string`
+```ts
+optional endDate: string;
+```
 
 (Optional) The end date of the retrieval period. If absent, all transfers until now are returned.
 
 ##### startDate
 
-> **startDate**: `string`
+```ts
+startDate: string;
+```
 
 The start date of the retrieval period.
 
 ##### sub?
 
-> `optional` **sub**: `string`
+```ts
+optional sub: string;
+```
 
 (Optional) Subaccount to filter by. You may send this multiple times to filter on multiple subaccounts.
 
 #### Source
 
-[subaccounts/lib/types/parameters/creditTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/parameters/creditTransferListParameters.ts#L4)
+[subaccounts/lib/types/parameters/creditTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/parameters/creditTransferListParameters.ts#L4)
 
 ***
 
 ### CreditTransferParameters
 
-> **CreditTransferParameters**: `object`
+```ts
+type CreditTransferParameters: object;
+```
 
 Type definition for parameters used to perform a credit transfer between accounts.
 
@@ -1162,37 +1249,47 @@ Type definition for parameters used to perform a credit transfer between account
 
 ##### amount
 
-> **amount**: `string`
+```ts
+amount: string;
+```
 
 The amount of credit to transfer.
 
 ##### from
 
-> **from**: `string`
+```ts
+from: string;
+```
 
 The account ID from which the credit is transferred.
 
 ##### reference?
 
-> `optional` **reference**: `string`
+```ts
+optional reference: string;
+```
 
 (Optional) A reference for the credit transfer.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The account ID to which the credit is transferred.
 
 #### Source
 
-[subaccounts/lib/types/parameters/creditTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/parameters/creditTransferParameters.ts#L4)
+[subaccounts/lib/types/parameters/creditTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/parameters/creditTransferParameters.ts#L4)
 
 ***
 
 ### CreditTransferResponse
 
-> **CreditTransferResponse**: `object` & `Omit`\<[`CreditTransfer`](README.md#credittransfer), `"creditTransferId"` \| `"createdAt"`\>
+```ts
+type CreditTransferResponse: object & Omit<CreditTransfer, "creditTransferId" | "createdAt">;
+```
 
 Type definition for the response representing a credit transfer, which
 includes properties such as `credit_transfer_id` and `created_at`. This type
@@ -1208,25 +1305,31 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### created\_at
 
-> **created\_at**: `string`
+```ts
+created_at: string;
+```
 
 The date and time when the credit transfer was executed.
 
 ##### credit\_transfer\_id
 
-> **credit\_transfer\_id**: `string`
+```ts
+credit_transfer_id: string;
+```
 
 The unique identifier for the credit transfer.
 
 #### Source
 
-[subaccounts/lib/types/responses/creditTransferResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/responses/creditTransferResponse.ts#L13)
+[subaccounts/lib/types/responses/creditTransferResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/responses/creditTransferResponse.ts#L13)
 
 ***
 
 ### CreditTransferResponsePage
 
-> **CreditTransferResponsePage**: `object`
+```ts
+type CreditTransferResponsePage: object;
+```
 
 Type definition for the response representing a page of credit transfers,
 which includes an array of `credit_transfers`.
@@ -1240,23 +1343,29 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### \_embedded
 
-> **\_embedded**: `object`
+```ts
+_embedded: object;
+```
 
 An object containing an array of `credit_transfers`.
 
 ##### \_embedded.credit\_transfers
 
-> **credit\_transfers**: [`CreditTransferResponse`](README.md#credittransferresponse)[]
+```ts
+credit_transfers: CreditTransferResponse[];
+```
 
 #### Source
 
-[subaccounts/lib/types/responses/creditTransferResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/responses/creditTransferResponsePage.ts#L11)
+[subaccounts/lib/types/responses/creditTransferResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/responses/creditTransferResponsePage.ts#L11)
 
 ***
 
 ### NumberTransfer
 
-> **NumberTransfer**: `object`
+```ts
+type NumberTransfer: object;
+```
 
 Type definition representing a number transfer, which includes properties such as `number`, `country`, `from`, and
 `to`.
@@ -1265,37 +1374,47 @@ Type definition representing a number transfer, which includes properties such a
 
 ##### country
 
-> **country**: `string`
+```ts
+country: string;
+```
 
 The two-character country code in ISO 3166-1 alpha-2 format.
 
 ##### from
 
-> **from**: `string`
+```ts
+from: string;
+```
 
 The source account from which the number is transferred.
 
 ##### number
 
-> **number**: `string`
+```ts
+number: string;
+```
 
 The number being transferred.
 
 ##### to
 
-> **to**: `string`
+```ts
+to: string;
+```
 
 The destination account to which the number is transferred.
 
 #### Source
 
-[subaccounts/lib/types/numberTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/numberTransfer.ts#L5)
+[subaccounts/lib/types/numberTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/numberTransfer.ts#L5)
 
 ***
 
 ### SubAccount
 
-> **SubAccount**: `object` & [`Account`](README.md#account)
+```ts
+type SubAccount: object & Account;
+```
 
 Type definition representing a subaccount, which includes properties such
 as `primaryAccountApiKey` and `usePrimaryAccountBalance`, in addition to
@@ -1305,25 +1424,31 @@ properties from the `Account` type.
 
 ##### primaryAccountApiKey
 
-> **primaryAccountApiKey**: `string`
+```ts
+primaryAccountApiKey: string;
+```
 
 The API key associated with the primary account.
 
 ##### usePrimaryAccountBalance
 
-> **usePrimaryAccountBalance**: `boolean`
+```ts
+usePrimaryAccountBalance: boolean;
+```
 
 Flag indicating whether to use the primary account balance (true) or not (false).
 
 #### Source
 
-[subaccounts/lib/types/subAccount.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/subAccount.ts#L8)
+[subaccounts/lib/types/subAccount.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/subAccount.ts#L8)
 
 ***
 
 ### SubAccountCreateParameters
 
-> **SubAccountCreateParameters**: `object`
+```ts
+type SubAccountCreateParameters: object;
+```
 
 Type definition for parameters used to create a subaccount for a primary account.
 
@@ -1331,31 +1456,39 @@ Type definition for parameters used to create a subaccount for a primary account
 
 ##### name
 
-> **name**: `string`
+```ts
+name: string;
+```
 
 Name of the subaccount.
 
 ##### secret
 
-> **secret**: `string`
+```ts
+secret: string;
+```
 
 API secret of the subaccount.
 
 ##### usePrimaryAccountBalance
 
-> **usePrimaryAccountBalance**: `boolean`
+```ts
+usePrimaryAccountBalance: boolean;
+```
 
 Flag indicating whether to use the primary account balance (true) or not (false).
 
 #### Source
 
-[subaccounts/lib/types/parameters/subAccountCreateParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/parameters/subAccountCreateParameters.ts#L4)
+[subaccounts/lib/types/parameters/subAccountCreateParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/parameters/subAccountCreateParameters.ts#L4)
 
 ***
 
 ### SubAccountCreateRequest
 
-> **SubAccountCreateRequest**: `object` & `Omit`\<[`SubAccountCreateParameters`](README.md#subaccountcreateparameters), `"usePrimaryAccountBalance"`\>
+```ts
+type SubAccountCreateRequest: object & Omit<SubAccountCreateParameters, "usePrimaryAccountBalance">;
+```
 
 Type definition for the request used to create a subaccount for a primary account.
 It combines the `use_primary_account_balance` property with the properties from `SubAccountCreateParameters`
@@ -1365,19 +1498,23 @@ while omitting the `usePrimaryAccountBalance` property.
 
 ##### use\_primary\_account\_balance
 
-> **use\_primary\_account\_balance**: `boolean`
+```ts
+use_primary_account_balance: boolean;
+```
 
 Flag indicating whether to use the primary account balance (true) or not (false).
 
 #### Source
 
-[subaccounts/lib/types/requests/subAccountCreateRequest.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/requests/subAccountCreateRequest.ts#L8)
+[subaccounts/lib/types/requests/subAccountCreateRequest.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/requests/subAccountCreateRequest.ts#L8)
 
 ***
 
 ### SubAccountModifyParameters
 
-> **SubAccountModifyParameters**: `object`
+```ts
+type SubAccountModifyParameters: object;
+```
 
 Type definition for parameters used to modify a subaccount's properties.
 
@@ -1385,25 +1522,31 @@ Type definition for parameters used to modify a subaccount's properties.
 
 ##### name?
 
-> `optional` **name**: `string`
+```ts
+optional name: string;
+```
 
 (Optional) New name for the subaccount.
 
 ##### suspended?
 
-> `optional` **suspended**: `boolean`
+```ts
+optional suspended: boolean;
+```
 
 (Optional) Indicates whether the subaccount should be suspended (true) or not (false).
 
 #### Source
 
-[subaccounts/lib/types/parameters/subAccountModifyParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/parameters/subAccountModifyParameters.ts#L4)
+[subaccounts/lib/types/parameters/subAccountModifyParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/parameters/subAccountModifyParameters.ts#L4)
 
 ***
 
 ### SubAccountResponse
 
-> **SubAccountResponse**: `object` & [`AccountResponse`](README.md#accountresponse)
+```ts
+type SubAccountResponse: object & AccountResponse;
+```
 
 Type definition for the response representing a subaccount, which includes
 properties such as `primary_account_api_key` and
@@ -1419,25 +1562,31 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### primary\_account\_api\_key
 
-> **primary\_account\_api\_key**: `string`
+```ts
+primary_account_api_key: string;
+```
 
 The API key associated with the primary account.
 
 ##### use\_primary\_account\_balance
 
-> **use\_primary\_account\_balance**: `boolean`
+```ts
+use_primary_account_balance: boolean;
+```
 
 Flag indicating whether to use the primary account balance (true) or not (false).
 
 #### Source
 
-[subaccounts/lib/types/responses/subAccountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/responses/subAccountResponse.ts#L13)
+[subaccounts/lib/types/responses/subAccountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/responses/subAccountResponse.ts#L13)
 
 ***
 
 ### SubAccountResponsePage
 
-> **SubAccountResponsePage**: `object` & [`APILinks`](../Vonage%20Server%20Client/README.md#apilinks)
+```ts
+type SubAccountResponsePage: object & APILinks;
+```
 
 Type definition for the response representing a page of subaccounts, which
 includes properties such as `total_balance`, `total_credit_limit`,
@@ -1452,39 +1601,51 @@ pure response before the client will transform the keys into `camelCase`.
 
 ##### \_embedded
 
-> **\_embedded**: `object`
+```ts
+_embedded: object;
+```
 
 An object containing the primary account information and an array of `subaccounts`.
 
 ##### \_embedded.primary\_account
 
-> **primary\_account**: [`AccountResponse`](README.md#accountresponse)
+```ts
+primary_account: AccountResponse;
+```
 
 ##### \_embedded.subaccounts
 
-> **subaccounts**: [`SubAccountResponse`](README.md#subaccountresponse)[]
+```ts
+subaccounts: SubAccountResponse[];
+```
 
 ##### total\_balance
 
-> **total\_balance**: `number`
+```ts
+total_balance: number;
+```
 
 The total balance of the subaccounts.
 
 ##### total\_credit\_limit
 
-> **total\_credit\_limit**: `number`
+```ts
+total_credit_limit: number;
+```
 
 The total credit limit of the subaccounts.
 
 #### Source
 
-[subaccounts/lib/types/responses/subAccountResponsePage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/responses/subAccountResponsePage.ts#L14)
+[subaccounts/lib/types/responses/subAccountResponsePage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/responses/subAccountResponsePage.ts#L14)
 
 ***
 
 ### TransferListParameters
 
-> **TransferListParameters**: `object`
+```ts
+type TransferListParameters: object;
+```
 
 Type definition for parameters used to retrieve a list of transfers for a primary account.
 
@@ -1492,22 +1653,28 @@ Type definition for parameters used to retrieve a list of transfers for a primar
 
 ##### endDate?
 
-> `optional` **endDate**: `string`
+```ts
+optional endDate: string;
+```
 
 (Optional) The end date of the retrieval period. If absent, all transfers until now are returned.
 
 ##### startDate
 
-> **startDate**: `string`
+```ts
+startDate: string;
+```
 
 The start date of the retrieval period.
 
 ##### subAccount?
 
-> `optional` **subAccount**: `string`
+```ts
+optional subAccount: string;
+```
 
 (Optional) Subaccount to filter by. You may send this multiple times to filter on multiple subaccounts.
 
 #### Source
 
-[subaccounts/lib/types/parameters/transferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e90e54c9f66bace95913a32b7a0b3c08980f745c/packages/subaccounts/lib/types/parameters/transferListParameters.ts#L4)
+[subaccounts/lib/types/parameters/transferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5987842687100f1d4892243289cbbb30ec31676b/packages/subaccounts/lib/types/parameters/transferListParameters.ts#L4)
