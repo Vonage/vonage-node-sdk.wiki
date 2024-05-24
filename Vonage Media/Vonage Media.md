@@ -51,7 +51,7 @@ new Media(credentials, options?): Media
 
 ###### Returns
 
-[`Media`](./Vonage%20Media.md)
+[`Media`](./Vonage-Media.md)
 
 ###### Inherited from
 
@@ -89,7 +89,7 @@ protected authType: AuthenticationType = AuthenticationType.JWT;
 
 ###### Source
 
-[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/media.ts#L33)
+[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/media.ts#L33)
 
 ##### config
 
@@ -173,7 +173,7 @@ await mediaClient.deleteMediaItem('my-media-id');
 
 ###### Source
 
-[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/media.ts#L172)
+[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/media.ts#L172)
 
 ##### getMediaItem()
 
@@ -191,9 +191,9 @@ The unique identifier of the media item.
 
 ###### Returns
 
-`Promise`\<[`MediaItem`](./Vonage%20Media.md)\>
+`Promise`\<[`MediaItem`](./Vonage-Media.md)\>
 
-A promise that resolves to a [MediaItem](./Vonage%20Media.md) object representing the retrieved media item.
+A promise that resolves to a [MediaItem](./Vonage-Media.md) object representing the retrieved media item.
 
 ###### Example
 
@@ -208,7 +208,7 @@ console.log(`  - Description: ${media.description}`);
 
 ###### Source
 
-[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/media.ts#L120)
+[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/media.ts#L120)
 
 ##### getMediaPage()
 
@@ -220,15 +220,15 @@ Retrieves a page of media items based on the specified parameters.
 
 ###### Parameters
 
-• **params**: [`MediaParameters`](./Vonage%20Media.md)= `{}`
+• **params**: [`MediaParameters`](./Vonage-Media.md)= `{}`
 
 Optional parameters for customizing the media page request.
 
 ###### Returns
 
-`Promise`\<[`MediaItemPageResponse`](./Vonage%20Media.md)\>
+`Promise`\<[`MediaItemPageResponse`](./Vonage-Media.md)\>
 
-A promise that resolves to a [MediaItemPageResponse](./Vonage%20Media.md) object representing the page of media items.
+A promise that resolves to a [MediaItemPageResponse](./Vonage-Media.md) object representing the page of media items.
 
 ###### Example
 
@@ -243,7 +243,7 @@ console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 
 ###### Source
 
-[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/media.ts#L93)
+[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/media.ts#L93)
 
 ##### listAllMediaItems()
 
@@ -255,15 +255,15 @@ Retrieves a paginated list of media items, yielding each item sequentially.
 
 ###### Parameters
 
-• **params**: [`MediaParameters`](./Vonage%20Media.md)= `{}`
+• **params**: [`MediaParameters`](./Vonage-Media.md)= `{}`
 
 Optional parameters for customizing the media list request.
 
 ###### Returns
 
-`AsyncGenerator`\<[`MediaItem`](./Vonage%20Media.md), `undefined`\>
+`AsyncGenerator`\<[`MediaItem`](./Vonage-Media.md), `undefined`\>
 
-An asynchronous generator that yields [MediaItem](./Vonage%20Media.md) objects.
+An asynchronous generator that yields [MediaItem](./Vonage-Media.md) objects.
 
 ###### Examples
 
@@ -287,7 +287,7 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 
 ###### Source
 
-[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/media.ts#L61)
+[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/media.ts#L61)
 
 ##### sendDeleteRequest()
 
@@ -524,7 +524,7 @@ Updates the information of a specific media item based on the provided data.
 
 ###### Parameters
 
-• **media**: [`MediaItem`](./Vonage%20Media.md)
+• **media**: [`MediaItem`](./Vonage-Media.md)
 
 The updated media item data.
 
@@ -547,7 +547,7 @@ await mediaClient.updateMediaItem(media);
 
 ###### Source
 
-[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/media.ts#L144)
+[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/media.ts#L144)
 
 ## Type Aliases
 
@@ -692,7 +692,7 @@ An optional title for the media file.
 
 #### Source
 
-[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/types/mediaItem.ts#L4)
+[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/types/mediaItem.ts#L4)
 
 ***
 
@@ -801,7 +801,7 @@ The amount of records returned in this response.
 
 #### Source
 
-[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 ***
 
@@ -935,7 +935,7 @@ The number of times the file has been downloaded.
 
 #### Source
 
-[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 ***
 
@@ -991,4 +991,4 @@ Retrieve results created on or after this timestamp.
 
 #### Source
 
-[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/media/lib/types/mediaParameters.ts#L4)
+[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/media/lib/types/mediaParameters.ts#L4)

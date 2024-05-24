@@ -69,7 +69,7 @@ Optional configuration settings for the client.
 
 ###### Returns
 
-[`Accounts`](./Vonage%20Accounts.md)
+[`Accounts`](./Vonage-Accounts.md)
 
 ###### Inherited from
 
@@ -113,7 +113,7 @@ protected authType: AuthenticationType = AuthenticationType.QUERY_KEY_SECRET;
 
 ###### Source
 
-[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/accounts.ts#L44)
+[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/accounts.ts#L44)
 
 ##### config
 
@@ -187,7 +187,7 @@ Retrieves the current balance of the Vonage API account.
 
 ###### Returns
 
-`Promise`\<[`GetBalanceResponse`](./Vonage%20Accounts.md)\>
+`Promise`\<[`GetBalanceResponse`](./Vonage-Accounts.md)\>
 
 The current balance of the account in EUR.
 
@@ -206,7 +206,7 @@ console.log(`Auto-reload is ${balance.autoReload ? 'enabled' : 'disabled'}`);
 
 ###### Source
 
-[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/accounts.ts#L58)
+[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/accounts.ts#L58)
 
 ##### parseResponse()
 
@@ -606,7 +606,7 @@ The transaction reference for the balance addition and auto-reload activation.
 
 ###### Returns
 
-`Promise`\<[`TopUpBalanceResponse`](./Vonage%20Accounts.md)\>
+`Promise`\<[`TopUpBalanceResponse`](./Vonage-Accounts.md)\>
 
 Response indicating the success of the operation.
 
@@ -628,7 +628,7 @@ if (response['error-code'] === '200') {
 
 ###### Source
 
-[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/accounts.ts#L83)
+[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/accounts.ts#L83)
 
 ##### updateAccountCallbacks()
 
@@ -642,13 +642,13 @@ Updates the default webhook URLs associated with the account for:
 
 ###### Parameters
 
-• **callbacks**: [`AccountCallbacks`](./Vonage%20Accounts.md)
+• **callbacks**: [`AccountCallbacks`](./Vonage-Accounts.md)
 
 The new callback URLs for the account.
 
 ###### Returns
 
-`Promise`\<[`AccountUpdateResponse`](./Vonage%20Accounts.md)\>
+`Promise`\<[`AccountUpdateResponse`](./Vonage-Accounts.md)\>
 
 Details of the updated or current settings.
 
@@ -673,7 +673,7 @@ for (const [key, value] of Object.entries(response)) {
 
 ###### Source
 
-[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/accounts.ts#L112)
+[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/accounts.ts#L112)
 
 ***
 
@@ -726,7 +726,7 @@ Optional configuration settings for the client.
 
 ###### Returns
 
-[`Secrets`](./Vonage%20Accounts.md)
+[`Secrets`](./Vonage-Accounts.md)
 
 ###### Inherited from
 
@@ -768,7 +768,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/secrets.ts#L26)
+[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/secrets.ts#L26)
 
 ##### config
 
@@ -857,7 +857,7 @@ The new secret. It must follow the provided rules:
 
 ###### Returns
 
-`Promise`\<[`APISecretResponse`](./Vonage%20Accounts.md)\>
+`Promise`\<[`APISecretResponse`](./Vonage-Accounts.md)\>
 
 A promise that resolves to an object representing the created API secret.
 
@@ -874,7 +874,7 @@ console.log(`Created secret with ID ${id}`);
 
 ###### Source
 
-[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/secrets.ts#L49)
+[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/secrets.ts#L49)
 
 ##### deleteSecret()
 
@@ -908,7 +908,7 @@ await secretClient.deleteSecret('my-api-key', 'my-secret-id');
 
 ###### Source
 
-[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/secrets.ts#L70)
+[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/secrets.ts#L70)
 
 ##### getSecret()
 
@@ -930,7 +930,7 @@ The ID of the API secret to retrieve.
 
 ###### Returns
 
-`Promise`\<[`APISecretResponse`](./Vonage%20Accounts.md)\>
+`Promise`\<[`APISecretResponse`](./Vonage-Accounts.md)\>
 
 A promise that resolves to an object representing the API secret.
 
@@ -943,7 +943,7 @@ console.log(`Secret with ID ${id} has been retrieved`);
 
 ###### Source
 
-[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/secrets.ts#L88)
+[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/secrets.ts#L88)
 
 ##### listSecrets()
 
@@ -961,7 +961,7 @@ The API key for which to list secrets.
 
 ###### Returns
 
-`Promise`\<[`ListAPISecretsResponse`](./Vonage%20Accounts.md)\>
+`Promise`\<[`ListAPISecretsResponse`](./Vonage-Accounts.md)\>
 
 A promise that resolves to an object containing a list of API secrets.
 
@@ -977,7 +977,7 @@ for (const secret of response._embedded.secrets) {
 
 ###### Source
 
-[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/secrets.ts#L112)
+[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/secrets.ts#L112)
 
 ##### parseResponse()
 
@@ -1400,7 +1400,7 @@ The unique identifier for the API secret.
 
 #### Source
 
-[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
+[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
 
 ***
 
@@ -1443,7 +1443,7 @@ Send an empty string to unset this value.
 
 #### Source
 
-[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/types/AccountCallbacks.ts#L4)
+[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/types/AccountCallbacks.ts#L4)
 
 ***
 
@@ -1503,7 +1503,7 @@ The current or updated inbound message webhook URI.
 
 #### Source
 
-[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
+[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
 
 ***
 
@@ -1535,7 +1535,7 @@ The current balance value.
 
 #### Source
 
-[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
+[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
 
 ***
 
@@ -1575,11 +1575,11 @@ An array of API secrets.
 
 ###### See
 
-[APISecretResponse](./Vonage%20Accounts.md)
+[APISecretResponse](./Vonage-Accounts.md)
 
 #### Source
 
-[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
+[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
 
 ***
 
@@ -1620,4 +1620,4 @@ A descriptive label for the error code.
 
 #### Source
 
-[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)
+[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)

@@ -106,7 +106,7 @@ Optional configuration settings for the client.
 
 ###### Returns
 
-[`Audit`](./Vonage%20Audit.md)
+[`Audit`](./Vonage-Audit.md)
 
 ###### Inherited from
 
@@ -126,7 +126,7 @@ protected BASE_PATH: string = 'beta';
 
 ###### Source
 
-[audit/lib/audit.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/audit.ts#L30)
+[audit/lib/audit.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/audit.ts#L30)
 
 ##### auth
 
@@ -158,7 +158,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[audit/lib/audit.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/audit.ts#L33)
+[audit/lib/audit.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/audit.ts#L33)
 
 ##### config
 
@@ -238,7 +238,7 @@ The ID of the audit event to retrieve.
 
 ###### Returns
 
-`Promise`\<[`AuditEvent`](./Vonage%20Audit.md)\>
+`Promise`\<[`AuditEvent`](./Vonage-Audit.md)\>
 
 A promise that resolves to the retrieved audit event.
 
@@ -253,7 +253,7 @@ console.log(auditEvent.id);
 
 ###### Source
 
-[audit/lib/audit.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/audit.ts#L105)
+[audit/lib/audit.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/audit.ts#L105)
 
 ##### getEvents()
 
@@ -265,13 +265,13 @@ Retrieves a list of audit events based on specified parameters.
 
 ###### Parameters
 
-• **params**: [`AuditParams`](./Vonage%20Audit.md)
+• **params**: [`AuditParams`](./Vonage-Audit.md)
 
 The query parameters for filtering audit events.
 
 ###### Returns
 
-`AsyncGenerator`\<[`AuditEvent`](./Vonage%20Audit.md), `void`, `undefined`\>
+`AsyncGenerator`\<[`AuditEvent`](./Vonage-Audit.md), `void`, `undefined`\>
 
 An async generator that yields audit events.
 
@@ -305,7 +305,7 @@ for await (const event of auditEvents) {
 
 ###### Source
 
-[audit/lib/audit.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/audit.ts#L68)
+[audit/lib/audit.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/audit.ts#L68)
 
 ##### parseResponse()
 
@@ -782,7 +782,7 @@ The ID of the user that the audit event is associated with.
 
 #### Source
 
-[audit/lib/types/auditEvent.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/types/auditEvent.ts#L5)
+[audit/lib/types/auditEvent.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/types/auditEvent.ts#L5)
 
 ***
 
@@ -833,7 +833,7 @@ Information about the pagination and page details.
 
 #### Source
 
-[audit/lib/types/auditEventListResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/types/auditEventListResponse.ts#L12)
+[audit/lib/types/auditEventListResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/types/auditEventListResponse.ts#L12)
 
 ***
 
@@ -881,7 +881,7 @@ The total number of pages available.
 
 #### Source
 
-[audit/lib/types/auditEventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/types/auditEventPage.ts#L4)
+[audit/lib/types/auditEventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/types/auditEventPage.ts#L4)
 
 ***
 
@@ -958,7 +958,7 @@ The ID of the user that the audit event is associated with.
 
 #### Source
 
-[audit/lib/types/auditEventResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/types/auditEventResponse.ts#L11)
+[audit/lib/types/auditEventResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/types/auditEventResponse.ts#L11)
 
 ***
 
@@ -1022,7 +1022,7 @@ The number of items per page.
 
 #### Source
 
-[audit/lib/types/auditParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/types/auditParams.ts#L6)
+[audit/lib/types/auditParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/types/auditParams.ts#L6)
 
 ***
 
@@ -1042,4 +1042,4 @@ this is not used
 
 #### Source
 
-[audit/lib/types/auditResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/audit/lib/types/auditResponse.ts#L6)
+[audit/lib/types/auditResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/audit/lib/types/auditResponse.ts#L6)

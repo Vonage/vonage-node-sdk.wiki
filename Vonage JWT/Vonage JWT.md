@@ -143,7 +143,7 @@ Optional configuration settings for the client.
 
 ###### Returns
 
-[`NumberInsights`](./Vonage%20JWT.md)
+[`NumberInsights`](./Vonage-JWT.md)
 
 ###### Inherited from
 
@@ -263,13 +263,13 @@ Perform an advanced number lookup operation.
 
 The phone number to perform the lookup for.
 
-• **options?**: [`AdvancedLookupOptions`](./Vonage%20JWT.md)
+• **options?**: [`AdvancedLookupOptions`](./Vonage-JWT.md)
 
 Additional options for the lookup.
 
 ###### Returns
 
-`Promise`\<[`AdvancedResponse`](./Vonage%20JWT.md)\>
+`Promise`\<[`AdvancedResponse`](./Vonage-JWT.md)\>
 
 A promise that resolves to the advanced lookup response.
 
@@ -282,7 +282,7 @@ console.log(`Ths number is ${lookup.valid_number}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/number-insights.ts#L54)
+[number-insights/lib/number-insights.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/number-insights.ts#L54)
 
 ##### asyncAdvancedLookup()
 
@@ -305,13 +305,13 @@ The phone number to perform the lookup for.
 
 The callback URL for receiving the async lookup response.
 
-• **options**: [`StandardLookupOptions`](./Vonage%20JWT.md)
+• **options**: [`StandardLookupOptions`](./Vonage-JWT.md)
 
 Additional options for the lookup.
 
 ###### Returns
 
-`Promise`\<[`AsyncAdvancedResponse`](./Vonage%20JWT.md)\>
+`Promise`\<[`AsyncAdvancedResponse`](./Vonage-JWT.md)\>
 
 A promise that resolves to the async advanced lookup response.
 
@@ -337,7 +337,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/number-insights.ts#L94)
+[number-insights/lib/number-insights.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/number-insights.ts#L94)
 
 ##### basicLookup()
 
@@ -353,13 +353,13 @@ Perform a basic number lookup operation.
 
 The phone number to perform the lookup for.
 
-• **options?**: [`BasicLookupOptions`](./Vonage%20JWT.md)
+• **options?**: [`BasicLookupOptions`](./Vonage-JWT.md)
 
 Additional options for the lookup.
 
 ###### Returns
 
-`Promise`\<[`BasicResponse`](./Vonage%20JWT.md)\>
+`Promise`\<[`BasicResponse`](./Vonage-JWT.md)\>
 
 A promise that resolves to the basic lookup response.
 
@@ -383,7 +383,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:132](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/number-insights.ts#L132)
+[number-insights/lib/number-insights.ts:132](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/number-insights.ts#L132)
 
 ##### parseResponse()
 
@@ -780,13 +780,13 @@ Perform a standard number lookup operation.
 
 The phone number to perform the lookup for.
 
-• **options?**: [`StandardLookupOptions`](./Vonage%20JWT.md)
+• **options?**: [`StandardLookupOptions`](./Vonage-JWT.md)
 
 Additional options for the lookup.
 
 ###### Returns
 
-`Promise`\<[`StandardResponse`](./Vonage%20JWT.md)\>
+`Promise`\<[`StandardResponse`](./Vonage-JWT.md)\>
 
 A promise that resolves to the standard lookup response.
 
@@ -810,7 +810,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:169](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/number-insights.ts#L169)
+[number-insights/lib/number-insights.ts:169](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/number-insights.ts#L169)
 
 ## Type Aliases
 
@@ -835,7 +835,7 @@ If `true`, real-time data is included; otherwise, it's not included.
 
 #### Source
 
-[number-insights/lib/types/AdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/AdvancedLookupOptions.ts#L6)
+[number-insights/lib/types/AdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/AdvancedLookupOptions.ts#L6)
 
 ***
 
@@ -904,7 +904,7 @@ The validity status of the phone number, represented by a `ValidNumber` enum val
 
 #### Source
 
-[number-insights/lib/types/Responses/AdvancedResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/Responses/AdvancedResponse.ts#L18)
+[number-insights/lib/types/Responses/AdvancedResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/Responses/AdvancedResponse.ts#L18)
 
 ***
 
@@ -928,7 +928,7 @@ The callback URL to which the lookup response will be sent asynchronously.
 
 #### Source
 
-[number-insights/lib/types/AsyncAdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/AsyncAdvancedLookupOptions.ts#L6)
+[number-insights/lib/types/AsyncAdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/AsyncAdvancedLookupOptions.ts#L6)
 
 ***
 
@@ -998,7 +998,7 @@ The status code of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/AsyncAdvancedResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/Responses/AsyncAdvancedResponse.ts#L9)
+[number-insights/lib/types/Responses/AsyncAdvancedResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/Responses/AsyncAdvancedResponse.ts#L9)
 
 ***
 
@@ -1022,7 +1022,7 @@ The two-character country code for the phone number's country.
 
 #### Source
 
-[number-insights/lib/types/BasicLookupOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/BasicLookupOptions.ts#L4)
+[number-insights/lib/types/BasicLookupOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/BasicLookupOptions.ts#L4)
 
 ***
 
@@ -1115,7 +1115,7 @@ The status message of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/BasicResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/Responses/BasicResponse.ts#L8)
+[number-insights/lib/types/Responses/BasicResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/Responses/BasicResponse.ts#L8)
 
 ***
 
@@ -1168,7 +1168,7 @@ The caller's last name.
 
 #### Source
 
-[number-insights/lib/types/Responses/CallerIdentityResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/Responses/CallerIdentityResponse.ts#L10)
+[number-insights/lib/types/Responses/CallerIdentityResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/Responses/CallerIdentityResponse.ts#L10)
 
 ***
 
@@ -1221,7 +1221,7 @@ The type of network associated with the carrier.
 
 #### Source
 
-[number-insights/lib/types/Responses/CarrierInforResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/Responses/CarrierInforResponse.ts#L10)
+[number-insights/lib/types/Responses/CarrierInforResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/Responses/CarrierInforResponse.ts#L10)
 
 ***
 
@@ -1240,7 +1240,7 @@ This extends the `VetchResponse<T>` interface.
 
 #### Source
 
-[number-insights/lib/types/NumberInsightsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/NumberInsightsResponse.ts#L7)
+[number-insights/lib/types/NumberInsightsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/NumberInsightsResponse.ts#L7)
 
 ***
 
@@ -1273,7 +1273,7 @@ handset_status: string;
 
 #### Source
 
-[number-insights/lib/types/Responses/RealTimeDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/Responses/RealTimeDataResponse.ts#L8)
+[number-insights/lib/types/Responses/RealTimeDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/Responses/RealTimeDataResponse.ts#L8)
 
 ***
 
@@ -1318,7 +1318,7 @@ status: string;
 
 #### Source
 
-[number-insights/lib/types/Responses/RoamingDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/Responses/RoamingDataResponse.ts#L8)
+[number-insights/lib/types/Responses/RoamingDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/Responses/RoamingDataResponse.ts#L8)
 
 ***
 
@@ -1343,7 +1343,7 @@ If `true`, CNAME information is included; otherwise, it's not included.
 
 #### Source
 
-[number-insights/lib/types/StandardLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/StandardLookupOptions.ts#L6)
+[number-insights/lib/types/StandardLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/StandardLookupOptions.ts#L6)
 
 ***
 
@@ -1525,4 +1525,4 @@ The status message of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/StandardResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/number-insights/lib/types/Responses/StandardResponse.ts#L14)
+[number-insights/lib/types/Responses/StandardResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/number-insights/lib/types/Responses/StandardResponse.ts#L14)

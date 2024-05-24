@@ -80,7 +80,7 @@ Optional configuration settings for the client.
 
 ###### Returns
 
-[`Pricing`](./Vonage%20Pricing.md)
+[`Pricing`](./Vonage-Pricing.md)
 
 ###### Inherited from
 
@@ -122,7 +122,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[pricing/lib/pricing.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/pricing.ts#L40)
+[pricing/lib/pricing.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/pricing.ts#L40)
 
 ##### config
 
@@ -196,13 +196,13 @@ Retrieves pricing information for all countries and a specific service type.
 
 ###### Parameters
 
-• **type**: [`ServiceType`](./Vonage%20Pricing.md)
+• **type**: [`ServiceType`](./Vonage-Pricing.md)
 
 The service type.
 
 ###### Returns
 
-`Promise`\<[`OutboundAllCountriesPricingResponse`](./Vonage%20Pricing.md)\>
+`Promise`\<[`OutboundAllCountriesPricingResponse`](./Vonage-Pricing.md)\>
 
 - Pricing information for all countries.
 
@@ -219,7 +219,7 @@ for (const country in pricing.countries) {
 
 ###### Source
 
-[pricing/lib/pricing.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/pricing.ts#L82)
+[pricing/lib/pricing.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/pricing.ts#L82)
 
 ##### listCountryPricing()
 
@@ -231,7 +231,7 @@ Retrieves pricing information for a specific country and service type.
 
 ###### Parameters
 
-• **type**: [`ServiceType`](./Vonage%20Pricing.md)
+• **type**: [`ServiceType`](./Vonage-Pricing.md)
 
 The service type.
 
@@ -241,7 +241,7 @@ The country for which pricing information is requested.
 
 ###### Returns
 
-`Promise`\<[`OutboundCountryPricingResponse`](./Vonage%20Pricing.md)\>
+`Promise`\<[`OutboundCountryPricingResponse`](./Vonage-Pricing.md)\>
 
 - Pricing information for the specified country.
 
@@ -256,7 +256,7 @@ console.log(`The current price for Great Britian is ${pricing.defaultPrice}`);
 
 ###### Source
 
-[pricing/lib/pricing.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/pricing.ts#L57)
+[pricing/lib/pricing.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/pricing.ts#L57)
 
 ##### listPrefixPricing()
 
@@ -268,7 +268,7 @@ Retrieves pricing information for a specific prefix and service type.
 
 ###### Parameters
 
-• **type**: [`ServiceType`](./Vonage%20Pricing.md)
+• **type**: [`ServiceType`](./Vonage-Pricing.md)
 
 The service type.
 
@@ -278,7 +278,7 @@ The prefix for which pricing information is requested.
 
 ###### Returns
 
-`Promise`\<[`OutboundAllCountriesPricingResponse`](./Vonage%20Pricing.md)\>
+`Promise`\<[`OutboundAllCountriesPricingResponse`](./Vonage-Pricing.md)\>
 
 - Pricing information for the specified prefix.
 
@@ -293,7 +293,7 @@ console.log(`The current price for Great Britian is ${pricing.defaultPrice}`);
 
 ###### Source
 
-[pricing/lib/pricing.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/pricing.ts#L105)
+[pricing/lib/pricing.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/pricing.ts#L105)
 
 ##### parseResponse()
 
@@ -746,7 +746,7 @@ The type of network
 
 #### Source
 
-[pricing/lib/types/Network.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/types/Network.ts#L4)
+[pricing/lib/types/Network.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/types/Network.ts#L4)
 
 ***
 
@@ -778,7 +778,7 @@ An array of objects containing pricing information for individual countries.
 
 #### Source
 
-[pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts#L6)
+[pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts#L6)
 
 ***
 
@@ -850,7 +850,7 @@ An array of network objects representing different networks in this country.
 
 #### Source
 
-[pricing/lib/types/Response/OutboundCountryPricingResponse.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/types/Response/OutboundCountryPricingResponse.ts#L5)
+[pricing/lib/types/Response/OutboundCountryPricingResponse.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/types/Response/OutboundCountryPricingResponse.ts#L5)
 
 ***
 
@@ -874,7 +874,7 @@ An optional authentication interface.
 
 #### Source
 
-[pricing/lib/types/PricingClassParameters.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/types/PricingClassParameters.ts#L7)
+[pricing/lib/types/PricingClassParameters.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/types/PricingClassParameters.ts#L7)
 
 ***
 
@@ -890,4 +890,4 @@ type PricingResponse<T>: VetchResponse<T>;
 
 #### Source
 
-[pricing/lib/types/PricingResponse.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/pricing/lib/types/PricingResponse.ts#L3)
+[pricing/lib/types/PricingResponse.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/pricing/lib/types/PricingResponse.ts#L3)

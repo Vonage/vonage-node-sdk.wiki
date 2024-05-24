@@ -55,7 +55,7 @@ Optional configuration settings for the client.
 
 ###### Returns
 
-[`Users`](./Vonage%20Users.md)
+[`Users`](./Vonage-Users.md)
 
 ###### Inherited from
 
@@ -97,7 +97,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/user.ts#L94)
+[users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/user.ts#L94)
 
 ##### config
 
@@ -171,13 +171,13 @@ Creates a new user with the provided user data.
 
 ###### Parameters
 
-• **user**: [`UserType`](./Vonage%20Users.md)
+• **user**: [`UserType`](./Vonage-Users.md)
 
 The user data to create a new user.
 
 ###### Returns
 
-`Promise`\<[`UserType`](./Vonage%20Users.md)\>
+`Promise`\<[`UserType`](./Vonage-Users.md)\>
 
 A Promise that resolves to the newly created user.
 
@@ -187,7 +187,7 @@ If there is an issue with the request or response.
 
 ###### Source
 
-[users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/user.ts#L152)
+[users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/user.ts#L152)
 
 ##### deleteUser()
 
@@ -215,7 +215,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/user.ts#L199)
+[users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/user.ts#L199)
 
 ##### getUser()
 
@@ -233,7 +233,7 @@ The unique identifier of the user to retrieve.
 
 ###### Returns
 
-`Promise`\<[`UserType`](./Vonage%20Users.md)\>
+`Promise`\<[`UserType`](./Vonage-Users.md)\>
 
 A Promise that resolves to the user information for the specified user ID.
 
@@ -243,7 +243,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/user.ts#L168)
+[users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/user.ts#L168)
 
 ##### getUserPage()
 
@@ -255,13 +255,13 @@ Retrieves a page of users based on the provided parameters, such as pagination a
 
 ###### Parameters
 
-• **params?**: [`UserListParameters`](./Vonage%20Users.md)= `{}`
+• **params?**: [`UserListParameters`](./Vonage-Users.md)= `{}`
 
 Optional parameters to filter and paginate the list of users.
 
 ###### Returns
 
-`Promise`\<[`UserPageResponse`](./Vonage%20Users.md)\>
+`Promise`\<[`UserPageResponse`](./Vonage-Users.md)\>
 
 A Promise that resolves to a UserPageResponse object containing the user page data.
 
@@ -271,7 +271,7 @@ If there is an issue with the request or response.
 
 ###### Source
 
-[users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/user.ts#L134)
+[users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/user.ts#L134)
 
 ##### listAllUsers()
 
@@ -283,19 +283,19 @@ Retrieves a list of users, optionally paginated, based on the provided parameter
 
 ###### Parameters
 
-• **params**: [`UserListParameters`](./Vonage%20Users.md)= `{}`
+• **params**: [`UserListParameters`](./Vonage-Users.md)= `{}`
 
 Optional parameters to filter and paginate the list of users.
 
 ###### Returns
 
-`AsyncGenerator`\<[`UserType`](./Vonage%20Users.md), `undefined`\>
+`AsyncGenerator`\<[`UserType`](./Vonage-Users.md), `undefined`\>
 
 An async generator that yields user objects.
 
 ###### Source
 
-[users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/user.ts#L102)
+[users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/user.ts#L102)
 
 ##### parseResponse()
 
@@ -688,13 +688,13 @@ Updates the user information for the specified user.
 
 ###### Parameters
 
-• **user**: [`UserType`](./Vonage%20Users.md)
+• **user**: [`UserType`](./Vonage-Users.md)
 
 The user object containing the updated information.
 
 ###### Returns
 
-`Promise`\<[`UserType`](./Vonage%20Users.md)\>
+`Promise`\<[`UserType`](./Vonage-Users.md)\>
 
 A Promise that resolves to the updated user information.
 
@@ -704,7 +704,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/user.ts#L183)
+[users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/user.ts#L183)
 
 ## Type Aliases
 
@@ -728,7 +728,7 @@ The unique ID associated with the Messenger channel.
 
 #### Source
 
-[users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/messengerChannel.ts#L4)
+[users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/messengerChannel.ts#L4)
 
 ***
 
@@ -752,7 +752,7 @@ The phone number associated with the MMS channel.
 
 #### Source
 
-[users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/mmsChannel.ts#L4)
+[users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/mmsChannel.ts#L4)
 
 ***
 
@@ -776,7 +776,7 @@ The phone number associated with the PSTN channel.
 
 #### Source
 
-[users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/pstnChannel.ts#L4)
+[users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/pstnChannel.ts#L4)
 
 ***
 
@@ -816,7 +816,7 @@ The username for authentication with the SIP channel.
 
 #### Source
 
-[users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/sipChannel.ts#L4)
+[users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/sipChannel.ts#L4)
 
 ***
 
@@ -840,7 +840,7 @@ The phone number associated with the SMS channel.
 
 #### Source
 
-[users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/smsChannel.ts#L4)
+[users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/smsChannel.ts#L4)
 
 ***
 
@@ -869,7 +869,7 @@ An array of WebSocket channel requests.
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/requests/userRequest.ts#L27)
+[users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/requests/userRequest.ts#L27)
 
 ***
 
@@ -920,7 +920,7 @@ Example: 10
 
 #### Source
 
-[users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/parameters/userListParameters.ts#L6)
+[users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/parameters/userListParameters.ts#L6)
 
 ***
 
@@ -963,7 +963,7 @@ The number of records returned in this response.
 
 #### Source
 
-[users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/responses/userPageResponse.ts#L11)
+[users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/responses/userPageResponse.ts#L11)
 
 ***
 
@@ -996,7 +996,7 @@ Data here will not have their properties transformed
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/requests/userRequest.ts#L11)
+[users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/requests/userRequest.ts#L11)
 
 ***
 
@@ -1041,7 +1041,7 @@ User properties including custom data.
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/requests/userRequest.ts#L41)
+[users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/requests/userRequest.ts#L41)
 
 ***
 
@@ -1060,7 +1060,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Source
 
-[users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/responses/userResponse.ts#L11)
+[users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/responses/userResponse.ts#L11)
 
 ***
 
@@ -1204,7 +1204,7 @@ Custom key-value pairs for user data.
 
 #### Source
 
-[users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/userType.ts#L14)
+[users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/userType.ts#L14)
 
 ***
 
@@ -1228,7 +1228,7 @@ The extension associated with the VBC channel.
 
 #### Source
 
-[users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/vbcChannel.ts#L4)
+[users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/vbcChannel.ts#L4)
 
 ***
 
@@ -1252,7 +1252,7 @@ The phone number associated with the Viber channel.
 
 #### Source
 
-[users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/viberChannel.ts#L4)
+[users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/viberChannel.ts#L4)
 
 ***
 
@@ -1281,7 +1281,7 @@ The content type associated with the WebSocket channel.
 
 #### Source
 
-[users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
+[users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
 
 ***
 
@@ -1310,7 +1310,7 @@ The content type associated with the WebSocket channel.
 
 #### Source
 
-[users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
+[users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
 
 ***
 
@@ -1350,7 +1350,7 @@ The WebSocket URI for the channel.
 
 #### Source
 
-[users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/websocketChannel.ts#L4)
+[users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/websocketChannel.ts#L4)
 
 ***
 
@@ -1374,4 +1374,4 @@ The phone number associated with the WhatsApp channel.
 
 #### Source
 
-[users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/e2cdc0b9f3ff73cef2c528fbcf3899af472cfda5/packages/users/lib/types/whatsappChannel.ts#L4)
+[users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/44781131ea606f2a7967a5a12ac5921c4cab458f/packages/users/lib/types/whatsappChannel.ts#L4)
