@@ -412,7 +412,7 @@ The URL of the ringback tone audio file.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:104](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L104)
+[voice/lib/classes/NCCO/Connect.ts:104](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L104)
 
 #### Properties
 
@@ -430,7 +430,7 @@ The action type, which is always 'connect'.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L15)
+[voice/lib/classes/NCCO/Connect.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L15)
 
 ##### endpoint
 
@@ -451,7 +451,7 @@ representing the endpoints to connect to in the call.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L23)
+[voice/lib/classes/NCCO/Connect.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L23)
 
 ##### eventMethod?
 
@@ -471,7 +471,7 @@ The HTTP method used for event callbacks.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L80)
+[voice/lib/classes/NCCO/Connect.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L80)
 
 ##### eventType?
 
@@ -491,7 +491,7 @@ The event type for call progress events.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L45)
+[voice/lib/classes/NCCO/Connect.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L45)
 
 ##### eventUrl?
 
@@ -511,7 +511,7 @@ An array of event URLs.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L73)
+[voice/lib/classes/NCCO/Connect.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L73)
 
 ##### from?
 
@@ -531,7 +531,7 @@ The caller's phone number to display as the caller ID.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L30)
+[voice/lib/classes/NCCO/Connect.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L30)
 
 ##### limit?
 
@@ -551,7 +551,7 @@ The maximum number of concurrent calls.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L59)
+[voice/lib/classes/NCCO/Connect.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L59)
 
 ##### machineDetection?
 
@@ -571,7 +571,7 @@ The behavior when voicemail is detected.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L66)
+[voice/lib/classes/NCCO/Connect.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L66)
 
 ##### randomFromNumber?
 
@@ -592,7 +592,7 @@ Set to true to use a random phone number as the caller ID.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L38)
+[voice/lib/classes/NCCO/Connect.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L38)
 
 ##### ringbackTone?
 
@@ -612,7 +612,7 @@ The URL of the ringback tone audio file.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:87](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L87)
+[voice/lib/classes/NCCO/Connect.ts:87](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L87)
 
 ##### timeout?
 
@@ -632,7 +632,7 @@ The timeout value in seconds.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L52)
+[voice/lib/classes/NCCO/Connect.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L52)
 
 #### Methods
 
@@ -656,7 +656,7 @@ Serialize the Connect action to a Nexmo Call Control Object (NCCO) format.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Connect.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Connect.ts#L152)
+[voice/lib/classes/NCCO/Connect.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Connect.ts#L152)
 
 ***
 
@@ -727,7 +727,7 @@ Set to true to mute all participants in the conversation.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L82)
+[voice/lib/classes/NCCO/Conversation.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L82)
 
 #### Properties
 
@@ -745,7 +745,7 @@ The action type, which is always 'conversation'.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L12)
+[voice/lib/classes/NCCO/Conversation.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L12)
 
 ##### canHear?
 
@@ -765,7 +765,7 @@ An array of participant IDs who can hear in the conversation.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L61)
+[voice/lib/classes/NCCO/Conversation.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L61)
 
 ##### canSpeak?
 
@@ -785,7 +785,7 @@ An array of participant IDs who can speak in the conversation.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L54)
+[voice/lib/classes/NCCO/Conversation.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L54)
 
 ##### endOnExit?
 
@@ -805,7 +805,7 @@ Set to true to end the conversation on last participant exit.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L40)
+[voice/lib/classes/NCCO/Conversation.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L40)
 
 ##### musicOnHoldUrl?
 
@@ -825,7 +825,7 @@ An array of music on hold URLs.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L26)
+[voice/lib/classes/NCCO/Conversation.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L26)
 
 ##### mute?
 
@@ -845,7 +845,7 @@ Set to true to mute all participants in the conversation.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L68)
+[voice/lib/classes/NCCO/Conversation.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L68)
 
 ##### name
 
@@ -865,7 +865,7 @@ The name of the conversation.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L19)
+[voice/lib/classes/NCCO/Conversation.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L19)
 
 ##### record?
 
@@ -885,7 +885,7 @@ Set to true to record the conversation.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L47)
+[voice/lib/classes/NCCO/Conversation.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L47)
 
 ##### startOnEnter?
 
@@ -905,7 +905,7 @@ Set to true to start the conversation on participant enter.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L33)
+[voice/lib/classes/NCCO/Conversation.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L33)
 
 #### Methods
 
@@ -929,7 +929,7 @@ Serialize the Conversation action to a Nexmo Call Control Object (NCCO) format.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Conversation.ts:122](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Conversation.ts#L122)
+[voice/lib/classes/NCCO/Conversation.ts:122](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Conversation.ts#L122)
 
 ***
 
@@ -980,7 +980,7 @@ The HTTP method used to send events.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Input.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Input.ts#L49)
+[voice/lib/classes/NCCO/Input.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Input.ts#L49)
 
 #### Properties
 
@@ -998,7 +998,7 @@ The action type, which is always 'input'.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Input.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Input.ts#L14)
+[voice/lib/classes/NCCO/Input.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Input.ts#L14)
 
 ##### dtmf?
 
@@ -1014,7 +1014,7 @@ DTMF input settings.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Input.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Input.ts#L24)
+[voice/lib/classes/NCCO/Input.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Input.ts#L24)
 
 ##### eventMethod?
 
@@ -1030,7 +1030,7 @@ The HTTP method used to send events (e.g., 'POST' or 'GET').
 
 ###### Source
 
-[voice/lib/classes/NCCO/Input.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Input.ts#L39)
+[voice/lib/classes/NCCO/Input.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Input.ts#L39)
 
 ##### eventUrl?
 
@@ -1046,7 +1046,7 @@ An array of URLs to send events to asynchronously.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Input.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Input.ts#L34)
+[voice/lib/classes/NCCO/Input.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Input.ts#L34)
 
 ##### speech?
 
@@ -1062,7 +1062,7 @@ Speech input settings.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Input.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Input.ts#L29)
+[voice/lib/classes/NCCO/Input.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Input.ts#L29)
 
 ##### type
 
@@ -1078,7 +1078,7 @@ An array of input types ('dtmf' and/or 'speech').
 
 ###### Source
 
-[voice/lib/classes/NCCO/Input.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Input.ts#L19)
+[voice/lib/classes/NCCO/Input.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Input.ts#L19)
 
 #### Methods
 
@@ -1102,7 +1102,7 @@ Serialize the Input action to a Nexmo Call Control Object (NCCO) format.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Input.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Input.ts#L85)
+[voice/lib/classes/NCCO/Input.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Input.ts#L85)
 
 ***
 
@@ -1132,7 +1132,7 @@ protected actions: NCCOAction[] = [];
 
 ###### Source
 
-[voice/lib/classes/NCCO/NCCOBuilder.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L8)
+[voice/lib/classes/NCCO/NCCOBuilder.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L8)
 
 #### Methods
 
@@ -1158,7 +1158,7 @@ The action to add to the NCCO.
 
 ###### Source
 
-[voice/lib/classes/NCCO/NCCOBuilder.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L16)
+[voice/lib/classes/NCCO/NCCOBuilder.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L16)
 
 ##### build()
 
@@ -1176,7 +1176,7 @@ Build the NCCO by serializing the added actions.
 
 ###### Source
 
-[voice/lib/classes/NCCO/NCCOBuilder.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L31)
+[voice/lib/classes/NCCO/NCCOBuilder.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L31)
 
 ***
 
@@ -1222,7 +1222,7 @@ The HTTP method for sending notification events (e.g., "POST").
 
 ###### Source
 
-[voice/lib/classes/NCCO/Notify.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Notify.ts#L23)
+[voice/lib/classes/NCCO/Notify.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Notify.ts#L23)
 
 #### Properties
 
@@ -1238,7 +1238,7 @@ action: NOTIFY = NCCOActions.NOTIFY;
 
 ###### Source
 
-[voice/lib/classes/NCCO/Notify.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Notify.ts#L9)
+[voice/lib/classes/NCCO/Notify.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Notify.ts#L9)
 
 ##### eventMethod?
 
@@ -1252,7 +1252,7 @@ optional eventMethod: string;
 
 ###### Source
 
-[voice/lib/classes/NCCO/Notify.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Notify.ts#L14)
+[voice/lib/classes/NCCO/Notify.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Notify.ts#L14)
 
 ##### eventUrl
 
@@ -1266,7 +1266,7 @@ eventUrl: string[];
 
 ###### Source
 
-[voice/lib/classes/NCCO/Notify.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Notify.ts#L13)
+[voice/lib/classes/NCCO/Notify.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Notify.ts#L13)
 
 ##### payload
 
@@ -1284,7 +1284,7 @@ payload: object;
 
 ###### Source
 
-[voice/lib/classes/NCCO/Notify.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Notify.ts#L10)
+[voice/lib/classes/NCCO/Notify.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Notify.ts#L10)
 
 #### Methods
 
@@ -1308,7 +1308,7 @@ Serialize the Notify action to an NCCO-compatible format.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Notify.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Notify.ts#L41)
+[voice/lib/classes/NCCO/Notify.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Notify.ts#L41)
 
 ***
 
@@ -1361,7 +1361,7 @@ The phone endpoint object representing the caller's information.
 
 ###### Source
 
-[voice/lib/classes/OutboundCallWithAnswerURL.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L38)
+[voice/lib/classes/OutboundCallWithAnswerURL.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L38)
 
 #### Properties
 
@@ -1379,7 +1379,7 @@ Use `answer_url` instead.
 
 ###### Source
 
-[voice/lib/classes/OutboundCallWithAnswerURL.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L29)
+[voice/lib/classes/OutboundCallWithAnswerURL.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L29)
 
 ##### ~~answer\_url~~
 
@@ -1391,7 +1391,7 @@ The list of answer URLs.
 
 ###### Source
 
-[voice/lib/classes/OutboundCallWithAnswerURL.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L22)
+[voice/lib/classes/OutboundCallWithAnswerURL.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L22)
 
 ##### ~~eventMethod?~~
 
@@ -1407,7 +1407,7 @@ The HTTP method to use for event notifications (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L39)
+[voice/lib/classes/OutboundCall.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L39)
 
 ##### ~~eventUrl?~~
 
@@ -1423,7 +1423,7 @@ The list of event URLs (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L34)
+[voice/lib/classes/OutboundCall.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L34)
 
 ##### ~~from?~~
 
@@ -1439,7 +1439,7 @@ The phone endpoint object representing the caller's information.
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L24)
+[voice/lib/classes/OutboundCall.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L24)
 
 ##### ~~lengthTimer?~~
 
@@ -1455,7 +1455,7 @@ The length timer for the call (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L49)
+[voice/lib/classes/OutboundCall.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L49)
 
 ##### ~~machineDetection?~~
 
@@ -1471,7 +1471,7 @@ The machine detection behavior (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L44)
+[voice/lib/classes/OutboundCall.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L44)
 
 ##### ~~randomFromNumber?~~
 
@@ -1487,7 +1487,7 @@ Indicates whether to use a random from number (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L29)
+[voice/lib/classes/OutboundCall.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L29)
 
 ##### ~~ringingTimer?~~
 
@@ -1503,7 +1503,7 @@ The ringing timer for the call (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L54)
+[voice/lib/classes/OutboundCall.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L54)
 
 ##### ~~to~~
 
@@ -1519,7 +1519,7 @@ The list of call endpoints to which the outbound call will be made.
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L19)
+[voice/lib/classes/OutboundCall.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L19)
 
 ***
 
@@ -1572,7 +1572,7 @@ The phone endpoint object representing the caller's information.
 
 ###### Source
 
-[voice/lib/classes/OutboundCallWithNCCO.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCallWithNCCO.ts#L30)
+[voice/lib/classes/OutboundCallWithNCCO.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCallWithNCCO.ts#L30)
 
 #### Properties
 
@@ -1590,7 +1590,7 @@ The HTTP method to use for event notifications (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L39)
+[voice/lib/classes/OutboundCall.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L39)
 
 ##### ~~eventUrl?~~
 
@@ -1606,7 +1606,7 @@ The list of event URLs (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L34)
+[voice/lib/classes/OutboundCall.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L34)
 
 ##### ~~from?~~
 
@@ -1622,7 +1622,7 @@ The phone endpoint object representing the caller's information.
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L24)
+[voice/lib/classes/OutboundCall.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L24)
 
 ##### ~~lengthTimer?~~
 
@@ -1638,7 +1638,7 @@ The length timer for the call (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L49)
+[voice/lib/classes/OutboundCall.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L49)
 
 ##### ~~machineDetection?~~
 
@@ -1654,7 +1654,7 @@ The machine detection behavior (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L44)
+[voice/lib/classes/OutboundCall.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L44)
 
 ##### ~~ncco~~
 
@@ -1666,7 +1666,7 @@ The list of NCCO actions.
 
 ###### Source
 
-[voice/lib/classes/OutboundCallWithNCCO.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCallWithNCCO.ts#L21)
+[voice/lib/classes/OutboundCallWithNCCO.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCallWithNCCO.ts#L21)
 
 ##### ~~randomFromNumber?~~
 
@@ -1682,7 +1682,7 @@ Indicates whether to use a random from number (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L29)
+[voice/lib/classes/OutboundCall.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L29)
 
 ##### ~~ringingTimer?~~
 
@@ -1698,7 +1698,7 @@ The ringing timer for the call (optional).
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L54)
+[voice/lib/classes/OutboundCall.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L54)
 
 ##### ~~to~~
 
@@ -1714,7 +1714,7 @@ The list of call endpoints to which the outbound call will be made.
 
 ###### Source
 
-[voice/lib/classes/OutboundCall.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/OutboundCall.ts#L19)
+[voice/lib/classes/OutboundCall.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/OutboundCall.ts#L19)
 
 ***
 
@@ -1789,7 +1789,7 @@ The HTTP method for sending recording events (e.g., "POST").
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L72)
+[voice/lib/classes/NCCO/Record.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L72)
 
 #### Properties
 
@@ -1807,7 +1807,7 @@ The action type for the Record action.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L12)
+[voice/lib/classes/NCCO/Record.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L12)
 
 ##### beepStart?
 
@@ -1823,7 +1823,7 @@ Whether to play a beep before recording starts.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L47)
+[voice/lib/classes/NCCO/Record.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L47)
 
 ##### eventMethod?
 
@@ -1839,7 +1839,7 @@ The HTTP method for sending recording events (e.g., "POST").
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L57)
+[voice/lib/classes/NCCO/Record.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L57)
 
 ##### eventUrl?
 
@@ -1855,7 +1855,7 @@ The URL where recording events will be sent.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L52)
+[voice/lib/classes/NCCO/Record.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L52)
 
 ##### format?
 
@@ -1871,7 +1871,7 @@ The recording format (e.g., "mp3", "wav").
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L17)
+[voice/lib/classes/NCCO/Record.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L17)
 
 ##### wrappedChannels?
 
@@ -1883,7 +1883,7 @@ The number of audio channels (1 to 32).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L27)
+[voice/lib/classes/NCCO/Record.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L27)
 
 ##### wrappedEndOnKey?
 
@@ -1895,7 +1895,7 @@ The DTMF key that ends the recording (e.g., "0", "*", "#").
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L37)
+[voice/lib/classes/NCCO/Record.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L37)
 
 ##### wrappedEndOnSilence?
 
@@ -1907,7 +1907,7 @@ The duration of silence (in seconds) to end the recording (3 to 10 seconds).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L32)
+[voice/lib/classes/NCCO/Record.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L32)
 
 ##### wrappedSplit?
 
@@ -1919,7 +1919,7 @@ The split type for recording (always "conversation").
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L22)
+[voice/lib/classes/NCCO/Record.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L22)
 
 ##### wrappedTimeOut?
 
@@ -1931,7 +1931,7 @@ The maximum recording duration in seconds (3 to 7200 seconds).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L42)
+[voice/lib/classes/NCCO/Record.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L42)
 
 #### Accessors
 
@@ -1967,7 +1967,7 @@ The number of audio channels (1 to 32).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:117](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L117)
+[voice/lib/classes/NCCO/Record.ts:117](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L117)
 
 ##### endOnKey
 
@@ -2001,7 +2001,7 @@ The DTMF key that ends the recording (e.g., "0", "*", "#").
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:146](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L146)
+[voice/lib/classes/NCCO/Record.ts:146](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L146)
 
 ##### endOnSilence
 
@@ -2035,7 +2035,7 @@ The duration of silence in seconds (3 to 10 seconds).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:170](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L170)
+[voice/lib/classes/NCCO/Record.ts:170](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L170)
 
 ##### split
 
@@ -2069,7 +2069,7 @@ The recording split type. Must be set to 'conversation'.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:195](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L195)
+[voice/lib/classes/NCCO/Record.ts:195](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L195)
 
 ##### timeout
 
@@ -2103,7 +2103,7 @@ The maximum recording duration in seconds (3 to 7200 seconds).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L218)
+[voice/lib/classes/NCCO/Record.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L218)
 
 #### Methods
 
@@ -2123,7 +2123,7 @@ Serializes the Record action to NCCO format.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Record.ts:243](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Record.ts#L243)
+[voice/lib/classes/NCCO/Record.ts:243](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Record.ts#L243)
 
 ***
 
@@ -2176,7 +2176,7 @@ The number of times to loop the audio (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Stream.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Stream.ts#L44)
+[voice/lib/classes/NCCO/Stream.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Stream.ts#L44)
 
 #### Properties
 
@@ -2194,7 +2194,7 @@ The action type for this NCCO action.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Stream.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Stream.ts#L14)
+[voice/lib/classes/NCCO/Stream.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Stream.ts#L14)
 
 ##### bargeIn?
 
@@ -2210,7 +2210,7 @@ Indicates whether the stream should allow barge-in (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Stream.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Stream.ts#L29)
+[voice/lib/classes/NCCO/Stream.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Stream.ts#L29)
 
 ##### level?
 
@@ -2226,7 +2226,7 @@ The audio level at which to play the stream (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Stream.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Stream.ts#L24)
+[voice/lib/classes/NCCO/Stream.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Stream.ts#L24)
 
 ##### loop?
 
@@ -2242,7 +2242,7 @@ The number of times to loop the audio (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Stream.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Stream.ts#L34)
+[voice/lib/classes/NCCO/Stream.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Stream.ts#L34)
 
 ##### streamUrl
 
@@ -2258,7 +2258,7 @@ An array of stream URLs to play audio from.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Stream.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Stream.ts#L19)
+[voice/lib/classes/NCCO/Stream.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Stream.ts#L19)
 
 #### Methods
 
@@ -2282,7 +2282,7 @@ Serializes the Stream action to a Nexmo Call Control Object (NCCO).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Stream.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Stream.ts#L68)
+[voice/lib/classes/NCCO/Stream.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Stream.ts#L68)
 
 ***
 
@@ -2350,7 +2350,7 @@ Indicates whether to use premium text-to-speech (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L62)
+[voice/lib/classes/NCCO/Talk.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L62)
 
 #### Properties
 
@@ -2368,7 +2368,7 @@ The action type for this NCCO action.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L14)
+[voice/lib/classes/NCCO/Talk.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L14)
 
 ##### bargeIn?
 
@@ -2384,7 +2384,7 @@ Indicates whether the talk action allows barge-in (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L24)
+[voice/lib/classes/NCCO/Talk.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L24)
 
 ##### language?
 
@@ -2400,7 +2400,7 @@ The language for the text-to-speech synthesis (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L39)
+[voice/lib/classes/NCCO/Talk.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L39)
 
 ##### level?
 
@@ -2416,7 +2416,7 @@ The audio level at which to play the speech (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L34)
+[voice/lib/classes/NCCO/Talk.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L34)
 
 ##### loop?
 
@@ -2432,7 +2432,7 @@ The number of times to loop the speech (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L29)
+[voice/lib/classes/NCCO/Talk.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L29)
 
 ##### premium?
 
@@ -2448,7 +2448,7 @@ Indicates whether to use premium text-to-speech (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L49)
+[voice/lib/classes/NCCO/Talk.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L49)
 
 ##### style?
 
@@ -2464,7 +2464,7 @@ The speech style (optional).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L44)
+[voice/lib/classes/NCCO/Talk.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L44)
 
 ##### text
 
@@ -2480,7 +2480,7 @@ The text to be spoken during the call.
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L19)
+[voice/lib/classes/NCCO/Talk.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L19)
 
 #### Methods
 
@@ -2504,7 +2504,7 @@ Serializes the Talk action to a Nexmo Call Control Object (NCCO).
 
 ###### Source
 
-[voice/lib/classes/NCCO/Talk.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/classes/NCCO/Talk.ts#L98)
+[voice/lib/classes/NCCO/Talk.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/classes/NCCO/Talk.ts#L98)
 
 ***
 
@@ -2611,7 +2611,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[voice/lib/voice.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L73)
+[voice/lib/voice.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L73)
 
 ##### config
 
@@ -2714,7 +2714,7 @@ await voiceClient.callAction(CALL_UUID, 'mute');
 
 ###### Source
 
-[voice/lib/voice.ts:581](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L581)
+[voice/lib/voice.ts:581](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L581)
 
 ##### createOutboundCall()
 
@@ -2770,7 +2770,7 @@ console.log(call.uuid);
 
 ###### Source
 
-[voice/lib/voice.ts:239](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L239)
+[voice/lib/voice.ts:239](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L239)
 
 ##### downloadRecording()
 
@@ -2804,7 +2804,7 @@ await voiceClient.downloadRecording(RECORDING_UUID, './recording.mp3');
 
 ###### Source
 
-[voice/lib/voice.ts:540](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L540)
+[voice/lib/voice.ts:540](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L540)
 
 ##### downloadTranscription()
 
@@ -2838,7 +2838,7 @@ await voiceClient.downloadTranscription(TRANSCRIPTION_UUID, './transcription.txt
 
 ###### Source
 
-[voice/lib/voice.ts:560](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L560)
+[voice/lib/voice.ts:560](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L560)
 
 ##### earmuffCall()
 
@@ -2868,7 +2868,7 @@ await voiceClient.earmuffCall(CALL_UUID);
 
 ###### Source
 
-[voice/lib/voice.ts:509](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L509)
+[voice/lib/voice.ts:509](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L509)
 
 ##### getAllCalls()
 
@@ -2900,7 +2900,7 @@ for await (const call of voiceClient.getAllCalls()) {
 
 ###### Source
 
-[voice/lib/voice.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L88)
+[voice/lib/voice.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L88)
 
 ##### getCall()
 
@@ -2931,7 +2931,7 @@ console.log(call.startTime);
 
 ###### Source
 
-[voice/lib/voice.ts:195](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L195)
+[voice/lib/voice.ts:195](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L195)
 
 ##### getCallsPage()
 
@@ -2989,7 +2989,7 @@ for (const call of page._embedded.calls) {
 
 ###### Source
 
-[voice/lib/voice.ts:147](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L147)
+[voice/lib/voice.ts:147](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L147)
 
 ##### hangupCall()
 
@@ -3019,7 +3019,7 @@ await voiceClient.hangupCall(CALL_UUID);
 
 ###### Source
 
-[voice/lib/voice.ts:464](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L464)
+[voice/lib/voice.ts:464](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L464)
 
 ##### muteCall()
 
@@ -3049,7 +3049,7 @@ await voiceClient.muteCall(CALL_UUID);
 
 ###### Source
 
-[voice/lib/voice.ts:479](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L479)
+[voice/lib/voice.ts:479](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L479)
 
 ##### parseResponse()
 
@@ -3122,7 +3122,7 @@ console.log(result.status);
 
 ###### Source
 
-[voice/lib/voice.ts:272](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L272)
+[voice/lib/voice.ts:272](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L272)
 
 ##### playTTS()
 
@@ -3163,7 +3163,7 @@ console.log(result.status);
 
 ###### Source
 
-[voice/lib/voice.ts:303](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L303)
+[voice/lib/voice.ts:303](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L303)
 
 ##### prepareBody()
 
@@ -3258,7 +3258,7 @@ for (const call of page._embedded.calls) {
 
 ###### Source
 
-[voice/lib/voice.ts:179](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L179)
+[voice/lib/voice.ts:179](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L179)
 
 ##### sendDeleteRequest()
 
@@ -3576,7 +3576,7 @@ console.log(result.message);
 
 ###### Source
 
-[voice/lib/voice.ts:396](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L396)
+[voice/lib/voice.ts:396](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L396)
 
 ##### stopTTS()
 
@@ -3607,7 +3607,7 @@ console.log(result.status);
 
 ###### Source
 
-[voice/lib/voice.ts:336](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L336)
+[voice/lib/voice.ts:336](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L336)
 
 ##### streamAudio()
 
@@ -3654,7 +3654,7 @@ console.log(result.message);
 
 ###### Source
 
-[voice/lib/voice.ts:363](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L363)
+[voice/lib/voice.ts:363](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L363)
 
 ##### transferCallWithNCCO()
 
@@ -3694,7 +3694,7 @@ await voiceClient.transferCallWithNCCO(
 
 ###### Source
 
-[voice/lib/voice.ts:425](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L425)
+[voice/lib/voice.ts:425](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L425)
 
 ##### transferCallWithURL()
 
@@ -3731,7 +3731,7 @@ await voiceClient.transferCallWithURL(
 
 ###### Source
 
-[voice/lib/voice.ts:447](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L447)
+[voice/lib/voice.ts:447](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L447)
 
 ##### unearmuffCall()
 
@@ -3761,7 +3761,7 @@ await voiceClient.unearmuffCall(CALL_UUID);
 
 ###### Source
 
-[voice/lib/voice.ts:524](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L524)
+[voice/lib/voice.ts:524](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L524)
 
 ##### unmuteCall()
 
@@ -3791,7 +3791,7 @@ await voiceClient.unmuteCall(CALL_UUID);
 
 ###### Source
 
-[voice/lib/voice.ts:494](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/voice.ts#L494)
+[voice/lib/voice.ts:494](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/voice.ts#L494)
 
 ## Interfaces
 
@@ -3811,7 +3811,7 @@ The action type, which is 'transfer'.
 
 ###### Source
 
-[voice/lib/interfaces/NCCO/Transfer.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/Transfer.ts#L10)
+[voice/lib/interfaces/NCCO/Transfer.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/Transfer.ts#L10)
 
 ##### destination
 
@@ -3839,7 +3839,7 @@ The type of destination, which is 'ncco'.
 
 ###### Source
 
-[voice/lib/interfaces/NCCO/Transfer.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/Transfer.ts#L15)
+[voice/lib/interfaces/NCCO/Transfer.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/Transfer.ts#L15)
 
 ***
 
@@ -3859,7 +3859,7 @@ The action type, which is 'transfer'.
 
 ###### Source
 
-[voice/lib/interfaces/NCCO/Transfer.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/Transfer.ts#L35)
+[voice/lib/interfaces/NCCO/Transfer.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/Transfer.ts#L35)
 
 ##### destination
 
@@ -3887,7 +3887,7 @@ The URL to which the call will be transferred.
 
 ###### Source
 
-[voice/lib/interfaces/NCCO/Transfer.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/Transfer.ts#L40)
+[voice/lib/interfaces/NCCO/Transfer.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/Transfer.ts#L40)
 
 ## Type Aliases
 
@@ -3902,7 +3902,7 @@ This type is an alias for the `NCCOAction` type.
 
 #### Source
 
-[voice/lib/types/NCCO/Action.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/NCCO/Action.ts#L7)
+[voice/lib/types/NCCO/Action.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/NCCO/Action.ts#L7)
 
 ***
 
@@ -3944,7 +3944,7 @@ The mode of advanced machine detection.
 
 #### Source
 
-[voice/lib/types/AdvancedMachineDetection.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/AdvancedMachineDetection.ts#L10)
+[voice/lib/types/AdvancedMachineDetection.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/AdvancedMachineDetection.ts#L10)
 
 ***
 
@@ -3992,7 +3992,7 @@ The UUID of the call.
 
 #### Source
 
-[voice/lib/types/BasicCallDetail.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/BasicCallDetail.ts#L6)
+[voice/lib/types/BasicCallDetail.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/BasicCallDetail.ts#L6)
 
 ***
 
@@ -4057,7 +4057,7 @@ The start time of the call in a string format.
 
 #### Source
 
-[voice/lib/types/CallDetail.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/CallDetail.ts#L9)
+[voice/lib/types/CallDetail.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/CallDetail.ts#L9)
 
 ***
 
@@ -4115,7 +4115,7 @@ Information about the recipient (callee) of the call.
 
 #### Source
 
-[voice/lib/types/Responses/CallDetailResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Responses/CallDetailResponse.ts#L12)
+[voice/lib/types/Responses/CallDetailResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Responses/CallDetailResponse.ts#L12)
 
 ***
 
@@ -4130,7 +4130,7 @@ This type can be used to specify the destination for an outbound call.
 
 #### Source
 
-[voice/lib/types/Endpoint/CallEndpoint.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Endpoint/CallEndpoint.ts#L10)
+[voice/lib/types/Endpoint/CallEndpoint.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Endpoint/CallEndpoint.ts#L10)
 
 ***
 
@@ -4146,7 +4146,7 @@ This interface is deprecated. Please update to use the CallEndpoint type
 
 #### Source
 
-[voice/lib/interfaces/Endpoint/CallEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/Endpoint/CallEndpointObject.ts#L11)
+[voice/lib/interfaces/Endpoint/CallEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/Endpoint/CallEndpointObject.ts#L11)
 
 ***
 
@@ -4169,7 +4169,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Source
 
-[voice/lib/types/Responses/CallEndpointResponse.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Responses/CallEndpointResponse.ts#L19)
+[voice/lib/types/Responses/CallEndpointResponse.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Responses/CallEndpointResponse.ts#L19)
 
 ***
 
@@ -4217,7 +4217,7 @@ optional record_index: string;
 
 #### Source
 
-[voice/lib/types/Parameters/CallListFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/CallListFilter.ts#L6)
+[voice/lib/types/Parameters/CallListFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/CallListFilter.ts#L6)
 
 ***
 
@@ -4279,7 +4279,7 @@ The index of the first call detail in the current page.
 
 #### Source
 
-[voice/lib/types/Responses/CallPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Responses/CallPageResponse.ts#L12)
+[voice/lib/types/Responses/CallPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Responses/CallPageResponse.ts#L12)
 
 ***
 
@@ -4327,7 +4327,7 @@ The universally unique identifier (UUID) associated with the call.
 
 #### Source
 
-[voice/lib/types/CallResult.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/CallResult.ts#L6)
+[voice/lib/types/CallResult.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/CallResult.ts#L6)
 
 ***
 
@@ -4359,7 +4359,7 @@ The universally unique identifier (UUID) associated with the call.
 
 #### Source
 
-[voice/lib/types/CallUpdateResult.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/CallUpdateResult.ts#L4)
+[voice/lib/types/CallUpdateResult.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/CallUpdateResult.ts#L4)
 
 ***
 
@@ -4391,7 +4391,7 @@ The URL(s) to which call events should be sent when the call is answered.
 
 #### Source
 
-[voice/lib/types/CallWithAnswerURL.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/CallWithAnswerURL.ts#L7)
+[voice/lib/types/CallWithAnswerURL.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/CallWithAnswerURL.ts#L7)
 
 ***
 
@@ -4415,7 +4415,7 @@ An array of NCCO actions to be executed during the call.
 
 #### Source
 
-[voice/lib/types/CallWithNCCO.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/CallWithNCCO.ts#L7)
+[voice/lib/types/CallWithNCCO.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/CallWithNCCO.ts#L7)
 
 ***
 
@@ -4447,7 +4447,7 @@ The recipient's endpoint information for the call.
 
 #### Source
 
-[voice/lib/types/CommonCallFields.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/CommonCallFields.ts#L6)
+[voice/lib/types/CommonCallFields.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/CommonCallFields.ts#L6)
 
 ***
 
@@ -4520,7 +4520,7 @@ An array of recipient endpoints for the call.
 
 #### Source
 
-[voice/lib/types/CommonOutboundCall.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/CommonOutboundCall.ts#L10)
+[voice/lib/types/CommonOutboundCall.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/CommonOutboundCall.ts#L10)
 
 ***
 
@@ -4536,7 +4536,7 @@ This interface is deprecated. Please update to use the ConnectActionType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/ConnectAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/ConnectAction.ts#L12)
+[voice/lib/interfaces/NCCO/ConnectAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/ConnectAction.ts#L12)
 
 ***
 
@@ -4552,7 +4552,7 @@ This interface is deprecated. Please update to use the ConnectionActionType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/ConversationAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/ConversationAction.ts#L12)
+[voice/lib/interfaces/NCCO/ConversationAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/ConversationAction.ts#L12)
 
 ***
 
@@ -4564,7 +4564,7 @@ type CreateCallParameters: OutboundCall;
 
 #### Source
 
-[voice/lib/types/Parameters/CreateCallParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/CreateCallParameters.ts#L3)
+[voice/lib/types/Parameters/CreateCallParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/CreateCallParameters.ts#L3)
 
 ***
 
@@ -4649,7 +4649,7 @@ The ringing timer setting for the call.
 
 #### Source
 
-[voice/lib/types/Requests/CreateCallRequest.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Requests/CreateCallRequest.ts#L12)
+[voice/lib/types/Requests/CreateCallRequest.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Requests/CreateCallRequest.ts#L12)
 
 ***
 
@@ -4702,7 +4702,7 @@ The UUID of the created call.
 
 #### Source
 
-[voice/lib/types/Responses/CreateCallResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Responses/CreateCallResponse.ts#L8)
+[voice/lib/types/Responses/CreateCallResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Responses/CreateCallResponse.ts#L8)
 
 ***
 
@@ -4731,7 +4731,7 @@ The UUID of the conversation associated with the outbound call.
 
 #### Source
 
-[voice/lib/types/Responses/CreateOutboundCallResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Responses/CreateOutboundCallResponse.ts#L10)
+[voice/lib/types/Responses/CreateOutboundCallResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Responses/CreateOutboundCallResponse.ts#L10)
 
 ***
 
@@ -4747,7 +4747,7 @@ This interface is deprecated. Please update to use the DTMFSettingsType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/DTMFSettings.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/DTMFSettings.ts#L12)
+[voice/lib/interfaces/NCCO/DTMFSettings.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/DTMFSettings.ts#L12)
 
 ***
 
@@ -4771,7 +4771,7 @@ The action to earmuff the call.
 
 #### Source
 
-[voice/lib/types/Parameters/EarmuffCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/EarmuffCallParameters.ts#L4)
+[voice/lib/types/Parameters/EarmuffCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/EarmuffCallParameters.ts#L4)
 
 ***
 
@@ -4843,7 +4843,7 @@ Optional: The status of the calls to retrieve.
 
 #### Source
 
-[voice/lib/types/Parameters/GetCallsDetailsParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/GetCallsDetailsParameters.ts#L6)
+[voice/lib/types/Parameters/GetCallsDetailsParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/GetCallsDetailsParameters.ts#L6)
 
 ***
 
@@ -4909,7 +4909,7 @@ The record index for pagination.
 
 #### Source
 
-[voice/lib/types/Requests/GetCallsDetailsRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Requests/GetCallsDetailsRequest.ts#L10)
+[voice/lib/types/Requests/GetCallsDetailsRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Requests/GetCallsDetailsRequest.ts#L10)
 
 ***
 
@@ -4933,7 +4933,7 @@ The action indicating that the call should be hung up.
 
 #### Source
 
-[voice/lib/types/Parameters/HangupCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/HangupCallParameters.ts#L4)
+[voice/lib/types/Parameters/HangupCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/HangupCallParameters.ts#L4)
 
 ***
 
@@ -4949,7 +4949,7 @@ This interface is deprecated. Please update to use the CallWithAnswerURL type
 
 #### Source
 
-[voice/lib/interfaces/OutboundCallWithAnswerURL.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/OutboundCallWithAnswerURL.ts#L12)
+[voice/lib/interfaces/OutboundCallWithAnswerURL.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/OutboundCallWithAnswerURL.ts#L12)
 
 ***
 
@@ -4965,7 +4965,7 @@ This interface is deprecated. Please update to use the CallWithNCCO type
 
 #### Source
 
-[voice/lib/interfaces/OutboundCallWithNCCO.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/OutboundCallWithNCCO.ts#L11)
+[voice/lib/interfaces/OutboundCallWithNCCO.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/OutboundCallWithNCCO.ts#L11)
 
 ***
 
@@ -4981,7 +4981,7 @@ This interface is deprecated. Please update to use the InputActionType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/InputAction.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/InputAction.ts#L11)
+[voice/lib/interfaces/NCCO/InputAction.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/InputAction.ts#L11)
 
 ***
 
@@ -5007,7 +5007,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Source
 
-[voice/lib/types/Requests/ModifyCallRequest.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Requests/ModifyCallRequest.ts#L18)
+[voice/lib/types/Requests/ModifyCallRequest.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Requests/ModifyCallRequest.ts#L18)
 
 ***
 
@@ -5031,7 +5031,7 @@ The action indicating that the call should be muted.
 
 #### Source
 
-[voice/lib/types/Parameters/MuteCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/MuteCallParameters.ts#L4)
+[voice/lib/types/Parameters/MuteCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/MuteCallParameters.ts#L4)
 
 ***
 
@@ -5062,7 +5062,7 @@ to create complex call scenarios when constructing NCCOs.
 
 #### Source
 
-[voice/lib/types/NCCO/NCCOActions.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/NCCO/NCCOActions.ts#L22)
+[voice/lib/types/NCCO/NCCOActions.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/NCCO/NCCOActions.ts#L22)
 
 ***
 
@@ -5078,7 +5078,7 @@ This interface is deprecated. Please update to use the NotifyActionType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/NotifyAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/NotifyAction.ts#L12)
+[voice/lib/interfaces/NCCO/NotifyAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/NotifyAction.ts#L12)
 
 ***
 
@@ -5094,7 +5094,7 @@ it can be either a `CallWithAnswerURL` or a `CallWithNCCO`.
 
 #### Source
 
-[voice/lib/types/OutboundCall.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/OutboundCall.ts#L9)
+[voice/lib/types/OutboundCall.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/OutboundCall.ts#L9)
 
 ***
 
@@ -5135,7 +5135,7 @@ Specifies the type of endpoint, which is 'phone' for phone numbers.
 
 #### Source
 
-[voice/lib/types/Endpoint/PSTNEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Endpoint/PSTNEndpoint.ts#L4)
+[voice/lib/types/Endpoint/PSTNEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Endpoint/PSTNEndpoint.ts#L4)
 
 ***
 
@@ -5167,7 +5167,7 @@ Specifies the type of endpoint, which is 'phone' for phone numbers.
 
 #### Source
 
-[voice/lib/types/Endpoint/PhoneEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Endpoint/PhoneEndpoint.ts#L4)
+[voice/lib/types/Endpoint/PhoneEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Endpoint/PhoneEndpoint.ts#L4)
 
 ***
 
@@ -5183,7 +5183,7 @@ This interface is deprecated. Please update to use the PhoneEndpoint type
 
 #### Source
 
-[voice/lib/interfaces/Endpoint/PhoneEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/Endpoint/PhoneEndpointObject.ts#L11)
+[voice/lib/interfaces/Endpoint/PhoneEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/Endpoint/PhoneEndpointObject.ts#L11)
 
 ***
 
@@ -5202,7 +5202,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Source
 
-[voice/lib/types/Requests/PlayDTMFRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Requests/PlayDTMFRequest.ts#L10)
+[voice/lib/types/Requests/PlayDTMFRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Requests/PlayDTMFRequest.ts#L10)
 
 ***
 
@@ -5274,7 +5274,7 @@ The name of the specific TTS voice to use. Optional.
 
 #### Source
 
-[voice/lib/types/Parameters/PlayTTSParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/PlayTTSParameters.ts#L6)
+[voice/lib/types/Parameters/PlayTTSParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/PlayTTSParameters.ts#L6)
 
 ***
 
@@ -5303,7 +5303,7 @@ The name of the TTS voice to use for speech synthesis.
 
 #### Source
 
-[voice/lib/types/Requests/PlayTTSRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Requests/PlayTTSRequest.ts#L11)
+[voice/lib/types/Requests/PlayTTSRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Requests/PlayTTSRequest.ts#L11)
 
 ***
 
@@ -5319,7 +5319,7 @@ This interface is deprecated. Please update to use the RecordActionType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/RecordAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/RecordAction.ts#L12)
+[voice/lib/interfaces/NCCO/RecordAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/RecordAction.ts#L12)
 
 ***
 
@@ -5359,7 +5359,7 @@ The SIP URI associated with the endpoint.
 
 #### Source
 
-[voice/lib/types/Endpoint/SIPEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Endpoint/SIPEndpoint.ts#L4)
+[voice/lib/types/Endpoint/SIPEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Endpoint/SIPEndpoint.ts#L4)
 
 ***
 
@@ -5375,7 +5375,7 @@ This interface is deprecated. Please update to use the SIPEndpoint type
 
 #### Source
 
-[voice/lib/interfaces/Endpoint/SIPEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/Endpoint/SIPEndpointObject.ts#L11)
+[voice/lib/interfaces/Endpoint/SIPEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/Endpoint/SIPEndpointObject.ts#L11)
 
 ***
 
@@ -5391,7 +5391,7 @@ This interface is deprecated. Please update to use the SpeechSettingsType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/SpeechSettings.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/SpeechSettings.ts#L12)
+[voice/lib/interfaces/NCCO/SpeechSettings.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/SpeechSettings.ts#L12)
 
 ***
 
@@ -5407,7 +5407,7 @@ This interface is deprecated. Please update to use the StreamActionType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/StreamAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/StreamAction.ts#L12)
+[voice/lib/interfaces/NCCO/StreamAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/StreamAction.ts#L12)
 
 ***
 
@@ -5436,7 +5436,7 @@ An array of stream URLs for the audio source.
 
 #### Source
 
-[voice/lib/types/Requests/StreamAudioRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Requests/StreamAudioRequest.ts#L10)
+[voice/lib/types/Requests/StreamAudioRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Requests/StreamAudioRequest.ts#L10)
 
 ***
 
@@ -5452,7 +5452,7 @@ This interface is deprecated. Please update to use the TalkActionType type
 
 #### Source
 
-[voice/lib/interfaces/NCCO/TalkAction.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/NCCO/TalkAction.ts#L11)
+[voice/lib/interfaces/NCCO/TalkAction.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/NCCO/TalkAction.ts#L11)
 
 ***
 
@@ -5494,7 +5494,7 @@ The type of destination, either 'ncco' for NCCO-based transfer or 'url' for URL-
 
 #### Source
 
-[voice/lib/types/Parameters/TransferCallParameters.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/TransferCallParameters.ts#L21)
+[voice/lib/types/Parameters/TransferCallParameters.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/TransferCallParameters.ts#L21)
 
 ***
 
@@ -5518,7 +5518,7 @@ The action type indicating unearmuffing of a call.
 
 #### Source
 
-[voice/lib/types/Parameters/UnearmuffCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/UnearmuffCallParameters.ts#L4)
+[voice/lib/types/Parameters/UnearmuffCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/UnearmuffCallParameters.ts#L4)
 
 ***
 
@@ -5542,7 +5542,7 @@ The action type indicating unmuting of a call.
 
 #### Source
 
-[voice/lib/types/Parameters/UnmuteCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Parameters/UnmuteCallParameters.ts#L4)
+[voice/lib/types/Parameters/UnmuteCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Parameters/UnmuteCallParameters.ts#L4)
 
 ***
 
@@ -5579,7 +5579,7 @@ The UUID of the call that was updated.
 
 #### Source
 
-[voice/lib/types/Responses/UpdateCallResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Responses/UpdateCallResponse.ts#L8)
+[voice/lib/types/Responses/UpdateCallResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Responses/UpdateCallResponse.ts#L8)
 
 ***
 
@@ -5611,7 +5611,7 @@ Specifies the type of endpoint, which is 'vbc' for Vonage Business Cloud.
 
 #### Source
 
-[voice/lib/types/Endpoint/VBCEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Endpoint/VBCEndpoint.ts#L4)
+[voice/lib/types/Endpoint/VBCEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Endpoint/VBCEndpoint.ts#L4)
 
 ***
 
@@ -5627,7 +5627,7 @@ This interface is deprecated. Please update to use the VBCEndpoint type
 
 #### Source
 
-[voice/lib/interfaces/Endpoint/VBCEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/Endpoint/VBCEndpointObject.ts#L11)
+[voice/lib/interfaces/Endpoint/VBCEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/Endpoint/VBCEndpointObject.ts#L11)
 
 ***
 
@@ -5675,7 +5675,7 @@ The URI (Uniform Resource Identifier) of the WebSocket endpoint.
 
 #### Source
 
-[voice/lib/types/Endpoint/WebsocketEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/types/Endpoint/WebsocketEndpoint.ts#L4)
+[voice/lib/types/Endpoint/WebsocketEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/types/Endpoint/WebsocketEndpoint.ts#L4)
 
 ***
 
@@ -5691,4 +5691,4 @@ This interface is deprecated. Please update to use the WebsocketEndpoint type
 
 #### Source
 
-[voice/lib/interfaces/Endpoint/WebsocketEndpointObject.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/voice/lib/interfaces/Endpoint/WebsocketEndpointObject.ts#L12)
+[voice/lib/interfaces/Endpoint/WebsocketEndpointObject.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/voice/lib/interfaces/Endpoint/WebsocketEndpointObject.ts#L12)

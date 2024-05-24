@@ -1,45 +1,58 @@
-[**Vonage Redact**](index.md) • **Docs**
+[**Vonage Pricing**](index.md) • **Docs**
 
 ***
 
-[Documentation](./HOME.md) / Vonage Redact
+[Documentation](./HOME.md) / Vonage Pricing
 
-# Vonage Redact
+# Vonage Pricing
 
 ## Enumerations
 
-### ProductType
+### ServiceType
 
-Enum representing different product types for redaction requests.
-
-#### Enumeration Members
-
-| Enumeration Member | Value | Description |
-| :------ | :------ | :------ |
-| `NumberInsight` | `"NumberInsight"` | Represents the Number Insight product. |
-| `SMS` | `"SMS"` | Represents the SMS product. |
-| `Verify` | `"Verify"` | Represents the Verify product. |
-| `VerifySDK` | `"VerifySDK"` | Represents the Verify SDK product. |
-| `Voice` | `"Voice"` | Represents the Voice product. |
-
-***
-
-### Type
-
-Enum representing different message types for redaction requests.
+Enum representing different service types for pricing information.
 
 #### Enumeration Members
 
 | Enumeration Member | Value | Description |
 | :------ | :------ | :------ |
-| `INBOUND` | `"Inbound"` | Represents an inbound message type. |
-| `OUTBOUND` | `"Outbound"` | Represents an outbound message type. |
+| `SMS` | `"sms"` | SMS service. |
+| `SMS_TRANSIT` | `"sms-transit"` | SMS Transit service. |
+| `VOICE` | `"voice"` | Voice service. |
 
 ## Classes
 
-### Redact
+### Pricing
 
-Represents a client for the Redact API that extends the Vonage Client.
+The Pricing API allows you to retrieve pricing information for all countries
+and a specific service type, for a specific country and service type, or for
+a specific prefix and service type.
+
+#### Examples
+
+Create a standalone Pricing client
+
+```ts
+import { Pricing } from '@vonage/pricing';
+
+const pricingClient = new Pricing({
+ apiKey: VONAGE_API_KEY,
+ apiSecret: VONAGE_API_SECRET
+});
+```
+
+Create an Pricing client from the Vonage client
+
+```ts
+import { Vonage } from '@vonage/server-client';
+
+const vonage = new Vonage({
+  apiKey: VONAGE_API_KEY,
+  apiSecret: VONAGE_API_SECRET
+});
+
+const pricingClient = vonage.pricing;
+```
 
 #### Extends
 
@@ -47,17 +60,17 @@ Represents a client for the Redact API that extends the Vonage Client.
 
 #### Constructors
 
-##### new Redact()
+##### new Pricing()
 
 ```ts
-new Redact(credentials, options?): Redact
+new Pricing(credentials, options?): Pricing
 ```
 
 Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
+• **credentials**: [`AuthParams`](./Vonage%20Auth/globals.md#authparams) \| [`AuthInterface`](../Vonage%20Auth.md#authinterface)
 
 The authentication credentials or an authentication instance.
 
@@ -67,7 +80,7 @@ Optional configuration settings for the client.
 
 ###### Returns
 
-[`Redact`](./Vonage%20Redact.md)
+[`Pricing`](./Vonage%20Pricing.md)
 
 ###### Inherited from
 
@@ -98,10 +111,10 @@ server-client/dist/client.d.ts:19
 ##### authType
 
 ```ts
-protected authType: AuthenticationType = AuthenticationType.BASIC;
+protected authType: AuthenticationType = AuthenticationType.QUERY_KEY_SECRET;
 ```
 
-The authentication type used for Redact API requests.
+The type of authentication used for the client's requests.
 
 ###### Overrides
 
@@ -109,7 +122,7 @@ The authentication type used for Redact API requests.
 
 ###### Source
 
-[redact/lib/redact.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/redact.ts#L11)
+[pricing/lib/pricing.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/pricing.ts#L40)
 
 ##### config
 
@@ -172,6 +185,115 @@ The request options to which authentication needs to be added.
 ###### Source
 
 server-client/dist/client.d.ts:37
+
+##### listAllCountriesPricing()
+
+```ts
+listAllCountriesPricing(type): Promise<OutboundAllCountriesPricingResponse>
+```
+
+Retrieves pricing information for all countries and a specific service type.
+
+###### Parameters
+
+• **type**: [`ServiceType`](./Vonage%20Pricing.md)
+
+The service type.
+
+###### Returns
+
+`Promise`\<[`OutboundAllCountriesPricingResponse`](./Vonage%20Pricing.md)\>
+
+- Pricing information for all countries.
+
+###### Example
+
+```ts
+import { ServiceType } from '@vonage/pricing';
+
+const pricing = await pricingClient.listAllCountriesPricing(ServiceType.SMS);
+for (const country in pricing.countries) {
+ console.log(`The current price for ${country.countryName} is ${country.defaultPrice}`);
+}
+```
+
+###### Source
+
+[pricing/lib/pricing.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/pricing.ts#L82)
+
+##### listCountryPricing()
+
+```ts
+listCountryPricing(type, country): Promise<OutboundCountryPricingResponse>
+```
+
+Retrieves pricing information for a specific country and service type.
+
+###### Parameters
+
+• **type**: [`ServiceType`](./Vonage%20Pricing.md)
+
+The service type.
+
+• **country**: `string`
+
+The country for which pricing information is requested.
+
+###### Returns
+
+`Promise`\<[`OutboundCountryPricingResponse`](./Vonage%20Pricing.md)\>
+
+- Pricing information for the specified country.
+
+###### Example
+
+```ts
+import { ServiceType } from '@vonage/pricing';
+
+const pricing = await pricingClient.listCountryPricing(ServiceType.SMS, 'GB');
+console.log(`The current price for Great Britian is ${pricing.defaultPrice}`);
+```
+
+###### Source
+
+[pricing/lib/pricing.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/pricing.ts#L57)
+
+##### listPrefixPricing()
+
+```ts
+listPrefixPricing(type, prefix): Promise<OutboundAllCountriesPricingResponse>
+```
+
+Retrieves pricing information for a specific prefix and service type.
+
+###### Parameters
+
+• **type**: [`ServiceType`](./Vonage%20Pricing.md)
+
+The service type.
+
+• **prefix**: `string`
+
+The prefix for which pricing information is requested.
+
+###### Returns
+
+`Promise`\<[`OutboundAllCountriesPricingResponse`](./Vonage%20Pricing.md)\>
+
+- Pricing information for the specified prefix.
+
+###### Example
+
+```ts
+import { ServiceType } from '@vonage/pricing';
+
+const pricing = await pricingClient.listPrefixPricing(ServiceType.SMS, '44');
+console.log(`The current price for Great Britian is ${pricing.defaultPrice}`);
+```
+
+###### Source
+
+[pricing/lib/pricing.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/pricing.ts#L105)
 
 ##### parseResponse()
 
@@ -266,34 +388,6 @@ The initial request options.
 ###### Source
 
 server-client/dist/client.d.ts:117
-
-##### redactMessage()
-
-```ts
-redactMessage(params): Promise<void>
-```
-
-Redacts a specific message using the provided parameters.
-
-###### Parameters
-
-• **params**: [`TransactionParams`](./Vonage%20Redact.md)
-
-Parameters for redacting a message.
-
-###### Returns
-
-`Promise`\<`void`\>
-
-A Promise that resolves when the redaction is successful.
-
-###### Throws
-
-If there is an error in processing the redaction request.
-
-###### Source
-
-[redact/lib/redact.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/redact.ts#L21)
 
 ##### sendDeleteRequest()
 
@@ -582,49 +676,65 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 server-client/dist/client.d.ts:101
 
-## Interfaces
+## Type Aliases
 
-### ErrorResponse
-
-Represents an error response.
-
-#### Properties
-
-##### detail
+### Network
 
 ```ts
-detail: string;
+type Network: object;
 ```
 
-A detailed description of the error.
+Type representing a network within a specific country's pricing information.
 
-###### Source
+#### Type declaration
 
-[redact/lib/interfaces/response/errorResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/interfaces/response/errorResponse.ts#L18)
-
-##### instance
+##### currency
 
 ```ts
-instance: string;
+currency: string;
 ```
 
-An instance identifier associated with the error.
+The currency used for prices for this network
 
-###### Source
-
-[redact/lib/interfaces/response/errorResponse.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/interfaces/response/errorResponse.ts#L23)
-
-##### title
+##### mcc
 
 ```ts
-title: string;
+mcc: string;
 ```
 
-A short title or summary of the error.
+The Mobile Country Code (MCC) of the operator
 
-###### Source
+##### mnc
 
-[redact/lib/interfaces/response/errorResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/interfaces/response/errorResponse.ts#L13)
+```ts
+mnc: string;
+```
+
+The Mobile Network Code (MNC) of the operator
+
+##### networkCode
+
+```ts
+networkCode: string;
+```
+
+The Mobile Country Code and Mobile Network Code combined to give a unique reference for the operator
+
+##### networkName
+
+```ts
+networkName: string;
+```
+
+The company/organizational name of the operator
+
+##### price
+
+```ts
+price: string;
+```
+
+The cost to send a message or make a call on this network.
 
 ##### type
 
@@ -632,94 +742,152 @@ A short title or summary of the error.
 type: string;
 ```
 
-The type of error.
-
-###### Source
-
-[redact/lib/interfaces/response/errorResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/interfaces/response/errorResponse.ts#L8)
-
-***
-
-### TransactionRequest
-
-Represents a request to redact a specific message.
-
-#### Properties
-
-##### id
-
-```ts
-id: string;
-```
-
-The transaction ID to redact.
-
-###### Source
-
-[redact/lib/interfaces/request/transactionRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/interfaces/request/transactionRequest.ts#L10)
-
-##### product
-
-```ts
-product: ProductType;
-```
-
-Product name that the ID provided relates to.
-Must be one of: sms, voice, number-insight, verify, verify-sdk, messages.
-
-###### Source
-
-[redact/lib/interfaces/request/transactionRequest.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/interfaces/request/transactionRequest.ts#L16)
-
-##### type
-
-```ts
-type: Type;
-```
-
-Required if redacting SMS data. Must be one of: inbound, outbound.
-
-###### Source
-
-[redact/lib/interfaces/request/transactionRequest.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/interfaces/request/transactionRequest.ts#L21)
-
-## Type Aliases
-
-### TransactionParams
-
-```ts
-type TransactionParams: object;
-```
-
-Represents parameters for a transaction redaction request.
-
-#### Type declaration
-
-##### id
-
-```ts
-id: string;
-```
-
-The transaction ID to redact.
-
-##### product
-
-```ts
-product: ProductType;
-```
-
-Product name that the ID provided relates to.
-Must be one of: sms, voice, number-insight, verify, verify-sdk, messages.
-
-##### type
-
-```ts
-type: Type;
-```
-
-Required if redacting SMS data. Must be one of: inbound, outbound.
+The type of network
 
 #### Source
 
-[redact/lib/types/transactionParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/463b98a441d729388599fb5e8a3daf828fb9cc30/packages/redact/lib/types/transactionParams.ts#L6)
+[pricing/lib/types/Network.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/types/Network.ts#L4)
+
+***
+
+### OutboundAllCountriesPricingResponse
+
+```ts
+type OutboundAllCountriesPricingResponse: object;
+```
+
+Type representing the response for pricing information of all countries.
+
+#### Type declaration
+
+##### count
+
+```ts
+count: number;
+```
+
+The number of countries in the response.
+
+##### countries
+
+```ts
+countries: OutboundCountryPricingResponse[];
+```
+
+An array of objects containing pricing information for individual countries.
+
+#### Source
+
+[pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts#L6)
+
+***
+
+### OutboundCountryPricingResponse
+
+```ts
+type OutboundCountryPricingResponse: object;
+```
+
+Type representing the response for pricing information of a specific country.
+
+#### Type declaration
+
+##### countryCode
+
+```ts
+countryCode: string;
+```
+
+Two-letter country code.
+
+##### countryDisplayName
+
+```ts
+countryDisplayName: string;
+```
+
+Readable country name.
+
+##### countryName
+
+```ts
+countryName: string;
+```
+
+Readable country name.
+
+##### currency
+
+```ts
+currency: string;
+```
+
+The currency that your account is being billed in.
+
+##### defaultPrice
+
+```ts
+defaultPrice: string;
+```
+
+The default price for services in this country.
+
+##### dialingPrefix
+
+```ts
+dialingPrefix: string;
+```
+
+The dialing prefix for this country.
+
+##### networks
+
+```ts
+networks: Network[];
+```
+
+An array of network objects representing different networks in this country.
+
+#### Source
+
+[pricing/lib/types/Response/OutboundCountryPricingResponse.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/types/Response/OutboundCountryPricingResponse.ts#L5)
+
+***
+
+### PricingClassParameters
+
+```ts
+type PricingClassParameters: AuthParams & VetchOptions & object;
+```
+
+Type representing parameters for a pricing class, including authentication and Vetch options.
+
+#### Type declaration
+
+##### auth?
+
+```ts
+optional auth: AuthInterface;
+```
+
+An optional authentication interface.
+
+#### Source
+
+[pricing/lib/types/PricingClassParameters.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/types/PricingClassParameters.ts#L7)
+
+***
+
+### PricingResponse\<T\>
+
+```ts
+type PricingResponse<T>: VetchResponse<T>;
+```
+
+#### Type parameters
+
+• **T**
+
+#### Source
+
+[pricing/lib/types/PricingResponse.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/b2381cb6b9480e62ca5a46f8774d352f60ad561c/packages/pricing/lib/types/PricingResponse.ts#L3)
