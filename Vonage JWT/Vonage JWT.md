@@ -2,7 +2,7 @@
 
 ***
 
-[Documentation](./HOME.md) / Vonage JWT
+[Documentation](./HOME) / Vonage JWT
 
 # Vonage JWT
 
@@ -119,7 +119,7 @@ const numberInsightClient = vonage.numberInsight;
 
 #### Extends
 
-- [`Client`](./Vonage%20Server%20Client.md#client)
+- [`Client`](./Vonage%20Server%20Client#client)
 
 #### Constructors
 
@@ -133,11 +133,11 @@ Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth#authparams)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client#configparams)
 
 Optional configuration settings for the client.
 
@@ -147,7 +147,7 @@ Optional configuration settings for the client.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client#constructors)
 
 ###### Source
 
@@ -165,7 +165,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client#auth)
 
 ###### Source
 
@@ -181,7 +181,7 @@ The type of authentication used for the client's requests.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client#authtype)
 
 ###### Source
 
@@ -197,7 +197,7 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client#config)
 
 ###### Source
 
@@ -213,7 +213,7 @@ Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client#transformers)
 
 ###### Source
 
@@ -231,19 +231,19 @@ Adds the appropriate authentication headers or parameters to the request based o
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client#addauthenticationtorequest)
 
 ###### Source
 
@@ -282,7 +282,7 @@ console.log(`Ths number is ${lookup.valid_number}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/number-insights.ts#L54)
+[number-insights/lib/number-insights.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/number-insights.ts#L54)
 
 ##### asyncAdvancedLookup()
 
@@ -337,7 +337,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/number-insights.ts#L94)
+[number-insights/lib/number-insights.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/number-insights.ts#L94)
 
 ##### basicLookup()
 
@@ -383,7 +383,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:132](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/number-insights.ts#L132)
+[number-insights/lib/number-insights.ts:132](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/number-insights.ts#L132)
 
 ##### parseResponse()
 
@@ -401,7 +401,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -411,13 +411,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client#parseresponse)
 
 ###### Source
 
@@ -433,7 +433,7 @@ Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -445,7 +445,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client#preparebody)
 
 ###### Source
 
@@ -461,19 +461,19 @@ Prepares the request with necessary headers, authentication, and query parameter
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client#preparerequest)
 
 ###### Source
 
@@ -499,13 +499,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client#senddeleterequest)
 
 ###### Source
 
@@ -535,13 +535,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client#sendformsubmitrequest)
 
 ###### Source
 
@@ -571,13 +571,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client#sendgetrequest)
 
 ###### Source
 
@@ -607,13 +607,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client#sendpatchrequest)
 
 ###### Source
 
@@ -643,13 +643,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client#sendpostrequest)
 
 ###### Source
 
@@ -679,13 +679,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client#sendputrequest)
 
 ###### Source
 
@@ -705,19 +705,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client#sendrequest)
 
 ###### Source
 
@@ -754,13 +754,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client#sendrequestwithdata)
 
 ###### Source
 
@@ -810,7 +810,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 
 ###### Source
 
-[number-insights/lib/number-insights.ts:169](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/number-insights.ts#L169)
+[number-insights/lib/number-insights.ts:169](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/number-insights.ts#L169)
 
 ## Type Aliases
 
@@ -835,7 +835,7 @@ If `true`, real-time data is included; otherwise, it's not included.
 
 #### Source
 
-[number-insights/lib/types/AdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/AdvancedLookupOptions.ts#L6)
+[number-insights/lib/types/AdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/AdvancedLookupOptions.ts#L6)
 
 ***
 
@@ -904,7 +904,7 @@ The validity status of the phone number, represented by a `ValidNumber` enum val
 
 #### Source
 
-[number-insights/lib/types/Responses/AdvancedResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/Responses/AdvancedResponse.ts#L18)
+[number-insights/lib/types/Responses/AdvancedResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/Responses/AdvancedResponse.ts#L18)
 
 ***
 
@@ -928,7 +928,7 @@ The callback URL to which the lookup response will be sent asynchronously.
 
 #### Source
 
-[number-insights/lib/types/AsyncAdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/AsyncAdvancedLookupOptions.ts#L6)
+[number-insights/lib/types/AsyncAdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/AsyncAdvancedLookupOptions.ts#L6)
 
 ***
 
@@ -998,7 +998,7 @@ The status code of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/AsyncAdvancedResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/Responses/AsyncAdvancedResponse.ts#L9)
+[number-insights/lib/types/Responses/AsyncAdvancedResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/Responses/AsyncAdvancedResponse.ts#L9)
 
 ***
 
@@ -1022,7 +1022,7 @@ The two-character country code for the phone number's country.
 
 #### Source
 
-[number-insights/lib/types/BasicLookupOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/BasicLookupOptions.ts#L4)
+[number-insights/lib/types/BasicLookupOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/BasicLookupOptions.ts#L4)
 
 ***
 
@@ -1115,7 +1115,7 @@ The status message of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/BasicResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/Responses/BasicResponse.ts#L8)
+[number-insights/lib/types/Responses/BasicResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/Responses/BasicResponse.ts#L8)
 
 ***
 
@@ -1168,7 +1168,7 @@ The caller's last name.
 
 #### Source
 
-[number-insights/lib/types/Responses/CallerIdentityResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/Responses/CallerIdentityResponse.ts#L10)
+[number-insights/lib/types/Responses/CallerIdentityResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/Responses/CallerIdentityResponse.ts#L10)
 
 ***
 
@@ -1221,7 +1221,7 @@ The type of network associated with the carrier.
 
 #### Source
 
-[number-insights/lib/types/Responses/CarrierInforResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/Responses/CarrierInforResponse.ts#L10)
+[number-insights/lib/types/Responses/CarrierInforResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/Responses/CarrierInforResponse.ts#L10)
 
 ***
 
@@ -1240,7 +1240,7 @@ This extends the `VetchResponse<T>` interface.
 
 #### Source
 
-[number-insights/lib/types/NumberInsightsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/NumberInsightsResponse.ts#L7)
+[number-insights/lib/types/NumberInsightsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/NumberInsightsResponse.ts#L7)
 
 ***
 
@@ -1273,7 +1273,7 @@ handset_status: string;
 
 #### Source
 
-[number-insights/lib/types/Responses/RealTimeDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/Responses/RealTimeDataResponse.ts#L8)
+[number-insights/lib/types/Responses/RealTimeDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/Responses/RealTimeDataResponse.ts#L8)
 
 ***
 
@@ -1318,7 +1318,7 @@ status: string;
 
 #### Source
 
-[number-insights/lib/types/Responses/RoamingDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/Responses/RoamingDataResponse.ts#L8)
+[number-insights/lib/types/Responses/RoamingDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/Responses/RoamingDataResponse.ts#L8)
 
 ***
 
@@ -1343,7 +1343,7 @@ If `true`, CNAME information is included; otherwise, it's not included.
 
 #### Source
 
-[number-insights/lib/types/StandardLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/StandardLookupOptions.ts#L6)
+[number-insights/lib/types/StandardLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/StandardLookupOptions.ts#L6)
 
 ***
 
@@ -1525,4 +1525,4 @@ The status message of the response.
 
 #### Source
 
-[number-insights/lib/types/Responses/StandardResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/number-insights/lib/types/Responses/StandardResponse.ts#L14)
+[number-insights/lib/types/Responses/StandardResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/number-insights/lib/types/Responses/StandardResponse.ts#L14)

@@ -2,7 +2,7 @@
 
 ***
 
-[Documentation](./HOME.md) / Vonage Server Client
+[Documentation](./HOME) / Vonage Server Client
 
 # Vonage Server Client
 
@@ -74,7 +74,7 @@ Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth#authparams)
 
 The authentication credentials or an authentication instance.
 
@@ -88,7 +88,7 @@ Optional configuration settings for the client.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L46)
+[packages/server-client/lib/client.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L46)
 
 #### Properties
 
@@ -102,7 +102,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Source
 
-[packages/server-client/lib/client.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L33)
+[packages/server-client/lib/client.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L33)
 
 ##### authType?
 
@@ -114,7 +114,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L28)
+[packages/server-client/lib/client.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L28)
 
 ##### config
 
@@ -126,7 +126,7 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Source
 
-[packages/server-client/lib/client.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L38)
+[packages/server-client/lib/client.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L38)
 
 ##### transformers
 
@@ -138,7 +138,7 @@ Static property containing utility transformers.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L23)
+[packages/server-client/lib/client.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L23)
 
 #### Methods
 
@@ -152,19 +152,19 @@ Adds the appropriate authentication headers or parameters to the request based o
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L71)
+[packages/server-client/lib/client.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L71)
 
 ##### parseResponse()
 
@@ -182,7 +182,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -192,13 +192,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:359](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L359)
+[packages/server-client/lib/client.ts:359](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L359)
 
 ##### prepareBody()
 
@@ -210,7 +210,7 @@ Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -222,7 +222,7 @@ The request options.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L329)
+[packages/server-client/lib/client.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L329)
 
 ##### prepareRequest()
 
@@ -234,19 +234,19 @@ Prepares the request with necessary headers, authentication, and query parameter
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The modified request options.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:290](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L290)
+[packages/server-client/lib/client.ts:290](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L290)
 
 ##### sendDeleteRequest()
 
@@ -268,13 +268,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L129)
+[packages/server-client/lib/client.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L129)
 
 ##### sendFormSubmitRequest()
 
@@ -300,13 +300,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:145](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L145)
+[packages/server-client/lib/client.ts:145](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L145)
 
 ##### sendGetRequest()
 
@@ -332,13 +332,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:167](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L167)
+[packages/server-client/lib/client.ts:167](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L167)
 
 ##### sendPatchRequest()
 
@@ -364,13 +364,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:187](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L187)
+[packages/server-client/lib/client.ts:187](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L187)
 
 ##### sendPostRequest()
 
@@ -396,13 +396,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:201](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L201)
+[packages/server-client/lib/client.ts:201](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L201)
 
 ##### sendPutRequest()
 
@@ -428,13 +428,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:215](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L215)
+[packages/server-client/lib/client.ts:215](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L215)
 
 ##### sendRequest()
 
@@ -450,19 +450,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:251](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L251)
+[packages/server-client/lib/client.ts:251](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L251)
 
 ##### sendRequestWithData()
 
@@ -495,13 +495,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L230)
+[packages/server-client/lib/client.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L230)
 
 ***
 
@@ -525,7 +525,7 @@ Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth#authparams)
 
 The authentication credentials or an authentication instance.
 
@@ -543,7 +543,7 @@ Optional configuration settings for the client.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L46)
+[packages/server-client/lib/client.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L46)
 
 #### Properties
 
@@ -561,7 +561,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Source
 
-[packages/server-client/lib/client.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L33)
+[packages/server-client/lib/client.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L33)
 
 ##### authType
 
@@ -577,7 +577,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[packages/server-client/lib/fileClient.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/fileClient.ts#L17)
+[packages/server-client/lib/fileClient.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/fileClient.ts#L17)
 
 ##### config
 
@@ -593,7 +593,7 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Source
 
-[packages/server-client/lib/client.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L38)
+[packages/server-client/lib/client.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L38)
 
 ##### saveFilePath
 
@@ -603,7 +603,7 @@ protected saveFilePath: string = '';
 
 ###### Source
 
-[packages/server-client/lib/fileClient.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/fileClient.ts#L19)
+[packages/server-client/lib/fileClient.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/fileClient.ts#L19)
 
 ##### transformers
 
@@ -619,7 +619,7 @@ Static property containing utility transformers.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L23)
+[packages/server-client/lib/client.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L23)
 
 #### Methods
 
@@ -633,13 +633,13 @@ Adds the appropriate authentication headers or parameters to the request based o
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The request options with the added authentication.
 
@@ -649,7 +649,7 @@ The request options to which authentication needs to be added.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L71)
+[packages/server-client/lib/client.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L71)
 
 ##### downloadFile()
 
@@ -681,7 +681,7 @@ Throws an error if the file could not be downloaded or saved.
 
 ###### Source
 
-[packages/server-client/lib/fileClient.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/fileClient.ts#L31)
+[packages/server-client/lib/fileClient.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/fileClient.ts#L31)
 
 ##### parseResponse()
 
@@ -699,7 +699,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -709,7 +709,7 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
@@ -719,7 +719,7 @@ The raw response from the request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:359](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L359)
+[packages/server-client/lib/client.ts:359](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L359)
 
 ##### prepareBody()
 
@@ -731,7 +731,7 @@ Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -747,7 +747,7 @@ The request options.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L329)
+[packages/server-client/lib/client.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L329)
 
 ##### prepareRequest()
 
@@ -759,13 +759,13 @@ Prepares the request with necessary headers, authentication, and query parameter
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The modified request options.
 
@@ -775,7 +775,7 @@ The initial request options.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:290](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L290)
+[packages/server-client/lib/client.ts:290](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L290)
 
 ##### sendDeleteRequest()
 
@@ -797,7 +797,7 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
@@ -807,7 +807,7 @@ The URL endpoint for the DELETE request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L129)
+[packages/server-client/lib/client.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L129)
 
 ##### sendFormSubmitRequest()
 
@@ -833,7 +833,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
@@ -843,7 +843,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:145](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L145)
+[packages/server-client/lib/client.ts:145](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L145)
 
 ##### sendGetRequest()
 
@@ -869,7 +869,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
@@ -879,7 +879,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Source
 
-[packages/server-client/lib/client.ts:167](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L167)
+[packages/server-client/lib/client.ts:167](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L167)
 
 ##### sendPatchRequest()
 
@@ -905,7 +905,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
@@ -915,7 +915,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:187](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L187)
+[packages/server-client/lib/client.ts:187](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L187)
 
 ##### sendPostRequest()
 
@@ -941,7 +941,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
@@ -951,7 +951,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:201](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L201)
+[packages/server-client/lib/client.ts:201](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L201)
 
 ##### sendPutRequest()
 
@@ -977,7 +977,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
@@ -987,7 +987,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:215](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L215)
+[packages/server-client/lib/client.ts:215](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L215)
 
 ##### sendRequest()
 
@@ -1003,13 +1003,13 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
@@ -1019,7 +1019,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:251](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L251)
+[packages/server-client/lib/client.ts:251](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L251)
 
 ##### sendRequestWithData()
 
@@ -1052,7 +1052,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
@@ -1062,7 +1062,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Source
 
-[packages/server-client/lib/client.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/client.ts#L230)
+[packages/server-client/lib/client.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/client.ts#L230)
 
 ## Type Aliases
 
@@ -1090,7 +1090,7 @@ The URL of the link.
 
 #### Source
 
-[packages/server-client/lib/types/APILink.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/types/APILink.ts#L7)
+[packages/server-client/lib/types/APILink.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/types/APILink.ts#L7)
 
 ***
 
@@ -1158,7 +1158,7 @@ The link for the current resource.
 
 #### Source
 
-[packages/server-client/lib/types/APILinks.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/types/APILinks.ts#L9)
+[packages/server-client/lib/types/APILinks.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/types/APILinks.ts#L9)
 
 ***
 
@@ -1247,7 +1247,7 @@ The host for video-related API requests.
 
 #### Source
 
-[packages/server-client/lib/types/ConfigParams.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/types/ConfigParams.ts#L8)
+[packages/server-client/lib/types/ConfigParams.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/types/ConfigParams.ts#L8)
 
 ***
 
@@ -1267,7 +1267,7 @@ type TransformFunction: (key) => string;
 
 #### Source
 
-[packages/server-client/lib/transformers.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/transformers.ts#L7)
+[packages/server-client/lib/transformers.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/transformers.ts#L7)
 
 ## Functions
 
@@ -1291,7 +1291,7 @@ A new object with camelCased keys.
 
 #### Source
 
-[packages/server-client/lib/transformers.ts:74](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/transformers.ts#L74)
+[packages/server-client/lib/transformers.ts:74](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/transformers.ts#L74)
 
 ***
 
@@ -1315,7 +1315,7 @@ A new object with kebab-cased keys.
 
 #### Source
 
-[packages/server-client/lib/transformers.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/transformers.ts#L94)
+[packages/server-client/lib/transformers.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/transformers.ts#L94)
 
 ***
 
@@ -1345,7 +1345,7 @@ A new object with omitted keys.
 
 #### Source
 
-[packages/server-client/lib/transformers.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/transformers.ts#L105)
+[packages/server-client/lib/transformers.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/transformers.ts#L105)
 
 ***
 
@@ -1369,7 +1369,7 @@ A new object with snake_cased keys.
 
 #### Source
 
-[packages/server-client/lib/transformers.ts:84](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/transformers.ts#L84)
+[packages/server-client/lib/transformers.ts:84](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/transformers.ts#L84)
 
 ***
 
@@ -1411,4 +1411,4 @@ A new object with transformed keys.
 
 #### Source
 
-[packages/server-client/lib/transformers.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/server-client/lib/transformers.ts#L19)
+[packages/server-client/lib/transformers.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/server-client/lib/transformers.ts#L19)

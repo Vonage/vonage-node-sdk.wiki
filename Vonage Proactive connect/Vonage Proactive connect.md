@@ -2,7 +2,7 @@
 
 ***
 
-[Documentation](./HOME.md) / Vonage Proactive connect
+[Documentation](./HOME) / Vonage Proactive connect
 
 # Vonage Proactive connect
 
@@ -68,7 +68,7 @@ performing import/export operations.
 
 #### Extends
 
-- [`Client`](./Vonage%20Server%20Client.md#client)
+- [`Client`](./Vonage%20Server%20Client#client)
 
 #### Constructors
 
@@ -82,11 +82,11 @@ Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth#authparams)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client#configparams)
 
 Optional configuration settings for the client.
 
@@ -96,7 +96,7 @@ Optional configuration settings for the client.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client#constructors)
 
 ###### Source
 
@@ -112,7 +112,7 @@ FORM_BOUNDARY: string = '-------------------------Vonage-Node_SDK';
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L35)
+[proactive-connect/lib/proactiveConnect.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L35)
 
 ##### auth
 
@@ -124,7 +124,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client#auth)
 
 ###### Source
 
@@ -140,11 +140,11 @@ The type of authentication used for the client's requests.
 
 ###### Overrides
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client#authtype)
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L37)
+[proactive-connect/lib/proactiveConnect.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L37)
 
 ##### config
 
@@ -156,7 +156,7 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client#config)
 
 ###### Source
 
@@ -170,7 +170,7 @@ static LIST_WRITE_KEYS: string[];
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L39)
+[proactive-connect/lib/proactiveConnect.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L39)
 
 ##### transformers
 
@@ -182,7 +182,7 @@ Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client#transformers)
 
 ###### Source
 
@@ -200,19 +200,19 @@ Adds the appropriate authentication headers or parameters to the request based o
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client#addauthenticationtorequest)
 
 ###### Source
 
@@ -244,7 +244,7 @@ If there's an issue with the API request or the list clearing fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L142)
+[proactive-connect/lib/proactiveConnect.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L142)
 
 ##### createList()
 
@@ -272,7 +272,7 @@ If there's an issue with the API request or the list creation fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L80)
+[proactive-connect/lib/proactiveConnect.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L80)
 
 ##### createListItem()
 
@@ -308,7 +308,7 @@ If there's an issue with the API request or the list item creation fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:185](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L185)
+[proactive-connect/lib/proactiveConnect.ts:185](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L185)
 
 ##### deleteList()
 
@@ -336,7 +336,7 @@ If there's an issue with the API request or the list update fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:127](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L127)
+[proactive-connect/lib/proactiveConnect.ts:127](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L127)
 
 ##### deleteListItem()
 
@@ -368,7 +368,7 @@ If there's an issue with the API request or the list item deletion fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:253](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L253)
+[proactive-connect/lib/proactiveConnect.ts:253](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L253)
 
 ##### downloadListItems()
 
@@ -400,7 +400,7 @@ If there's an issue with the API request or the file download fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:269](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L269)
+[proactive-connect/lib/proactiveConnect.ts:269](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L269)
 
 ##### findAllListItems()
 
@@ -436,7 +436,7 @@ If there's an issue with the API request.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:158](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L158)
+[proactive-connect/lib/proactiveConnect.ts:158](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L158)
 
 ##### findAllLists()
 
@@ -464,7 +464,7 @@ If there's an issue with the API request.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L55)
+[proactive-connect/lib/proactiveConnect.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L55)
 
 ##### getListById()
 
@@ -492,7 +492,7 @@ If there's an issue with the API request or the list retrieval fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L100)
+[proactive-connect/lib/proactiveConnect.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L100)
 
 ##### getListItemById()
 
@@ -528,7 +528,7 @@ If there's an issue with the API request or the list item retrieval fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:208](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L208)
+[proactive-connect/lib/proactiveConnect.ts:208](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L208)
 
 ##### importListItems()
 
@@ -560,7 +560,7 @@ If there's an issue with the API request or the import process fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:287](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L287)
+[proactive-connect/lib/proactiveConnect.ts:287](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L287)
 
 ##### parseResponse()
 
@@ -578,7 +578,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -588,13 +588,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client#parseresponse)
 
 ###### Source
 
@@ -610,7 +610,7 @@ Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -622,7 +622,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client#preparebody)
 
 ###### Source
 
@@ -638,19 +638,19 @@ Prepares the request with necessary headers, authentication, and query parameter
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client#preparerequest)
 
 ###### Source
 
@@ -676,13 +676,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client#senddeleterequest)
 
 ###### Source
 
@@ -712,13 +712,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client#sendformsubmitrequest)
 
 ###### Source
 
@@ -748,13 +748,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client#sendgetrequest)
 
 ###### Source
 
@@ -784,13 +784,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client#sendpatchrequest)
 
 ###### Source
 
@@ -820,13 +820,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client#sendpostrequest)
 
 ###### Source
 
@@ -856,13 +856,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client#sendputrequest)
 
 ###### Source
 
@@ -882,19 +882,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client#sendrequest)
 
 ###### Source
 
@@ -931,13 +931,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client#sendrequestwithdata)
 
 ###### Source
 
@@ -961,7 +961,7 @@ updateList(listId, list): Promise<List>
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:107](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L107)
+[proactive-connect/lib/proactiveConnect.ts:107](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L107)
 
 ##### updateListItem()
 
@@ -1004,7 +1004,7 @@ If there's an issue with the API request or the list item update fails.
 
 ###### Source
 
-[proactive-connect/lib/proactiveConnect.ts:229](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/proactiveConnect.ts#L229)
+[proactive-connect/lib/proactiveConnect.ts:229](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/proactiveConnect.ts#L229)
 
 ## Type Aliases
 
@@ -1087,7 +1087,7 @@ The type of the event, which should be one of the values from the 'EventTypes' e
 
 #### Source
 
-[proactive-connect/lib/types/event.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/event.ts#L9)
+[proactive-connect/lib/types/event.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/event.ts#L9)
 
 ***
 
@@ -1128,7 +1128,7 @@ The number of items per page for pagination.
 
 #### Source
 
-[proactive-connect/lib/types/findListItemParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/findListItemParams.ts#L6)
+[proactive-connect/lib/types/findListItemParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/findListItemParams.ts#L6)
 
 ***
 
@@ -1169,7 +1169,7 @@ The number of lists per page for pagination.
 
 #### Source
 
-[proactive-connect/lib/types/findListParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/findListParams.ts#L6)
+[proactive-connect/lib/types/findListParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/findListParams.ts#L6)
 
 ***
 
@@ -1214,7 +1214,7 @@ The number of items updated during the import process.
 
 #### Source
 
-[proactive-connect/lib/types/responses/importFileResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/responses/importFileResponse.ts#L7)
+[proactive-connect/lib/types/responses/importFileResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/responses/importFileResponse.ts#L7)
 
 ***
 
@@ -1311,7 +1311,7 @@ The last update date and time of the list.
 
 #### Source
 
-[proactive-connect/lib/types/list.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/list.ts#L9)
+[proactive-connect/lib/types/list.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/list.ts#L9)
 
 ***
 
@@ -1352,7 +1352,7 @@ The name of the attribute.
 
 #### Source
 
-[proactive-connect/lib/types/listAttribute.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/listAttribute.ts#L4)
+[proactive-connect/lib/types/listAttribute.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/listAttribute.ts#L4)
 
 ***
 
@@ -1414,7 +1414,7 @@ The last update date and time of the list item (optional).
 
 #### Source
 
-[proactive-connect/lib/types/listItem.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/listItem.ts#L5)
+[proactive-connect/lib/types/listItem.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/listItem.ts#L5)
 
 ***
 
@@ -1497,7 +1497,7 @@ The type of data associated with the list items.
 
 #### Source
 
-[proactive-connect/lib/types/responses/listItemPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/responses/listItemPageResponse.ts#L12)
+[proactive-connect/lib/types/responses/listItemPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/responses/listItemPageResponse.ts#L12)
 
 ***
 
@@ -1548,7 +1548,7 @@ The type of data associated with the list item.
 
 #### Source
 
-[proactive-connect/lib/types/responses/listItemResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/responses/listItemResponse.ts#L11)
+[proactive-connect/lib/types/responses/listItemResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/responses/listItemResponse.ts#L11)
 
 ***
 
@@ -1572,7 +1572,7 @@ The type of the data source, which is always 'manual'.
 
 #### Source
 
-[proactive-connect/lib/types/listManualDatasource.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/listManualDatasource.ts#L4)
+[proactive-connect/lib/types/listManualDatasource.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/listManualDatasource.ts#L4)
 
 ***
 
@@ -1649,7 +1649,7 @@ The total number of pages.
 
 #### Source
 
-[proactive-connect/lib/types/responses/listPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/responses/listPageResponse.ts#L11)
+[proactive-connect/lib/types/responses/listPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/responses/listPageResponse.ts#L11)
 
 ***
 
@@ -1710,7 +1710,7 @@ The last update date and time of the list.
 
 #### Source
 
-[proactive-connect/lib/types/responses/listResponse.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/responses/listResponse.ts#L50)
+[proactive-connect/lib/types/responses/listResponse.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/responses/listResponse.ts#L50)
 
 ***
 
@@ -1750,7 +1750,7 @@ The type of the data source, which is always 'salesforce'.
 
 #### Source
 
-[proactive-connect/lib/types/listSalesForceDataSource.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/listSalesForceDataSource.ts#L4)
+[proactive-connect/lib/types/listSalesForceDataSource.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/listSalesForceDataSource.ts#L4)
 
 ***
 
@@ -1806,7 +1806,7 @@ The synchronization status value, which should be one of the values from the 'Sy
 
 #### Source
 
-[proactive-connect/lib/types/listSyncStatus.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/listSyncStatus.ts#L6)
+[proactive-connect/lib/types/listSyncStatus.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/listSyncStatus.ts#L6)
 
 ***
 
@@ -1835,7 +1835,7 @@ The integration ID defining Salesforce credentials to use for this data source.
 
 #### Source
 
-[proactive-connect/lib/types/requests/writeListRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/requests/writeListRequest.ts#L11)
+[proactive-connect/lib/types/requests/writeListRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/requests/writeListRequest.ts#L11)
 
 ***
 
@@ -1864,7 +1864,7 @@ The integration ID defining Salesforce credentials to use for this data source.
 
 #### Source
 
-[proactive-connect/lib/types/responses/listResponse.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/responses/listResponse.ts#L34)
+[proactive-connect/lib/types/responses/listResponse.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/responses/listResponse.ts#L34)
 
 ***
 
@@ -1901,7 +1901,7 @@ Indicates whether the list metadata (definition) is modified since the latest sy
 
 #### Source
 
-[proactive-connect/lib/types/responses/listResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/responses/listResponse.ts#L13)
+[proactive-connect/lib/types/responses/listResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/responses/listResponse.ts#L13)
 
 ***
 
@@ -1930,4 +1930,4 @@ The data source for the list, which can be either a manual data source or a Sale
 
 #### Source
 
-[proactive-connect/lib/types/requests/writeListRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/proactive-connect/lib/types/requests/writeListRequest.ts#L27)
+[proactive-connect/lib/types/requests/writeListRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/proactive-connect/lib/types/requests/writeListRequest.ts#L27)

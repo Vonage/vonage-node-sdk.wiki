@@ -2,7 +2,7 @@
 
 ***
 
-[Documentation](./HOME.md) / Vonage Users
+[Documentation](./HOME) / Vonage Users
 
 # Vonage Users
 
@@ -31,7 +31,7 @@ this class performs the necessary key transformations to work with
 
 #### Extends
 
-- [`Client`](./Vonage%20Server%20Client.md#client)
+- [`Client`](./Vonage%20Server%20Client#client)
 
 #### Constructors
 
@@ -45,11 +45,11 @@ Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth.md#authparams)
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth#authparams)
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](./Vonage%20Server%20Client.md#configparams)
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client#configparams)
 
 Optional configuration settings for the client.
 
@@ -59,7 +59,7 @@ Optional configuration settings for the client.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client.md#constructors)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client#constructors)
 
 ###### Source
 
@@ -77,7 +77,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client.md#auth)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client#auth)
 
 ###### Source
 
@@ -93,11 +93,11 @@ The type of authentication used for the client's requests.
 
 ###### Overrides
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client.md#authtype)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client#authtype)
 
 ###### Source
 
-[users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/user.ts#L94)
+[users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/user.ts#L94)
 
 ##### config
 
@@ -109,7 +109,7 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client.md#config)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client#config)
 
 ###### Source
 
@@ -125,7 +125,7 @@ Static property containing utility transformers.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client.md#transformers)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client#transformers)
 
 ###### Source
 
@@ -143,19 +143,19 @@ Adds the appropriate authentication headers or parameters to the request based o
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The request options with the added authentication.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client.md#addauthenticationtorequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client#addauthenticationtorequest)
 
 ###### Source
 
@@ -187,7 +187,7 @@ If there is an issue with the request or response.
 
 ###### Source
 
-[users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/user.ts#L152)
+[users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/user.ts#L152)
 
 ##### deleteUser()
 
@@ -215,7 +215,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/user.ts#L199)
+[users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/user.ts#L199)
 
 ##### getUser()
 
@@ -243,7 +243,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/user.ts#L168)
+[users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/user.ts#L168)
 
 ##### getUserPage()
 
@@ -271,7 +271,7 @@ If there is an issue with the request or response.
 
 ###### Source
 
-[users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/user.ts#L134)
+[users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/user.ts#L134)
 
 ##### listAllUsers()
 
@@ -295,7 +295,7 @@ An async generator that yields user objects.
 
 ###### Source
 
-[users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/user.ts#L102)
+[users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/user.ts#L102)
 
 ##### parseResponse()
 
@@ -313,7 +313,7 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -323,13 +323,13 @@ The raw response from the request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client.md#parseresponse)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client#parseresponse)
 
 ###### Source
 
@@ -345,7 +345,7 @@ Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -357,7 +357,7 @@ The request options.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client.md#preparebody)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client#preparebody)
 
 ###### Source
 
@@ -373,19 +373,19 @@ Prepares the request with necessary headers, authentication, and query parameter
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The initial request options.
 
 ###### Returns
 
-`Promise`\<[`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)\>
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
 - The modified request options.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client.md#preparerequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client#preparerequest)
 
 ###### Source
 
@@ -411,13 +411,13 @@ The URL endpoint for the DELETE request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the DELETE request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client.md#senddeleterequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client#senddeleterequest)
 
 ###### Source
 
@@ -447,13 +447,13 @@ Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client.md#sendformsubmitrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client#sendformsubmitrequest)
 
 ###### Source
 
@@ -483,13 +483,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the GET request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client.md#sendgetrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client#sendgetrequest)
 
 ###### Source
 
@@ -519,13 +519,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PATCH request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client.md#sendpatchrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client#sendpatchrequest)
 
 ###### Source
 
@@ -555,13 +555,13 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the POST request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client.md#sendpostrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client#sendpostrequest)
 
 ###### Source
 
@@ -591,13 +591,13 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the PUT request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client.md#sendputrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client#sendputrequest)
 
 ###### Source
 
@@ -617,19 +617,19 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch.md#vetchoptions)
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The parsed response from the request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client.md#sendrequest)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client#sendrequest)
 
 ###### Source
 
@@ -666,13 +666,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
-`Promise`\<[`VetchResponse`](./Vonage%20Vetch.md#vetchresponset)\<`T`\>\>
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
 - The response from the request.
 
 ###### Inherited from
 
-[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client.md#sendrequestwithdata)
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client#sendrequestwithdata)
 
 ###### Source
 
@@ -704,7 +704,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Source
 
-[users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/user.ts#L183)
+[users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/user.ts#L183)
 
 ## Type Aliases
 
@@ -728,7 +728,7 @@ The unique ID associated with the Messenger channel.
 
 #### Source
 
-[users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/messengerChannel.ts#L4)
+[users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/messengerChannel.ts#L4)
 
 ***
 
@@ -752,7 +752,7 @@ The phone number associated with the MMS channel.
 
 #### Source
 
-[users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/mmsChannel.ts#L4)
+[users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/mmsChannel.ts#L4)
 
 ***
 
@@ -776,7 +776,7 @@ The phone number associated with the PSTN channel.
 
 #### Source
 
-[users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/pstnChannel.ts#L4)
+[users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/pstnChannel.ts#L4)
 
 ***
 
@@ -816,7 +816,7 @@ The username for authentication with the SIP channel.
 
 #### Source
 
-[users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/sipChannel.ts#L4)
+[users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/sipChannel.ts#L4)
 
 ***
 
@@ -840,7 +840,7 @@ The phone number associated with the SMS channel.
 
 #### Source
 
-[users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/smsChannel.ts#L4)
+[users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/smsChannel.ts#L4)
 
 ***
 
@@ -869,7 +869,7 @@ An array of WebSocket channel requests.
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/requests/userRequest.ts#L27)
+[users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/requests/userRequest.ts#L27)
 
 ***
 
@@ -920,7 +920,7 @@ Example: 10
 
 #### Source
 
-[users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/parameters/userListParameters.ts#L6)
+[users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/parameters/userListParameters.ts#L6)
 
 ***
 
@@ -963,7 +963,7 @@ The number of records returned in this response.
 
 #### Source
 
-[users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/responses/userPageResponse.ts#L11)
+[users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/responses/userPageResponse.ts#L11)
 
 ***
 
@@ -996,7 +996,7 @@ Data here will not have their properties transformed
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/requests/userRequest.ts#L11)
+[users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/requests/userRequest.ts#L11)
 
 ***
 
@@ -1041,7 +1041,7 @@ User properties including custom data.
 
 #### Source
 
-[users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/requests/userRequest.ts#L41)
+[users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/requests/userRequest.ts#L41)
 
 ***
 
@@ -1060,7 +1060,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Source
 
-[users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/responses/userResponse.ts#L11)
+[users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/responses/userResponse.ts#L11)
 
 ***
 
@@ -1204,7 +1204,7 @@ Custom key-value pairs for user data.
 
 #### Source
 
-[users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/userType.ts#L14)
+[users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/userType.ts#L14)
 
 ***
 
@@ -1228,7 +1228,7 @@ The extension associated with the VBC channel.
 
 #### Source
 
-[users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/vbcChannel.ts#L4)
+[users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/vbcChannel.ts#L4)
 
 ***
 
@@ -1252,7 +1252,7 @@ The phone number associated with the Viber channel.
 
 #### Source
 
-[users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/viberChannel.ts#L4)
+[users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/viberChannel.ts#L4)
 
 ***
 
@@ -1281,7 +1281,7 @@ The content type associated with the WebSocket channel.
 
 #### Source
 
-[users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
+[users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
 
 ***
 
@@ -1310,7 +1310,7 @@ The content type associated with the WebSocket channel.
 
 #### Source
 
-[users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
+[users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
 
 ***
 
@@ -1350,7 +1350,7 @@ The WebSocket URI for the channel.
 
 #### Source
 
-[users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/websocketChannel.ts#L4)
+[users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/websocketChannel.ts#L4)
 
 ***
 
@@ -1374,4 +1374,4 @@ The phone number associated with the WhatsApp channel.
 
 #### Source
 
-[users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/3a39405d5ff6d2d270c78587a122cf85ee32046c/packages/users/lib/types/whatsappChannel.ts#L4)
+[users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/34225e4d68d4a848f58412f7688e2adaf3614cd7/packages/users/lib/types/whatsappChannel.ts#L4)
