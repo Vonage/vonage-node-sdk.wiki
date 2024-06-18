@@ -109,7 +109,7 @@ The authentication type used for Redact API requests.
 
 ###### Source
 
-[redact/lib/redact.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/redact.ts#L11)
+[redact/lib/redact.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/redact.ts#L11)
 
 ##### config
 
@@ -293,7 +293,7 @@ If there is an error in processing the redaction request.
 
 ###### Source
 
-[redact/lib/redact.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/redact.ts#L21)
+[redact/lib/redact.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/redact.ts#L21)
 
 ##### sendDeleteRequest()
 
@@ -600,7 +600,7 @@ A detailed description of the error.
 
 ###### Source
 
-[redact/lib/interfaces/response/errorResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/interfaces/response/errorResponse.ts#L18)
+[redact/lib/interfaces/response/errorResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/interfaces/response/errorResponse.ts#L18)
 
 ##### instance
 
@@ -612,7 +612,7 @@ An instance identifier associated with the error.
 
 ###### Source
 
-[redact/lib/interfaces/response/errorResponse.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/interfaces/response/errorResponse.ts#L23)
+[redact/lib/interfaces/response/errorResponse.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/interfaces/response/errorResponse.ts#L23)
 
 ##### title
 
@@ -624,7 +624,7 @@ A short title or summary of the error.
 
 ###### Source
 
-[redact/lib/interfaces/response/errorResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/interfaces/response/errorResponse.ts#L13)
+[redact/lib/interfaces/response/errorResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/interfaces/response/errorResponse.ts#L13)
 
 ##### type
 
@@ -636,7 +636,7 @@ The type of error.
 
 ###### Source
 
-[redact/lib/interfaces/response/errorResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/interfaces/response/errorResponse.ts#L8)
+[redact/lib/interfaces/response/errorResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/interfaces/response/errorResponse.ts#L8)
 
 ***
 
@@ -656,7 +656,7 @@ The transaction ID to redact.
 
 ###### Source
 
-[redact/lib/interfaces/request/transactionRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/interfaces/request/transactionRequest.ts#L10)
+[redact/lib/interfaces/request/transactionRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/interfaces/request/transactionRequest.ts#L10)
 
 ##### product
 
@@ -669,7 +669,7 @@ Must be one of: sms, voice, number-insight, verify, verify-sdk, messages.
 
 ###### Source
 
-[redact/lib/interfaces/request/transactionRequest.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/interfaces/request/transactionRequest.ts#L16)
+[redact/lib/interfaces/request/transactionRequest.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/interfaces/request/transactionRequest.ts#L16)
 
 ##### type
 
@@ -681,7 +681,7 @@ Required if redacting SMS data. Must be one of: inbound, outbound.
 
 ###### Source
 
-[redact/lib/interfaces/request/transactionRequest.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/interfaces/request/transactionRequest.ts#L21)
+[redact/lib/interfaces/request/transactionRequest.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/interfaces/request/transactionRequest.ts#L21)
 
 ## Type Aliases
 
@@ -722,4 +722,4 @@ Required if redacting SMS data. Must be one of: inbound, outbound.
 
 #### Source
 
-[redact/lib/types/transactionParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/c73067d21bcdd48e2e67cae6a3b87700bfa986dc/packages/redact/lib/types/transactionParams.ts#L6)
+[redact/lib/types/transactionParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/redact/lib/types/transactionParams.ts#L6)
