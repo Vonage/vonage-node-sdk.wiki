@@ -113,7 +113,7 @@ Configuration options for the API request.
 
 ###### Source
 
-[packages/vetch/lib/errors/vetchError.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/vetch/lib/errors/vetchError.ts#L27)
+[packages/vetch/lib/errors/vetchError.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/f98252ff8975371ee22b7a6406576d9ca65a8abd/packages/vetch/lib/errors/vetchError.ts#L27)
 
 #### Properties
 
@@ -127,7 +127,7 @@ An optional error code.
 
 ###### Source
 
-[packages/vetch/lib/errors/vetchError.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/vetch/lib/errors/vetchError.ts#L16)
+[packages/vetch/lib/errors/vetchError.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/f98252ff8975371ee22b7a6406576d9ca65a8abd/packages/vetch/lib/errors/vetchError.ts#L16)
 
 ##### config
 
@@ -139,7 +139,7 @@ Configuration options for the API request.
 
 ###### Source
 
-[packages/vetch/lib/errors/vetchError.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/vetch/lib/errors/vetchError.ts#L17)
+[packages/vetch/lib/errors/vetchError.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/f98252ff8975371ee22b7a6406576d9ca65a8abd/packages/vetch/lib/errors/vetchError.ts#L17)
 
 ##### message
 
@@ -179,7 +179,7 @@ The API response that resulted in the error.
 
 ###### Source
 
-[packages/vetch/lib/errors/vetchError.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/vetch/lib/errors/vetchError.ts#L18)
+[packages/vetch/lib/errors/vetchError.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/f98252ff8975371ee22b7a6406576d9ca65a8abd/packages/vetch/lib/errors/vetchError.ts#L18)
 
 ##### stack?
 
@@ -286,7 +286,7 @@ properties with restricted possible values for 'content-type'.
 
 #### Source
 
-[packages/vetch/lib/types/headers.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/vetch/lib/types/headers.ts#L7)
+[packages/vetch/lib/types/headers.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/f98252ff8975371ee22b7a6406576d9ca65a8abd/packages/vetch/lib/types/headers.ts#L7)
 
 ***
 
@@ -404,7 +404,7 @@ The URL endpoint for the request.
 
 #### Source
 
-[packages/vetch/lib/types/vetchOptions.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/vetch/lib/types/vetchOptions.ts#L7)
+[packages/vetch/lib/types/vetchOptions.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/f98252ff8975371ee22b7a6406576d9ca65a8abd/packages/vetch/lib/types/vetchOptions.ts#L7)
 
 ***
 
@@ -428,7 +428,7 @@ The type of the data payload in the VetchResponse, expected to be an object that
 
 #### Source
 
-[packages/vetch/lib/types/vetchPromise.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/vetch/lib/types/vetchPromise.ts#L12)
+[packages/vetch/lib/types/vetchPromise.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/f98252ff8975371ee22b7a6406576d9ca65a8abd/packages/vetch/lib/types/vetchPromise.ts#L12)
 
 ***
 
@@ -498,4 +498,4 @@ The HTTP status text of the response.
 
 #### Source
 
-[packages/vetch/lib/types/vetchResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/vetch/lib/types/vetchResponse.ts#L9)
+[packages/vetch/lib/types/vetchResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/f98252ff8975371ee22b7a6406576d9ca65a8abd/packages/vetch/lib/types/vetchResponse.ts#L9)
