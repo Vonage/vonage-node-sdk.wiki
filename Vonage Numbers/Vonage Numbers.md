@@ -174,7 +174,7 @@ The type of authentication used for the client's requests.
 
 ###### Source
 
-[numbers/lib/numbers.ts:124](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/numbers.ts#L124)
+[numbers/lib/numbers.ts:124](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/numbers.ts#L124)
 
 ##### config
 
@@ -277,7 +277,7 @@ if (resp.errorCode) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/numbers.ts#L148)
+[numbers/lib/numbers.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/numbers.ts#L148)
 
 ##### cancelNumber()
 
@@ -318,7 +318,7 @@ if (resp.errorCode) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:184](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/numbers.ts#L184)
+[numbers/lib/numbers.ts:184](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/numbers.ts#L184)
 
 ##### getAvailableNumbers()
 
@@ -362,7 +362,7 @@ for (const number of resp.numbers) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:222](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/numbers.ts#L222)
+[numbers/lib/numbers.ts:222](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/numbers.ts#L222)
 
 ##### getOwnedNumbers()
 
@@ -398,7 +398,7 @@ for (const number of resp.numbers) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:264](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/numbers.ts#L264)
+[numbers/lib/numbers.ts:264](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/numbers.ts#L264)
 
 ##### parseResponse()
 
@@ -820,7 +820,7 @@ if (resp.errorCode) {
 
 ###### Source
 
-[numbers/lib/numbers.ts:300](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/numbers.ts#L300)
+[numbers/lib/numbers.ts:300](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/numbers.ts#L300)
 
 ## Type Aliases
 
@@ -1083,7 +1083,7 @@ ISO 3166-1 alpha-2 country codes.
 
 #### Source
 
-[numbers/lib/types/Country.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/Country.ts#L4)
+[numbers/lib/types/Country.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/Country.ts#L4)
 
 ***
 
@@ -1115,7 +1115,7 @@ An array of available numbers and their details.
 
 #### Source
 
-[numbers/lib/types/NumbersAvailableList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersAvailableList.ts#L6)
+[numbers/lib/types/NumbersAvailableList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersAvailableList.ts#L6)
 
 ***
 
@@ -1176,7 +1176,7 @@ Example: "mobile-lvn" or "landline".
 
 #### Source
 
-[numbers/lib/types/NumbersAvailableNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersAvailableNumber.ts#L7)
+[numbers/lib/types/NumbersAvailableNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersAvailableNumber.ts#L7)
 
 ***
 
@@ -1204,7 +1204,7 @@ The authentication configuration.
 
 #### Source
 
-[numbers/lib/types/NumbersClassParameters.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersClassParameters.ts#L9)
+[numbers/lib/types/NumbersClassParameters.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersClassParameters.ts#L9)
 
 ***
 
@@ -1256,7 +1256,7 @@ Example: "Invalid request."
 
 #### Source
 
-[numbers/lib/types/NumbersEmptyResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersEmptyResponse.ts#L4)
+[numbers/lib/types/NumbersEmptyResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersEmptyResponse.ts#L4)
 
 ***
 
@@ -1331,7 +1331,7 @@ The maximum number of results to return.
 
 #### Source
 
-[numbers/lib/types/NumbersOwnedFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersOwnedFilter.ts#L7)
+[numbers/lib/types/NumbersOwnedFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersOwnedFilter.ts#L7)
 
 ***
 
@@ -1363,7 +1363,7 @@ An array of owned numbers and their details.
 
 #### Source
 
-[numbers/lib/types/NumbersOwnedList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersOwnedList.ts#L6)
+[numbers/lib/types/NumbersOwnedList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersOwnedList.ts#L6)
 
 ***
 
@@ -1460,7 +1460,7 @@ Example: "aaaaaaaa-bbbb-cccc-dddd-0123456789ab".
 
 #### Source
 
-[numbers/lib/types/NumbersOwnedNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersOwnedNumber.ts#L7)
+[numbers/lib/types/NumbersOwnedNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersOwnedNumber.ts#L7)
 
 ***
 
@@ -1502,7 +1502,7 @@ An optional target API key.
 
 #### Source
 
-[numbers/lib/types/NumbersParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersParams.ts#L6)
+[numbers/lib/types/NumbersParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersParams.ts#L6)
 
 ***
 
@@ -1577,7 +1577,7 @@ The maximum number of results to return.
 
 #### Source
 
-[numbers/lib/types/NumbersQueryOwnedFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersQueryOwnedFilter.ts#L6)
+[numbers/lib/types/NumbersQueryOwnedFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersQueryOwnedFilter.ts#L6)
 
 ***
 
@@ -1619,7 +1619,7 @@ An optional target API key.
 
 #### Source
 
-[numbers/lib/types/NumbersQueryParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersQueryParams.ts#L6)
+[numbers/lib/types/NumbersQueryParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersQueryParams.ts#L6)
 
 ***
 
@@ -1677,7 +1677,7 @@ The maximum number of results to return.
 
 #### Source
 
-[numbers/lib/types/NumbersQuerySearchFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersQuerySearchFilter.ts#L6)
+[numbers/lib/types/NumbersQuerySearchFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersQuerySearchFilter.ts#L6)
 
 ***
 
@@ -1780,7 +1780,7 @@ The voice status callback URL.
 
 #### Source
 
-[numbers/lib/types/NumbersQueryUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersQueryUpdateParams.ts#L7)
+[numbers/lib/types/NumbersQueryUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersQueryUpdateParams.ts#L7)
 
 ***
 
@@ -1800,7 +1800,7 @@ The type of the response data.
 
 #### Source
 
-[numbers/lib/types/NumbersResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersResponse.ts#L7)
+[numbers/lib/types/NumbersResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersResponse.ts#L7)
 
 ***
 
@@ -1874,7 +1874,7 @@ The type of the phone number.
 
 #### Source
 
-[numbers/lib/types/NumbersSearchFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersSearchFilter.ts#L7)
+[numbers/lib/types/NumbersSearchFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersSearchFilter.ts#L7)
 
 ***
 
@@ -1914,7 +1914,7 @@ Filter numbers that start with a specific string.
 
 #### Source
 
-[numbers/lib/types/NumbersSearchSimple.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersSearchSimple.ts#L4)
+[numbers/lib/types/NumbersSearchSimple.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersSearchSimple.ts#L4)
 
 ***
 
@@ -2032,4 +2032,4 @@ The URL of the voice status callback.
 
 #### Source
 
-[numbers/lib/types/NumbersUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/d65cef84e513631c6d7c2b69d113f54bb511a2d3/packages/numbers/lib/types/NumbersUpdateParams.ts#L7)
+[numbers/lib/types/NumbersUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/68d3c3b4f3056127ccc8800914ce86e04a0094b5/packages/numbers/lib/types/NumbersUpdateParams.ts#L7)
