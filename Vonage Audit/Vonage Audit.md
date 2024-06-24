@@ -26,35 +26,35 @@ Documentation [https://developer.vonage.com/en/audit/concepts/audit-events](http
 
 #### Enumeration Members
 
-| Enumeration Member | Value | Description |
-| :------ | :------ | :------ |
-| `ACCOUNT_SECRET_CREATE` | `"ACCOUNT_SECRET_CREATE"` | Secret Rotation operation. |
-| `ACCOUNT_SECRET_DELETE` | `"ACCOUNT_SECRET_DELETE"` | Secret Rotation operation. |
-| `ACCOUNT_UPDATE_SETTINGS_API` | `"ACCOUNT_UPDATE_SETTINGS_API"` | Account Settings updated via API. |
-| `ACCOUNT_UPDATE_SPAMMER` | `"ACCOUNT_UPDATE_SPAMMER"` | Account Settings updated via API. |
-| `APP_CREATE` | `"APP_CREATE"` | App created. |
-| `APP_DELETE` | `"APP_DELETE"` | App deleted. |
-| `APP_DISABLE` | `"APP_DISABLE"` | App disabled. |
-| `APP_ENABLE` | `"APP_ENABLE"` | App enabled. |
-| `APP_UPDATE` | `"APP_UPDATE"` | App updated. |
-| `AUTORELOAD_DISABLE` | `"AUTORELOAD_DISABLE"` | Automatic reload disabled. |
-| `AUTORELOAD_ENABLE` | `"AUTORELOAD_ENABLE"` | Automatic reload enabled. |
-| `AUTORELOAD_UPDATE` | `"AUTORELOAD_UPDATE"` | Automatic reload settings updated. |
-| `IP_WHITELIST_CREATE` | `"IP_WHITELIST_CREATE"` | Whitelist IP added. |
-| `IP_WHITELIST_DELETE` | `"IP_WHITELIST_DELETE"` | Whitelist IP deleted. |
-| `NUMBER_ASSIGN` | `"NUMBER_ASSIGN"` | Number assigned. |
-| `NUMBER_LINKED` | `"NUMBER_LINKED"` | Number linked to Vonage application. |
-| `NUMBER_RELEASE` | `"NUMBER_RELEASE"` | Number released. |
-| `NUMBER_UNLINKED` | `"NUMBER_UNLINKED"` | Number unlinked from Vonage application. |
-| `NUMBER_UPDATED` | `"NUMBER_UPDATED"` | Number updated. |
-| `USER_API_KEYS_UPDATE` | `"USER_API_KEYS_UPDATE"` | Sub-accounts for user updated. |
-| `USER_BILLING_UPDATE` | `"USER_BILLING_UPDATE"` | User billing updated. |
-| `USER_CREATE` | `"USER_CREATE"` | User created. |
-| `USER_LOGIN` | `"USER_LOGIN"` | User login (Premium Support only). |
-| `USER_LOGOUT` | `"USER_LOGOUT"` | User logout (Premium Support only). |
-| `USER_PRODUCT_SEARCH` | `"USER_PRODUCT_SEARCH"` | Relates to searching for CDRs or logs in Dashboard. |
-| `USER_STATUS` | `"USER_STATUS"` | User status updated. |
-| `USER_UPDATE` | `"USER_UPDATE"` | User updated. |
+| Enumeration Member | Value | Description | Defined in |
+| ------ | ------ | ------ | ------ |
+| `ACCOUNT_SECRET_CREATE` | `"ACCOUNT_SECRET_CREATE"` | Secret Rotation operation. | [audit/lib/enums.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L63) |
+| `ACCOUNT_SECRET_DELETE` | `"ACCOUNT_SECRET_DELETE"` | Secret Rotation operation. | [audit/lib/enums.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L58) |
+| `ACCOUNT_UPDATE_SETTINGS_API` | `"ACCOUNT_UPDATE_SETTINGS_API"` | Account Settings updated via API. | [audit/lib/enums.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L73) |
+| `ACCOUNT_UPDATE_SPAMMER` | `"ACCOUNT_UPDATE_SPAMMER"` | Account Settings updated via API. | [audit/lib/enums.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L68) |
+| `APP_CREATE` | `"APP_CREATE"` | App created. | [audit/lib/enums.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L103) |
+| `APP_DELETE` | `"APP_DELETE"` | App deleted. | [audit/lib/enums.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L113) |
+| `APP_DISABLE` | `"APP_DISABLE"` | App disabled. | [audit/lib/enums.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L118) |
+| `APP_ENABLE` | `"APP_ENABLE"` | App enabled. | [audit/lib/enums.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L123) |
+| `APP_UPDATE` | `"APP_UPDATE"` | App updated. | [audit/lib/enums.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L108) |
+| `AUTORELOAD_DISABLE` | `"AUTORELOAD_DISABLE"` | Automatic reload disabled. | [audit/lib/enums.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L148) |
+| `AUTORELOAD_ENABLE` | `"AUTORELOAD_ENABLE"` | Automatic reload enabled. | [audit/lib/enums.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L138) |
+| `AUTORELOAD_UPDATE` | `"AUTORELOAD_UPDATE"` | Automatic reload settings updated. | [audit/lib/enums.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L143) |
+| `IP_WHITELIST_CREATE` | `"IP_WHITELIST_CREATE"` | Whitelist IP added. | [audit/lib/enums.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L128) |
+| `IP_WHITELIST_DELETE` | `"IP_WHITELIST_DELETE"` | Whitelist IP deleted. | [audit/lib/enums.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L133) |
+| `NUMBER_ASSIGN` | `"NUMBER_ASSIGN"` | Number assigned. | [audit/lib/enums.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L78) |
+| `NUMBER_LINKED` | `"NUMBER_LINKED"` | Number linked to Vonage application. | [audit/lib/enums.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L93) |
+| `NUMBER_RELEASE` | `"NUMBER_RELEASE"` | Number released. | [audit/lib/enums.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L88) |
+| `NUMBER_UNLINKED` | `"NUMBER_UNLINKED"` | Number unlinked from Vonage application. | [audit/lib/enums.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L98) |
+| `NUMBER_UPDATED` | `"NUMBER_UPDATED"` | Number updated. | [audit/lib/enums.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L83) |
+| `USER_API_KEYS_UPDATE` | `"USER_API_KEYS_UPDATE"` | Sub-accounts for user updated. | [audit/lib/enums.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L53) |
+| `USER_BILLING_UPDATE` | `"USER_BILLING_UPDATE"` | User billing updated. | [audit/lib/enums.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L28) |
+| `USER_CREATE` | `"USER_CREATE"` | User created. | [audit/lib/enums.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L33) |
+| `USER_LOGIN` | `"USER_LOGIN"` | User login (Premium Support only). | [audit/lib/enums.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L38) |
+| `USER_LOGOUT` | `"USER_LOGOUT"` | User logout (Premium Support only). | [audit/lib/enums.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L43) |
+| `USER_PRODUCT_SEARCH` | `"USER_PRODUCT_SEARCH"` | Relates to searching for CDRs or logs in Dashboard. | [audit/lib/enums.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L48) |
+| `USER_STATUS` | `"USER_STATUS"` | User status updated. | [audit/lib/enums.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L18) |
+| `USER_UPDATE` | `"USER_UPDATE"` | User updated. | [audit/lib/enums.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/enums.ts#L23) |
 
 ## Classes
 
@@ -112,7 +112,7 @@ Optional configuration settings for the client.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client#constructors)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:30
 
@@ -124,9 +124,9 @@ server-client/dist/client.d.ts:30
 protected BASE_PATH: string = 'beta';
 ```
 
-###### Source
+###### Defined in
 
-[audit/lib/audit.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/audit.ts#L30)
+[audit/lib/audit.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/audit.ts#L30)
 
 ##### auth
 
@@ -140,7 +140,7 @@ The authentication instance responsible for generating authentication headers an
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client#auth)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:19
 
@@ -156,9 +156,9 @@ The type of authentication used for the client's requests.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client#authtype)
 
-###### Source
+###### Defined in
 
-[audit/lib/audit.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/audit.ts#L33)
+[audit/lib/audit.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/audit.ts#L33)
 
 ##### config
 
@@ -172,7 +172,7 @@ Configuration settings for the client, including default hosts for various servi
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client#config)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:23
 
@@ -188,7 +188,7 @@ Static property containing utility transformers.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client#transformers)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:11
 
@@ -218,7 +218,7 @@ The request options to which authentication needs to be added.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client#addauthenticationtorequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:37
 
@@ -251,9 +251,9 @@ const auditEvent = await auditClient.getEvent('event-id');
 console.log(auditEvent.id);
 ```
 
-###### Source
+###### Defined in
 
-[audit/lib/audit.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/audit.ts#L105)
+[audit/lib/audit.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/audit.ts#L105)
 
 ##### getEvents()
 
@@ -303,9 +303,9 @@ for await (const event of auditEvents) {
 }
 ```
 
-###### Source
+###### Defined in
 
-[audit/lib/audit.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/audit.ts#L68)
+[audit/lib/audit.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/audit.ts#L68)
 
 ##### parseResponse()
 
@@ -315,7 +315,7 @@ protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
 
 Parses the response based on its content type.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -341,7 +341,7 @@ The raw response from the request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client#parseresponse)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:134
 
@@ -369,7 +369,7 @@ The request options.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client#preparebody)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:124
 
@@ -397,7 +397,7 @@ The initial request options.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client#preparerequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:117
 
@@ -409,7 +409,7 @@ sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
 
 Sends a DELETE request to the specified URL.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -429,7 +429,7 @@ The URL endpoint for the DELETE request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client#senddeleterequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:44
 
@@ -441,7 +441,7 @@ sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 Sends a POST request with form data to the specified URL.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -465,7 +465,7 @@ Optional payload containing form data to send with the POST request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client#sendformsubmitrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:52
 
@@ -477,7 +477,7 @@ sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
 
 Sends a GET request to the specified URL with optional query parameters.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -501,7 +501,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client#sendgetrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:60
 
@@ -513,7 +513,7 @@ sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 Sends a PATCH request to the specified URL with an optional payload.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -537,7 +537,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client#sendpatchrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:70
 
@@ -549,7 +549,7 @@ sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 Sends a POST request to the specified URL with an optional payload.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -573,7 +573,7 @@ Optional payload to be sent as the body of the POST request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client#sendpostrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:80
 
@@ -585,7 +585,7 @@ sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 Sends a PUT request to the specified URL with an optional payload.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -609,7 +609,7 @@ Optional payload to be sent as the body of the PUT request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client#sendputrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:90
 
@@ -621,7 +621,7 @@ sendRequest<T>(request): Promise<VetchResponse<T>>
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -641,7 +641,7 @@ The options defining the request, including URL, method, headers, and data.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client#sendrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:110
 
@@ -656,7 +656,7 @@ payload?): Promise<VetchResponse<T>>
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -684,7 +684,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client#sendrequestwithdata)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:101
 
@@ -780,9 +780,9 @@ optional userId: string;
 
 The ID of the user that the audit event is associated with.
 
-#### Source
+#### Defined in
 
-[audit/lib/types/auditEvent.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/types/auditEvent.ts#L5)
+[audit/lib/types/auditEvent.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/types/auditEvent.ts#L5)
 
 ***
 
@@ -812,7 +812,7 @@ An object containing an array of audit events.
 ##### \_embedded.events
 
 ```ts
-events: AuditEvent[];
+_embedded.events: AuditEvent[];
 ```
 
 ##### \_links
@@ -831,9 +831,9 @@ page: AuditEventPage;
 
 Information about the pagination and page details.
 
-#### Source
+#### Defined in
 
-[audit/lib/types/auditEventListResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/types/auditEventListResponse.ts#L12)
+[audit/lib/types/auditEventListResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/types/auditEventListResponse.ts#L12)
 
 ***
 
@@ -879,9 +879,9 @@ totalPages: number;
 
 The total number of pages available.
 
-#### Source
+#### Defined in
 
-[audit/lib/types/auditEventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/types/auditEventPage.ts#L4)
+[audit/lib/types/auditEventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/types/auditEventPage.ts#L4)
 
 ***
 
@@ -956,9 +956,9 @@ optional user_id: string;
 
 The ID of the user that the audit event is associated with.
 
-#### Source
+#### Defined in
 
-[audit/lib/types/auditEventResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/types/auditEventResponse.ts#L11)
+[audit/lib/types/auditEventResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/types/auditEventResponse.ts#L11)
 
 ***
 
@@ -1020,9 +1020,9 @@ optional size: number;
 
 The number of items per page.
 
-#### Source
+#### Defined in
 
-[audit/lib/types/auditParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/types/auditParams.ts#L6)
+[audit/lib/types/auditParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/types/auditParams.ts#L6)
 
 ***
 
@@ -1036,10 +1036,10 @@ type AuditResponse<T>: VetchResponse<T>;
 
 this is not used
 
-#### Type parameters
+#### Type Parameters
 
 • **T**
 
-#### Source
+#### Defined in
 
-[audit/lib/types/auditResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/audit/lib/types/auditResponse.ts#L6)
+[audit/lib/types/auditResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/audit/lib/types/auditResponse.ts#L6)

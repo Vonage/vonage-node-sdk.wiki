@@ -57,7 +57,7 @@ new Media(credentials, options?): Media
 
 `Client.constructor`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:11
 
@@ -73,7 +73,7 @@ protected auth: AuthInterface;
 
 `Client.auth`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:9
 
@@ -87,9 +87,9 @@ protected authType: AuthenticationType = AuthenticationType.JWT;
 
 `Client.authType`
 
-###### Source
+###### Defined in
 
-[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/media.ts#L33)
+[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/media.ts#L33)
 
 ##### config
 
@@ -101,7 +101,7 @@ protected config: ConfigParams;
 
 `Client.config`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:10
 
@@ -115,7 +115,7 @@ static transformers: __module;
 
 `Client.transformers`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:7
 
@@ -139,7 +139,7 @@ addAuthenticationToRequest(request): Promise<VetchOptions>
 
 `Client.addAuthenticationToRequest`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:12
 
@@ -171,9 +171,9 @@ Delete a media item
 await mediaClient.deleteMediaItem('my-media-id');
 ```
 
-###### Source
+###### Defined in
 
-[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/media.ts#L172)
+[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/media.ts#L172)
 
 ##### getMediaItem()
 
@@ -206,9 +206,9 @@ console.log(`  - Title: ${media.title}`);
 console.log(`  - Description: ${media.description}`);
 ```
 
-###### Source
+###### Defined in
 
-[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/media.ts#L120)
+[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/media.ts#L120)
 
 ##### getMediaPage()
 
@@ -220,7 +220,7 @@ Retrieves a page of media items based on the specified parameters.
 
 ###### Parameters
 
-• **params**: [`MediaParameters`](./Vonage-Media.md)= `{}`
+• **params**: [`MediaParameters`](./Vonage-Media.md) = `{}`
 
 Optional parameters for customizing the media page request.
 
@@ -241,9 +241,9 @@ console.log(`There are ${resp.count} media items in total`);
 console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 ```
 
-###### Source
+###### Defined in
 
-[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/media.ts#L93)
+[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/media.ts#L93)
 
 ##### listAllMediaItems()
 
@@ -255,7 +255,7 @@ Retrieves a paginated list of media items, yielding each item sequentially.
 
 ###### Parameters
 
-• **params**: [`MediaParameters`](./Vonage-Media.md)= `{}`
+• **params**: [`MediaParameters`](./Vonage-Media.md) = `{}`
 
 Optional parameters for customizing the media list request.
 
@@ -285,9 +285,9 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 };
 ```
 
-###### Source
+###### Defined in
 
-[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/media.ts#L61)
+[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/media.ts#L61)
 
 ##### sendDeleteRequest()
 
@@ -295,7 +295,7 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
 ```
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -311,7 +311,7 @@ sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
 
 `Client.sendDeleteRequest`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:13
 
@@ -321,7 +321,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:13
 sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -339,7 +339,7 @@ sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 `Client.sendFormSubmitRequest`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:14
 
@@ -349,7 +349,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:14
 sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
 ```
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -367,7 +367,7 @@ sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
 
 `Client.sendGetRequest`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:17
 
@@ -377,7 +377,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:17
 sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -395,7 +395,7 @@ sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 `Client.sendPatchRequest`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:20
 
@@ -405,7 +405,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:20
 sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -423,7 +423,7 @@ sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 `Client.sendPostRequest`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:23
 
@@ -433,7 +433,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:23
 sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -451,7 +451,7 @@ sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 `Client.sendPutRequest`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:26
 
@@ -461,7 +461,7 @@ node\_modules/@vonage/server-client/dist/client.d.ts:26
 sendRequest<T>(request): Promise<VetchResponse<T>>
 ```
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -477,7 +477,7 @@ sendRequest<T>(request): Promise<VetchResponse<T>>
 
 `Client.sendRequest`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:32
 
@@ -490,7 +490,7 @@ sendRequestWithData<T>(
 payload?): Promise<VetchResponse<T>>
 ```
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -510,7 +510,7 @@ payload?): Promise<VetchResponse<T>>
 
 `Client.sendRequestWithData`
 
-###### Source
+###### Defined in
 
 node\_modules/@vonage/server-client/dist/client.d.ts:29
 
@@ -545,9 +545,9 @@ media.description = 'My new description';
 await mediaClient.updateMediaItem(media);
 ```
 
-###### Source
+###### Defined in
 
-[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/media.ts#L144)
+[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/media.ts#L144)
 
 ## Type Aliases
 
@@ -690,9 +690,9 @@ optional title: string;
 
 An optional title for the media file.
 
-#### Source
+#### Defined in
 
-[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/types/mediaItem.ts#L4)
+[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/types/mediaItem.ts#L4)
 
 ***
 
@@ -722,7 +722,7 @@ A collection of media items.
 ##### \_embedded.media
 
 ```ts
-media: MediaItemResponse[];
+_embedded.media: MediaItemResponse[];
 ```
 
 ##### \_links
@@ -799,9 +799,9 @@ page_size: number;
 
 The amount of records returned in this response.
 
-#### Source
+#### Defined in
 
-[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 ***
 
@@ -933,9 +933,9 @@ timesDownloaded: number;
 
 The number of times the file has been downloaded.
 
-#### Source
+#### Defined in
 
-[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 ***
 
@@ -989,6 +989,6 @@ optional startTime: string;
 
 Retrieve results created on or after this timestamp.
 
-#### Source
+#### Defined in
 
-[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/media/lib/types/mediaParameters.ts#L4)
+[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/media/lib/types/mediaParameters.ts#L4)

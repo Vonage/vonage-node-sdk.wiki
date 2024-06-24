@@ -19,12 +19,12 @@ accepted
 
 #### Enumeration Members
 
-| Enumeration Member | Value | Description |
-| :------ | :------ | :------ |
-| `CSV` | `"text/csv"` | Represents the MIME type for CSV data. |
-| `FORM_URLENCODED` | `"application/x-www-form-urlencoded"` | Represents the MIME type for URL-encoded form data. |
-| `JSON` | `"application/json"` | Represents the MIME type for JSON data. |
-| `XML` | `"application/xml"` | Represents the MIME type for XML data. |
+| Enumeration Member | Value | Description | Defined in |
+| ------ | ------ | ------ | ------ |
+| `CSV` | `"text/csv"` | Represents the MIME type for CSV data. | [packages/vetch/lib/enums/contentType.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/contentType.ts#L20) |
+| `FORM_URLENCODED` | `"application/x-www-form-urlencoded"` | Represents the MIME type for URL-encoded form data. | [packages/vetch/lib/enums/contentType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/contentType.ts#L14) |
+| `JSON` | `"application/json"` | Represents the MIME type for JSON data. | [packages/vetch/lib/enums/contentType.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/contentType.ts#L11) |
+| `XML` | `"application/xml"` | Represents the MIME type for XML data. | [packages/vetch/lib/enums/contentType.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/contentType.ts#L17) |
 
 ***
 
@@ -34,13 +34,13 @@ Enum representing the HTTP methods that can be used for Vonage API requests.
 
 #### Enumeration Members
 
-| Enumeration Member | Value | Description |
-| :------ | :------ | :------ |
-| `DELETE` | `"DELETE"` | Represents an HTTP DELETE request. |
-| `GET` | `"GET"` | Represents an HTTP GET request. |
-| `PATCH` | `"PATCH"` | Represents an HTTP PATCH request. |
-| `POST` | `"POST"` | Represents an HTTP POST request. |
-| `PUT` | `"PUT"` | Represents an HTTP PUT request. |
+| Enumeration Member | Value | Description | Defined in |
+| ------ | ------ | ------ | ------ |
+| `DELETE` | `"DELETE"` | Represents an HTTP DELETE request. | [packages/vetch/lib/enums/HTTPMethods.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/HTTPMethods.ts#L12) |
+| `GET` | `"GET"` | Represents an HTTP GET request. | [packages/vetch/lib/enums/HTTPMethods.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/HTTPMethods.ts#L6) |
+| `PATCH` | `"PATCH"` | Represents an HTTP PATCH request. | [packages/vetch/lib/enums/HTTPMethods.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/HTTPMethods.ts#L18) |
+| `POST` | `"POST"` | Represents an HTTP POST request. | [packages/vetch/lib/enums/HTTPMethods.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/HTTPMethods.ts#L9) |
+| `PUT` | `"PUT"` | Represents an HTTP PUT request. | [packages/vetch/lib/enums/HTTPMethods.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/HTTPMethods.ts#L15) |
 
 ***
 
@@ -54,11 +54,11 @@ to use the content-type header from the response to decode properly.
 
 #### Enumeration Members
 
-| Enumeration Member | Value | Description |
-| :------ | :------ | :------ |
-| `json` | `"json"` | Represents a JSON-formatted response. |
-| `stream` | `"stream"` | Represents a stream response, typically for handling large data or files. |
-| `text` | `"text"` | Represents a plain text response. |
+| Enumeration Member | Value | Description | Defined in |
+| ------ | ------ | ------ | ------ |
+| `json` | `"json"` | Represents a JSON-formatted response. | [packages/vetch/lib/enums/responseTypes.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/responseTypes.ts#L11) |
+| `stream` | `"stream"` | Represents a stream response, typically for handling large data or files. | [packages/vetch/lib/enums/responseTypes.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/responseTypes.ts#L16) |
+| `text` | `"text"` | Represents a plain text response. | [packages/vetch/lib/enums/responseTypes.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/enums/responseTypes.ts#L21) |
 
 ## Classes
 
@@ -111,9 +111,9 @@ Configuration options for the API request.
 
 `Error.constructor`
 
-###### Source
+###### Defined in
 
-[packages/vetch/lib/errors/vetchError.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/vetch/lib/errors/vetchError.ts#L27)
+[packages/vetch/lib/errors/vetchError.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/errors/vetchError.ts#L27)
 
 #### Properties
 
@@ -125,9 +125,9 @@ optional code: string;
 
 An optional error code.
 
-###### Source
+###### Defined in
 
-[packages/vetch/lib/errors/vetchError.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/vetch/lib/errors/vetchError.ts#L16)
+[packages/vetch/lib/errors/vetchError.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/errors/vetchError.ts#L16)
 
 ##### config
 
@@ -137,9 +137,9 @@ config: VetchOptions;
 
 Configuration options for the API request.
 
-###### Source
+###### Defined in
 
-[packages/vetch/lib/errors/vetchError.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/vetch/lib/errors/vetchError.ts#L17)
+[packages/vetch/lib/errors/vetchError.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/errors/vetchError.ts#L17)
 
 ##### message
 
@@ -151,7 +151,7 @@ message: string;
 
 `Error.message`
 
-###### Source
+###### Defined in
 
 node\_modules/typescript/lib/lib.es5.d.ts:1077
 
@@ -165,7 +165,7 @@ name: string;
 
 `Error.name`
 
-###### Source
+###### Defined in
 
 node\_modules/typescript/lib/lib.es5.d.ts:1076
 
@@ -177,9 +177,9 @@ optional response: Response;
 
 The API response that resulted in the error.
 
-###### Source
+###### Defined in
 
-[packages/vetch/lib/errors/vetchError.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/vetch/lib/errors/vetchError.ts#L18)
+[packages/vetch/lib/errors/vetchError.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/errors/vetchError.ts#L18)
 
 ##### stack?
 
@@ -191,7 +191,7 @@ optional stack: string;
 
 `Error.stack`
 
-###### Source
+###### Defined in
 
 node\_modules/typescript/lib/lib.es5.d.ts:1078
 
@@ -221,7 +221,7 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 
 `Error.prepareStackTrace`
 
-###### Source
+###### Defined in
 
 node\_modules/@types/node/globals.d.ts:28
 
@@ -235,7 +235,7 @@ static stackTraceLimit: number;
 
 `Error.stackTraceLimit`
 
-###### Source
+###### Defined in
 
 node\_modules/@types/node/globals.d.ts:30
 
@@ -263,7 +263,7 @@ Create .stack property on a target object
 
 `Error.captureStackTrace`
 
-###### Source
+###### Defined in
 
 node\_modules/@types/node/globals.d.ts:21
 
@@ -280,13 +280,13 @@ represents a header name, and the associated value can be a string or an
 array of strings. Includes optional 'authorization' and 'content-type'
 properties with restricted possible values for 'content-type'.
 
-#### Index signature
+#### Index Signature
 
  \[`index`: `string`\]: `string`
 
-#### Source
+#### Defined in
 
-[packages/vetch/lib/types/headers.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/vetch/lib/types/headers.ts#L7)
+[packages/vetch/lib/types/headers.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/types/headers.ts#L7)
 
 ***
 
@@ -402,9 +402,9 @@ url: string;
 
 The URL endpoint for the request.
 
-#### Source
+#### Defined in
 
-[packages/vetch/lib/types/vetchOptions.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/vetch/lib/types/vetchOptions.ts#L7)
+[packages/vetch/lib/types/vetchOptions.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/types/vetchOptions.ts#L7)
 
 ***
 
@@ -420,15 +420,15 @@ structure, irrespective of the HTTP adapter utilized by the developer.
 
 #### Deprecated
 
-#### Type parameters
+#### Type Parameters
 
 • **T**
 
 The type of the data payload in the VetchResponse, expected to be an object that has been decoded from JSON or WebForm.
 
-#### Source
+#### Defined in
 
-[packages/vetch/lib/types/vetchPromise.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/vetch/lib/types/vetchPromise.ts#L12)
+[packages/vetch/lib/types/vetchPromise.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/types/vetchPromise.ts#L12)
 
 ***
 
@@ -440,7 +440,7 @@ type VetchResponse<T>: object;
 
 Represents the response returned by a Vetch request.
 
-#### Type parameters
+#### Type Parameters
 
 • **T**
 
@@ -496,6 +496,6 @@ statusText: string;
 
 The HTTP status text of the response.
 
-#### Source
+#### Defined in
 
-[packages/vetch/lib/types/vetchResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/vetch/lib/types/vetchResponse.ts#L9)
+[packages/vetch/lib/types/vetchResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/vetch/lib/types/vetchResponse.ts#L9)

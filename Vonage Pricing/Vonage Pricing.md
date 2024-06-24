@@ -14,11 +14,11 @@ Enum representing different service types for pricing information.
 
 #### Enumeration Members
 
-| Enumeration Member | Value | Description |
-| :------ | :------ | :------ |
-| `SMS` | `"sms"` | SMS service. |
-| `SMS_TRANSIT` | `"sms-transit"` | SMS Transit service. |
-| `VOICE` | `"voice"` | Voice service. |
+| Enumeration Member | Value | Description | Defined in |
+| ------ | ------ | ------ | ------ |
+| `SMS` | `"sms"` | SMS service. | [pricing/lib/enums/ServiceType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/enums/ServiceType.ts#L8) |
+| `SMS_TRANSIT` | `"sms-transit"` | SMS Transit service. | [pricing/lib/enums/ServiceType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/enums/ServiceType.ts#L13) |
+| `VOICE` | `"voice"` | Voice service. | [pricing/lib/enums/ServiceType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/enums/ServiceType.ts#L18) |
 
 ## Classes
 
@@ -86,7 +86,7 @@ Optional configuration settings for the client.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client#constructors)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:30
 
@@ -104,7 +104,7 @@ The authentication instance responsible for generating authentication headers an
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client#auth)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:19
 
@@ -120,9 +120,9 @@ The type of authentication used for the client's requests.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client#authtype)
 
-###### Source
+###### Defined in
 
-[pricing/lib/pricing.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/pricing.ts#L40)
+[pricing/lib/pricing.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/pricing.ts#L40)
 
 ##### config
 
@@ -136,7 +136,7 @@ Configuration settings for the client, including default hosts for various servi
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client#config)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:23
 
@@ -152,7 +152,7 @@ Static property containing utility transformers.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client#transformers)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:11
 
@@ -182,7 +182,7 @@ The request options to which authentication needs to be added.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client#addauthenticationtorequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:37
 
@@ -217,9 +217,9 @@ for (const country in pricing.countries) {
 }
 ```
 
-###### Source
+###### Defined in
 
-[pricing/lib/pricing.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/pricing.ts#L82)
+[pricing/lib/pricing.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/pricing.ts#L82)
 
 ##### listCountryPricing()
 
@@ -254,9 +254,9 @@ const pricing = await pricingClient.listCountryPricing(ServiceType.SMS, 'GB');
 console.log(`The current price for Great Britian is ${pricing.defaultPrice}`);
 ```
 
-###### Source
+###### Defined in
 
-[pricing/lib/pricing.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/pricing.ts#L57)
+[pricing/lib/pricing.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/pricing.ts#L57)
 
 ##### listPrefixPricing()
 
@@ -291,9 +291,9 @@ const pricing = await pricingClient.listPrefixPricing(ServiceType.SMS, '44');
 console.log(`The current price for Great Britian is ${pricing.defaultPrice}`);
 ```
 
-###### Source
+###### Defined in
 
-[pricing/lib/pricing.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/pricing.ts#L105)
+[pricing/lib/pricing.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/pricing.ts#L105)
 
 ##### parseResponse()
 
@@ -303,7 +303,7 @@ protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
 
 Parses the response based on its content type.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -329,7 +329,7 @@ The raw response from the request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client#parseresponse)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:134
 
@@ -357,7 +357,7 @@ The request options.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client#preparebody)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:124
 
@@ -385,7 +385,7 @@ The initial request options.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client#preparerequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:117
 
@@ -397,7 +397,7 @@ sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
 
 Sends a DELETE request to the specified URL.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -417,7 +417,7 @@ The URL endpoint for the DELETE request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client#senddeleterequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:44
 
@@ -429,7 +429,7 @@ sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 Sends a POST request with form data to the specified URL.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -453,7 +453,7 @@ Optional payload containing form data to send with the POST request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client#sendformsubmitrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:52
 
@@ -465,7 +465,7 @@ sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
 
 Sends a GET request to the specified URL with optional query parameters.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -489,7 +489,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client#sendgetrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:60
 
@@ -501,7 +501,7 @@ sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 Sends a PATCH request to the specified URL with an optional payload.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -525,7 +525,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client#sendpatchrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:70
 
@@ -537,7 +537,7 @@ sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 Sends a POST request to the specified URL with an optional payload.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -561,7 +561,7 @@ Optional payload to be sent as the body of the POST request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client#sendpostrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:80
 
@@ -573,7 +573,7 @@ sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 Sends a PUT request to the specified URL with an optional payload.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -597,7 +597,7 @@ Optional payload to be sent as the body of the PUT request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client#sendputrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:90
 
@@ -609,7 +609,7 @@ sendRequest<T>(request): Promise<VetchResponse<T>>
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -629,7 +629,7 @@ The options defining the request, including URL, method, headers, and data.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client#sendrequest)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:110
 
@@ -644,7 +644,7 @@ payload?): Promise<VetchResponse<T>>
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
-###### Type parameters
+###### Type Parameters
 
 • **T**
 
@@ -672,7 +672,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client#sendrequestwithdata)
 
-###### Source
+###### Defined in
 
 server-client/dist/client.d.ts:101
 
@@ -744,9 +744,9 @@ type: string;
 
 The type of network
 
-#### Source
+#### Defined in
 
-[pricing/lib/types/Network.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/types/Network.ts#L4)
+[pricing/lib/types/Network.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/types/Network.ts#L4)
 
 ***
 
@@ -776,9 +776,9 @@ countries: OutboundCountryPricingResponse[];
 
 An array of objects containing pricing information for individual countries.
 
-#### Source
+#### Defined in
 
-[pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts#L6)
+[pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/types/Response/OutboundAllCountriesPricingResponse.ts#L6)
 
 ***
 
@@ -848,9 +848,9 @@ networks: Network[];
 
 An array of network objects representing different networks in this country.
 
-#### Source
+#### Defined in
 
-[pricing/lib/types/Response/OutboundCountryPricingResponse.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/types/Response/OutboundCountryPricingResponse.ts#L5)
+[pricing/lib/types/Response/OutboundCountryPricingResponse.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/types/Response/OutboundCountryPricingResponse.ts#L5)
 
 ***
 
@@ -872,9 +872,9 @@ optional auth: AuthInterface;
 
 An optional authentication interface.
 
-#### Source
+#### Defined in
 
-[pricing/lib/types/PricingClassParameters.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/types/PricingClassParameters.ts#L7)
+[pricing/lib/types/PricingClassParameters.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/types/PricingClassParameters.ts#L7)
 
 ***
 
@@ -884,10 +884,10 @@ An optional authentication interface.
 type PricingResponse<T>: VetchResponse<T>;
 ```
 
-#### Type parameters
+#### Type Parameters
 
 • **T**
 
-#### Source
+#### Defined in
 
-[pricing/lib/types/PricingResponse.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/63bb429d2a3b1050c5ed0296ddddd07f90636159/packages/pricing/lib/types/PricingResponse.ts#L3)
+[pricing/lib/types/PricingResponse.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/14a89d73da689e53a05927f6615dcb75d49b6804/packages/pricing/lib/types/PricingResponse.ts#L3)
