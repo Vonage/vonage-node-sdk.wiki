@@ -17,11 +17,11 @@ supported by the Vonage APIs.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `BASIC` | `"basic"` | **Description** Basic authentication using a base64-encoded string. | [packages/server-client/lib/enums/AuthenticationType.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/AuthenticationType.ts#L9) |
-| `JWT` | `"jwt"` | **Description** JSON Web Token (JWT) authentication. | [packages/server-client/lib/enums/AuthenticationType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/AuthenticationType.ts#L14) |
-| `KEY_SECRET` | `"key_secret"` | **Description** Authentication using both API key and secret in the request body. **Deprecated** This method is deprecated. | [packages/server-client/lib/enums/AuthenticationType.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/AuthenticationType.ts#L20) |
-| `QUERY_KEY_SECRET` | `"query_key_secret"` | **Description** Authentication using API key and secret in the query parameters. | [packages/server-client/lib/enums/AuthenticationType.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/AuthenticationType.ts#L25) |
-| `SIGNATURE` | `"signature"` | **Description** HMAC signature-based authentication. | [packages/server-client/lib/enums/AuthenticationType.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/AuthenticationType.ts#L30) |
+| `BASIC` | `"basic"` | **Description** Basic authentication using a base64-encoded string. | [packages/server-client/lib/enums/AuthenticationType.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/AuthenticationType.ts#L9) |
+| `JWT` | `"jwt"` | **Description** JSON Web Token (JWT) authentication. | [packages/server-client/lib/enums/AuthenticationType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/AuthenticationType.ts#L14) |
+| `KEY_SECRET` | `"key_secret"` | **Description** Authentication using both API key and secret in the request body. **Deprecated** This method is deprecated. | [packages/server-client/lib/enums/AuthenticationType.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/AuthenticationType.ts#L20) |
+| `QUERY_KEY_SECRET` | `"query_key_secret"` | **Description** Authentication using API key and secret in the query parameters. | [packages/server-client/lib/enums/AuthenticationType.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/AuthenticationType.ts#L25) |
+| `SIGNATURE` | `"signature"` | **Description** HMAC signature-based authentication. | [packages/server-client/lib/enums/AuthenticationType.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/AuthenticationType.ts#L30) |
 
 ***
 
@@ -34,25 +34,25 @@ that might be returned by the Vonage APIs.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `ACCEPT_HEADER` | `"accept-header"` | The provided Accept header in the request is invalid. Invalid Accept header provided. Most Vonage APIs only send back application/json. Check the API documentation for the specific API you're working with for a complete list of supported data types. | [packages/server-client/lib/enums/GenericErrorCodes.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L113) |
-| `ACCOUNT_SUSPENDED` | `"account-suspended"` | The account has been suspended. This account has been suspended. Contact support@api.vonage.com for more information. | [packages/server-client/lib/enums/GenericErrorCodes.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L45) |
-| `APPLICATION_SUSPENDED` | `"application-suspended"` | The application associated with the request has been suspended. This application has been suspended. Re-enable the application or create a new application to use. | [packages/server-client/lib/enums/GenericErrorCodes.ts:135](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L135) |
-| `CONTENT_TYPE_HEADER` | `"content-type-header"` | The provided Content-Type header in the request is invalid. Invalid Content-Type header provided. Most Vonage APIs only accept application/ json. Check the API documentation for the specific API you're working with for a complete list of supported data types. | [packages/server-client/lib/enums/GenericErrorCodes.ts:121](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L121) |
-| `FORBIDDEN` | `"forbidden"` | The authenticated user does not have access to the requested resource. Your account does not have permission to perform this action. Check that you're using the correct credentials and that your account has this feature enabled. | [packages/server-client/lib/enums/GenericErrorCodes.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L25) |
-| `INVALID_API_KEY` | `"invalid-api-key"` | The provided API key is invalid. The API key provided does not exist in our system, or you do not have access. Modify your request to provide a valid API key. | [packages/server-client/lib/enums/GenericErrorCodes.ts:64](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L64) |
-| `INVALID_ID` | `"invalid-id"` | The provided ID in the request is invalid. The ID provided does not exist in our system. Modify your request to provide a valid ID. | [packages/server-client/lib/enums/GenericErrorCodes.ts:91](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L91) |
-| `INVALID_IP` | `"invalid-ip"` | The request originates from an unauthorized IP address. The source IP address of the request is not in our allow list. Make a request from an allowed IP address, or add your current IP to the list of authorized addresses. | [packages/server-client/lib/enums/GenericErrorCodes.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L79) |
-| `INVALID_JSON` | `"invalid-json"` | The provided JSON in the request body is invalid. The request body did not contain valid JSON. Send a JSON request body, including a Content-Type header of application/json. | [packages/server-client/lib/enums/GenericErrorCodes.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L98) |
-| `INVALID_SIGNATURE` | `"invalid-signature"` | The provided signature is invalid. The signature provided did not validate. Check your signature secret and ensure you're following the correct signing process. | [packages/server-client/lib/enums/GenericErrorCodes.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L71) |
-| `JWT_EXPIRED` | `"jwt-expired"` | The provided JWT has expired. The JWT provided has expired. Generate a new JWT with an expiration date in the future. | [packages/server-client/lib/enums/GenericErrorCodes.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L51) |
-| `JWT_REVOKED` | `"jwt-revoked"` | The provided JWT has been revoked. The JWT provided has been revoked. Generate a new JWT using your private key. | [packages/server-client/lib/enums/GenericErrorCodes.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L57) |
-| `LOW_BALANCE` | `"low-balance"` | The account has insufficient funds. This request could not be performed due to your account balance being low. Top up your account in the Vonage Dashboard. | [packages/server-client/lib/enums/GenericErrorCodes.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L11) |
-| `MULTIPLE_AUTH_METHODS` | `"multiple-auth-methods"` | Multiple authentication methods were provided in the request. Provide exactly one authentication method. | [packages/server-client/lib/enums/GenericErrorCodes.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L85) |
-| `NOT_FOUND` | `"not-found"` | The requested resource could not be found. The requested resource does not exist, or you do not have access to it. Check both the URI that you're requesting and your authentication credentials. | [packages/server-client/lib/enums/GenericErrorCodes.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L32) |
-| `UNAUTHORIZED` | `"unauthorized"` | The provided credentials are incorrect or missing. You did not provide correct credentials. Check your authentication credentials; they can be found in the Vonage Dashboard. | [packages/server-client/lib/enums/GenericErrorCodes.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L18) |
-| `UNAVAILABLE_LEGAL` | `"unavailable-legal"` | The requested service is unavailable due to legal reasons. Vonage APIs are unavailable in the following areas due to international sanctions: Sudan, Syria, Crimea, North Korea, Iran, and Cuba. | [packages/server-client/lib/enums/GenericErrorCodes.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L128) |
-| `UNPROVISIONED` | `"unprovisioned"` | The account is not provisioned for the requested service. The credentials provided do not have access to the requested product. Check that your API key is correct and has been whitelisted. | [packages/server-client/lib/enums/GenericErrorCodes.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L39) |
-| `WRONG_VERB` | `"wrong-verb"` | The HTTP verb used in the request is not allowed. This endpoint does not support the HTTP verb that you requested. Read the API documentation to see which verbs your desired endpoint supports. | [packages/server-client/lib/enums/GenericErrorCodes.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/enums/GenericErrorCodes.ts#L105) |
+| `ACCEPT_HEADER` | `"accept-header"` | The provided Accept header in the request is invalid. Invalid Accept header provided. Most Vonage APIs only send back application/json. Check the API documentation for the specific API you're working with for a complete list of supported data types. | [packages/server-client/lib/enums/GenericErrorCodes.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L113) |
+| `ACCOUNT_SUSPENDED` | `"account-suspended"` | The account has been suspended. This account has been suspended. Contact support@api.vonage.com for more information. | [packages/server-client/lib/enums/GenericErrorCodes.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L45) |
+| `APPLICATION_SUSPENDED` | `"application-suspended"` | The application associated with the request has been suspended. This application has been suspended. Re-enable the application or create a new application to use. | [packages/server-client/lib/enums/GenericErrorCodes.ts:135](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L135) |
+| `CONTENT_TYPE_HEADER` | `"content-type-header"` | The provided Content-Type header in the request is invalid. Invalid Content-Type header provided. Most Vonage APIs only accept application/ json. Check the API documentation for the specific API you're working with for a complete list of supported data types. | [packages/server-client/lib/enums/GenericErrorCodes.ts:121](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L121) |
+| `FORBIDDEN` | `"forbidden"` | The authenticated user does not have access to the requested resource. Your account does not have permission to perform this action. Check that you're using the correct credentials and that your account has this feature enabled. | [packages/server-client/lib/enums/GenericErrorCodes.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L25) |
+| `INVALID_API_KEY` | `"invalid-api-key"` | The provided API key is invalid. The API key provided does not exist in our system, or you do not have access. Modify your request to provide a valid API key. | [packages/server-client/lib/enums/GenericErrorCodes.ts:64](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L64) |
+| `INVALID_ID` | `"invalid-id"` | The provided ID in the request is invalid. The ID provided does not exist in our system. Modify your request to provide a valid ID. | [packages/server-client/lib/enums/GenericErrorCodes.ts:91](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L91) |
+| `INVALID_IP` | `"invalid-ip"` | The request originates from an unauthorized IP address. The source IP address of the request is not in our allow list. Make a request from an allowed IP address, or add your current IP to the list of authorized addresses. | [packages/server-client/lib/enums/GenericErrorCodes.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L79) |
+| `INVALID_JSON` | `"invalid-json"` | The provided JSON in the request body is invalid. The request body did not contain valid JSON. Send a JSON request body, including a Content-Type header of application/json. | [packages/server-client/lib/enums/GenericErrorCodes.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L98) |
+| `INVALID_SIGNATURE` | `"invalid-signature"` | The provided signature is invalid. The signature provided did not validate. Check your signature secret and ensure you're following the correct signing process. | [packages/server-client/lib/enums/GenericErrorCodes.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L71) |
+| `JWT_EXPIRED` | `"jwt-expired"` | The provided JWT has expired. The JWT provided has expired. Generate a new JWT with an expiration date in the future. | [packages/server-client/lib/enums/GenericErrorCodes.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L51) |
+| `JWT_REVOKED` | `"jwt-revoked"` | The provided JWT has been revoked. The JWT provided has been revoked. Generate a new JWT using your private key. | [packages/server-client/lib/enums/GenericErrorCodes.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L57) |
+| `LOW_BALANCE` | `"low-balance"` | The account has insufficient funds. This request could not be performed due to your account balance being low. Top up your account in the Vonage Dashboard. | [packages/server-client/lib/enums/GenericErrorCodes.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L11) |
+| `MULTIPLE_AUTH_METHODS` | `"multiple-auth-methods"` | Multiple authentication methods were provided in the request. Provide exactly one authentication method. | [packages/server-client/lib/enums/GenericErrorCodes.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L85) |
+| `NOT_FOUND` | `"not-found"` | The requested resource could not be found. The requested resource does not exist, or you do not have access to it. Check both the URI that you're requesting and your authentication credentials. | [packages/server-client/lib/enums/GenericErrorCodes.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L32) |
+| `UNAUTHORIZED` | `"unauthorized"` | The provided credentials are incorrect or missing. You did not provide correct credentials. Check your authentication credentials; they can be found in the Vonage Dashboard. | [packages/server-client/lib/enums/GenericErrorCodes.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L18) |
+| `UNAVAILABLE_LEGAL` | `"unavailable-legal"` | The requested service is unavailable due to legal reasons. Vonage APIs are unavailable in the following areas due to international sanctions: Sudan, Syria, Crimea, North Korea, Iran, and Cuba. | [packages/server-client/lib/enums/GenericErrorCodes.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L128) |
+| `UNPROVISIONED` | `"unprovisioned"` | The account is not provisioned for the requested service. The credentials provided do not have access to the requested product. Check that your API key is correct and has been whitelisted. | [packages/server-client/lib/enums/GenericErrorCodes.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L39) |
+| `WRONG_VERB` | `"wrong-verb"` | The HTTP verb used in the request is not allowed. This endpoint does not support the HTTP verb that you requested. Read the API documentation to see which verbs your desired endpoint supports. | [packages/server-client/lib/enums/GenericErrorCodes.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/enums/GenericErrorCodes.ts#L105) |
 
 ## Classes
 
@@ -88,7 +88,7 @@ Optional configuration settings for the client.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L46)
+[packages/server-client/lib/client.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L46)
 
 #### Properties
 
@@ -102,7 +102,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L33)
+[packages/server-client/lib/client.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L33)
 
 ##### authType?
 
@@ -114,7 +114,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L28)
+[packages/server-client/lib/client.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L28)
 
 ##### config
 
@@ -126,7 +126,7 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L38)
+[packages/server-client/lib/client.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L38)
 
 ##### transformers
 
@@ -138,7 +138,7 @@ Static property containing utility transformers.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L23)
+[packages/server-client/lib/client.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L23)
 
 #### Methods
 
@@ -164,7 +164,7 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L71)
+[packages/server-client/lib/client.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L71)
 
 ##### parseResponse()
 
@@ -198,7 +198,7 @@ The raw response from the request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:359](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L359)
+[packages/server-client/lib/client.ts:359](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L359)
 
 ##### prepareBody()
 
@@ -222,7 +222,7 @@ The request options.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L329)
+[packages/server-client/lib/client.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L329)
 
 ##### prepareRequest()
 
@@ -246,7 +246,7 @@ The initial request options.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:290](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L290)
+[packages/server-client/lib/client.ts:290](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L290)
 
 ##### sendDeleteRequest()
 
@@ -274,7 +274,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L129)
+[packages/server-client/lib/client.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L129)
 
 ##### sendFormSubmitRequest()
 
@@ -306,7 +306,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:145](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L145)
+[packages/server-client/lib/client.ts:145](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L145)
 
 ##### sendGetRequest()
 
@@ -338,7 +338,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:167](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L167)
+[packages/server-client/lib/client.ts:167](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L167)
 
 ##### sendPatchRequest()
 
@@ -370,7 +370,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:187](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L187)
+[packages/server-client/lib/client.ts:187](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L187)
 
 ##### sendPostRequest()
 
@@ -402,7 +402,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:201](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L201)
+[packages/server-client/lib/client.ts:201](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L201)
 
 ##### sendPutRequest()
 
@@ -434,7 +434,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:215](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L215)
+[packages/server-client/lib/client.ts:215](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L215)
 
 ##### sendRequest()
 
@@ -462,7 +462,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:251](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L251)
+[packages/server-client/lib/client.ts:251](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L251)
 
 ##### sendRequestWithData()
 
@@ -501,7 +501,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L230)
+[packages/server-client/lib/client.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L230)
 
 ***
 
@@ -543,7 +543,7 @@ Optional configuration settings for the client.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L46)
+[packages/server-client/lib/client.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L46)
 
 #### Properties
 
@@ -561,7 +561,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L33)
+[packages/server-client/lib/client.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L33)
 
 ##### authType
 
@@ -577,7 +577,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[packages/server-client/lib/fileClient.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/fileClient.ts#L17)
+[packages/server-client/lib/fileClient.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/fileClient.ts#L17)
 
 ##### config
 
@@ -593,7 +593,7 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L38)
+[packages/server-client/lib/client.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L38)
 
 ##### saveFilePath
 
@@ -603,7 +603,7 @@ protected saveFilePath: string = '';
 
 ###### Defined in
 
-[packages/server-client/lib/fileClient.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/fileClient.ts#L19)
+[packages/server-client/lib/fileClient.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/fileClient.ts#L19)
 
 ##### transformers
 
@@ -619,7 +619,7 @@ Static property containing utility transformers.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L23)
+[packages/server-client/lib/client.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L23)
 
 #### Methods
 
@@ -649,7 +649,7 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L71)
+[packages/server-client/lib/client.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L71)
 
 ##### downloadFile()
 
@@ -681,7 +681,7 @@ Throws an error if the file could not be downloaded or saved.
 
 ###### Defined in
 
-[packages/server-client/lib/fileClient.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/fileClient.ts#L31)
+[packages/server-client/lib/fileClient.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/fileClient.ts#L31)
 
 ##### parseResponse()
 
@@ -719,7 +719,7 @@ The raw response from the request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:359](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L359)
+[packages/server-client/lib/client.ts:359](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L359)
 
 ##### prepareBody()
 
@@ -747,7 +747,7 @@ The request options.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L329)
+[packages/server-client/lib/client.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L329)
 
 ##### prepareRequest()
 
@@ -775,7 +775,7 @@ The initial request options.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:290](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L290)
+[packages/server-client/lib/client.ts:290](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L290)
 
 ##### sendDeleteRequest()
 
@@ -807,7 +807,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L129)
+[packages/server-client/lib/client.ts:129](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L129)
 
 ##### sendFormSubmitRequest()
 
@@ -843,7 +843,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:145](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L145)
+[packages/server-client/lib/client.ts:145](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L145)
 
 ##### sendGetRequest()
 
@@ -879,7 +879,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:167](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L167)
+[packages/server-client/lib/client.ts:167](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L167)
 
 ##### sendPatchRequest()
 
@@ -915,7 +915,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:187](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L187)
+[packages/server-client/lib/client.ts:187](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L187)
 
 ##### sendPostRequest()
 
@@ -951,7 +951,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:201](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L201)
+[packages/server-client/lib/client.ts:201](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L201)
 
 ##### sendPutRequest()
 
@@ -987,7 +987,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:215](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L215)
+[packages/server-client/lib/client.ts:215](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L215)
 
 ##### sendRequest()
 
@@ -1019,7 +1019,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:251](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L251)
+[packages/server-client/lib/client.ts:251](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L251)
 
 ##### sendRequestWithData()
 
@@ -1062,7 +1062,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-[packages/server-client/lib/client.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/client.ts#L230)
+[packages/server-client/lib/client.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/client.ts#L230)
 
 ## Type Aliases
 
@@ -1090,7 +1090,7 @@ The URL of the link.
 
 #### Defined in
 
-[packages/server-client/lib/types/APILink.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/types/APILink.ts#L7)
+[packages/server-client/lib/types/APILink.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/types/APILink.ts#L7)
 
 ***
 
@@ -1158,7 +1158,7 @@ The link for the current resource.
 
 #### Defined in
 
-[packages/server-client/lib/types/APILinks.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/types/APILinks.ts#L9)
+[packages/server-client/lib/types/APILinks.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/types/APILinks.ts#L9)
 
 ***
 
@@ -1247,7 +1247,7 @@ The host for video-related API requests.
 
 #### Defined in
 
-[packages/server-client/lib/types/ConfigParams.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/types/ConfigParams.ts#L8)
+[packages/server-client/lib/types/ConfigParams.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/types/ConfigParams.ts#L8)
 
 ***
 
@@ -1267,7 +1267,7 @@ type TransformFunction: (key) => string;
 
 #### Defined in
 
-[packages/server-client/lib/transformers.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/transformers.ts#L7)
+[packages/server-client/lib/transformers.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/transformers.ts#L7)
 
 ## Functions
 
@@ -1289,7 +1289,7 @@ A new object with camelCased keys.
 
 #### Defined in
 
-[packages/server-client/lib/transformers.ts:74](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/transformers.ts#L74)
+[packages/server-client/lib/transformers.ts:74](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/transformers.ts#L74)
 
 ***
 
@@ -1311,7 +1311,7 @@ A new object with kebab-cased keys.
 
 #### Defined in
 
-[packages/server-client/lib/transformers.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/transformers.ts#L94)
+[packages/server-client/lib/transformers.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/transformers.ts#L94)
 
 ***
 
@@ -1339,7 +1339,7 @@ A new object with omitted keys.
 
 #### Defined in
 
-[packages/server-client/lib/transformers.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/transformers.ts#L105)
+[packages/server-client/lib/transformers.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/transformers.ts#L105)
 
 ***
 
@@ -1361,7 +1361,7 @@ A new object with snake_cased keys.
 
 #### Defined in
 
-[packages/server-client/lib/transformers.ts:84](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/transformers.ts#L84)
+[packages/server-client/lib/transformers.ts:84](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/transformers.ts#L84)
 
 ***
 
@@ -1401,4 +1401,4 @@ A new object with transformed keys.
 
 #### Defined in
 
-[packages/server-client/lib/transformers.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/2ffee8e863d7c000c5b643b9e5228cef35284ce0/packages/server-client/lib/transformers.ts#L19)
+[packages/server-client/lib/transformers.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/4342a924664c6d27c1cacb0158dc9ee3e0bfdc50/packages/server-client/lib/transformers.ts#L19)
