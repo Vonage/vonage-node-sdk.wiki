@@ -16,8 +16,8 @@ Enum representing different modes for advanced machine detection in the Connect 
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `DETECT` | `"detect"` | Detect mode, used for advanced machine detection without beep detection. | [voice/lib/enums/AdvancedMachineDetectionMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/AdvancedMachineDetectionMode.ts#L8) |
-| `DETECTBEEP` | `"detect_beep"` | Detect beep mode, used for advanced machine detection with beep detection. | [voice/lib/enums/AdvancedMachineDetectionMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/AdvancedMachineDetectionMode.ts#L13) |
+| `DETECT` | `"detect"` | Detect mode, used for advanced machine detection without beep detection. | [voice/lib/enums/AdvancedMachineDetectionMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/AdvancedMachineDetectionMode.ts#L8) |
+| `DETECTBEEP` | `"detect_beep"` | Detect beep mode, used for advanced machine detection with beep detection. | [voice/lib/enums/AdvancedMachineDetectionMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/AdvancedMachineDetectionMode.ts#L13) |
 
 ***
 
@@ -29,8 +29,8 @@ Enum representing the direction of a call, whether it is outbound or inbound.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `INBOUND` | `"inbound"` | Inbound call direction. | [voice/lib/enums/CallDirection.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallDirection.ts#L13) |
-| `OUTBOUND` | `"outbound"` | Outbound call direction. | [voice/lib/enums/CallDirection.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallDirection.ts#L8) |
+| `INBOUND` | `"inbound"` | Inbound call direction. | [voice/lib/enums/CallDirection.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallDirection.ts#L13) |
+| `OUTBOUND` | `"outbound"` | Outbound call direction. | [voice/lib/enums/CallDirection.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallDirection.ts#L8) |
 
 ***
 
@@ -42,17 +42,17 @@ Enum representing the status of a call, including its various stages and outcome
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `ANSWERED` | `"answered"` | The call has been answered. | [voice/lib/enums/CallStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L18) |
-| `BUSY` | `"busy"` | The call is busy. | [voice/lib/enums/CallStatus.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L33) |
-| `CANCELLED` | `"cancelled"` | The call has been cancelled. | [voice/lib/enums/CallStatus.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L38) |
-| `COMPLETED` | `"completed"` | The call has been completed. | [voice/lib/enums/CallStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L28) |
-| `FAILED` | `"failed"` | The call has failed. | [voice/lib/enums/CallStatus.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L43) |
-| `MACHINE` | `"machine"` | The call has been detected as a machine. | [voice/lib/enums/CallStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L23) |
-| `REJECTED` | `"rejected"` | The call has been rejected. | [voice/lib/enums/CallStatus.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L48) |
-| `RINGING` | `"ringing"` | The call is ringing. | [voice/lib/enums/CallStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L13) |
-| `STARTED` | `"started"` | The call has started. | [voice/lib/enums/CallStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L8) |
-| `TIMEOUT` | `"timeout"` | The call has timed out. | [voice/lib/enums/CallStatus.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L53) |
-| `UNANSWERED` | `"unanswered"` | The call went unanswered. | [voice/lib/enums/CallStatus.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/CallStatus.ts#L58) |
+| `ANSWERED` | `"answered"` | The call has been answered. | [voice/lib/enums/CallStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L18) |
+| `BUSY` | `"busy"` | The call is busy. | [voice/lib/enums/CallStatus.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L33) |
+| `CANCELLED` | `"cancelled"` | The call has been cancelled. | [voice/lib/enums/CallStatus.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L38) |
+| `COMPLETED` | `"completed"` | The call has been completed. | [voice/lib/enums/CallStatus.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L28) |
+| `FAILED` | `"failed"` | The call has failed. | [voice/lib/enums/CallStatus.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L43) |
+| `MACHINE` | `"machine"` | The call has been detected as a machine. | [voice/lib/enums/CallStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L23) |
+| `REJECTED` | `"rejected"` | The call has been rejected. | [voice/lib/enums/CallStatus.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L48) |
+| `RINGING` | `"ringing"` | The call is ringing. | [voice/lib/enums/CallStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L13) |
+| `STARTED` | `"started"` | The call has started. | [voice/lib/enums/CallStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L8) |
+| `TIMEOUT` | `"timeout"` | The call has timed out. | [voice/lib/enums/CallStatus.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L53) |
+| `UNANSWERED` | `"unanswered"` | The call went unanswered. | [voice/lib/enums/CallStatus.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/CallStatus.ts#L58) |
 
 ***
 
@@ -64,7 +64,7 @@ Enum representing different event types for the Connect NCCO action.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `SYNCHRONOUS` | `"synchronous"` | Synchronous event type. | [voice/lib/enums/NCCO/ConnectEventType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCO/ConnectEventType.ts#L8) |
+| `SYNCHRONOUS` | `"synchronous"` | Synchronous event type. | [voice/lib/enums/NCCO/ConnectEventType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCO/ConnectEventType.ts#L8) |
 
 ***
 
@@ -76,8 +76,8 @@ Enum representing HTTP methods used for making web requests.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `GET` | `"GET"` | The HTTP GET method, used for retrieving data from a server. | [voice/lib/enums/HttpMethod.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/HttpMethod.ts#L8) |
-| `POST` | `"POST"` | The HTTP POST method, used for sending data to a server to create or update resources. | [voice/lib/enums/HttpMethod.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/HttpMethod.ts#L13) |
+| `GET` | `"GET"` | The HTTP GET method, used for retrieving data from a server. | [voice/lib/enums/HttpMethod.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/HttpMethod.ts#L8) |
+| `POST` | `"POST"` | The HTTP POST method, used for sending data to a server to create or update resources. | [voice/lib/enums/HttpMethod.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/HttpMethod.ts#L13) |
 
 ***
 
@@ -89,8 +89,8 @@ Enum representing machine detection behavior for the Connect NCCO action.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `CONTINUE` | `"continue"` | Continue with the call if machine detection is triggered. | [voice/lib/enums/NCCO/MachineDetection.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCO/MachineDetection.ts#L8) |
-| `HANGUP` | `"hangup"` | Hang up the call if machine detection is triggered. | [voice/lib/enums/NCCO/MachineDetection.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCO/MachineDetection.ts#L13) |
+| `CONTINUE` | `"continue"` | Continue with the call if machine detection is triggered. | [voice/lib/enums/NCCO/MachineDetection.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCO/MachineDetection.ts#L8) |
+| `HANGUP` | `"hangup"` | Hang up the call if machine detection is triggered. | [voice/lib/enums/NCCO/MachineDetection.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCO/MachineDetection.ts#L13) |
 
 ***
 
@@ -102,8 +102,8 @@ Enum representing the behavior of machine detection in a call.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `CONTINUE` | `"continue"` | Continue the call even if a machine is detected. | [voice/lib/enums/MachineDetctionBehavior.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/MachineDetctionBehavior.ts#L8) |
-| `HANGUP` | `"hangup"` | Hang up the call if a machine is detected. | [voice/lib/enums/MachineDetctionBehavior.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/MachineDetctionBehavior.ts#L13) |
+| `CONTINUE` | `"continue"` | Continue the call even if a machine is detected. | [voice/lib/enums/MachineDetctionBehavior.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/MachineDetctionBehavior.ts#L8) |
+| `HANGUP` | `"hangup"` | Hang up the call if a machine is detected. | [voice/lib/enums/MachineDetctionBehavior.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/MachineDetctionBehavior.ts#L13) |
 
 ***
 
@@ -115,13 +115,13 @@ Enum representing the available actions in a Nexmo Call Control Object (NCCO).
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `CONNECT` | `"connect"` | Connect the call to an endpoint or multiple endpoints. | [voice/lib/enums/NCCOActions.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCOActions.ts#L8) |
-| `CONVERSATION` | `"conversation"` | Start a conversation that can include multiple participants. | [voice/lib/enums/NCCOActions.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCOActions.ts#L13) |
-| `INPUT` | `"input"` | Collect input from the caller, including DTMF tones or speech. | [voice/lib/enums/NCCOActions.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCOActions.ts#L18) |
-| `NOTIFY` | `"notify"` | Send a notification or message to a specified endpoint. | [voice/lib/enums/NCCOActions.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCOActions.ts#L23) |
-| `RECORD` | `"record"` | Record the audio of a call. | [voice/lib/enums/NCCOActions.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCOActions.ts#L28) |
-| `STREAM` | `"stream"` | Stream audio to a call. | [voice/lib/enums/NCCOActions.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCOActions.ts#L33) |
-| `TALK` | `"talk"` | Play a text-to-speech message to the caller. | [voice/lib/enums/NCCOActions.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCOActions.ts#L38) |
+| `CONNECT` | `"connect"` | Connect the call to an endpoint or multiple endpoints. | [voice/lib/enums/NCCOActions.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCOActions.ts#L8) |
+| `CONVERSATION` | `"conversation"` | Start a conversation that can include multiple participants. | [voice/lib/enums/NCCOActions.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCOActions.ts#L13) |
+| `INPUT` | `"input"` | Collect input from the caller, including DTMF tones or speech. | [voice/lib/enums/NCCOActions.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCOActions.ts#L18) |
+| `NOTIFY` | `"notify"` | Send a notification or message to a specified endpoint. | [voice/lib/enums/NCCOActions.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCOActions.ts#L23) |
+| `RECORD` | `"record"` | Record the audio of a call. | [voice/lib/enums/NCCOActions.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCOActions.ts#L28) |
+| `STREAM` | `"stream"` | Stream audio to a call. | [voice/lib/enums/NCCOActions.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCOActions.ts#L33) |
+| `TALK` | `"talk"` | Play a text-to-speech message to the caller. | [voice/lib/enums/NCCOActions.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCOActions.ts#L38) |
 
 ***
 
@@ -133,9 +133,9 @@ Enum representing different recording formats for the Record NCCO action.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `MP3` | `"mp3"` | MP3 audio format. | [voice/lib/enums/NCCO/RecordingFormat.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCO/RecordingFormat.ts#L8) |
-| `OGG` | `"ogg"` | OGG audio format. | [voice/lib/enums/NCCO/RecordingFormat.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCO/RecordingFormat.ts#L18) |
-| `WAV` | `"wav"` | WAV audio format. | [voice/lib/enums/NCCO/RecordingFormat.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/NCCO/RecordingFormat.ts#L13) |
+| `MP3` | `"mp3"` | MP3 audio format. | [voice/lib/enums/NCCO/RecordingFormat.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCO/RecordingFormat.ts#L8) |
+| `OGG` | `"ogg"` | OGG audio format. | [voice/lib/enums/NCCO/RecordingFormat.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCO/RecordingFormat.ts#L18) |
+| `WAV` | `"wav"` | WAV audio format. | [voice/lib/enums/NCCO/RecordingFormat.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/NCCO/RecordingFormat.ts#L13) |
 
 ***
 
@@ -147,71 +147,71 @@ Enum representing the supported Text-to-Speech (TTS) languages for Nexmo's voice
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `AF_ZA` | `"af-ZA"` | Afrikaans (af-ZA) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L8) |
-| `AR` | `"ar"` | Arabic (ar) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L13) |
-| `BG_BG` | `"bg-BG"` | Bulgarian (bg-BG) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L18) |
-| `BN_IN` | `"bn-IN"` | Bengali (bn-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L23) |
-| `CA_ES` | `"ca-ES"` | Catalan, Valencian (ca-ES) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L28) |
-| `CMN_CN` | `"cmn-CN"` | China Chinese, Mandarin (cmn-CN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L33) |
-| `CMN_TW` | `"cmn-TW"` | Taiwan Chinese, Mandarin (cmn-TW) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L38) |
-| `CS_CZ` | `"cs-CZ"` | Czech (cs-CZ) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L43) |
-| `CY_GB` | `"cy-GB"` | Welsh (cy-GB) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L48) |
-| `DA_DK` | `"da-DK"` | Danish (da-DK) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L53) |
-| `DE_AT` | `"de-AT"` | Austria German (de-AT) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L58) |
-| `DE_DE` | `"de-DE"` | German (de-DE) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L63) |
-| `EL_GR` | `"el-GR"` | Greek (el-GR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L68) |
-| `EN_AU` | `"en-AU"` | Australia English (en-AU) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L73) |
-| `EN_GB` | `"en-GB"` | United Kingdom English (en-GB) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L78) |
-| `EN_GB_SCT` | `"en-GB-SCT"` | Scotland English (en-GB-SCT) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L83) |
-| `EN_GB_WLS` | `"en-GB-WLS"` | Wales English (en-GB-WLS) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L88) |
-| `EN_IE` | `"en-IE"` | Ireland English (en-IE) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L93) |
-| `EN_IN` | `"en-IN"` | India English (en-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L98) |
-| `EN_NZ` | `"en-NZ"` | New Zealand English (en-NZ) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L103) |
-| `EN_US` | `"en-US"` | United States English (en-US) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L108) |
-| `EN_ZA` | `"en-ZA"` | South Africa English (en-ZA) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L113) |
-| `ES_CO` | `"es-CO"` | Colombia Spanish (es-CO) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L118) |
-| `ES_ES` | `"es-ES"` | Spain Spanish (es-ES) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L123) |
-| `ES_MX` | `"es-MX"` | Mexico Spanish (es-MX) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L128) |
-| `ES_US` | `"es-US"` | United States Spanish (es-US) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L133) |
-| `EU_ES` | `"eu-ES"` | Basque (eu-ES) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L138) |
-| `FIL_PH` | `"fil-PH"` | Filipino (fil-PH) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L148) |
-| `FI_FI` | `"fi-FI"` | Finnish (fi-FI) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L143) |
-| `FR_CA` | `"fr-CA"` | Canada French (fr-CA) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:153](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L153) |
-| `FR_FR` | `"fr-FR"` | France French (fr-FR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:158](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L158) |
-| `GL_ES` | `"gl-ES"` | Spain Galician (gl-ES) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:163](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L163) |
-| `GU_IN` | `"gu-IN"` | Gujarati (gu-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L168) |
-| `HE_IL` | `"he-IL"` | Hebrew (he-IL) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:173](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L173) |
-| `HI_IN` | `"hi-IN"` | Hindi (hi-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L178) |
-| `HU_HU` | `"hu-HU"` | Hungarian (hu-HU) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L183) |
-| `ID_ID` | `"id-ID"` | Indonesian (id-ID) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:188](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L188) |
-| `IS_IS` | `"is-IS"` | Icelandic (is-IS) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:193](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L193) |
-| `IT_IT` | `"it-IT"` | Italian (it-IT) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:198](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L198) |
-| `JA_JP` | `"ja-JP"` | Japanese (ja-JP) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:203](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L203) |
-| `KN_IN` | `"kn-IN"` | Kannada (kn-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:208](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L208) |
-| `KO_KR` | `"ko-KR"` | Korean (ko-KR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:213](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L213) |
-| `LV_LV` | `"lv-LV"` | Latvian (lv-LV) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L218) |
-| `ML_IN` | `"ml-IN"` | Malayalam (ml-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:223](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L223) |
-| `MS_MY` | `"ms-MY"` | Malay (ms-MY) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:228](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L228) |
-| `NB_NO` | `"nb-NO"` | Norwegian (nb-NO) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:233](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L233) |
-| `NL_BE` | `"nl-BE"` | Belgium Dutch (nl-BE) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:238](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L238) |
-| `NL_NL` | `"nl-NL"` | Netherlands Dutch (nl-NL) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:243](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L243) |
-| `NO_NO` | `"no-NO"` | Norwegian (no-NO) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:248](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L248) |
-| `PA_IN` | `"pa-IN"` | Punjabi (pa-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:253](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L253) |
-| `PL_PL` | `"pl-PL"` | Polish (pl-PL) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:258](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L258) |
-| `PT_BR` | `"pt-BR"` | Brazil Portuguese (pt-BR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:263](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L263) |
-| `PT_PT` | `"pt-PT"` | Portugal Portuguese (pt-PT) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:268](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L268) |
-| `RO_RO` | `"ro-RO"` | Romanian (ro-RO) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:273](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L273) |
-| `RU_RU` | `"ru-RU"` | Russian (ru-RU) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:278](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L278) |
-| `SK_SK` | `"sk-SK"` | Slovak (sk-SK) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:283](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L283) |
-| `SR_RS` | `"sr-RS"` | Serbian (sr-RS) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:288](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L288) |
-| `SV_SE` | `"sv-SE"` | Swedish (sv-SE) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:293](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L293) |
-| `TA_IN` | `"ta-IN"` | Tamil (ta-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:298](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L298) |
-| `TE_IN` | `"te-IN"` | Telugu (te-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:303](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L303) |
-| `TH_TH` | `"th-TH"` | Thai (th-TH) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:308](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L308) |
-| `TR_TR` | `"tr-TR"` | Turkish (tr-TR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:313](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L313) |
-| `UK_UA` | `"uk-UA"` | Ukrainian (uk-UA) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:318](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L318) |
-| `VI_VN` | `"vi-VN"` | Vietnamese (vi-VN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:323](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L323) |
-| `YUE_CN` | `"yue-CN"` | China Chinese, Cantonese (yue-CN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:328](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSLanguages.ts#L328) |
+| `AF_ZA` | `"af-ZA"` | Afrikaans (af-ZA) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L8) |
+| `AR` | `"ar"` | Arabic (ar) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L13) |
+| `BG_BG` | `"bg-BG"` | Bulgarian (bg-BG) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L18) |
+| `BN_IN` | `"bn-IN"` | Bengali (bn-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L23) |
+| `CA_ES` | `"ca-ES"` | Catalan, Valencian (ca-ES) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L28) |
+| `CMN_CN` | `"cmn-CN"` | China Chinese, Mandarin (cmn-CN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L33) |
+| `CMN_TW` | `"cmn-TW"` | Taiwan Chinese, Mandarin (cmn-TW) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L38) |
+| `CS_CZ` | `"cs-CZ"` | Czech (cs-CZ) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L43) |
+| `CY_GB` | `"cy-GB"` | Welsh (cy-GB) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L48) |
+| `DA_DK` | `"da-DK"` | Danish (da-DK) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L53) |
+| `DE_AT` | `"de-AT"` | Austria German (de-AT) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L58) |
+| `DE_DE` | `"de-DE"` | German (de-DE) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L63) |
+| `EL_GR` | `"el-GR"` | Greek (el-GR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L68) |
+| `EN_AU` | `"en-AU"` | Australia English (en-AU) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L73) |
+| `EN_GB` | `"en-GB"` | United Kingdom English (en-GB) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L78) |
+| `EN_GB_SCT` | `"en-GB-SCT"` | Scotland English (en-GB-SCT) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L83) |
+| `EN_GB_WLS` | `"en-GB-WLS"` | Wales English (en-GB-WLS) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L88) |
+| `EN_IE` | `"en-IE"` | Ireland English (en-IE) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L93) |
+| `EN_IN` | `"en-IN"` | India English (en-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L98) |
+| `EN_NZ` | `"en-NZ"` | New Zealand English (en-NZ) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L103) |
+| `EN_US` | `"en-US"` | United States English (en-US) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L108) |
+| `EN_ZA` | `"en-ZA"` | South Africa English (en-ZA) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L113) |
+| `ES_CO` | `"es-CO"` | Colombia Spanish (es-CO) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L118) |
+| `ES_ES` | `"es-ES"` | Spain Spanish (es-ES) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L123) |
+| `ES_MX` | `"es-MX"` | Mexico Spanish (es-MX) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L128) |
+| `ES_US` | `"es-US"` | United States Spanish (es-US) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L133) |
+| `EU_ES` | `"eu-ES"` | Basque (eu-ES) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L138) |
+| `FIL_PH` | `"fil-PH"` | Filipino (fil-PH) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L148) |
+| `FI_FI` | `"fi-FI"` | Finnish (fi-FI) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L143) |
+| `FR_CA` | `"fr-CA"` | Canada French (fr-CA) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:153](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L153) |
+| `FR_FR` | `"fr-FR"` | France French (fr-FR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:158](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L158) |
+| `GL_ES` | `"gl-ES"` | Spain Galician (gl-ES) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:163](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L163) |
+| `GU_IN` | `"gu-IN"` | Gujarati (gu-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L168) |
+| `HE_IL` | `"he-IL"` | Hebrew (he-IL) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:173](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L173) |
+| `HI_IN` | `"hi-IN"` | Hindi (hi-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L178) |
+| `HU_HU` | `"hu-HU"` | Hungarian (hu-HU) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L183) |
+| `ID_ID` | `"id-ID"` | Indonesian (id-ID) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:188](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L188) |
+| `IS_IS` | `"is-IS"` | Icelandic (is-IS) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:193](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L193) |
+| `IT_IT` | `"it-IT"` | Italian (it-IT) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:198](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L198) |
+| `JA_JP` | `"ja-JP"` | Japanese (ja-JP) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:203](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L203) |
+| `KN_IN` | `"kn-IN"` | Kannada (kn-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:208](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L208) |
+| `KO_KR` | `"ko-KR"` | Korean (ko-KR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:213](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L213) |
+| `LV_LV` | `"lv-LV"` | Latvian (lv-LV) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L218) |
+| `ML_IN` | `"ml-IN"` | Malayalam (ml-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:223](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L223) |
+| `MS_MY` | `"ms-MY"` | Malay (ms-MY) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:228](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L228) |
+| `NB_NO` | `"nb-NO"` | Norwegian (nb-NO) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:233](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L233) |
+| `NL_BE` | `"nl-BE"` | Belgium Dutch (nl-BE) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:238](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L238) |
+| `NL_NL` | `"nl-NL"` | Netherlands Dutch (nl-NL) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:243](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L243) |
+| `NO_NO` | `"no-NO"` | Norwegian (no-NO) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:248](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L248) |
+| `PA_IN` | `"pa-IN"` | Punjabi (pa-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:253](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L253) |
+| `PL_PL` | `"pl-PL"` | Polish (pl-PL) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:258](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L258) |
+| `PT_BR` | `"pt-BR"` | Brazil Portuguese (pt-BR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:263](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L263) |
+| `PT_PT` | `"pt-PT"` | Portugal Portuguese (pt-PT) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:268](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L268) |
+| `RO_RO` | `"ro-RO"` | Romanian (ro-RO) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:273](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L273) |
+| `RU_RU` | `"ru-RU"` | Russian (ru-RU) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:278](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L278) |
+| `SK_SK` | `"sk-SK"` | Slovak (sk-SK) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:283](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L283) |
+| `SR_RS` | `"sr-RS"` | Serbian (sr-RS) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:288](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L288) |
+| `SV_SE` | `"sv-SE"` | Swedish (sv-SE) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:293](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L293) |
+| `TA_IN` | `"ta-IN"` | Tamil (ta-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:298](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L298) |
+| `TE_IN` | `"te-IN"` | Telugu (te-IN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:303](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L303) |
+| `TH_TH` | `"th-TH"` | Thai (th-TH) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:308](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L308) |
+| `TR_TR` | `"tr-TR"` | Turkish (tr-TR) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:313](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L313) |
+| `UK_UA` | `"uk-UA"` | Ukrainian (uk-UA) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:318](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L318) |
+| `VI_VN` | `"vi-VN"` | Vietnamese (vi-VN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:323](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L323) |
+| `YUE_CN` | `"yue-CN"` | China Chinese, Cantonese (yue-CN) - Supported Text-to-Speech (TTS) language. | [voice/lib/enums/TTSLanguages.ts:328](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSLanguages.ts#L328) |
 
 ***
 
@@ -223,102 +223,102 @@ Enum representing supported Text-to-Speech (TTS) voices.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `ADITI` | `"Aditi"` | Aditi - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L8) |
-| `AGNIESZKA` | `"Agnieszka"` | Agnieszka - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L13) |
-| `ALVA` | `"Alva"` | Alva - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L18) |
-| `AMY` | `"Amy"` | Amy - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L23) |
-| `ASTRID` | `"Astrid"` | Astrid - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L28) |
-| `BIANCA` | `"Bianca"` | Bianca - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L33) |
-| `BRIAN` | `"Brian"` | Brian - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L38) |
-| `CARLA` | `"Carla"` | Carla - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L43) |
-| `CARMEN` | `"Carmen"` | Carmen - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L48) |
-| `CARMIT` | `"Carmit"` | Carmit - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L53) |
-| `CATARINA` | `"Catarina"` | Catarina - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L58) |
-| `CELINE` | `"Celine"` | Celine - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L63) |
-| `CEM` | `"Cem"` | Cem - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L68) |
-| `CHANTAL` | `"Chantal"` | Chantal - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L73) |
-| `CHIPMUNK` | `"Chipmunk"` | Chipmunk - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L78) |
-| `CONCHITA` | `"Conchita"` | Conchita - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L83) |
-| `CRISTIANO` | `"Cristiano"` | Cristiano - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L88) |
-| `DAMAYANTI` | `"Damayanti"` | Damayanti - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L93) |
-| `DORA` | `"Dora"` | Dora - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L98) |
-| `EMMA` | `"Emma"` | Emma - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L103) |
-| `EMPAR` | `"Empar"` | Empar - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L108) |
-| `ENRIQUE` | `"Enrique"` | Enrique - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L113) |
-| `ERIC` | `"Eric"` | Eric - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L118) |
-| `EWA` | `"Ewa"` | Ewa - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L123) |
-| `FELIPE` | `"Felipe"` | Felipe - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L128) |
-| `FILIZ` | `"Filiz"` | Filiz - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L133) |
-| `GERAINT` | `"Geraint"` | Geraint - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L138) |
-| `GIORGIO` | `"Giorgio"` | Giorgio - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L143) |
-| `GWYNETH` | `"Gwyneth"` | Gwyneth - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L148) |
-| `HANS` | `"Hans"` | Hans - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:153](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L153) |
-| `HENRIK` | `"Henrik"` | Henrik - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:158](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L158) |
-| `INES` | `"Ines"` | Ines - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:163](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L163) |
-| `IOANA` | `"Ioana"` | Ioana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L168) |
-| `IVETA` | `"Iveta"` | Iveta - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:173](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L173) |
-| `IVY` | `"Ivy"` | Ivy - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L178) |
-| `JACEK` | `"Jacek"` | Jacek - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L183) |
-| `JAN` | `"Jan"` | Jan - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:188](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L188) |
-| `JENNIFER` | `"Jennifer"` | Jennifer - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:193](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L193) |
-| `JOANA` | `"Joana"` | Joana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:198](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L198) |
-| `JOANNA` | `"Joanna"` | Joanna - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:203](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L203) |
-| `JOEY` | `"Joey"` | Joey - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:208](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L208) |
-| `JORDI` | `"Jordi"` | Jordi - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:213](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L213) |
-| `JUSTIN` | `"Justin"` | Justin - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L218) |
-| `KANYA` | `"Kanya"` | Kanya - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:223](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L223) |
-| `KARL` | `"Karl"` | Karl - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:228](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L228) |
-| `KENDRA` | `"Kendra"` | Kendra - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:233](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L233) |
-| `KIMBERLY` | `"Kimberly"` | Kimberly - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:238](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L238) |
-| `LAILA` | `"Laila"` | Laila - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:243](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L243) |
-| `LAURA` | `"Laura"` | Laura - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:248](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L248) |
-| `LEA` | `"Lea"` | Lea - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:253](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L253) |
-| `LEKHA` | `"Lekha"` | Lekha - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:258](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L258) |
-| `LIV` | `"Liv"` | Liv - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:263](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L263) |
-| `LOTTE` | `"Lotte"` | Lotte - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:268](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L268) |
-| `LUCIA` | `"Lucia"` | Lucia - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:273](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L273) |
-| `LUCIANA` | `"Luciana"` | Luciana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:278](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L278) |
-| `MADS` | `"Mads"` | Mads - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:283](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L283) |
-| `MAGED` | `"Maged"` | Maged - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:288](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L288) |
-| `MAJA` | `"Maja"` | Maja - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:293](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L293) |
-| `MARISKA` | `"Mariska"` | Mariska - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:298](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L298) |
-| `MARLENE` | `"Marlene"` | Marlene - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:303](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L303) |
-| `MATHIEU` | `"Mathieu"` | Mathieu - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:308](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L308) |
-| `MATTHEW` | `"Matthew"` | Matthew - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:313](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L313) |
-| `MAXIM` | `"Maxim"` | Maxim - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:318](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L318) |
-| `MEI_JIA` | `"Mei-Jia"` | Mei-Jia - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:323](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L323) |
-| `MELINA` | `"Melina"` | Melina - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:328](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L328) |
-| `MIA` | `"Mia"` | Mia - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:333](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L333) |
-| `MIGUEL` | `"Miguel"` | Miguel - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:338](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L338) |
-| `MIREN` | `"Miren"` | Miren - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:343](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L343) |
-| `MIZUKI` | `"Mizuki"` | Mizuki - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:348](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L348) |
-| `MONTSERRAT` | `"Montserrat"` | Montserrat - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:353](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L353) |
-| `NAJA` | `"Naja"` | Naja - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:358](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L358) |
-| `NICOLE` | `"Nicole"` | Nicole - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:363](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L363) |
-| `NIKOS` | `"Nikos"` | Nikos - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:368](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L368) |
-| `NORA` | `"Nora"` | Nora - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:373](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L373) |
-| `OSKAR` | `"Oskar"` | Oskar - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:378](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L378) |
-| `PENELOPE` | `"Penelope"` | Penelope - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:383](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L383) |
-| `RAVEENA` | `"Raveena"` | Raveena - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:388](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L388) |
-| `RICARDO` | `"Ricardo"` | Ricardo - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:393](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L393) |
-| `RUBEN` | `"Ruben"` | Ruben - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:398](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L398) |
-| `RUSSELL` | `"Russell"` | Russell - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:403](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L403) |
-| `SALLI` | `"Salli"` | Salli - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:408](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L408) |
-| `SATU` | `"Satu"` | Satu - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:413](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L413) |
-| `SEOYEON` | `"Seoyeon"` | Seoyeon - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:418](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L418) |
-| `SIN_JI` | `"Sin-Ji"` | Sin-Ji - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:423](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L423) |
-| `SORA` | `"Sora"` | Sora - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:428](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L428) |
-| `TAKUMI` | `"Takumi"` | Takumi - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:433](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L433) |
-| `TARIK` | `"Tarik"` | Tarik - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:438](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L438) |
-| `TATYANA` | `"Tatyana"` | Tatyana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:443](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L443) |
-| `TESSA` | `"Tessa"` | Tessa - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:448](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L448) |
-| `TIAN_TIAN` | `"Tian-Tian"` | Tian-Tian - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:453](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L453) |
-| `VICKI` | `"Vicki"` | Vicki - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:458](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L458) |
-| `VITORIA` | `"Vitoria"` | Vitoria - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:463](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L463) |
-| `YELDA` | `"Yelda"` | Yelda - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:468](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L468) |
-| `ZEINA` | `"Zeina"` | Zeina - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:473](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L473) |
-| `ZHIYU` | `"Zhiyu"` | Zhiyu - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:478](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L478) |
-| `ZUZANA` | `"Zuzana"` | Zuzana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:483](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/TTSVoices.ts#L483) |
+| `ADITI` | `"Aditi"` | Aditi - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L8) |
+| `AGNIESZKA` | `"Agnieszka"` | Agnieszka - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L13) |
+| `ALVA` | `"Alva"` | Alva - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L18) |
+| `AMY` | `"Amy"` | Amy - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L23) |
+| `ASTRID` | `"Astrid"` | Astrid - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L28) |
+| `BIANCA` | `"Bianca"` | Bianca - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L33) |
+| `BRIAN` | `"Brian"` | Brian - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L38) |
+| `CARLA` | `"Carla"` | Carla - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L43) |
+| `CARMEN` | `"Carmen"` | Carmen - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L48) |
+| `CARMIT` | `"Carmit"` | Carmit - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L53) |
+| `CATARINA` | `"Catarina"` | Catarina - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L58) |
+| `CELINE` | `"Celine"` | Celine - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L63) |
+| `CEM` | `"Cem"` | Cem - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L68) |
+| `CHANTAL` | `"Chantal"` | Chantal - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L73) |
+| `CHIPMUNK` | `"Chipmunk"` | Chipmunk - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L78) |
+| `CONCHITA` | `"Conchita"` | Conchita - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L83) |
+| `CRISTIANO` | `"Cristiano"` | Cristiano - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L88) |
+| `DAMAYANTI` | `"Damayanti"` | Damayanti - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L93) |
+| `DORA` | `"Dora"` | Dora - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L98) |
+| `EMMA` | `"Emma"` | Emma - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L103) |
+| `EMPAR` | `"Empar"` | Empar - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L108) |
+| `ENRIQUE` | `"Enrique"` | Enrique - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L113) |
+| `ERIC` | `"Eric"` | Eric - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L118) |
+| `EWA` | `"Ewa"` | Ewa - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L123) |
+| `FELIPE` | `"Felipe"` | Felipe - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L128) |
+| `FILIZ` | `"Filiz"` | Filiz - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L133) |
+| `GERAINT` | `"Geraint"` | Geraint - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L138) |
+| `GIORGIO` | `"Giorgio"` | Giorgio - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L143) |
+| `GWYNETH` | `"Gwyneth"` | Gwyneth - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L148) |
+| `HANS` | `"Hans"` | Hans - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:153](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L153) |
+| `HENRIK` | `"Henrik"` | Henrik - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:158](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L158) |
+| `INES` | `"Ines"` | Ines - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:163](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L163) |
+| `IOANA` | `"Ioana"` | Ioana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L168) |
+| `IVETA` | `"Iveta"` | Iveta - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:173](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L173) |
+| `IVY` | `"Ivy"` | Ivy - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L178) |
+| `JACEK` | `"Jacek"` | Jacek - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L183) |
+| `JAN` | `"Jan"` | Jan - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:188](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L188) |
+| `JENNIFER` | `"Jennifer"` | Jennifer - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:193](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L193) |
+| `JOANA` | `"Joana"` | Joana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:198](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L198) |
+| `JOANNA` | `"Joanna"` | Joanna - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:203](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L203) |
+| `JOEY` | `"Joey"` | Joey - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:208](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L208) |
+| `JORDI` | `"Jordi"` | Jordi - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:213](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L213) |
+| `JUSTIN` | `"Justin"` | Justin - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L218) |
+| `KANYA` | `"Kanya"` | Kanya - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:223](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L223) |
+| `KARL` | `"Karl"` | Karl - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:228](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L228) |
+| `KENDRA` | `"Kendra"` | Kendra - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:233](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L233) |
+| `KIMBERLY` | `"Kimberly"` | Kimberly - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:238](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L238) |
+| `LAILA` | `"Laila"` | Laila - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:243](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L243) |
+| `LAURA` | `"Laura"` | Laura - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:248](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L248) |
+| `LEA` | `"Lea"` | Lea - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:253](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L253) |
+| `LEKHA` | `"Lekha"` | Lekha - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:258](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L258) |
+| `LIV` | `"Liv"` | Liv - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:263](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L263) |
+| `LOTTE` | `"Lotte"` | Lotte - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:268](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L268) |
+| `LUCIA` | `"Lucia"` | Lucia - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:273](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L273) |
+| `LUCIANA` | `"Luciana"` | Luciana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:278](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L278) |
+| `MADS` | `"Mads"` | Mads - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:283](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L283) |
+| `MAGED` | `"Maged"` | Maged - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:288](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L288) |
+| `MAJA` | `"Maja"` | Maja - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:293](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L293) |
+| `MARISKA` | `"Mariska"` | Mariska - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:298](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L298) |
+| `MARLENE` | `"Marlene"` | Marlene - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:303](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L303) |
+| `MATHIEU` | `"Mathieu"` | Mathieu - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:308](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L308) |
+| `MATTHEW` | `"Matthew"` | Matthew - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:313](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L313) |
+| `MAXIM` | `"Maxim"` | Maxim - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:318](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L318) |
+| `MEI_JIA` | `"Mei-Jia"` | Mei-Jia - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:323](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L323) |
+| `MELINA` | `"Melina"` | Melina - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:328](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L328) |
+| `MIA` | `"Mia"` | Mia - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:333](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L333) |
+| `MIGUEL` | `"Miguel"` | Miguel - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:338](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L338) |
+| `MIREN` | `"Miren"` | Miren - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:343](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L343) |
+| `MIZUKI` | `"Mizuki"` | Mizuki - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:348](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L348) |
+| `MONTSERRAT` | `"Montserrat"` | Montserrat - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:353](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L353) |
+| `NAJA` | `"Naja"` | Naja - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:358](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L358) |
+| `NICOLE` | `"Nicole"` | Nicole - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:363](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L363) |
+| `NIKOS` | `"Nikos"` | Nikos - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:368](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L368) |
+| `NORA` | `"Nora"` | Nora - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:373](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L373) |
+| `OSKAR` | `"Oskar"` | Oskar - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:378](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L378) |
+| `PENELOPE` | `"Penelope"` | Penelope - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:383](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L383) |
+| `RAVEENA` | `"Raveena"` | Raveena - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:388](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L388) |
+| `RICARDO` | `"Ricardo"` | Ricardo - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:393](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L393) |
+| `RUBEN` | `"Ruben"` | Ruben - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:398](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L398) |
+| `RUSSELL` | `"Russell"` | Russell - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:403](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L403) |
+| `SALLI` | `"Salli"` | Salli - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:408](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L408) |
+| `SATU` | `"Satu"` | Satu - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:413](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L413) |
+| `SEOYEON` | `"Seoyeon"` | Seoyeon - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:418](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L418) |
+| `SIN_JI` | `"Sin-Ji"` | Sin-Ji - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:423](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L423) |
+| `SORA` | `"Sora"` | Sora - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:428](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L428) |
+| `TAKUMI` | `"Takumi"` | Takumi - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:433](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L433) |
+| `TARIK` | `"Tarik"` | Tarik - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:438](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L438) |
+| `TATYANA` | `"Tatyana"` | Tatyana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:443](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L443) |
+| `TESSA` | `"Tessa"` | Tessa - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:448](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L448) |
+| `TIAN_TIAN` | `"Tian-Tian"` | Tian-Tian - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:453](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L453) |
+| `VICKI` | `"Vicki"` | Vicki - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:458](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L458) |
+| `VITORIA` | `"Vitoria"` | Vitoria - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:463](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L463) |
+| `YELDA` | `"Yelda"` | Yelda - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:468](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L468) |
+| `ZEINA` | `"Zeina"` | Zeina - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:473](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L473) |
+| `ZHIYU` | `"Zhiyu"` | Zhiyu - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:478](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L478) |
+| `ZUZANA` | `"Zuzana"` | Zuzana - Supported Text-to-Speech (TTS) voice. | [voice/lib/enums/TTSVoices.ts:483](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/TTSVoices.ts#L483) |
 
 ***
 
@@ -330,8 +330,8 @@ Enum representing different bitrate options for audio in a WebSocket configurati
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `RATE_16000` | `"audio/l16;rate=16000"` | Audio bitrate at 16000 samples per second. | [voice/lib/enums/Endpoint/WebsocketBitrate.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/Endpoint/WebsocketBitrate.ts#L13) |
-| `RATE_8000` | `"audio/l16;rate=8000"` | Audio bitrate at 8000 samples per second. | [voice/lib/enums/Endpoint/WebsocketBitrate.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/enums/Endpoint/WebsocketBitrate.ts#L8) |
+| `RATE_16000` | `"audio/l16;rate=16000"` | Audio bitrate at 16000 samples per second. | [voice/lib/enums/Endpoint/WebsocketBitrate.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/Endpoint/WebsocketBitrate.ts#L13) |
+| `RATE_8000` | `"audio/l16;rate=8000"` | Audio bitrate at 8000 samples per second. | [voice/lib/enums/Endpoint/WebsocketBitrate.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/enums/Endpoint/WebsocketBitrate.ts#L8) |
 
 ## Classes
 
@@ -412,7 +412,7 @@ The URL of the ringback tone audio file.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:104](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L104)
+[voice/lib/classes/NCCO/Connect.ts:104](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L104)
 
 #### Properties
 
@@ -430,7 +430,7 @@ The action type, which is always 'connect'.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L15)
+[voice/lib/classes/NCCO/Connect.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L15)
 
 ##### endpoint
 
@@ -451,7 +451,7 @@ representing the endpoints to connect to in the call.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L23)
+[voice/lib/classes/NCCO/Connect.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L23)
 
 ##### eventMethod?
 
@@ -471,7 +471,7 @@ The HTTP method used for event callbacks.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L80)
+[voice/lib/classes/NCCO/Connect.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L80)
 
 ##### eventType?
 
@@ -491,7 +491,7 @@ The event type for call progress events.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L45)
+[voice/lib/classes/NCCO/Connect.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L45)
 
 ##### eventUrl?
 
@@ -511,7 +511,7 @@ An array of event URLs.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L73)
+[voice/lib/classes/NCCO/Connect.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L73)
 
 ##### from?
 
@@ -531,7 +531,7 @@ The caller's phone number to display as the caller ID.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L30)
+[voice/lib/classes/NCCO/Connect.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L30)
 
 ##### limit?
 
@@ -551,7 +551,7 @@ The maximum number of concurrent calls.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L59)
+[voice/lib/classes/NCCO/Connect.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L59)
 
 ##### machineDetection?
 
@@ -571,7 +571,7 @@ The behavior when voicemail is detected.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L66)
+[voice/lib/classes/NCCO/Connect.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L66)
 
 ##### randomFromNumber?
 
@@ -592,7 +592,7 @@ Set to true to use a random phone number as the caller ID.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L38)
+[voice/lib/classes/NCCO/Connect.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L38)
 
 ##### ringbackTone?
 
@@ -612,7 +612,7 @@ The URL of the ringback tone audio file.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:87](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L87)
+[voice/lib/classes/NCCO/Connect.ts:87](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L87)
 
 ##### timeout?
 
@@ -632,7 +632,7 @@ The timeout value in seconds.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L52)
+[voice/lib/classes/NCCO/Connect.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L52)
 
 #### Methods
 
@@ -656,7 +656,7 @@ Serialize the Connect action to a Nexmo Call Control Object (NCCO) format.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Connect.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Connect.ts#L152)
+[voice/lib/classes/NCCO/Connect.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Connect.ts#L152)
 
 ***
 
@@ -727,7 +727,7 @@ Set to true to mute all participants in the conversation.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L82)
+[voice/lib/classes/NCCO/Conversation.ts:82](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L82)
 
 #### Properties
 
@@ -745,7 +745,7 @@ The action type, which is always 'conversation'.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L12)
+[voice/lib/classes/NCCO/Conversation.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L12)
 
 ##### canHear?
 
@@ -765,7 +765,7 @@ An array of participant IDs who can hear in the conversation.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L61)
+[voice/lib/classes/NCCO/Conversation.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L61)
 
 ##### canSpeak?
 
@@ -785,7 +785,7 @@ An array of participant IDs who can speak in the conversation.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L54)
+[voice/lib/classes/NCCO/Conversation.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L54)
 
 ##### endOnExit?
 
@@ -805,7 +805,7 @@ Set to true to end the conversation on last participant exit.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L40)
+[voice/lib/classes/NCCO/Conversation.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L40)
 
 ##### musicOnHoldUrl?
 
@@ -825,7 +825,7 @@ An array of music on hold URLs.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L26)
+[voice/lib/classes/NCCO/Conversation.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L26)
 
 ##### mute?
 
@@ -845,7 +845,7 @@ Set to true to mute all participants in the conversation.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L68)
+[voice/lib/classes/NCCO/Conversation.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L68)
 
 ##### name
 
@@ -865,7 +865,7 @@ The name of the conversation.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L19)
+[voice/lib/classes/NCCO/Conversation.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L19)
 
 ##### record?
 
@@ -885,7 +885,7 @@ Set to true to record the conversation.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L47)
+[voice/lib/classes/NCCO/Conversation.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L47)
 
 ##### startOnEnter?
 
@@ -905,7 +905,7 @@ Set to true to start the conversation on participant enter.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L33)
+[voice/lib/classes/NCCO/Conversation.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L33)
 
 #### Methods
 
@@ -929,7 +929,7 @@ Serialize the Conversation action to a Nexmo Call Control Object (NCCO) format.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Conversation.ts:122](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Conversation.ts#L122)
+[voice/lib/classes/NCCO/Conversation.ts:122](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Conversation.ts#L122)
 
 ***
 
@@ -980,7 +980,7 @@ The HTTP method used to send events.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Input.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Input.ts#L49)
+[voice/lib/classes/NCCO/Input.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Input.ts#L49)
 
 #### Properties
 
@@ -998,7 +998,7 @@ The action type, which is always 'input'.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Input.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Input.ts#L14)
+[voice/lib/classes/NCCO/Input.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Input.ts#L14)
 
 ##### dtmf?
 
@@ -1014,7 +1014,7 @@ DTMF input settings.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Input.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Input.ts#L24)
+[voice/lib/classes/NCCO/Input.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Input.ts#L24)
 
 ##### eventMethod?
 
@@ -1030,7 +1030,7 @@ The HTTP method used to send events (e.g., 'POST' or 'GET').
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Input.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Input.ts#L39)
+[voice/lib/classes/NCCO/Input.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Input.ts#L39)
 
 ##### eventUrl?
 
@@ -1046,7 +1046,7 @@ An array of URLs to send events to asynchronously.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Input.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Input.ts#L34)
+[voice/lib/classes/NCCO/Input.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Input.ts#L34)
 
 ##### speech?
 
@@ -1062,7 +1062,7 @@ Speech input settings.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Input.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Input.ts#L29)
+[voice/lib/classes/NCCO/Input.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Input.ts#L29)
 
 ##### type
 
@@ -1078,7 +1078,7 @@ An array of input types ('dtmf' and/or 'speech').
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Input.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Input.ts#L19)
+[voice/lib/classes/NCCO/Input.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Input.ts#L19)
 
 #### Methods
 
@@ -1102,7 +1102,7 @@ Serialize the Input action to a Nexmo Call Control Object (NCCO) format.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Input.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Input.ts#L85)
+[voice/lib/classes/NCCO/Input.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Input.ts#L85)
 
 ***
 
@@ -1132,7 +1132,7 @@ protected actions: NCCOAction[] = [];
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/NCCOBuilder.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L8)
+[voice/lib/classes/NCCO/NCCOBuilder.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L8)
 
 #### Methods
 
@@ -1158,7 +1158,7 @@ The action to add to the NCCO.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/NCCOBuilder.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L16)
+[voice/lib/classes/NCCO/NCCOBuilder.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L16)
 
 ##### build()
 
@@ -1176,7 +1176,7 @@ Build the NCCO by serializing the added actions.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/NCCOBuilder.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L31)
+[voice/lib/classes/NCCO/NCCOBuilder.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/NCCOBuilder.ts#L31)
 
 ***
 
@@ -1222,7 +1222,7 @@ The HTTP method for sending notification events (e.g., "POST").
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Notify.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Notify.ts#L23)
+[voice/lib/classes/NCCO/Notify.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Notify.ts#L23)
 
 #### Properties
 
@@ -1240,7 +1240,7 @@ The action type, which should be set to 'notify'.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Notify.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Notify.ts#L9)
+[voice/lib/classes/NCCO/Notify.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Notify.ts#L9)
 
 ##### eventMethod?
 
@@ -1257,7 +1257,7 @@ HTTP method is used.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Notify.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Notify.ts#L14)
+[voice/lib/classes/NCCO/Notify.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Notify.ts#L14)
 
 ##### eventUrl
 
@@ -1273,7 +1273,7 @@ An array of event URLs to which the notification will be sent.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Notify.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Notify.ts#L13)
+[voice/lib/classes/NCCO/Notify.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Notify.ts#L13)
 
 ##### payload
 
@@ -1294,7 +1294,7 @@ are both strings.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Notify.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Notify.ts#L10)
+[voice/lib/classes/NCCO/Notify.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Notify.ts#L10)
 
 #### Methods
 
@@ -1318,7 +1318,7 @@ Serialize the Notify action to an NCCO-compatible format.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Notify.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Notify.ts#L41)
+[voice/lib/classes/NCCO/Notify.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Notify.ts#L41)
 
 ***
 
@@ -1371,7 +1371,7 @@ The phone endpoint object representing the caller's information.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCallWithAnswerURL.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L38)
+[voice/lib/classes/OutboundCallWithAnswerURL.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L38)
 
 #### Properties
 
@@ -1389,7 +1389,7 @@ Use `answer_url` instead.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCallWithAnswerURL.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L29)
+[voice/lib/classes/OutboundCallWithAnswerURL.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L29)
 
 ##### ~~answer\_url~~
 
@@ -1401,7 +1401,7 @@ The list of answer URLs.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCallWithAnswerURL.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L22)
+[voice/lib/classes/OutboundCallWithAnswerURL.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCallWithAnswerURL.ts#L22)
 
 ##### ~~eventMethod?~~
 
@@ -1417,7 +1417,7 @@ The HTTP method to use for event notifications (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L39)
+[voice/lib/classes/OutboundCall.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L39)
 
 ##### ~~eventUrl?~~
 
@@ -1433,7 +1433,7 @@ The list of event URLs (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L34)
+[voice/lib/classes/OutboundCall.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L34)
 
 ##### ~~from?~~
 
@@ -1449,7 +1449,7 @@ The phone endpoint object representing the caller's information.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L24)
+[voice/lib/classes/OutboundCall.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L24)
 
 ##### ~~lengthTimer?~~
 
@@ -1465,7 +1465,7 @@ The length timer for the call (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L49)
+[voice/lib/classes/OutboundCall.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L49)
 
 ##### ~~machineDetection?~~
 
@@ -1481,7 +1481,7 @@ The machine detection behavior (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L44)
+[voice/lib/classes/OutboundCall.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L44)
 
 ##### ~~randomFromNumber?~~
 
@@ -1497,7 +1497,7 @@ Indicates whether to use a random from number (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L29)
+[voice/lib/classes/OutboundCall.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L29)
 
 ##### ~~ringingTimer?~~
 
@@ -1513,7 +1513,7 @@ The ringing timer for the call (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L54)
+[voice/lib/classes/OutboundCall.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L54)
 
 ##### ~~to~~
 
@@ -1529,7 +1529,7 @@ The list of call endpoints to which the outbound call will be made.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L19)
+[voice/lib/classes/OutboundCall.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L19)
 
 ***
 
@@ -1582,7 +1582,7 @@ The phone endpoint object representing the caller's information.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCallWithNCCO.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCallWithNCCO.ts#L30)
+[voice/lib/classes/OutboundCallWithNCCO.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCallWithNCCO.ts#L30)
 
 #### Properties
 
@@ -1600,7 +1600,7 @@ The HTTP method to use for event notifications (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L39)
+[voice/lib/classes/OutboundCall.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L39)
 
 ##### ~~eventUrl?~~
 
@@ -1616,7 +1616,7 @@ The list of event URLs (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L34)
+[voice/lib/classes/OutboundCall.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L34)
 
 ##### ~~from?~~
 
@@ -1632,7 +1632,7 @@ The phone endpoint object representing the caller's information.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L24)
+[voice/lib/classes/OutboundCall.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L24)
 
 ##### ~~lengthTimer?~~
 
@@ -1648,7 +1648,7 @@ The length timer for the call (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L49)
+[voice/lib/classes/OutboundCall.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L49)
 
 ##### ~~machineDetection?~~
 
@@ -1664,7 +1664,7 @@ The machine detection behavior (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L44)
+[voice/lib/classes/OutboundCall.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L44)
 
 ##### ~~ncco~~
 
@@ -1676,7 +1676,7 @@ The list of NCCO actions.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCallWithNCCO.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCallWithNCCO.ts#L21)
+[voice/lib/classes/OutboundCallWithNCCO.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCallWithNCCO.ts#L21)
 
 ##### ~~randomFromNumber?~~
 
@@ -1692,7 +1692,7 @@ Indicates whether to use a random from number (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L29)
+[voice/lib/classes/OutboundCall.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L29)
 
 ##### ~~ringingTimer?~~
 
@@ -1708,7 +1708,7 @@ The ringing timer for the call (optional).
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L54)
+[voice/lib/classes/OutboundCall.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L54)
 
 ##### ~~to~~
 
@@ -1724,7 +1724,7 @@ The list of call endpoints to which the outbound call will be made.
 
 ###### Defined in
 
-[voice/lib/classes/OutboundCall.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/OutboundCall.ts#L19)
+[voice/lib/classes/OutboundCall.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/OutboundCall.ts#L19)
 
 ***
 
@@ -1799,7 +1799,7 @@ The HTTP method for sending recording events (e.g., "POST").
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L72)
+[voice/lib/classes/NCCO/Record.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L72)
 
 #### Properties
 
@@ -1817,7 +1817,7 @@ The action type for the Record action.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L12)
+[voice/lib/classes/NCCO/Record.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L12)
 
 ##### beepStart?
 
@@ -1833,7 +1833,7 @@ Whether to play a beep before recording starts.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L47)
+[voice/lib/classes/NCCO/Record.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L47)
 
 ##### eventMethod?
 
@@ -1849,7 +1849,7 @@ The HTTP method for sending recording events (e.g., "POST").
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L57)
+[voice/lib/classes/NCCO/Record.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L57)
 
 ##### eventUrl?
 
@@ -1865,7 +1865,7 @@ The URL where recording events will be sent.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L52)
+[voice/lib/classes/NCCO/Record.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L52)
 
 ##### format?
 
@@ -1881,7 +1881,7 @@ The recording format (e.g., "mp3", "wav").
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L17)
+[voice/lib/classes/NCCO/Record.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L17)
 
 ##### wrappedChannels?
 
@@ -1893,7 +1893,7 @@ The number of audio channels (1 to 32).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L27)
+[voice/lib/classes/NCCO/Record.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L27)
 
 ##### wrappedEndOnKey?
 
@@ -1905,7 +1905,7 @@ The DTMF key that ends the recording (e.g., "0", "*", "#").
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L37)
+[voice/lib/classes/NCCO/Record.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L37)
 
 ##### wrappedEndOnSilence?
 
@@ -1917,7 +1917,7 @@ The duration of silence (in seconds) to end the recording (3 to 10 seconds).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L32)
+[voice/lib/classes/NCCO/Record.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L32)
 
 ##### wrappedSplit?
 
@@ -1929,7 +1929,7 @@ The split type for recording (always "conversation").
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L22)
+[voice/lib/classes/NCCO/Record.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L22)
 
 ##### wrappedTimeOut?
 
@@ -1941,7 +1941,7 @@ The maximum recording duration in seconds (3 to 7200 seconds).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L42)
+[voice/lib/classes/NCCO/Record.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L42)
 
 #### Accessors
 
@@ -1981,7 +1981,7 @@ The number of audio channels (1 to 32).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:117](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L117)
+[voice/lib/classes/NCCO/Record.ts:117](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L117)
 
 ##### endOnKey
 
@@ -2019,7 +2019,7 @@ The DTMF key that ends the recording (e.g., "0", "*", "#").
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:146](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L146)
+[voice/lib/classes/NCCO/Record.ts:146](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L146)
 
 ##### endOnSilence
 
@@ -2057,7 +2057,7 @@ The duration of silence in seconds (3 to 10 seconds).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:170](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L170)
+[voice/lib/classes/NCCO/Record.ts:170](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L170)
 
 ##### split
 
@@ -2095,7 +2095,7 @@ The recording split type. Must be set to 'conversation'.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:195](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L195)
+[voice/lib/classes/NCCO/Record.ts:195](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L195)
 
 ##### timeout
 
@@ -2129,7 +2129,7 @@ The maximum recording duration in seconds (3 to 7200 seconds).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L218)
+[voice/lib/classes/NCCO/Record.ts:218](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L218)
 
 #### Methods
 
@@ -2149,7 +2149,7 @@ Serializes the Record action to NCCO format.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Record.ts:243](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Record.ts#L243)
+[voice/lib/classes/NCCO/Record.ts:243](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Record.ts#L243)
 
 ***
 
@@ -2202,7 +2202,7 @@ The number of times to loop the audio (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Stream.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Stream.ts#L44)
+[voice/lib/classes/NCCO/Stream.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Stream.ts#L44)
 
 #### Properties
 
@@ -2220,7 +2220,7 @@ The action type for this NCCO action.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Stream.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Stream.ts#L14)
+[voice/lib/classes/NCCO/Stream.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Stream.ts#L14)
 
 ##### bargeIn?
 
@@ -2236,7 +2236,7 @@ Indicates whether the stream should allow barge-in (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Stream.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Stream.ts#L29)
+[voice/lib/classes/NCCO/Stream.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Stream.ts#L29)
 
 ##### level?
 
@@ -2252,7 +2252,7 @@ The audio level at which to play the stream (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Stream.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Stream.ts#L24)
+[voice/lib/classes/NCCO/Stream.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Stream.ts#L24)
 
 ##### loop?
 
@@ -2268,7 +2268,7 @@ The number of times to loop the audio (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Stream.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Stream.ts#L34)
+[voice/lib/classes/NCCO/Stream.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Stream.ts#L34)
 
 ##### streamUrl
 
@@ -2284,7 +2284,7 @@ An array of stream URLs to play audio from.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Stream.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Stream.ts#L19)
+[voice/lib/classes/NCCO/Stream.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Stream.ts#L19)
 
 #### Methods
 
@@ -2308,7 +2308,7 @@ Serializes the Stream action to a Nexmo Call Control Object (NCCO).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Stream.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Stream.ts#L68)
+[voice/lib/classes/NCCO/Stream.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Stream.ts#L68)
 
 ***
 
@@ -2376,7 +2376,7 @@ Indicates whether to use premium text-to-speech (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L62)
+[voice/lib/classes/NCCO/Talk.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L62)
 
 #### Properties
 
@@ -2394,7 +2394,7 @@ The action type for this NCCO action.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L14)
+[voice/lib/classes/NCCO/Talk.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L14)
 
 ##### bargeIn?
 
@@ -2410,7 +2410,7 @@ Indicates whether the talk action allows barge-in (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L24)
+[voice/lib/classes/NCCO/Talk.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L24)
 
 ##### language?
 
@@ -2426,7 +2426,7 @@ The language for the text-to-speech synthesis (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L39)
+[voice/lib/classes/NCCO/Talk.ts:39](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L39)
 
 ##### level?
 
@@ -2442,7 +2442,7 @@ The audio level at which to play the speech (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L34)
+[voice/lib/classes/NCCO/Talk.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L34)
 
 ##### loop?
 
@@ -2458,7 +2458,7 @@ The number of times to loop the speech (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L29)
+[voice/lib/classes/NCCO/Talk.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L29)
 
 ##### premium?
 
@@ -2474,7 +2474,7 @@ Indicates whether to use premium text-to-speech (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L49)
+[voice/lib/classes/NCCO/Talk.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L49)
 
 ##### style?
 
@@ -2490,7 +2490,7 @@ The speech style (optional).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L44)
+[voice/lib/classes/NCCO/Talk.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L44)
 
 ##### text
 
@@ -2506,7 +2506,7 @@ The text to be spoken during the call.
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L19)
+[voice/lib/classes/NCCO/Talk.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L19)
 
 #### Methods
 
@@ -2530,7 +2530,7 @@ Serializes the Talk action to a Nexmo Call Control Object (NCCO).
 
 ###### Defined in
 
-[voice/lib/classes/NCCO/Talk.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/classes/NCCO/Talk.ts#L98)
+[voice/lib/classes/NCCO/Talk.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/classes/NCCO/Talk.ts#L98)
 
 ***
 
@@ -2637,7 +2637,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[voice/lib/voice.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L73)
+[voice/lib/voice.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L73)
 
 ##### config
 
@@ -2740,7 +2740,7 @@ await voiceClient.callAction(CALL_UUID, 'mute');
 
 ###### Defined in
 
-[voice/lib/voice.ts:581](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L581)
+[voice/lib/voice.ts:581](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L581)
 
 ##### createOutboundCall()
 
@@ -2796,7 +2796,7 @@ console.log(call.uuid);
 
 ###### Defined in
 
-[voice/lib/voice.ts:239](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L239)
+[voice/lib/voice.ts:239](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L239)
 
 ##### downloadRecording()
 
@@ -2830,7 +2830,7 @@ await voiceClient.downloadRecording(RECORDING_UUID, './recording.mp3');
 
 ###### Defined in
 
-[voice/lib/voice.ts:540](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L540)
+[voice/lib/voice.ts:540](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L540)
 
 ##### downloadTranscription()
 
@@ -2864,7 +2864,7 @@ await voiceClient.downloadTranscription(TRANSCRIPTION_UUID, './transcription.txt
 
 ###### Defined in
 
-[voice/lib/voice.ts:560](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L560)
+[voice/lib/voice.ts:560](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L560)
 
 ##### earmuffCall()
 
@@ -2894,7 +2894,7 @@ await voiceClient.earmuffCall(CALL_UUID);
 
 ###### Defined in
 
-[voice/lib/voice.ts:509](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L509)
+[voice/lib/voice.ts:509](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L509)
 
 ##### getAllCalls()
 
@@ -2926,7 +2926,7 @@ for await (const call of voiceClient.getAllCalls()) {
 
 ###### Defined in
 
-[voice/lib/voice.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L88)
+[voice/lib/voice.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L88)
 
 ##### getCall()
 
@@ -2957,7 +2957,7 @@ console.log(call.startTime);
 
 ###### Defined in
 
-[voice/lib/voice.ts:195](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L195)
+[voice/lib/voice.ts:195](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L195)
 
 ##### getCallsPage()
 
@@ -3015,7 +3015,7 @@ for (const call of page._embedded.calls) {
 
 ###### Defined in
 
-[voice/lib/voice.ts:147](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L147)
+[voice/lib/voice.ts:147](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L147)
 
 ##### hangupCall()
 
@@ -3045,7 +3045,7 @@ await voiceClient.hangupCall(CALL_UUID);
 
 ###### Defined in
 
-[voice/lib/voice.ts:464](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L464)
+[voice/lib/voice.ts:464](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L464)
 
 ##### muteCall()
 
@@ -3075,7 +3075,7 @@ await voiceClient.muteCall(CALL_UUID);
 
 ###### Defined in
 
-[voice/lib/voice.ts:479](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L479)
+[voice/lib/voice.ts:479](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L479)
 
 ##### parseResponse()
 
@@ -3148,7 +3148,7 @@ console.log(result.status);
 
 ###### Defined in
 
-[voice/lib/voice.ts:272](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L272)
+[voice/lib/voice.ts:272](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L272)
 
 ##### playTTS()
 
@@ -3189,7 +3189,7 @@ console.log(result.status);
 
 ###### Defined in
 
-[voice/lib/voice.ts:303](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L303)
+[voice/lib/voice.ts:303](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L303)
 
 ##### prepareBody()
 
@@ -3284,7 +3284,7 @@ for (const call of page._embedded.calls) {
 
 ###### Defined in
 
-[voice/lib/voice.ts:179](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L179)
+[voice/lib/voice.ts:179](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L179)
 
 ##### sendDeleteRequest()
 
@@ -3602,7 +3602,7 @@ console.log(result.message);
 
 ###### Defined in
 
-[voice/lib/voice.ts:396](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L396)
+[voice/lib/voice.ts:396](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L396)
 
 ##### stopTTS()
 
@@ -3633,7 +3633,7 @@ console.log(result.status);
 
 ###### Defined in
 
-[voice/lib/voice.ts:336](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L336)
+[voice/lib/voice.ts:336](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L336)
 
 ##### streamAudio()
 
@@ -3680,7 +3680,7 @@ console.log(result.message);
 
 ###### Defined in
 
-[voice/lib/voice.ts:363](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L363)
+[voice/lib/voice.ts:363](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L363)
 
 ##### transferCallWithNCCO()
 
@@ -3720,7 +3720,7 @@ await voiceClient.transferCallWithNCCO(
 
 ###### Defined in
 
-[voice/lib/voice.ts:425](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L425)
+[voice/lib/voice.ts:425](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L425)
 
 ##### transferCallWithURL()
 
@@ -3757,7 +3757,7 @@ await voiceClient.transferCallWithURL(
 
 ###### Defined in
 
-[voice/lib/voice.ts:447](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L447)
+[voice/lib/voice.ts:447](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L447)
 
 ##### unearmuffCall()
 
@@ -3787,7 +3787,7 @@ await voiceClient.unearmuffCall(CALL_UUID);
 
 ###### Defined in
 
-[voice/lib/voice.ts:524](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L524)
+[voice/lib/voice.ts:524](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L524)
 
 ##### unmuteCall()
 
@@ -3817,7 +3817,7 @@ await voiceClient.unmuteCall(CALL_UUID);
 
 ###### Defined in
 
-[voice/lib/voice.ts:494](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/voice.ts#L494)
+[voice/lib/voice.ts:494](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/voice.ts#L494)
 
 ## Interfaces
 
@@ -3837,7 +3837,7 @@ The action type, which is 'transfer'.
 
 ###### Defined in
 
-[voice/lib/interfaces/NCCO/Transfer.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/Transfer.ts#L10)
+[voice/lib/interfaces/NCCO/Transfer.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/Transfer.ts#L10)
 
 ##### destination
 
@@ -3865,7 +3865,7 @@ The type of destination, which is 'ncco'.
 
 ###### Defined in
 
-[voice/lib/interfaces/NCCO/Transfer.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/Transfer.ts#L15)
+[voice/lib/interfaces/NCCO/Transfer.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/Transfer.ts#L15)
 
 ***
 
@@ -3885,7 +3885,7 @@ The action type, which is 'transfer'.
 
 ###### Defined in
 
-[voice/lib/interfaces/NCCO/Transfer.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/Transfer.ts#L35)
+[voice/lib/interfaces/NCCO/Transfer.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/Transfer.ts#L35)
 
 ##### destination
 
@@ -3913,7 +3913,7 @@ The URL to which the call will be transferred.
 
 ###### Defined in
 
-[voice/lib/interfaces/NCCO/Transfer.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/Transfer.ts#L40)
+[voice/lib/interfaces/NCCO/Transfer.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/Transfer.ts#L40)
 
 ## Type Aliases
 
@@ -3928,7 +3928,7 @@ This type is an alias for the `NCCOAction` type.
 
 #### Defined in
 
-[voice/lib/types/NCCO/Action.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/NCCO/Action.ts#L7)
+[voice/lib/types/NCCO/Action.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/NCCO/Action.ts#L7)
 
 ***
 
@@ -3970,7 +3970,7 @@ The mode of advanced machine detection.
 
 #### Defined in
 
-[voice/lib/types/AdvancedMachineDetection.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/AdvancedMachineDetection.ts#L10)
+[voice/lib/types/AdvancedMachineDetection.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/AdvancedMachineDetection.ts#L10)
 
 ***
 
@@ -4018,7 +4018,7 @@ The UUID of the call.
 
 #### Defined in
 
-[voice/lib/types/BasicCallDetail.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/BasicCallDetail.ts#L6)
+[voice/lib/types/BasicCallDetail.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/BasicCallDetail.ts#L6)
 
 ***
 
@@ -4083,7 +4083,7 @@ The start time of the call in a string format.
 
 #### Defined in
 
-[voice/lib/types/CallDetail.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/CallDetail.ts#L9)
+[voice/lib/types/CallDetail.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/CallDetail.ts#L9)
 
 ***
 
@@ -4141,7 +4141,7 @@ Information about the recipient (callee) of the call.
 
 #### Defined in
 
-[voice/lib/types/Responses/CallDetailResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Responses/CallDetailResponse.ts#L12)
+[voice/lib/types/Responses/CallDetailResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Responses/CallDetailResponse.ts#L12)
 
 ***
 
@@ -4156,7 +4156,7 @@ This type can be used to specify the destination for an outbound call.
 
 #### Defined in
 
-[voice/lib/types/Endpoint/CallEndpoint.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Endpoint/CallEndpoint.ts#L10)
+[voice/lib/types/Endpoint/CallEndpoint.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Endpoint/CallEndpoint.ts#L10)
 
 ***
 
@@ -4172,7 +4172,7 @@ This interface is deprecated. Please update to use the CallEndpoint type
 
 #### Defined in
 
-[voice/lib/interfaces/Endpoint/CallEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/Endpoint/CallEndpointObject.ts#L11)
+[voice/lib/interfaces/Endpoint/CallEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/Endpoint/CallEndpointObject.ts#L11)
 
 ***
 
@@ -4195,7 +4195,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[voice/lib/types/Responses/CallEndpointResponse.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Responses/CallEndpointResponse.ts#L19)
+[voice/lib/types/Responses/CallEndpointResponse.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Responses/CallEndpointResponse.ts#L19)
 
 ***
 
@@ -4243,7 +4243,7 @@ optional record_index: string;
 
 #### Defined in
 
-[voice/lib/types/Parameters/CallListFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/CallListFilter.ts#L6)
+[voice/lib/types/Parameters/CallListFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/CallListFilter.ts#L6)
 
 ***
 
@@ -4305,7 +4305,7 @@ The index of the first call detail in the current page.
 
 #### Defined in
 
-[voice/lib/types/Responses/CallPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Responses/CallPageResponse.ts#L12)
+[voice/lib/types/Responses/CallPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Responses/CallPageResponse.ts#L12)
 
 ***
 
@@ -4353,7 +4353,7 @@ The universally unique identifier (UUID) associated with the call.
 
 #### Defined in
 
-[voice/lib/types/CallResult.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/CallResult.ts#L6)
+[voice/lib/types/CallResult.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/CallResult.ts#L6)
 
 ***
 
@@ -4385,7 +4385,7 @@ The universally unique identifier (UUID) associated with the call.
 
 #### Defined in
 
-[voice/lib/types/CallUpdateResult.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/CallUpdateResult.ts#L4)
+[voice/lib/types/CallUpdateResult.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/CallUpdateResult.ts#L4)
 
 ***
 
@@ -4417,7 +4417,7 @@ The URL(s) to which call events should be sent when the call is answered.
 
 #### Defined in
 
-[voice/lib/types/CallWithAnswerURL.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/CallWithAnswerURL.ts#L7)
+[voice/lib/types/CallWithAnswerURL.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/CallWithAnswerURL.ts#L7)
 
 ***
 
@@ -4441,7 +4441,7 @@ An array of NCCO actions to be executed during the call.
 
 #### Defined in
 
-[voice/lib/types/CallWithNCCO.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/CallWithNCCO.ts#L7)
+[voice/lib/types/CallWithNCCO.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/CallWithNCCO.ts#L7)
 
 ***
 
@@ -4473,7 +4473,7 @@ The recipient's endpoint information for the call.
 
 #### Defined in
 
-[voice/lib/types/CommonCallFields.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/CommonCallFields.ts#L6)
+[voice/lib/types/CommonCallFields.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/CommonCallFields.ts#L6)
 
 ***
 
@@ -4546,7 +4546,7 @@ An array of recipient endpoints for the call.
 
 #### Defined in
 
-[voice/lib/types/CommonOutboundCall.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/CommonOutboundCall.ts#L10)
+[voice/lib/types/CommonOutboundCall.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/CommonOutboundCall.ts#L10)
 
 ***
 
@@ -4562,7 +4562,7 @@ This interface is deprecated. Please update to use the ConnectActionType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/ConnectAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/ConnectAction.ts#L12)
+[voice/lib/interfaces/NCCO/ConnectAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/ConnectAction.ts#L12)
 
 ***
 
@@ -4578,7 +4578,7 @@ This interface is deprecated. Please update to use the ConnectionActionType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/ConversationAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/ConversationAction.ts#L12)
+[voice/lib/interfaces/NCCO/ConversationAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/ConversationAction.ts#L12)
 
 ***
 
@@ -4590,7 +4590,7 @@ type CreateCallParameters: OutboundCall;
 
 #### Defined in
 
-[voice/lib/types/Parameters/CreateCallParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/CreateCallParameters.ts#L3)
+[voice/lib/types/Parameters/CreateCallParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/CreateCallParameters.ts#L3)
 
 ***
 
@@ -4675,7 +4675,7 @@ The ringing timer setting for the call.
 
 #### Defined in
 
-[voice/lib/types/Requests/CreateCallRequest.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Requests/CreateCallRequest.ts#L12)
+[voice/lib/types/Requests/CreateCallRequest.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Requests/CreateCallRequest.ts#L12)
 
 ***
 
@@ -4728,7 +4728,7 @@ The UUID of the created call.
 
 #### Defined in
 
-[voice/lib/types/Responses/CreateCallResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Responses/CreateCallResponse.ts#L8)
+[voice/lib/types/Responses/CreateCallResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Responses/CreateCallResponse.ts#L8)
 
 ***
 
@@ -4757,7 +4757,7 @@ The UUID of the conversation associated with the outbound call.
 
 #### Defined in
 
-[voice/lib/types/Responses/CreateOutboundCallResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Responses/CreateOutboundCallResponse.ts#L10)
+[voice/lib/types/Responses/CreateOutboundCallResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Responses/CreateOutboundCallResponse.ts#L10)
 
 ***
 
@@ -4773,7 +4773,7 @@ This interface is deprecated. Please update to use the DTMFSettingsType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/DTMFSettings.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/DTMFSettings.ts#L12)
+[voice/lib/interfaces/NCCO/DTMFSettings.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/DTMFSettings.ts#L12)
 
 ***
 
@@ -4797,7 +4797,7 @@ The action to earmuff the call.
 
 #### Defined in
 
-[voice/lib/types/Parameters/EarmuffCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/EarmuffCallParameters.ts#L4)
+[voice/lib/types/Parameters/EarmuffCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/EarmuffCallParameters.ts#L4)
 
 ***
 
@@ -4869,7 +4869,7 @@ Optional: The status of the calls to retrieve.
 
 #### Defined in
 
-[voice/lib/types/Parameters/GetCallsDetailsParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/GetCallsDetailsParameters.ts#L6)
+[voice/lib/types/Parameters/GetCallsDetailsParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/GetCallsDetailsParameters.ts#L6)
 
 ***
 
@@ -4935,7 +4935,7 @@ The record index for pagination.
 
 #### Defined in
 
-[voice/lib/types/Requests/GetCallsDetailsRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Requests/GetCallsDetailsRequest.ts#L10)
+[voice/lib/types/Requests/GetCallsDetailsRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Requests/GetCallsDetailsRequest.ts#L10)
 
 ***
 
@@ -4959,7 +4959,7 @@ The action indicating that the call should be hung up.
 
 #### Defined in
 
-[voice/lib/types/Parameters/HangupCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/HangupCallParameters.ts#L4)
+[voice/lib/types/Parameters/HangupCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/HangupCallParameters.ts#L4)
 
 ***
 
@@ -4975,7 +4975,7 @@ This interface is deprecated. Please update to use the CallWithAnswerURL type
 
 #### Defined in
 
-[voice/lib/interfaces/OutboundCallWithAnswerURL.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/OutboundCallWithAnswerURL.ts#L12)
+[voice/lib/interfaces/OutboundCallWithAnswerURL.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/OutboundCallWithAnswerURL.ts#L12)
 
 ***
 
@@ -4991,7 +4991,7 @@ This interface is deprecated. Please update to use the CallWithNCCO type
 
 #### Defined in
 
-[voice/lib/interfaces/OutboundCallWithNCCO.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/OutboundCallWithNCCO.ts#L11)
+[voice/lib/interfaces/OutboundCallWithNCCO.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/OutboundCallWithNCCO.ts#L11)
 
 ***
 
@@ -5007,7 +5007,7 @@ This interface is deprecated. Please update to use the InputActionType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/InputAction.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/InputAction.ts#L11)
+[voice/lib/interfaces/NCCO/InputAction.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/InputAction.ts#L11)
 
 ***
 
@@ -5033,7 +5033,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[voice/lib/types/Requests/ModifyCallRequest.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Requests/ModifyCallRequest.ts#L18)
+[voice/lib/types/Requests/ModifyCallRequest.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Requests/ModifyCallRequest.ts#L18)
 
 ***
 
@@ -5057,7 +5057,7 @@ The action indicating that the call should be muted.
 
 #### Defined in
 
-[voice/lib/types/Parameters/MuteCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/MuteCallParameters.ts#L4)
+[voice/lib/types/Parameters/MuteCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/MuteCallParameters.ts#L4)
 
 ***
 
@@ -5088,7 +5088,7 @@ to create complex call scenarios when constructing NCCOs.
 
 #### Defined in
 
-[voice/lib/types/NCCO/NCCOActions.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/NCCO/NCCOActions.ts#L22)
+[voice/lib/types/NCCO/NCCOActions.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/NCCO/NCCOActions.ts#L22)
 
 ***
 
@@ -5104,7 +5104,7 @@ This interface is deprecated. Please update to use the NotifyActionType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/NotifyAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/NotifyAction.ts#L12)
+[voice/lib/interfaces/NCCO/NotifyAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/NotifyAction.ts#L12)
 
 ***
 
@@ -5120,7 +5120,7 @@ it can be either a `CallWithAnswerURL` or a `CallWithNCCO`.
 
 #### Defined in
 
-[voice/lib/types/OutboundCall.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/OutboundCall.ts#L9)
+[voice/lib/types/OutboundCall.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/OutboundCall.ts#L9)
 
 ***
 
@@ -5161,7 +5161,7 @@ Specifies the type of endpoint, which is 'phone' for phone numbers.
 
 #### Defined in
 
-[voice/lib/types/Endpoint/PSTNEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Endpoint/PSTNEndpoint.ts#L4)
+[voice/lib/types/Endpoint/PSTNEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Endpoint/PSTNEndpoint.ts#L4)
 
 ***
 
@@ -5193,7 +5193,7 @@ Specifies the type of endpoint, which is 'phone' for phone numbers.
 
 #### Defined in
 
-[voice/lib/types/Endpoint/PhoneEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Endpoint/PhoneEndpoint.ts#L4)
+[voice/lib/types/Endpoint/PhoneEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Endpoint/PhoneEndpoint.ts#L4)
 
 ***
 
@@ -5209,7 +5209,7 @@ This interface is deprecated. Please update to use the PhoneEndpoint type
 
 #### Defined in
 
-[voice/lib/interfaces/Endpoint/PhoneEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/Endpoint/PhoneEndpointObject.ts#L11)
+[voice/lib/interfaces/Endpoint/PhoneEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/Endpoint/PhoneEndpointObject.ts#L11)
 
 ***
 
@@ -5228,7 +5228,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[voice/lib/types/Requests/PlayDTMFRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Requests/PlayDTMFRequest.ts#L10)
+[voice/lib/types/Requests/PlayDTMFRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Requests/PlayDTMFRequest.ts#L10)
 
 ***
 
@@ -5300,7 +5300,7 @@ The name of the specific TTS voice to use. Optional.
 
 #### Defined in
 
-[voice/lib/types/Parameters/PlayTTSParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/PlayTTSParameters.ts#L6)
+[voice/lib/types/Parameters/PlayTTSParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/PlayTTSParameters.ts#L6)
 
 ***
 
@@ -5329,7 +5329,7 @@ The name of the TTS voice to use for speech synthesis.
 
 #### Defined in
 
-[voice/lib/types/Requests/PlayTTSRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Requests/PlayTTSRequest.ts#L11)
+[voice/lib/types/Requests/PlayTTSRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Requests/PlayTTSRequest.ts#L11)
 
 ***
 
@@ -5345,7 +5345,7 @@ This interface is deprecated. Please update to use the RecordActionType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/RecordAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/RecordAction.ts#L12)
+[voice/lib/interfaces/NCCO/RecordAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/RecordAction.ts#L12)
 
 ***
 
@@ -5385,7 +5385,7 @@ The SIP URI associated with the endpoint.
 
 #### Defined in
 
-[voice/lib/types/Endpoint/SIPEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Endpoint/SIPEndpoint.ts#L4)
+[voice/lib/types/Endpoint/SIPEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Endpoint/SIPEndpoint.ts#L4)
 
 ***
 
@@ -5401,7 +5401,7 @@ This interface is deprecated. Please update to use the SIPEndpoint type
 
 #### Defined in
 
-[voice/lib/interfaces/Endpoint/SIPEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/Endpoint/SIPEndpointObject.ts#L11)
+[voice/lib/interfaces/Endpoint/SIPEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/Endpoint/SIPEndpointObject.ts#L11)
 
 ***
 
@@ -5417,7 +5417,7 @@ This interface is deprecated. Please update to use the SpeechSettingsType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/SpeechSettings.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/SpeechSettings.ts#L12)
+[voice/lib/interfaces/NCCO/SpeechSettings.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/SpeechSettings.ts#L12)
 
 ***
 
@@ -5433,7 +5433,7 @@ This interface is deprecated. Please update to use the StreamActionType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/StreamAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/StreamAction.ts#L12)
+[voice/lib/interfaces/NCCO/StreamAction.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/StreamAction.ts#L12)
 
 ***
 
@@ -5462,7 +5462,7 @@ An array of stream URLs for the audio source.
 
 #### Defined in
 
-[voice/lib/types/Requests/StreamAudioRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Requests/StreamAudioRequest.ts#L10)
+[voice/lib/types/Requests/StreamAudioRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Requests/StreamAudioRequest.ts#L10)
 
 ***
 
@@ -5478,7 +5478,7 @@ This interface is deprecated. Please update to use the TalkActionType type
 
 #### Defined in
 
-[voice/lib/interfaces/NCCO/TalkAction.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/NCCO/TalkAction.ts#L11)
+[voice/lib/interfaces/NCCO/TalkAction.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/NCCO/TalkAction.ts#L11)
 
 ***
 
@@ -5520,7 +5520,7 @@ The type of destination, either 'ncco' for NCCO-based transfer or 'url' for URL-
 
 #### Defined in
 
-[voice/lib/types/Parameters/TransferCallParameters.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/TransferCallParameters.ts#L21)
+[voice/lib/types/Parameters/TransferCallParameters.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/TransferCallParameters.ts#L21)
 
 ***
 
@@ -5544,7 +5544,7 @@ The action type indicating unearmuffing of a call.
 
 #### Defined in
 
-[voice/lib/types/Parameters/UnearmuffCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/UnearmuffCallParameters.ts#L4)
+[voice/lib/types/Parameters/UnearmuffCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/UnearmuffCallParameters.ts#L4)
 
 ***
 
@@ -5568,7 +5568,7 @@ The action type indicating unmuting of a call.
 
 #### Defined in
 
-[voice/lib/types/Parameters/UnmuteCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Parameters/UnmuteCallParameters.ts#L4)
+[voice/lib/types/Parameters/UnmuteCallParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Parameters/UnmuteCallParameters.ts#L4)
 
 ***
 
@@ -5605,7 +5605,7 @@ The UUID of the call that was updated.
 
 #### Defined in
 
-[voice/lib/types/Responses/UpdateCallResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Responses/UpdateCallResponse.ts#L8)
+[voice/lib/types/Responses/UpdateCallResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Responses/UpdateCallResponse.ts#L8)
 
 ***
 
@@ -5637,7 +5637,7 @@ Specifies the type of endpoint, which is 'vbc' for Vonage Business Cloud.
 
 #### Defined in
 
-[voice/lib/types/Endpoint/VBCEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Endpoint/VBCEndpoint.ts#L4)
+[voice/lib/types/Endpoint/VBCEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Endpoint/VBCEndpoint.ts#L4)
 
 ***
 
@@ -5653,7 +5653,7 @@ This interface is deprecated. Please update to use the VBCEndpoint type
 
 #### Defined in
 
-[voice/lib/interfaces/Endpoint/VBCEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/Endpoint/VBCEndpointObject.ts#L11)
+[voice/lib/interfaces/Endpoint/VBCEndpointObject.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/Endpoint/VBCEndpointObject.ts#L11)
 
 ***
 
@@ -5701,7 +5701,7 @@ The URI (Uniform Resource Identifier) of the WebSocket endpoint.
 
 #### Defined in
 
-[voice/lib/types/Endpoint/WebsocketEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/types/Endpoint/WebsocketEndpoint.ts#L4)
+[voice/lib/types/Endpoint/WebsocketEndpoint.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/types/Endpoint/WebsocketEndpoint.ts#L4)
 
 ***
 
@@ -5717,4 +5717,4 @@ This interface is deprecated. Please update to use the WebsocketEndpoint type
 
 #### Defined in
 
-[voice/lib/interfaces/Endpoint/WebsocketEndpointObject.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/a4c6a47eacd2e401a7ada994aadd5ae68966d872/packages/voice/lib/interfaces/Endpoint/WebsocketEndpointObject.ts#L12)
+[voice/lib/interfaces/Endpoint/WebsocketEndpointObject.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/voice/lib/interfaces/Endpoint/WebsocketEndpointObject.ts#L12)
