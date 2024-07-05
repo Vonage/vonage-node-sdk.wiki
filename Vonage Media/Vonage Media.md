@@ -89,7 +89,7 @@ protected authType: AuthenticationType = AuthenticationType.JWT;
 
 ###### Defined in
 
-[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/media.ts#L33)
+[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/media.ts#L33)
 
 ##### config
 
@@ -173,7 +173,7 @@ await mediaClient.deleteMediaItem('my-media-id');
 
 ###### Defined in
 
-[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/media.ts#L172)
+[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/media.ts#L172)
 
 ##### getMediaItem()
 
@@ -208,7 +208,7 @@ console.log(`  - Description: ${media.description}`);
 
 ###### Defined in
 
-[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/media.ts#L120)
+[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/media.ts#L120)
 
 ##### getMediaPage()
 
@@ -243,7 +243,7 @@ console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 
 ###### Defined in
 
-[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/media.ts#L93)
+[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/media.ts#L93)
 
 ##### listAllMediaItems()
 
@@ -287,7 +287,7 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 
 ###### Defined in
 
-[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/media.ts#L61)
+[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/media.ts#L61)
 
 ##### sendDeleteRequest()
 
@@ -547,7 +547,7 @@ await mediaClient.updateMediaItem(media);
 
 ###### Defined in
 
-[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/media.ts#L144)
+[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/media.ts#L144)
 
 ## Type Aliases
 
@@ -692,7 +692,7 @@ An optional title for the media file.
 
 #### Defined in
 
-[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/types/mediaItem.ts#L4)
+[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/types/mediaItem.ts#L4)
 
 ***
 
@@ -703,11 +703,6 @@ type MediaItemPageResponse: object;
 ```
 
 Represents the response data for a page of media items.
-
-#### Remarks
-
-Vonage API's will return information using `snake_case`. This represents the
-pure response before the client will transform the keys into `camelCase`.
 
 #### Type declaration
 
@@ -799,9 +794,14 @@ page_size: number;
 
 The amount of records returned in this response.
 
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
 #### Defined in
 
-[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 ***
 
@@ -812,11 +812,6 @@ type MediaItemResponse: object;
 ```
 
 Represents the response data for a media item.
-
-#### Remarks
-
-Vonage API's will return information using `snake_case`. This represents the
-pure response before the client will transform the keys into `camelCase`.
 
 #### Type declaration
 
@@ -933,9 +928,14 @@ timesDownloaded: number;
 
 The number of times the file has been downloaded.
 
+#### Remarks
+
+Vonage API's will return information using `snake_case`. This represents the
+pure response before the client will transform the keys into `camelCase`.
+
 #### Defined in
 
-[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 ***
 
@@ -991,4 +991,4 @@ Retrieve results created on or after this timestamp.
 
 #### Defined in
 
-[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/24103b08423a24d55fb955bc5c589302a2c8919b/packages/media/lib/types/mediaParameters.ts#L4)
+[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/78eab81f86c617c62fcad186ad41b53513799af9/packages/media/lib/types/mediaParameters.ts#L4)
