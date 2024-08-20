@@ -16,8 +16,8 @@ Enum representing the sorting order.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `ASC` | `"ASC"` | Ascending order. | [users/lib/enums/userSort.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/enums/userSort.ts#L8) |
-| `DESC` | `"DESC"` | Descending order. | [users/lib/enums/userSort.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/enums/userSort.ts#L13) |
+| `ASC` | `"ASC"` | Ascending order. | [users/lib/enums/userSort.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/enums/userSort.ts#L8) |
+| `DESC` | `"DESC"` | Descending order. | [users/lib/enums/userSort.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/enums/userSort.ts#L13) |
 
 ## Classes
 
@@ -97,7 +97,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/user.ts#L94)
+[users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/user.ts#L94)
 
 ##### config
 
@@ -221,7 +221,7 @@ If there is an issue with the request or response.
 
 ###### Defined in
 
-[users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/user.ts#L152)
+[users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/user.ts#L152)
 
 ##### deleteUser()
 
@@ -249,7 +249,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Defined in
 
-[users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/user.ts#L199)
+[users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/user.ts#L199)
 
 ##### getUser()
 
@@ -277,7 +277,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Defined in
 
-[users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/user.ts#L168)
+[users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/user.ts#L168)
 
 ##### getUserPage()
 
@@ -305,7 +305,7 @@ If there is an issue with the request or response.
 
 ###### Defined in
 
-[users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/user.ts#L134)
+[users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/user.ts#L134)
 
 ##### listAllUsers()
 
@@ -329,7 +329,7 @@ An async generator that yields user objects.
 
 ###### Defined in
 
-[users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/user.ts#L102)
+[users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/user.ts#L102)
 
 ##### parseResponse()
 
@@ -738,7 +738,7 @@ If there is an issue with the request or response, or if the user with the speci
 
 ###### Defined in
 
-[users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/user.ts#L183)
+[users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/user.ts#L183)
 
 ## Type Aliases
 
@@ -762,7 +762,7 @@ The unique ID associated with the Messenger channel.
 
 #### Defined in
 
-[users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/messengerChannel.ts#L4)
+[users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/messengerChannel.ts#L4)
 
 ***
 
@@ -786,7 +786,7 @@ The phone number associated with the MMS channel.
 
 #### Defined in
 
-[users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/mmsChannel.ts#L4)
+[users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/mmsChannel.ts#L4)
 
 ***
 
@@ -810,7 +810,7 @@ The phone number associated with the PSTN channel.
 
 #### Defined in
 
-[users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/pstnChannel.ts#L4)
+[users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/pstnChannel.ts#L4)
 
 ***
 
@@ -850,7 +850,7 @@ The username for authentication with the SIP channel.
 
 #### Defined in
 
-[users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/sipChannel.ts#L4)
+[users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/sipChannel.ts#L4)
 
 ***
 
@@ -874,7 +874,7 @@ The phone number associated with the SMS channel.
 
 #### Defined in
 
-[users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/smsChannel.ts#L4)
+[users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/smsChannel.ts#L4)
 
 ***
 
@@ -903,7 +903,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/requests/userRequest.ts#L27)
+[users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/requests/userRequest.ts#L27)
 
 ***
 
@@ -954,7 +954,7 @@ Example: 10
 
 #### Defined in
 
-[users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/parameters/userListParameters.ts#L6)
+[users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/parameters/userListParameters.ts#L6)
 
 ***
 
@@ -997,7 +997,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/responses/userPageResponse.ts#L11)
+[users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/responses/userPageResponse.ts#L11)
 
 ***
 
@@ -1030,7 +1030,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/requests/userRequest.ts#L11)
+[users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/requests/userRequest.ts#L11)
 
 ***
 
@@ -1075,7 +1075,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/requests/userRequest.ts#L41)
+[users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/requests/userRequest.ts#L41)
 
 ***
 
@@ -1094,7 +1094,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/responses/userResponse.ts#L11)
+[users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/responses/userResponse.ts#L11)
 
 ***
 
@@ -1238,7 +1238,7 @@ Custom key-value pairs for user data.
 
 #### Defined in
 
-[users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/userType.ts#L14)
+[users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/userType.ts#L14)
 
 ***
 
@@ -1262,7 +1262,7 @@ The extension associated with the VBC channel.
 
 #### Defined in
 
-[users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/vbcChannel.ts#L4)
+[users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/vbcChannel.ts#L4)
 
 ***
 
@@ -1286,7 +1286,7 @@ The phone number associated with the Viber channel.
 
 #### Defined in
 
-[users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/viberChannel.ts#L4)
+[users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/viberChannel.ts#L4)
 
 ***
 
@@ -1315,7 +1315,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
+[users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
 
 ***
 
@@ -1344,7 +1344,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
+[users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
 
 ***
 
@@ -1384,7 +1384,7 @@ The WebSocket URI for the channel.
 
 #### Defined in
 
-[users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/websocketChannel.ts#L4)
+[users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/websocketChannel.ts#L4)
 
 ***
 
@@ -1408,4 +1408,4 @@ The phone number associated with the WhatsApp channel.
 
 #### Defined in
 
-[users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/418a528bc74567704861780dd69e2b5229f2c10a/packages/users/lib/types/whatsappChannel.ts#L4)
+[users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/users/lib/types/whatsappChannel.ts#L4)
