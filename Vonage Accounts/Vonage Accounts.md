@@ -77,7 +77,7 @@ Optional configuration settings for the client.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:30
+server-client/dist/lib/client.d.ts:35
 
 #### Properties
 
@@ -95,7 +95,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Defined in
 
-server-client/dist/client.d.ts:19
+server-client/dist/lib/client.d.ts:24
 
 ##### authType
 
@@ -113,7 +113,7 @@ protected authType: AuthenticationType = AuthenticationType.QUERY_KEY_SECRET;
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/accounts.ts#L44)
+[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/accounts.ts#L44)
 
 ##### config
 
@@ -129,15 +129,49 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Defined in
 
-server-client/dist/client.d.ts:23
+server-client/dist/lib/client.d.ts:28
 
 ##### transformers
 
 ```ts
-static transformers: __module;
+static transformers: object;
 ```
 
 Static property containing utility transformers.
+
+###### camelCaseObjectKeys
+
+```ts
+camelCaseObjectKeys: PartialTransformFunction;
+```
+
+###### kebabCaseObjectKeys
+
+```ts
+kebabCaseObjectKeys: PartialTransformFunction;
+```
+
+###### omit()
+
+```ts
+omit: (keys, obj) => TransformedObject;
+```
+
+###### Parameters
+
+• **keys**: `string`[]
+
+• **obj**: [`ObjectToTransform`](./Vonage%20Server%20Client#objecttotransform)
+
+###### Returns
+
+[`TransformedObject`](./Vonage%20Server%20Client#transformedobject)
+
+###### snakeCaseObjectKeys
+
+```ts
+snakeCaseObjectKeys: PartialTransformFunction;
+```
 
 ###### Inherited from
 
@@ -145,7 +179,7 @@ Static property containing utility transformers.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:11
+server-client/dist/lib/client.d.ts:11
 
 #### Methods
 
@@ -175,7 +209,7 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:37
+server-client/dist/lib/client.d.ts:42
 
 ##### getBalance()
 
@@ -206,7 +240,7 @@ console.log(`Auto-reload is ${balance.autoReload ? 'enabled' : 'disabled'}`);
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/accounts.ts#L58)
+[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/accounts.ts#L58)
 
 ##### parseResponse()
 
@@ -244,7 +278,7 @@ The raw response from the request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:134
+server-client/dist/lib/client.d.ts:139
 
 ##### prepareBody()
 
@@ -272,7 +306,7 @@ The request options.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:124
+server-client/dist/lib/client.d.ts:129
 
 ##### prepareRequest()
 
@@ -300,7 +334,7 @@ The initial request options.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:117
+server-client/dist/lib/client.d.ts:122
 
 ##### sendDeleteRequest()
 
@@ -332,7 +366,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:44
+server-client/dist/lib/client.d.ts:49
 
 ##### sendFormSubmitRequest()
 
@@ -368,7 +402,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:52
+server-client/dist/lib/client.d.ts:57
 
 ##### sendGetRequest()
 
@@ -404,7 +438,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-server-client/dist/client.d.ts:60
+server-client/dist/lib/client.d.ts:65
 
 ##### sendPatchRequest()
 
@@ -440,7 +474,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:70
+server-client/dist/lib/client.d.ts:75
 
 ##### sendPostRequest()
 
@@ -476,7 +510,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:80
+server-client/dist/lib/client.d.ts:85
 
 ##### sendPutRequest()
 
@@ -512,7 +546,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:90
+server-client/dist/lib/client.d.ts:95
 
 ##### sendRequest()
 
@@ -544,7 +578,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:110
+server-client/dist/lib/client.d.ts:115
 
 ##### sendRequestWithData()
 
@@ -587,7 +621,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:101
+server-client/dist/lib/client.d.ts:106
 
 ##### topUpBalance()
 
@@ -628,7 +662,7 @@ if (response['error-code'] === '200') {
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/accounts.ts#L83)
+[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/accounts.ts#L83)
 
 ##### updateAccountCallbacks()
 
@@ -673,7 +707,7 @@ for (const [key, value] of Object.entries(response)) {
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/accounts.ts#L112)
+[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/accounts.ts#L112)
 
 ***
 
@@ -734,7 +768,7 @@ Optional configuration settings for the client.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:30
+server-client/dist/lib/client.d.ts:35
 
 #### Properties
 
@@ -752,7 +786,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Defined in
 
-server-client/dist/client.d.ts:19
+server-client/dist/lib/client.d.ts:24
 
 ##### authType
 
@@ -768,7 +802,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/secrets.ts#L26)
+[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/secrets.ts#L26)
 
 ##### config
 
@@ -784,15 +818,49 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Defined in
 
-server-client/dist/client.d.ts:23
+server-client/dist/lib/client.d.ts:28
 
 ##### transformers
 
 ```ts
-static transformers: __module;
+static transformers: object;
 ```
 
 Static property containing utility transformers.
+
+###### camelCaseObjectKeys
+
+```ts
+camelCaseObjectKeys: PartialTransformFunction;
+```
+
+###### kebabCaseObjectKeys
+
+```ts
+kebabCaseObjectKeys: PartialTransformFunction;
+```
+
+###### omit()
+
+```ts
+omit: (keys, obj) => TransformedObject;
+```
+
+###### Parameters
+
+• **keys**: `string`[]
+
+• **obj**: [`ObjectToTransform`](./Vonage%20Server%20Client#objecttotransform)
+
+###### Returns
+
+[`TransformedObject`](./Vonage%20Server%20Client#transformedobject)
+
+###### snakeCaseObjectKeys
+
+```ts
+snakeCaseObjectKeys: PartialTransformFunction;
+```
 
 ###### Inherited from
 
@@ -800,7 +868,7 @@ Static property containing utility transformers.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:11
+server-client/dist/lib/client.d.ts:11
 
 #### Methods
 
@@ -830,7 +898,7 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:37
+server-client/dist/lib/client.d.ts:42
 
 ##### createSecret()
 
@@ -874,7 +942,7 @@ console.log(`Created secret with ID ${id}`);
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/secrets.ts#L49)
+[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/secrets.ts#L49)
 
 ##### deleteSecret()
 
@@ -908,7 +976,7 @@ await secretClient.deleteSecret('my-api-key', 'my-secret-id');
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/secrets.ts#L70)
+[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/secrets.ts#L70)
 
 ##### getSecret()
 
@@ -943,7 +1011,7 @@ console.log(`Secret with ID ${id} has been retrieved`);
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/secrets.ts#L88)
+[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/secrets.ts#L88)
 
 ##### listSecrets()
 
@@ -977,7 +1045,7 @@ for (const secret of response._embedded.secrets) {
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/secrets.ts#L112)
+[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/secrets.ts#L112)
 
 ##### parseResponse()
 
@@ -1015,7 +1083,7 @@ The raw response from the request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:134
+server-client/dist/lib/client.d.ts:139
 
 ##### prepareBody()
 
@@ -1043,7 +1111,7 @@ The request options.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:124
+server-client/dist/lib/client.d.ts:129
 
 ##### prepareRequest()
 
@@ -1071,7 +1139,7 @@ The initial request options.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:117
+server-client/dist/lib/client.d.ts:122
 
 ##### sendDeleteRequest()
 
@@ -1103,7 +1171,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:44
+server-client/dist/lib/client.d.ts:49
 
 ##### sendFormSubmitRequest()
 
@@ -1139,7 +1207,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:52
+server-client/dist/lib/client.d.ts:57
 
 ##### sendGetRequest()
 
@@ -1175,7 +1243,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-server-client/dist/client.d.ts:60
+server-client/dist/lib/client.d.ts:65
 
 ##### sendPatchRequest()
 
@@ -1211,7 +1279,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:70
+server-client/dist/lib/client.d.ts:75
 
 ##### sendPostRequest()
 
@@ -1247,7 +1315,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:80
+server-client/dist/lib/client.d.ts:85
 
 ##### sendPutRequest()
 
@@ -1283,7 +1351,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:90
+server-client/dist/lib/client.d.ts:95
 
 ##### sendRequest()
 
@@ -1315,7 +1383,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:110
+server-client/dist/lib/client.d.ts:115
 
 ##### sendRequestWithData()
 
@@ -1358,7 +1426,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:101
+server-client/dist/lib/client.d.ts:106
 
 ## Type Aliases
 
@@ -1400,7 +1468,7 @@ for a single API secret.
 
 #### Defined in
 
-[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
+[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
 
 ***
 
@@ -1443,7 +1511,7 @@ Send an empty string to unset this value.
 
 #### Defined in
 
-[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/types/AccountCallbacks.ts#L4)
+[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/types/AccountCallbacks.ts#L4)
 
 ***
 
@@ -1503,7 +1571,7 @@ Settings were updated if supplied; the details of the current settings are inclu
 
 #### Defined in
 
-[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
+[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
 
 ***
 
@@ -1535,7 +1603,7 @@ The current balance value.
 
 #### Defined in
 
-[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
+[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
 
 ***
 
@@ -1579,7 +1647,7 @@ parameters to these API endpoints.
 
 #### Defined in
 
-[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
+[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
 
 ***
 
@@ -1620,4 +1688,4 @@ may occur.
 
 #### Defined in
 
-[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)
+[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)

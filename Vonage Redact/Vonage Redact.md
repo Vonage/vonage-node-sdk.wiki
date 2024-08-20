@@ -16,11 +16,11 @@ Enum representing different product types for redaction requests.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `NumberInsight` | `"NumberInsight"` | Represents the Number Insight product. | [redact/lib/enums/product.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/enums/product.ts#L18) |
-| `SMS` | `"SMS"` | Represents the SMS product. | [redact/lib/enums/product.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/enums/product.ts#L8) |
-| `Verify` | `"Verify"` | Represents the Verify product. | [redact/lib/enums/product.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/enums/product.ts#L23) |
-| `VerifySDK` | `"VerifySDK"` | Represents the Verify SDK product. | [redact/lib/enums/product.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/enums/product.ts#L28) |
-| `Voice` | `"Voice"` | Represents the Voice product. | [redact/lib/enums/product.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/enums/product.ts#L13) |
+| `NumberInsight` | `"NumberInsight"` | Represents the Number Insight product. | [redact/lib/enums/product.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/enums/product.ts#L18) |
+| `SMS` | `"SMS"` | Represents the SMS product. | [redact/lib/enums/product.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/enums/product.ts#L8) |
+| `Verify` | `"Verify"` | Represents the Verify product. | [redact/lib/enums/product.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/enums/product.ts#L23) |
+| `VerifySDK` | `"VerifySDK"` | Represents the Verify SDK product. | [redact/lib/enums/product.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/enums/product.ts#L28) |
+| `Voice` | `"Voice"` | Represents the Voice product. | [redact/lib/enums/product.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/enums/product.ts#L13) |
 
 ***
 
@@ -32,8 +32,8 @@ Enum representing different message types for redaction requests.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `INBOUND` | `"Inbound"` | Represents an inbound message type. | [redact/lib/enums/type.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/enums/type.ts#L8) |
-| `OUTBOUND` | `"Outbound"` | Represents an outbound message type. | [redact/lib/enums/type.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/enums/type.ts#L13) |
+| `INBOUND` | `"Inbound"` | Represents an inbound message type. | [redact/lib/enums/type.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/enums/type.ts#L8) |
+| `OUTBOUND` | `"Outbound"` | Represents an outbound message type. | [redact/lib/enums/type.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/enums/type.ts#L13) |
 
 ## Classes
 
@@ -75,7 +75,7 @@ Optional configuration settings for the client.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:30
+server-client/dist/lib/client.d.ts:35
 
 #### Properties
 
@@ -93,7 +93,7 @@ The authentication instance responsible for generating authentication headers an
 
 ###### Defined in
 
-server-client/dist/client.d.ts:19
+server-client/dist/lib/client.d.ts:24
 
 ##### authType
 
@@ -109,7 +109,7 @@ The authentication type used for Redact API requests.
 
 ###### Defined in
 
-[redact/lib/redact.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/redact.ts#L11)
+[redact/lib/redact.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/redact.ts#L11)
 
 ##### config
 
@@ -125,15 +125,49 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Defined in
 
-server-client/dist/client.d.ts:23
+server-client/dist/lib/client.d.ts:28
 
 ##### transformers
 
 ```ts
-static transformers: __module;
+static transformers: object;
 ```
 
 Static property containing utility transformers.
+
+###### camelCaseObjectKeys
+
+```ts
+camelCaseObjectKeys: PartialTransformFunction;
+```
+
+###### kebabCaseObjectKeys
+
+```ts
+kebabCaseObjectKeys: PartialTransformFunction;
+```
+
+###### omit()
+
+```ts
+omit: (keys, obj) => TransformedObject;
+```
+
+###### Parameters
+
+• **keys**: `string`[]
+
+• **obj**: [`ObjectToTransform`](./Vonage%20Server%20Client#objecttotransform)
+
+###### Returns
+
+[`TransformedObject`](./Vonage%20Server%20Client#transformedobject)
+
+###### snakeCaseObjectKeys
+
+```ts
+snakeCaseObjectKeys: PartialTransformFunction;
+```
 
 ###### Inherited from
 
@@ -141,7 +175,7 @@ Static property containing utility transformers.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:11
+server-client/dist/lib/client.d.ts:11
 
 #### Methods
 
@@ -171,7 +205,7 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:37
+server-client/dist/lib/client.d.ts:42
 
 ##### parseResponse()
 
@@ -209,7 +243,7 @@ The raw response from the request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:134
+server-client/dist/lib/client.d.ts:139
 
 ##### prepareBody()
 
@@ -237,7 +271,7 @@ The request options.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:124
+server-client/dist/lib/client.d.ts:129
 
 ##### prepareRequest()
 
@@ -265,7 +299,7 @@ The initial request options.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:117
+server-client/dist/lib/client.d.ts:122
 
 ##### redactMessage()
 
@@ -293,7 +327,7 @@ If there is an error in processing the redaction request.
 
 ###### Defined in
 
-[redact/lib/redact.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/redact.ts#L21)
+[redact/lib/redact.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/redact.ts#L21)
 
 ##### sendDeleteRequest()
 
@@ -325,7 +359,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:44
+server-client/dist/lib/client.d.ts:49
 
 ##### sendFormSubmitRequest()
 
@@ -361,7 +395,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:52
+server-client/dist/lib/client.d.ts:57
 
 ##### sendGetRequest()
 
@@ -397,7 +431,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-server-client/dist/client.d.ts:60
+server-client/dist/lib/client.d.ts:65
 
 ##### sendPatchRequest()
 
@@ -433,7 +467,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:70
+server-client/dist/lib/client.d.ts:75
 
 ##### sendPostRequest()
 
@@ -469,7 +503,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:80
+server-client/dist/lib/client.d.ts:85
 
 ##### sendPutRequest()
 
@@ -505,7 +539,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:90
+server-client/dist/lib/client.d.ts:95
 
 ##### sendRequest()
 
@@ -537,7 +571,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:110
+server-client/dist/lib/client.d.ts:115
 
 ##### sendRequestWithData()
 
@@ -580,7 +614,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-server-client/dist/client.d.ts:101
+server-client/dist/lib/client.d.ts:106
 
 ## Interfaces
 
@@ -600,7 +634,7 @@ A detailed description of the error.
 
 ###### Defined in
 
-[redact/lib/interfaces/response/errorResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/interfaces/response/errorResponse.ts#L18)
+[redact/lib/interfaces/response/errorResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/interfaces/response/errorResponse.ts#L18)
 
 ##### instance
 
@@ -612,7 +646,7 @@ An instance identifier associated with the error.
 
 ###### Defined in
 
-[redact/lib/interfaces/response/errorResponse.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/interfaces/response/errorResponse.ts#L23)
+[redact/lib/interfaces/response/errorResponse.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/interfaces/response/errorResponse.ts#L23)
 
 ##### title
 
@@ -624,7 +658,7 @@ A short title or summary of the error.
 
 ###### Defined in
 
-[redact/lib/interfaces/response/errorResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/interfaces/response/errorResponse.ts#L13)
+[redact/lib/interfaces/response/errorResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/interfaces/response/errorResponse.ts#L13)
 
 ##### type
 
@@ -636,7 +670,7 @@ The type of error.
 
 ###### Defined in
 
-[redact/lib/interfaces/response/errorResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/interfaces/response/errorResponse.ts#L8)
+[redact/lib/interfaces/response/errorResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/interfaces/response/errorResponse.ts#L8)
 
 ***
 
@@ -656,7 +690,7 @@ The transaction ID to redact.
 
 ###### Defined in
 
-[redact/lib/interfaces/request/transactionRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/interfaces/request/transactionRequest.ts#L10)
+[redact/lib/interfaces/request/transactionRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/interfaces/request/transactionRequest.ts#L10)
 
 ##### product
 
@@ -669,7 +703,7 @@ Must be one of: sms, voice, number-insight, verify, verify-sdk, messages.
 
 ###### Defined in
 
-[redact/lib/interfaces/request/transactionRequest.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/interfaces/request/transactionRequest.ts#L16)
+[redact/lib/interfaces/request/transactionRequest.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/interfaces/request/transactionRequest.ts#L16)
 
 ##### type
 
@@ -681,7 +715,7 @@ Required if redacting SMS data. Must be one of: inbound, outbound.
 
 ###### Defined in
 
-[redact/lib/interfaces/request/transactionRequest.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/interfaces/request/transactionRequest.ts#L21)
+[redact/lib/interfaces/request/transactionRequest.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/interfaces/request/transactionRequest.ts#L21)
 
 ## Type Aliases
 
@@ -722,4 +756,4 @@ Required if redacting SMS data. Must be one of: inbound, outbound.
 
 #### Defined in
 
-[redact/lib/types/transactionParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/redact/lib/types/transactionParams.ts#L6)
+[redact/lib/types/transactionParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/redact/lib/types/transactionParams.ts#L6)

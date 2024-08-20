@@ -33,7 +33,7 @@ const mediaClient = new Media({
 
 #### Extends
 
-- `Client`
+- [`Client`](./Vonage%20Server%20Client#client)
 
 #### Constructors
 
@@ -43,11 +43,17 @@ const mediaClient = new Media({
 new Media(credentials, options?): Media
 ```
 
+Creates a new instance of the Client.
+
 ###### Parameters
 
-• **credentials**: `AuthInterface` \| `AuthParams`
+• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth#authparams)
 
-• **options?**: `ConfigParams`
+The authentication credentials or an authentication instance.
+
+• **options?**: [`ConfigParams`](./Vonage%20Server%20Client#configparams)
+
+Optional configuration settings for the client.
 
 ###### Returns
 
@@ -55,11 +61,11 @@ new Media(credentials, options?): Media
 
 ###### Inherited from
 
-`Client.constructor`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client#constructors)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:11
+server-client/dist/lib/client.d.ts:35
 
 #### Properties
 
@@ -69,13 +75,15 @@ node\_modules/@vonage/server-client/dist/client.d.ts:11
 protected auth: AuthInterface;
 ```
 
+The authentication instance responsible for generating authentication headers and query parameters.
+
 ###### Inherited from
 
-`Client.auth`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client#auth)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:9
+server-client/dist/lib/client.d.ts:24
 
 ##### authType
 
@@ -83,13 +91,15 @@ node\_modules/@vonage/server-client/dist/client.d.ts:9
 protected authType: AuthenticationType = AuthenticationType.JWT;
 ```
 
+The type of authentication used for the client's requests.
+
 ###### Overrides
 
-`Client.authType`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client#authtype)
 
 ###### Defined in
 
-[lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/media.ts#L33)
+[media/lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/media.ts#L33)
 
 ##### config
 
@@ -97,27 +107,65 @@ protected authType: AuthenticationType = AuthenticationType.JWT;
 protected config: ConfigParams;
 ```
 
+Configuration settings for the client, including default hosts for various services and other request settings.
+
 ###### Inherited from
 
-`Client.config`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client#config)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:10
+server-client/dist/lib/client.d.ts:28
 
 ##### transformers
 
 ```ts
-static transformers: __module;
+static transformers: object;
+```
+
+Static property containing utility transformers.
+
+###### camelCaseObjectKeys
+
+```ts
+camelCaseObjectKeys: PartialTransformFunction;
+```
+
+###### kebabCaseObjectKeys
+
+```ts
+kebabCaseObjectKeys: PartialTransformFunction;
+```
+
+###### omit()
+
+```ts
+omit: (keys, obj) => TransformedObject;
+```
+
+###### Parameters
+
+• **keys**: `string`[]
+
+• **obj**: [`ObjectToTransform`](./Vonage%20Server%20Client#objecttotransform)
+
+###### Returns
+
+[`TransformedObject`](./Vonage%20Server%20Client#transformedobject)
+
+###### snakeCaseObjectKeys
+
+```ts
+snakeCaseObjectKeys: PartialTransformFunction;
 ```
 
 ###### Inherited from
 
-`Client.transformers`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client#transformers)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:7
+server-client/dist/lib/client.d.ts:11
 
 #### Methods
 
@@ -127,21 +175,27 @@ node\_modules/@vonage/server-client/dist/client.d.ts:7
 addAuthenticationToRequest(request): Promise<VetchOptions>
 ```
 
+Adds the appropriate authentication headers or parameters to the request based on the authentication type.
+
 ###### Parameters
 
 • **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
 
 ###### Returns
 
 `Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
 
+- The request options with the added authentication.
+
 ###### Inherited from
 
-`Client.addAuthenticationToRequest`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client#addauthenticationtorequest)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:12
+server-client/dist/lib/client.d.ts:42
 
 ##### deleteMediaItem()
 
@@ -173,7 +227,7 @@ await mediaClient.deleteMediaItem('my-media-id');
 
 ###### Defined in
 
-[lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/media.ts#L172)
+[media/lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/media.ts#L172)
 
 ##### getMediaItem()
 
@@ -208,7 +262,7 @@ console.log(`  - Description: ${media.description}`);
 
 ###### Defined in
 
-[lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/media.ts#L120)
+[media/lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/media.ts#L120)
 
 ##### getMediaPage()
 
@@ -243,7 +297,7 @@ console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 
 ###### Defined in
 
-[lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/media.ts#L93)
+[media/lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/media.ts#L93)
 
 ##### listAllMediaItems()
 
@@ -287,7 +341,101 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 
 ###### Defined in
 
-[lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/media.ts#L61)
+[media/lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/media.ts#L61)
+
+##### parseResponse()
+
+```ts
+protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
+```
+
+Parses the response based on its content type.
+
+###### Type Parameters
+
+• **T**
+
+The expected type of the parsed response data.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options.
+
+• **response**: `Response`
+
+The raw response from the request.
+
+###### Returns
+
+`Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
+
+- The parsed response.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client#parseresponse)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:139
+
+##### prepareBody()
+
+```ts
+protected prepareBody(request): undefined | string
+```
+
+Prepares the body for the request based on the content type.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options.
+
+###### Returns
+
+`undefined` \| `string`
+
+- The prepared request body as a string or undefined.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client#preparebody)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:129
+
+##### prepareRequest()
+
+```ts
+protected prepareRequest(request): Promise<VetchOptions>
+```
+
+Prepares the request with necessary headers, authentication, and query parameters.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The initial request options.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The modified request options.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client#preparerequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:122
 
 ##### sendDeleteRequest()
 
@@ -295,6 +443,8 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
 ```
 
+Sends a DELETE request to the specified URL.
+
 ###### Type Parameters
 
 • **T**
@@ -303,17 +453,21 @@ sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
 
 • **url**: `string`
 
+The URL endpoint for the DELETE request.
+
 ###### Returns
 
 `Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
+- The response from the DELETE request.
+
 ###### Inherited from
 
-`Client.sendDeleteRequest`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client#senddeleterequest)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:13
+server-client/dist/lib/client.d.ts:49
 
 ##### sendFormSubmitRequest()
 
@@ -321,6 +475,8 @@ node\_modules/@vonage/server-client/dist/client.d.ts:13
 sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
 
+Sends a POST request with form data to the specified URL.
+
 ###### Type Parameters
 
 • **T**
@@ -329,19 +485,25 @@ sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 • **url**: `string`
 
-• **payload?**
+The URL endpoint for the POST request.
+
+• **payload?**: `Record`\<`string`, `string`\>
+
+Optional payload containing form data to send with the POST request.
 
 ###### Returns
 
 `Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
+- The response from the POST request.
+
 ###### Inherited from
 
-`Client.sendFormSubmitRequest`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client#sendformsubmitrequest)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:14
+server-client/dist/lib/client.d.ts:57
 
 ##### sendGetRequest()
 
@@ -349,6 +511,8 @@ node\_modules/@vonage/server-client/dist/client.d.ts:14
 sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
 ```
 
+Sends a GET request to the specified URL with optional query parameters.
+
 ###### Type Parameters
 
 • **T**
@@ -357,19 +521,25 @@ sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
 
 • **url**: `string`
 
+The URL endpoint for the GET request.
+
 • **queryParams?**
+
+Optional query parameters to append to the URL. These should be compatible with Node's URLSearchParams.
 
 ###### Returns
 
 `Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
+- The response from the GET request.
+
 ###### Inherited from
 
-`Client.sendGetRequest`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client#sendgetrequest)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:17
+server-client/dist/lib/client.d.ts:65
 
 ##### sendPatchRequest()
 
@@ -377,6 +547,8 @@ node\_modules/@vonage/server-client/dist/client.d.ts:17
 sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
 
+Sends a PATCH request to the specified URL with an optional payload.
+
 ###### Type Parameters
 
 • **T**
@@ -385,19 +557,25 @@ sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 • **url**: `string`
 
+The URL endpoint for the PATCH request.
+
 • **payload?**
+
+Optional payload to be sent as the body of the PATCH request.
 
 ###### Returns
 
 `Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
+- The response from the PATCH request.
+
 ###### Inherited from
 
-`Client.sendPatchRequest`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client#sendpatchrequest)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:20
+server-client/dist/lib/client.d.ts:75
 
 ##### sendPostRequest()
 
@@ -405,6 +583,8 @@ node\_modules/@vonage/server-client/dist/client.d.ts:20
 sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
 
+Sends a POST request to the specified URL with an optional payload.
+
 ###### Type Parameters
 
 • **T**
@@ -413,19 +593,25 @@ sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 • **url**: `string`
 
+The URL endpoint for the POST request.
+
 • **payload?**
+
+Optional payload to be sent as the body of the POST request.
 
 ###### Returns
 
 `Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
+- The response from the POST request.
+
 ###### Inherited from
 
-`Client.sendPostRequest`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client#sendpostrequest)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:23
+server-client/dist/lib/client.d.ts:85
 
 ##### sendPutRequest()
 
@@ -433,6 +619,8 @@ node\_modules/@vonage/server-client/dist/client.d.ts:23
 sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
 
+Sends a PUT request to the specified URL with an optional payload.
+
 ###### Type Parameters
 
 • **T**
@@ -441,25 +629,33 @@ sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
 
 • **url**: `string`
 
+The URL endpoint for the PUT request.
+
 • **payload?**
+
+Optional payload to be sent as the body of the PUT request.
 
 ###### Returns
 
 `Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
+- The response from the PUT request.
+
 ###### Inherited from
 
-`Client.sendPutRequest`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client#sendputrequest)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:26
+server-client/dist/lib/client.d.ts:95
 
 ##### sendRequest()
 
 ```ts
 sendRequest<T>(request): Promise<VetchResponse<T>>
 ```
+
+Sends a request adding necessary headers, handling authentication, and parsing the response.
 
 ###### Type Parameters
 
@@ -469,17 +665,21 @@ sendRequest<T>(request): Promise<VetchResponse<T>>
 
 • **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
+The options defining the request, including URL, method, headers, and data.
+
 ###### Returns
 
 `Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
+- The parsed response from the request.
+
 ###### Inherited from
 
-`Client.sendRequest`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client#sendrequest)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:32
+server-client/dist/lib/client.d.ts:115
 
 ##### sendRequestWithData()
 
@@ -490,29 +690,39 @@ sendRequestWithData<T>(
 payload?): Promise<VetchResponse<T>>
 ```
 
+Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
+
 ###### Type Parameters
 
 • **T**
 
 ###### Parameters
 
-• **method**: [`HTTPMethods`](./Vonage%20Vetch#httpmethods)
+• **method**: `POST` \| `PUT` \| `PATCH`
+
+The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
 • **url**: `string`
 
+The URL endpoint for the request.
+
 • **payload?**
+
+Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Returns
 
 `Promise`\<[`VetchResponse`](./Vonage%20Vetch#vetchresponset)\<`T`\>\>
 
+- The response from the request.
+
 ###### Inherited from
 
-`Client.sendRequestWithData`
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client#sendrequestwithdata)
 
 ###### Defined in
 
-node\_modules/@vonage/server-client/dist/client.d.ts:29
+server-client/dist/lib/client.d.ts:106
 
 ##### updateMediaItem()
 
@@ -547,7 +757,7 @@ await mediaClient.updateMediaItem(media);
 
 ###### Defined in
 
-[lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/media.ts#L144)
+[media/lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/media.ts#L144)
 
 ## Type Aliases
 
@@ -610,18 +820,18 @@ mediaSize: number;
 
 The size of the file in bytes.
 
-##### metadataPrimary
+##### metadataPrimary?
 
 ```ts
-metadataPrimary: string;
+optional metadataPrimary: string | null;
 ```
 
 A user-set string containing metadata about the media file.
 
-##### metadataSecondary
+##### metadataSecondary?
 
 ```ts
-metadataSecondary: string;
+optional metadataSecondary: string | null;
 ```
 
 A user-set string containing further metadata about the media file.
@@ -692,14 +902,14 @@ An optional title for the media file.
 
 #### Defined in
 
-[lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/types/mediaItem.ts#L4)
+[media/lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/types/mediaItem.ts#L4)
 
 ***
 
 ### MediaItemPageResponse
 
 ```ts
-type MediaItemPageResponse: object;
+type MediaItemPageResponse: object & APILinks;
 ```
 
 Represents the response data for a page of media items.
@@ -719,56 +929,6 @@ A collection of media items.
 ```ts
 _embedded.media: MediaItemResponse[];
 ```
-
-##### \_links
-
-```ts
-_links: object & APILinks;
-```
-
-Links to navigate through pages.
-
-###### Type declaration
-
-###### first?
-
-```ts
-optional first: APILink;
-```
-
-Link to the first page.
-
-###### last?
-
-```ts
-optional last: APILink;
-```
-
-Link to the last page.
-
-###### next?
-
-```ts
-optional next: APILink;
-```
-
-Link to the next page.
-
-###### prev?
-
-```ts
-optional prev: APILink;
-```
-
-Link to the previous page.
-
-###### start?
-
-```ts
-optional start: APILink;
-```
-
-Link to the start page.
 
 ##### count
 
@@ -801,7 +961,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+[media/lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 ***
 
@@ -815,10 +975,10 @@ Represents the response data for a media item.
 
 #### Type declaration
 
-##### accountId
+##### account\_id
 
 ```ts
-accountId: string;
+account_id: string;
 ```
 
 The ID of your Nexmo account. This is the same as your API key.
@@ -840,50 +1000,50 @@ id: string;
 
 A UUID representing the object.
 
-##### maxDownloadsAllowed
+##### max\_downloads\_allowed
 
 ```ts
-maxDownloadsAllowed: number;
+max_downloads_allowed: number;
 ```
 
 The maximum number of times the file may be downloaded.
 
-##### mediaSize
+##### media\_size
 
 ```ts
-mediaSize: number;
+media_size: number;
 ```
 
 The size of the file in bytes.
 
-##### metadataPrimary
+##### metadata\_primary?
 
 ```ts
-metadataPrimary: string;
+optional metadata_primary: string | null;
 ```
 
 A user-set string containing metadata about the media file.
 
-##### metadataSecondary
+##### metadata\_secondary?
 
 ```ts
-metadataSecondary: string;
+optional metadata_secondary: string | null;
 ```
 
 A user-set string containing further metadata about the media file.
 
-##### mimeType
+##### mime\_type
 
 ```ts
-mimeType: string;
+mime_type: string;
 ```
 
 The IETF MIME type of the file.
 
-##### originalFileName
+##### original\_file\_name
 
 ```ts
-originalFileName: string;
+original_file_name: string;
 ```
 
 The filename of the object as it was originally uploaded.
@@ -896,34 +1056,34 @@ public: boolean;
 
 Whether the item is available for download without authentication.
 
-##### storeId
+##### store\_id
 
 ```ts
-storeId: string;
+store_id: string;
 ```
 
 An internal identifier of how the file is stored.
 
-##### timeCreated
+##### time\_created
 
 ```ts
-timeCreated: string;
+time_created: string;
 ```
 
 A timestamp for the time that the file was created.
 
-##### timeLastUpdated
+##### time\_last\_updated
 
 ```ts
-timeLastUpdated: string;
+time_last_updated: string;
 ```
 
 A timestamp for the time that the file was last modified.
 
-##### timesDownloaded
+##### times\_downloaded
 
 ```ts
-timesDownloaded: number;
+times_downloaded: number;
 ```
 
 The number of times the file has been downloaded.
@@ -935,7 +1095,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+[media/lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 ***
 
@@ -991,4 +1151,4 @@ Retrieve results created on or after this timestamp.
 
 #### Defined in
 
-[lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/5ace7a5366c45da41953501707fccc4a8df96090/packages/media/lib/types/mediaParameters.ts#L4)
+[media/lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/1f5e9ecb56ccdd869e75d5e8e98710db288664fb/packages/media/lib/types/mediaParameters.ts#L4)
