@@ -81,7 +81,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L30)
+[subaccounts/lib/subaccount.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L30)
 
 ##### config
 
@@ -177,7 +177,119 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:42
+server-client/dist/lib/client.d.ts:43
+
+##### addBasicAuthToRequest()
+
+```ts
+protected addBasicAuthToRequest(request): Promise<VetchOptions>
+```
+
+Adds basic authentication headers to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addBasicAuthToRequest`](../Vonage%20Server%20Client#addbasicauthtorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:71
+
+##### addJWTToRequest()
+
+```ts
+protected addJWTToRequest(request): Promise<VetchOptions>
+```
+
+Adds a JWT to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addJWTToRequest`](../Vonage%20Server%20Client#addjwttorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:64
+
+##### addQueryKeySecretToRequest()
+
+```ts
+protected addQueryKeySecretToRequest(request): Promise<VetchOptions>
+```
+
+Adds API key and secret to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequest`](../Vonage%20Server%20Client#addquerykeysecrettorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:57
+
+##### addQueryKeySecretToRequestBody()
+
+```ts
+protected addQueryKeySecretToRequestBody(request): Promise<VetchOptions>
+```
+
+Adds API key and secret to the request body.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequestBody`](../Vonage%20Server%20Client#addquerykeysecrettorequestbody)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:50
 
 ##### createSubAccount()
 
@@ -201,7 +313,25 @@ A promise that resolves to the created subaccount information.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L73)
+[subaccounts/lib/subaccount.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L73)
+
+##### getConfig()
+
+```ts
+getConfig(): ConfigParams
+```
+
+###### Returns
+
+[`ConfigParams`](./Vonage%20Server%20Client#configparams)
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`getConfig`](../Vonage%20Server%20Client#getconfig)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:36
 
 ##### getPrimaryAccount()
 
@@ -219,7 +349,7 @@ A promise that resolves to information about the primary account.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L60)
+[subaccounts/lib/subaccount.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L60)
 
 ##### getSubAccount()
 
@@ -243,7 +373,7 @@ A promise that resolves to the subaccount information.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:90](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L90)
+[subaccounts/lib/subaccount.ts:90](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L90)
 
 ##### getSubAccountPage()
 
@@ -261,7 +391,7 @@ A promise that resolves to a page of subaccount information.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L37)
+[subaccounts/lib/subaccount.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L37)
 
 ##### listBalanceTransfers()
 
@@ -285,7 +415,7 @@ A promise that resolves to an array of balance transfer information.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:159](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L159)
+[subaccounts/lib/subaccount.ts:159](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L159)
 
 ##### listCreditTransfers()
 
@@ -309,7 +439,7 @@ A promise that resolves to an array of credit transfer information.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L123)
+[subaccounts/lib/subaccount.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L123)
 
 ##### listSubAccounts()
 
@@ -327,7 +457,7 @@ A promise that resolves to an array of subaccount information.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L50)
+[subaccounts/lib/subaccount.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L50)
 
 ##### parseResponse()
 
@@ -365,7 +495,7 @@ The raw response from the request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:139
+server-client/dist/lib/client.d.ts:168
 
 ##### prepareBody()
 
@@ -393,7 +523,7 @@ The request options.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:129
+server-client/dist/lib/client.d.ts:158
 
 ##### prepareRequest()
 
@@ -421,7 +551,7 @@ The initial request options.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:122
+server-client/dist/lib/client.d.ts:151
 
 ##### sendDeleteRequest()
 
@@ -453,7 +583,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:49
+server-client/dist/lib/client.d.ts:78
 
 ##### sendFormSubmitRequest()
 
@@ -489,7 +619,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:57
+server-client/dist/lib/client.d.ts:86
 
 ##### sendGetRequest()
 
@@ -525,7 +655,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:65
+server-client/dist/lib/client.d.ts:94
 
 ##### sendPatchRequest()
 
@@ -561,7 +691,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:75
+server-client/dist/lib/client.d.ts:104
 
 ##### sendPostRequest()
 
@@ -597,7 +727,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:85
+server-client/dist/lib/client.d.ts:114
 
 ##### sendPutRequest()
 
@@ -633,7 +763,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:95
+server-client/dist/lib/client.d.ts:124
 
 ##### sendRequest()
 
@@ -665,7 +795,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:115
+server-client/dist/lib/client.d.ts:144
 
 ##### sendRequestWithData()
 
@@ -708,7 +838,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:106
+server-client/dist/lib/client.d.ts:135
 
 ##### transferBalance()
 
@@ -732,7 +862,7 @@ A promise that resolves to the details of the balance transfer.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L178)
+[subaccounts/lib/subaccount.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L178)
 
 ##### transferCredit()
 
@@ -756,7 +886,7 @@ A promise that resolves to information about the credit transfer.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L142)
+[subaccounts/lib/subaccount.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L142)
 
 ##### transferNumber()
 
@@ -780,7 +910,7 @@ A promise that resolves to the details of the number transfer.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:197](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L197)
+[subaccounts/lib/subaccount.ts:197](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L197)
 
 ##### updateSubAccount()
 
@@ -808,7 +938,7 @@ A promise that resolves to the modified subaccount information.
 
 ###### Defined in
 
-[subaccounts/lib/subaccount.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/subaccount.ts#L105)
+[subaccounts/lib/subaccount.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/subaccount.ts#L105)
 
 ## Type Aliases
 
@@ -873,7 +1003,7 @@ The suspension status of the account.
 
 #### Defined in
 
-[subaccounts/lib/types/account.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/account.ts#L5)
+[subaccounts/lib/types/account.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/account.ts#L5)
 
 ***
 
@@ -934,7 +1064,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[subaccounts/lib/types/responses/accountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/responses/accountResponse.ts#L13)
+[subaccounts/lib/types/responses/accountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/responses/accountResponse.ts#L13)
 
 ***
 
@@ -999,7 +1129,7 @@ The destination account to which the balance is transferred.
 
 #### Defined in
 
-[subaccounts/lib/types/balanceTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/balanceTransfer.ts#L5)
+[subaccounts/lib/types/balanceTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/balanceTransfer.ts#L5)
 
 ***
 
@@ -1039,7 +1169,7 @@ Subaccount to filter by. You may send this multiple times to filter on multiple 
 
 #### Defined in
 
-[subaccounts/lib/types/parameters/balanceTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/parameters/balanceTransferListParameters.ts#L4)
+[subaccounts/lib/types/parameters/balanceTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/parameters/balanceTransferListParameters.ts#L4)
 
 ***
 
@@ -1075,7 +1205,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[subaccounts/lib/types/responses/balanceTransferPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/responses/balanceTransferPageResponse.ts#L12)
+[subaccounts/lib/types/responses/balanceTransferPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/responses/balanceTransferPageResponse.ts#L12)
 
 ***
 
@@ -1123,7 +1253,7 @@ The account ID to which the balance is transferred.
 
 #### Defined in
 
-[subaccounts/lib/types/parameters/balanceTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/parameters/balanceTransferParameters.ts#L4)
+[subaccounts/lib/types/parameters/balanceTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/parameters/balanceTransferParameters.ts#L4)
 
 ***
 
@@ -1162,7 +1292,7 @@ transform the keys into `camelCase`.
 
 #### Defined in
 
-[subaccounts/lib/types/responses/balanceTransferResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/responses/balanceTransferResponse.ts#L12)
+[subaccounts/lib/types/responses/balanceTransferResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/responses/balanceTransferResponse.ts#L12)
 
 ***
 
@@ -1227,7 +1357,7 @@ The destination account to which the credit is transferred.
 
 #### Defined in
 
-[subaccounts/lib/types/creditTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/creditTransfer.ts#L5)
+[subaccounts/lib/types/creditTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/creditTransfer.ts#L5)
 
 ***
 
@@ -1267,7 +1397,7 @@ optional sub: string;
 
 #### Defined in
 
-[subaccounts/lib/types/parameters/creditTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/parameters/creditTransferListParameters.ts#L4)
+[subaccounts/lib/types/parameters/creditTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/parameters/creditTransferListParameters.ts#L4)
 
 ***
 
@@ -1315,7 +1445,7 @@ The account ID to which the credit is transferred.
 
 #### Defined in
 
-[subaccounts/lib/types/parameters/creditTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/parameters/creditTransferParameters.ts#L4)
+[subaccounts/lib/types/parameters/creditTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/parameters/creditTransferParameters.ts#L4)
 
 ***
 
@@ -1355,7 +1485,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[subaccounts/lib/types/responses/creditTransferResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/responses/creditTransferResponse.ts#L13)
+[subaccounts/lib/types/responses/creditTransferResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/responses/creditTransferResponse.ts#L13)
 
 ***
 
@@ -1391,7 +1521,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[subaccounts/lib/types/responses/creditTransferResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/responses/creditTransferResponsePage.ts#L11)
+[subaccounts/lib/types/responses/creditTransferResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/responses/creditTransferResponsePage.ts#L11)
 
 ***
 
@@ -1440,7 +1570,7 @@ The destination account to which the number is transferred.
 
 #### Defined in
 
-[subaccounts/lib/types/numberTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/numberTransfer.ts#L5)
+[subaccounts/lib/types/numberTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/numberTransfer.ts#L5)
 
 ***
 
@@ -1474,7 +1604,7 @@ Flag indicating whether to use the primary account balance (true) or not (false)
 
 #### Defined in
 
-[subaccounts/lib/types/subAccount.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/subAccount.ts#L8)
+[subaccounts/lib/types/subAccount.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/subAccount.ts#L8)
 
 ***
 
@@ -1522,7 +1652,7 @@ Default value is true.
 
 #### Defined in
 
-[subaccounts/lib/types/parameters/subAccountCreateParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/parameters/subAccountCreateParameters.ts#L4)
+[subaccounts/lib/types/parameters/subAccountCreateParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/parameters/subAccountCreateParameters.ts#L4)
 
 ***
 
@@ -1548,7 +1678,7 @@ Flag indicating whether to use the primary account balance (true) or not (false)
 
 #### Defined in
 
-[subaccounts/lib/types/requests/subAccountCreateRequest.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/requests/subAccountCreateRequest.ts#L8)
+[subaccounts/lib/types/requests/subAccountCreateRequest.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/requests/subAccountCreateRequest.ts#L8)
 
 ***
 
@@ -1580,7 +1710,7 @@ optional suspended: boolean;
 
 #### Defined in
 
-[subaccounts/lib/types/parameters/subAccountModifyParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/parameters/subAccountModifyParameters.ts#L4)
+[subaccounts/lib/types/parameters/subAccountModifyParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/parameters/subAccountModifyParameters.ts#L4)
 
 ***
 
@@ -1620,7 +1750,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[subaccounts/lib/types/responses/subAccountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/responses/subAccountResponse.ts#L13)
+[subaccounts/lib/types/responses/subAccountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/responses/subAccountResponse.ts#L13)
 
 ***
 
@@ -1679,7 +1809,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[subaccounts/lib/types/responses/subAccountResponsePage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/responses/subAccountResponsePage.ts#L14)
+[subaccounts/lib/types/responses/subAccountResponsePage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/responses/subAccountResponsePage.ts#L14)
 
 ***
 
@@ -1719,4 +1849,4 @@ optional subAccount: string;
 
 #### Defined in
 
-[subaccounts/lib/types/parameters/transferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/subaccounts/lib/types/parameters/transferListParameters.ts#L4)
+[subaccounts/lib/types/parameters/transferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/subaccounts/lib/types/parameters/transferListParameters.ts#L4)

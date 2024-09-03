@@ -16,8 +16,8 @@ Enum representing different archive modes.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `ALWAYS` | `"always"` | Archive mode set to 'always', where archives are continuously recorded. | [video/lib/types/ArchiveMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ArchiveMode.ts#L13) |
-| `MANUAL` | `"manual"` | Archive mode set to 'manual', where archives are started and stopped manually. | [video/lib/types/ArchiveMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ArchiveMode.ts#L8) |
+| `ALWAYS` | `"always"` | Archive mode set to 'always', where archives are continuously recorded. | [video/lib/types/ArchiveMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ArchiveMode.ts#L13) |
+| `MANUAL` | `"manual"` | Archive mode set to 'manual', where archives are started and stopped manually. | [video/lib/types/ArchiveMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ArchiveMode.ts#L8) |
 
 ***
 
@@ -29,8 +29,8 @@ Enum representing different output modes for video archives.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `COMPOSED` | `"composed"` | Represents the composed output mode where all streams are mixed into one. | [video/lib/enums/ArchiveOutputMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/ArchiveOutputMode.ts#L8) |
-| `INDIVIDUAL` | `"individual"` | Represents the individual output mode where each stream is recorded separately. | [video/lib/enums/ArchiveOutputMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/ArchiveOutputMode.ts#L13) |
+| `COMPOSED` | `"composed"` | Represents the composed output mode where all streams are mixed into one. | [video/lib/enums/ArchiveOutputMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/ArchiveOutputMode.ts#L8) |
+| `INDIVIDUAL` | `"individual"` | Represents the individual output mode where each stream is recorded separately. | [video/lib/enums/ArchiveOutputMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/ArchiveOutputMode.ts#L13) |
 
 ***
 
@@ -42,8 +42,8 @@ Enum representing different audio sample rates.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `16KHZ` | `16000` | Represents an audio sample rate of 16 kHz. | [video/lib/enums/AudioRate.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/AudioRate.ts#L8) |
-| `8KHZ` | `8000` | Represents an audio sample rate of 8 kHz. | [video/lib/enums/AudioRate.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/AudioRate.ts#L13) |
+| `16KHZ` | `16000` | Represents an audio sample rate of 16 kHz. | [video/lib/enums/AudioRate.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/AudioRate.ts#L8) |
+| `8KHZ` | `8000` | Represents an audio sample rate of 8 kHz. | [video/lib/enums/AudioRate.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/AudioRate.ts#L13) |
 
 ***
 
@@ -55,10 +55,10 @@ Enum representing different captioning status.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `FAILED` | `"failed"` | Indicates that captioning has failed. | [video/lib/enums/CaptionStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/CaptionStatus.ts#L23) |
-| `PAUSED` | `"paused"` | Indicates that captioning has been paused. | [video/lib/enums/CaptionStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/CaptionStatus.ts#L18) |
-| `STARTED` | `"started"` | Indicates that captioning has started. | [video/lib/enums/CaptionStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/CaptionStatus.ts#L8) |
-| `STOPPED` | `"stopped"` | Indicates that captioning has stopped. | [video/lib/enums/CaptionStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/CaptionStatus.ts#L13) |
+| `FAILED` | `"failed"` | Indicates that captioning has failed. | [video/lib/enums/CaptionStatus.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/CaptionStatus.ts#L23) |
+| `PAUSED` | `"paused"` | Indicates that captioning has been paused. | [video/lib/enums/CaptionStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/CaptionStatus.ts#L18) |
+| `STARTED` | `"started"` | Indicates that captioning has started. | [video/lib/enums/CaptionStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/CaptionStatus.ts#L8) |
+| `STOPPED` | `"stopped"` | Indicates that captioning has stopped. | [video/lib/enums/CaptionStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/CaptionStatus.ts#L13) |
 
 ***
 
@@ -70,10 +70,10 @@ Enum representing different resolutions for an experience composer.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `HD_LANDSCAPE` | `"1280x720"` | High definition landscape resolution. | [video/lib/enums/ExperienceComposerResolution.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/ExperienceComposerResolution.ts#L20) |
-| `HD_PORTRAIT` | `"720x1280"` | High definition portrait resolution. | [video/lib/enums/ExperienceComposerResolution.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/ExperienceComposerResolution.ts#L25) |
-| `SD_LANDSCAPE` | `"640x480"` | Standard definition landscape resolution. | [video/lib/enums/ExperienceComposerResolution.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/ExperienceComposerResolution.ts#L10) |
-| `SD_PORTRAIT` | `"480x640"` | Standard definition portrait resolution. | [video/lib/enums/ExperienceComposerResolution.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/ExperienceComposerResolution.ts#L15) |
+| `HD_LANDSCAPE` | `"1280x720"` | High definition landscape resolution. | [video/lib/enums/ExperienceComposerResolution.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/ExperienceComposerResolution.ts#L20) |
+| `HD_PORTRAIT` | `"720x1280"` | High definition portrait resolution. | [video/lib/enums/ExperienceComposerResolution.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/ExperienceComposerResolution.ts#L25) |
+| `SD_LANDSCAPE` | `"640x480"` | Standard definition landscape resolution. | [video/lib/enums/ExperienceComposerResolution.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/ExperienceComposerResolution.ts#L10) |
+| `SD_PORTRAIT` | `"480x640"` | Standard definition portrait resolution. | [video/lib/enums/ExperienceComposerResolution.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/ExperienceComposerResolution.ts#L15) |
 
 ***
 
@@ -85,11 +85,11 @@ Enum representing different layout types for live streaming broadcasts.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `BEST_FIT` | `"bestFit"` | Automatically determine the best fit layout. | [video/lib/enums/LayoutType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/LayoutType.ts#L8) |
-| `CUSTOM` | `"custom"` | Use a custom layout for the broadcast. | [video/lib/enums/LayoutType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/LayoutType.ts#L13) |
-| `HORIZONTAL_PRESENTATION` | `"horizontalPresentation"` | Horizontal presentation layout. | [video/lib/enums/LayoutType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/LayoutType.ts#L18) |
-| `PIP` | `"pip"` | Picture-in-picture (PIP) layout. | [video/lib/enums/LayoutType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/LayoutType.ts#L23) |
-| `VERTICAL_PRESENTATION` | `"verticalPresentation"` | Vertical presentation layout. | [video/lib/enums/LayoutType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/LayoutType.ts#L28) |
+| `BEST_FIT` | `"bestFit"` | Automatically determine the best fit layout. | [video/lib/enums/LayoutType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/LayoutType.ts#L8) |
+| `CUSTOM` | `"custom"` | Use a custom layout for the broadcast. | [video/lib/enums/LayoutType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/LayoutType.ts#L13) |
+| `HORIZONTAL_PRESENTATION` | `"horizontalPresentation"` | Horizontal presentation layout. | [video/lib/enums/LayoutType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/LayoutType.ts#L18) |
+| `PIP` | `"pip"` | Picture-in-picture (PIP) layout. | [video/lib/enums/LayoutType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/LayoutType.ts#L23) |
+| `VERTICAL_PRESENTATION` | `"verticalPresentation"` | Vertical presentation layout. | [video/lib/enums/LayoutType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/LayoutType.ts#L28) |
 
 ***
 
@@ -101,8 +101,8 @@ Enum representing media modes for a session.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `RELAYED` | `"enabled"` | Relayed mode where media is enabled. | [video/lib/enums/MediaMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/MediaMode.ts#L13) |
-| `ROUTED` | `"disabled"` | Routed mode where media is disabled. | [video/lib/enums/MediaMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/MediaMode.ts#L8) |
+| `RELAYED` | `"enabled"` | Relayed mode where media is enabled. | [video/lib/enums/MediaMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/MediaMode.ts#L13) |
+| `ROUTED` | `"disabled"` | Routed mode where media is disabled. | [video/lib/enums/MediaMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/MediaMode.ts#L8) |
 
 ***
 
@@ -114,12 +114,12 @@ Enum representing different video resolutions for live streaming broadcasts.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `FHD_LANDSCAPE` | `"1920x1080"` | Full HD landscape resolution (1920x1080 pixels). | [video/lib/enums/Resolution.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/Resolution.ts#L8) |
-| `FHD_PORTRAIT` | `"1080x1920"` | Full HD portrait resolution (1080x1920 pixels). | [video/lib/enums/Resolution.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/Resolution.ts#L13) |
-| `HD_LANDSCAPE` | `"1280x720"` | HD landscape resolution (1280x720 pixels). | [video/lib/enums/Resolution.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/Resolution.ts#L18) |
-| `HD_PORTRAIT` | `"720x1280"` | HD portrait resolution (720x1280 pixels). | [video/lib/enums/Resolution.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/Resolution.ts#L23) |
-| `SD_LANDSCAPE` | `"640x480"` | Standard definition landscape resolution (640x480 pixels). | [video/lib/enums/Resolution.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/Resolution.ts#L28) |
-| `SD_PORTRAIT` | `"480x640"` | Standard definition portrait resolution (480x640 pixels). | [video/lib/enums/Resolution.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/Resolution.ts#L33) |
+| `FHD_LANDSCAPE` | `"1920x1080"` | Full HD landscape resolution (1920x1080 pixels). | [video/lib/enums/Resolution.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/Resolution.ts#L8) |
+| `FHD_PORTRAIT` | `"1080x1920"` | Full HD portrait resolution (1080x1920 pixels). | [video/lib/enums/Resolution.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/Resolution.ts#L13) |
+| `HD_LANDSCAPE` | `"1280x720"` | HD landscape resolution (1280x720 pixels). | [video/lib/enums/Resolution.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/Resolution.ts#L18) |
+| `HD_PORTRAIT` | `"720x1280"` | HD portrait resolution (720x1280 pixels). | [video/lib/enums/Resolution.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/Resolution.ts#L23) |
+| `SD_LANDSCAPE` | `"640x480"` | Standard definition landscape resolution (640x480 pixels). | [video/lib/enums/Resolution.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/Resolution.ts#L28) |
+| `SD_PORTRAIT` | `"480x640"` | Standard definition portrait resolution (480x640 pixels). | [video/lib/enums/Resolution.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/Resolution.ts#L33) |
 
 ***
 
@@ -131,8 +131,8 @@ Enum representing different stream modes for live streaming broadcasts.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `AUTO` | `"auto"` | Streams are selected automatically based on session rules. | [video/lib/enums/StreamMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/StreamMode.ts#L8) |
-| `MANUAL` | `"manual"` | Streams are manually selected for inclusion in the broadcast. | [video/lib/enums/StreamMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/enums/StreamMode.ts#L13) |
+| `AUTO` | `"auto"` | Streams are selected automatically based on session rules. | [video/lib/enums/StreamMode.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/StreamMode.ts#L8) |
+| `MANUAL` | `"manual"` | Streams are manually selected for inclusion in the broadcast. | [video/lib/enums/StreamMode.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/enums/StreamMode.ts#L13) |
 
 ## Classes
 
@@ -250,7 +250,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[video/lib/video.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L85)
+[video/lib/video.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L85)
 
 ##### config
 
@@ -368,7 +368,7 @@ await videoClient.addArchiveStream(ARCHIVE_ID, STREAM_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L102)
+[video/lib/video.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L102)
 
 ##### addAuthenticationToRequest()
 
@@ -396,7 +396,119 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:42
+server-client/dist/lib/client.d.ts:43
+
+##### addBasicAuthToRequest()
+
+```ts
+protected addBasicAuthToRequest(request): Promise<VetchOptions>
+```
+
+Adds basic authentication headers to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addBasicAuthToRequest`](../Vonage%20Server%20Client#addbasicauthtorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:71
+
+##### addJWTToRequest()
+
+```ts
+protected addJWTToRequest(request): Promise<VetchOptions>
+```
+
+Adds a JWT to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addJWTToRequest`](../Vonage%20Server%20Client#addjwttorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:64
+
+##### addQueryKeySecretToRequest()
+
+```ts
+protected addQueryKeySecretToRequest(request): Promise<VetchOptions>
+```
+
+Adds API key and secret to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequest`](../Vonage%20Server%20Client#addquerykeysecrettorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:57
+
+##### addQueryKeySecretToRequestBody()
+
+```ts
+protected addQueryKeySecretToRequestBody(request): Promise<VetchOptions>
+```
+
+Adds API key and secret to the request body.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequestBody`](../Vonage%20Server%20Client#addquerykeysecrettorequestbody)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:50
 
 ##### addStreamToBroadcast()
 
@@ -434,7 +546,7 @@ await videoClient.addStreamToBroadcast(BROADCAST_ID, STREAM_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L133)
+[video/lib/video.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L133)
 
 ##### connectToWebsocket()
 
@@ -487,7 +599,7 @@ console.log(result.id);
 
 ###### Defined in
 
-[video/lib/video.ts:162](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L162)
+[video/lib/video.ts:162](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L162)
 
 ##### createSession()
 
@@ -563,7 +675,7 @@ console.log(session.sessionId);
 
 ###### Defined in
 
-[video/lib/video.ts:228](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L228)
+[video/lib/video.ts:228](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L228)
 
 ##### deleteArchive()
 
@@ -597,7 +709,7 @@ await videoClient.deleteArchive(ARCHIVE_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:264](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L264)
+[video/lib/video.ts:264](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L264)
 
 ##### disableCaptions()
 
@@ -631,7 +743,7 @@ await videoClient.disableCaptions(CAPTION_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:282](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L282)
+[video/lib/video.ts:282](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L282)
 
 ##### disableForceMute()
 
@@ -670,7 +782,7 @@ console.log(forceMute.status);
 
 ###### Defined in
 
-[video/lib/video.ts:302](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L302)
+[video/lib/video.ts:302](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L302)
 
 ##### disconnectClient()
 
@@ -708,7 +820,7 @@ await videoClient.disconnectClient(SESSION_ID, CONNECTION_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:322](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L322)
+[video/lib/video.ts:322](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L322)
 
 ##### disconnectWebsocket()
 
@@ -742,7 +854,7 @@ await videoClient.disconnectWebsocket(CALL_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:343](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L343)
+[video/lib/video.ts:343](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L343)
 
 ##### enableCaptions()
 
@@ -788,7 +900,7 @@ console.log(result.captionId);
 
 ###### Defined in
 
-[video/lib/video.ts:364](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L364)
+[video/lib/video.ts:364](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L364)
 
 ##### forceMuteAll()
 
@@ -827,7 +939,7 @@ console.log(forceMute.status);
 
 ###### Defined in
 
-[video/lib/video.ts:395](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L395)
+[video/lib/video.ts:395](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L395)
 
 ##### generateClientToken()
 
@@ -862,7 +974,7 @@ console.log(`The token is ${token}`);
 
 ###### Defined in
 
-[video/lib/video.ts:415](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L415)
+[video/lib/video.ts:415](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L415)
 
 ##### getArchive()
 
@@ -893,7 +1005,7 @@ console.log(archive.createdAt);
 
 ###### Defined in
 
-[video/lib/video.ts:464](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L464)
+[video/lib/video.ts:464](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L464)
 
 ##### getBroadcast()
 
@@ -922,7 +1034,7 @@ console.log(broadcast.createdAt);
 
 ###### Defined in
 
-[video/lib/video.ts:482](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L482)
+[video/lib/video.ts:482](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L482)
 
 ##### getCaptionStatus()
 
@@ -953,7 +1065,25 @@ console.log(captionStatus.status);
 
 ###### Defined in
 
-[video/lib/video.ts:503](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L503)
+[video/lib/video.ts:503](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L503)
+
+##### getConfig()
+
+```ts
+getConfig(): ConfigParams
+```
+
+###### Returns
+
+[`ConfigParams`](./Vonage%20Server%20Client#configparams)
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`getConfig`](../Vonage%20Server%20Client#getconfig)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:36
 
 ##### getExperienceComposerRender()
 
@@ -984,7 +1114,7 @@ console.log(render.createdAt);
 
 ###### Defined in
 
-[video/lib/video.ts:524](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L524)
+[video/lib/video.ts:524](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L524)
 
 ##### getStreamInfo()
 
@@ -1026,7 +1156,7 @@ if (streamInfo.items) {
 
 ###### Defined in
 
-[video/lib/video.ts:553](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L553)
+[video/lib/video.ts:553](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L553)
 
 ##### intiateSIPCall()
 
@@ -1073,7 +1203,7 @@ console.log(sipCall.id);
 
 ###### Defined in
 
-[video/lib/video.ts:611](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L611)
+[video/lib/video.ts:611](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L611)
 
 ##### listExperienceComposerRenders()
 
@@ -1106,7 +1236,7 @@ for (const render of renders.items) {
 
 ###### Defined in
 
-[video/lib/video.ts:644](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L644)
+[video/lib/video.ts:644](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L644)
 
 ##### muteAllStreams()
 
@@ -1148,7 +1278,7 @@ console.log(forceMute.status);
 
 ###### Defined in
 
-[video/lib/video.ts:668](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L668)
+[video/lib/video.ts:668](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L668)
 
 ##### muteStream()
 
@@ -1183,7 +1313,7 @@ console.log(forceMute.status);
 
 ###### Defined in
 
-[video/lib/video.ts:696](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L696)
+[video/lib/video.ts:696](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L696)
 
 ##### parseResponse()
 
@@ -1221,7 +1351,7 @@ The raw response from the request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:139
+server-client/dist/lib/client.d.ts:168
 
 ##### playDTMF()
 
@@ -1262,7 +1392,7 @@ await videoClient.playDTMF(SESSION_ID, '1234');
 
 ###### Defined in
 
-[video/lib/video.ts:719](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L719)
+[video/lib/video.ts:719](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L719)
 
 ##### prepareBody()
 
@@ -1290,7 +1420,7 @@ The request options.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:129
+server-client/dist/lib/client.d.ts:158
 
 ##### prepareRequest()
 
@@ -1318,7 +1448,7 @@ The initial request options.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:122
+server-client/dist/lib/client.d.ts:151
 
 ##### removeArchiveStream()
 
@@ -1352,7 +1482,7 @@ await videoClient.removeArchiveStream(ARCHIVE_ID, STREAM_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:744](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L744)
+[video/lib/video.ts:744](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L744)
 
 ##### removeStreamFromBroadcast()
 
@@ -1386,7 +1516,7 @@ await videoClient.removeStreamFromBroadcast(BROADCAST_ID, STREAM_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:766](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L766)
+[video/lib/video.ts:766](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L766)
 
 ##### searchArchives()
 
@@ -1430,7 +1560,7 @@ for (const archive of archives.items) {
 
 ###### Defined in
 
-[video/lib/video.ts:798](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L798)
+[video/lib/video.ts:798](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L798)
 
 ##### searchBroadcasts()
 
@@ -1473,7 +1603,7 @@ for (const broadcast of broadcasts.items) {
 
 ###### Defined in
 
-[video/lib/video.ts:833](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L833)
+[video/lib/video.ts:833](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L833)
 
 ##### sendDeleteRequest()
 
@@ -1505,7 +1635,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:49
+server-client/dist/lib/client.d.ts:78
 
 ##### sendFormSubmitRequest()
 
@@ -1541,7 +1671,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:57
+server-client/dist/lib/client.d.ts:86
 
 ##### sendGetRequest()
 
@@ -1577,7 +1707,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:65
+server-client/dist/lib/client.d.ts:94
 
 ##### sendPatchRequest()
 
@@ -1613,7 +1743,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:75
+server-client/dist/lib/client.d.ts:104
 
 ##### sendPostRequest()
 
@@ -1649,7 +1779,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:85
+server-client/dist/lib/client.d.ts:114
 
 ##### sendPutRequest()
 
@@ -1685,7 +1815,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:95
+server-client/dist/lib/client.d.ts:124
 
 ##### sendRequest()
 
@@ -1717,7 +1847,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:115
+server-client/dist/lib/client.d.ts:144
 
 ##### sendRequestWithData()
 
@@ -1760,7 +1890,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:106
+server-client/dist/lib/client.d.ts:135
 
 ##### sendSignal()
 
@@ -1808,7 +1938,7 @@ await videoClient.sendSignal(
 
 ###### Defined in
 
-[video/lib/video.ts:861](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L861)
+[video/lib/video.ts:861](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L861)
 
 ##### setStreamClassLists()
 
@@ -1850,7 +1980,7 @@ await videoClient.setStreamClassLists(
 
 ###### Defined in
 
-[video/lib/video.ts:895](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L895)
+[video/lib/video.ts:895](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L895)
 
 ##### startArchive()
 
@@ -1885,7 +2015,7 @@ console.log(archive.id);
 
 ###### Defined in
 
-[video/lib/video.ts:918](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L918)
+[video/lib/video.ts:918](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L918)
 
 ##### startBroadcast()
 
@@ -1931,7 +2061,7 @@ const broadcast = await videoClient.startBroadcast(
 
 ###### Defined in
 
-[video/lib/video.ts:955](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L955)
+[video/lib/video.ts:955](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L955)
 
 ##### startExperienceComposerRender()
 
@@ -1978,7 +2108,7 @@ console.log(render.id);
 
 ###### Defined in
 
-[video/lib/video.ts:986](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L986)
+[video/lib/video.ts:986](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L986)
 
 ##### stopArchive()
 
@@ -2010,7 +2140,7 @@ console.log(archive.status);
 
 ###### Defined in
 
-[video/lib/video.ts:1012](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L1012)
+[video/lib/video.ts:1012](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L1012)
 
 ##### stopBroadcast()
 
@@ -2041,7 +2171,7 @@ console.log(broadcast.status);
 
 ###### Defined in
 
-[video/lib/video.ts:1031](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L1031)
+[video/lib/video.ts:1031](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L1031)
 
 ##### stopExperienceComposerRender()
 
@@ -2071,7 +2201,7 @@ await videoClient.stopExperienceComposerRender(RENDER_ID);
 
 ###### Defined in
 
-[video/lib/video.ts:1051](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L1051)
+[video/lib/video.ts:1051](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L1051)
 
 ##### updateArchiveLayout()
 
@@ -2105,7 +2235,7 @@ await videoClient.updateArchiveLayout(
 
 ###### Defined in
 
-[video/lib/video.ts:1069](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L1069)
+[video/lib/video.ts:1069](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L1069)
 
 ##### updateBroadcast()
 
@@ -2139,7 +2269,7 @@ await videoClient.updateBroadcast({
 
 ###### Defined in
 
-[video/lib/video.ts:1094](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/video.ts#L1094)
+[video/lib/video.ts:1094](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/video.ts#L1094)
 
 ## Type Aliases
 
@@ -2181,7 +2311,7 @@ The type of layout to be used for the archive.
 
 #### Defined in
 
-[video/lib/types/ArchiveLayout.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ArchiveLayout.ts#L6)
+[video/lib/types/ArchiveLayout.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ArchiveLayout.ts#L6)
 
 ***
 
@@ -2253,7 +2383,7 @@ Stream mode for the archive.
 
 #### Defined in
 
-[video/lib/types/ArchiveOptions.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ArchiveOptions.ts#L7)
+[video/lib/types/ArchiveOptions.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ArchiveOptions.ts#L7)
 
 ***
 
@@ -2293,7 +2423,7 @@ Retrieve archives for a specific session ID.
 
 #### Defined in
 
-[video/lib/types/ArchiveSearchFilter.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ArchiveSearchFilter.ts#L4)
+[video/lib/types/ArchiveSearchFilter.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ArchiveSearchFilter.ts#L4)
 
 ***
 
@@ -2382,7 +2512,7 @@ The stream mode for the broadcast.
 
 #### Defined in
 
-[video/lib/types/BroadcastConfig.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/BroadcastConfig.ts#L37)
+[video/lib/types/BroadcastConfig.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/BroadcastConfig.ts#L37)
 
 ***
 
@@ -2534,7 +2664,7 @@ The timestamp when the broadcast was last updated, expressed in milliseconds sin
 
 #### Defined in
 
-[video/lib/types/Response/BroadcastDetailsResponse.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/BroadcastDetailsResponse.ts#L17)
+[video/lib/types/Response/BroadcastDetailsResponse.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/BroadcastDetailsResponse.ts#L17)
 
 ***
 
@@ -2566,7 +2696,7 @@ Configuration options for RTMP streaming.
 
 #### Defined in
 
-[video/lib/types/BroadcastConfig.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/BroadcastConfig.ts#L22)
+[video/lib/types/BroadcastConfig.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/BroadcastConfig.ts#L22)
 
 ***
 
@@ -2606,7 +2736,7 @@ The session ID to filter broadcasts by.
 
 #### Defined in
 
-[video/lib/types/BroadcastSearchFilter.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/BroadcastSearchFilter.ts#L4)
+[video/lib/types/BroadcastSearchFilter.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/BroadcastSearchFilter.ts#L4)
 
 ***
 
@@ -2662,7 +2792,7 @@ The ID of a stream to remove from the broadcast.
 
 #### Defined in
 
-[video/lib/types/BroadcastUpdateConfig.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/BroadcastUpdateConfig.ts#L4)
+[video/lib/types/BroadcastUpdateConfig.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/BroadcastUpdateConfig.ts#L4)
 
 ***
 
@@ -2710,7 +2840,7 @@ The URL for the status callback of captions.
 
 #### Defined in
 
-[video/lib/types/CaptionOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/CaptionOptions.ts#L4)
+[video/lib/types/CaptionOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/CaptionOptions.ts#L4)
 
 ***
 
@@ -2807,7 +2937,7 @@ The timestamp when the caption was last updated, expressed in milliseconds since
 
 #### Defined in
 
-[video/lib/types/Response/CaptionStatusResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/CaptionStatusResponse.ts#L6)
+[video/lib/types/Response/CaptionStatusResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/CaptionStatusResponse.ts#L6)
 
 ***
 
@@ -2907,7 +3037,7 @@ The subject of the token.
 
 #### Defined in
 
-[video/lib/types/ClientTokenClaims.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ClientTokenClaims.ts#L4)
+[video/lib/types/ClientTokenClaims.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ClientTokenClaims.ts#L4)
 
 ***
 
@@ -2955,7 +3085,7 @@ The role associated with the client token (optional).
 
 #### Defined in
 
-[video/lib/types/ClientTokenOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ClientTokenOptions.ts#L4)
+[video/lib/types/ClientTokenOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ClientTokenOptions.ts#L4)
 
 ***
 
@@ -3003,7 +3133,7 @@ The unique session ID.
 
 #### Defined in
 
-[video/lib/types/Response/CreateSessionResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/CreateSessionResponse.ts#L4)
+[video/lib/types/Response/CreateSessionResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/CreateSessionResponse.ts#L4)
 
 ***
 
@@ -3027,7 +3157,7 @@ The unique ID of the enabled caption.
 
 #### Defined in
 
-[video/lib/types/Response/EnableCaptionResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/EnableCaptionResponse.ts#L4)
+[video/lib/types/Response/EnableCaptionResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/EnableCaptionResponse.ts#L4)
 
 ***
 
@@ -3059,7 +3189,7 @@ The offset for paginating through the list (optional).
 
 #### Defined in
 
-[video/lib/types/ExperienceComposerListFilter.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ExperienceComposerListFilter.ts#L4)
+[video/lib/types/ExperienceComposerListFilter.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ExperienceComposerListFilter.ts#L4)
 
 ***
 
@@ -3123,7 +3253,7 @@ The URL of the Experience Composer.
 
 #### Defined in
 
-[video/lib/types/ExperienceComposerOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/ExperienceComposerOptions.ts#L6)
+[video/lib/types/ExperienceComposerOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/ExperienceComposerOptions.ts#L6)
 
 ***
 
@@ -3219,7 +3349,7 @@ The URL associated with the response.
 
 #### Defined in
 
-[video/lib/types/Response/ExperienceComposerResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/ExperienceComposerResponse.ts#L6)
+[video/lib/types/Response/ExperienceComposerResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/ExperienceComposerResponse.ts#L6)
 
 ***
 
@@ -3251,7 +3381,7 @@ Whether to enable low-latency mode for the HLS stream.
 
 #### Defined in
 
-[video/lib/types/BroadcastConfig.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/BroadcastConfig.ts#L7)
+[video/lib/types/BroadcastConfig.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/BroadcastConfig.ts#L7)
 
 ***
 
@@ -3275,7 +3405,7 @@ Whether to enable low-latency mode for the HLS stream.
 
 #### Defined in
 
-[video/lib/types/Response/BroadcastDetailsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/BroadcastDetailsResponse.ts#L7)
+[video/lib/types/Response/BroadcastDetailsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/BroadcastDetailsResponse.ts#L7)
 
 ***
 
@@ -3299,7 +3429,7 @@ The session ID of the Vonage Video session to associate with the SIP call.
 
 #### Defined in
 
-[video/lib/types/Request/InitiateSIPCallRequest.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Request/InitiateSIPCallRequest.ts#L6)
+[video/lib/types/Request/InitiateSIPCallRequest.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Request/InitiateSIPCallRequest.ts#L6)
 
 ***
 
@@ -3331,7 +3461,7 @@ An array of SingleArchiveResponse objects representing individual archive items.
 
 #### Defined in
 
-[video/lib/types/Response/MultiArchiveResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/MultiArchiveResponse.ts#L6)
+[video/lib/types/Response/MultiArchiveResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/MultiArchiveResponse.ts#L6)
 
 ***
 
@@ -3363,7 +3493,7 @@ An array of BroadcastDetailsResponse objects representing individual broadcast d
 
 #### Defined in
 
-[video/lib/types/Response/MultiBroadcastResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/MultiBroadcastResponse.ts#L6)
+[video/lib/types/Response/MultiBroadcastResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/MultiBroadcastResponse.ts#L6)
 
 ***
 
@@ -3395,7 +3525,7 @@ An array of ExperienceComposerResponse objects representing individual items.
 
 #### Defined in
 
-[video/lib/types/Response/MultiExperienceComposerResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/MultiExperienceComposerResponse.ts#L6)
+[video/lib/types/Response/MultiExperienceComposerResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/MultiExperienceComposerResponse.ts#L6)
 
 ***
 
@@ -3427,7 +3557,7 @@ An array of SingleStreamLayoutResponse objects representing individual items.
 
 #### Defined in
 
-[video/lib/types/Response/MultiStreamLayoutResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/MultiStreamLayoutResponse.ts#L6)
+[video/lib/types/Response/MultiStreamLayoutResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/MultiStreamLayoutResponse.ts#L6)
 
 ***
 
@@ -3491,7 +3621,7 @@ The status of the project.
 
 #### Defined in
 
-[video/lib/types/Response/ProjectDetailsResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/ProjectDetailsResponse.ts#L4)
+[video/lib/types/Response/ProjectDetailsResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/ProjectDetailsResponse.ts#L4)
 
 ***
 
@@ -3531,7 +3661,7 @@ The name of the stream on the RTMP server.
 
 #### Defined in
 
-[video/lib/types/RTMPStream.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/RTMPStream.ts#L4)
+[video/lib/types/RTMPStream.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/RTMPStream.ts#L4)
 
 ***
 
@@ -3563,7 +3693,7 @@ The authentication token for the SIP call.
 
 #### Defined in
 
-[video/lib/types/SIPCallOptions.ts:56](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/SIPCallOptions.ts#L56)
+[video/lib/types/SIPCallOptions.ts:56](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/SIPCallOptions.ts#L56)
 
 ***
 
@@ -3603,7 +3733,7 @@ The stream identifier associated with the SIP call.
 
 #### Defined in
 
-[video/lib/types/Response/SIPCallResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/SIPCallResponse.ts#L4)
+[video/lib/types/Response/SIPCallResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/SIPCallResponse.ts#L4)
 
 ***
 
@@ -3695,7 +3825,7 @@ Indicates whether video is enabled for the SIP call.
 
 #### Defined in
 
-[video/lib/types/SIPCallOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/SIPCallOptions.ts#L4)
+[video/lib/types/SIPCallOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/SIPCallOptions.ts#L4)
 
 ***
 
@@ -3743,7 +3873,7 @@ The unique identifier for the session.
 
 #### Defined in
 
-[video/lib/types/Session.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Session.ts#L4)
+[video/lib/types/Session.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Session.ts#L4)
 
 ***
 
@@ -3775,7 +3905,7 @@ The type of the signal, which can be a custom string identifying the signal type
 
 #### Defined in
 
-[video/lib/types/Singal.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Singal.ts#L4)
+[video/lib/types/Singal.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Singal.ts#L4)
 
 ***
 
@@ -3919,7 +4049,7 @@ The URL of the archive.
 
 #### Defined in
 
-[video/lib/types/Response/SingleArchiveResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/SingleArchiveResponse.ts#L4)
+[video/lib/types/Response/SingleArchiveResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/SingleArchiveResponse.ts#L4)
 
 ***
 
@@ -3967,7 +4097,7 @@ The type of video associated with the stream layout.
 
 #### Defined in
 
-[video/lib/types/Response/SingleStreamLayoutResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/SingleStreamLayoutResponse.ts#L4)
+[video/lib/types/Response/SingleStreamLayoutResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/SingleStreamLayoutResponse.ts#L4)
 
 ***
 
@@ -3999,7 +4129,7 @@ An array of layout class names associated with the stream.
 
 #### Defined in
 
-[video/lib/types/StreamClassList.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/StreamClassList.ts#L4)
+[video/lib/types/StreamClassList.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/StreamClassList.ts#L4)
 
 ***
 
@@ -4039,7 +4169,7 @@ The private key used for authentication.
 
 #### Defined in
 
-[video/lib/parameters/VideoClassParameters.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/parameters/VideoClassParameters.ts#L8)
+[video/lib/parameters/VideoClassParameters.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/parameters/VideoClassParameters.ts#L8)
 
 ***
 
@@ -4057,7 +4187,7 @@ Represents a video response that wraps a Vetch response.
 
 #### Defined in
 
-[video/lib/types/VideoResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/VideoResponse.ts#L6)
+[video/lib/types/VideoResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/VideoResponse.ts#L6)
 
 ***
 
@@ -4109,7 +4239,7 @@ The URI to connect to the WebSocket server.
 
 #### Defined in
 
-[video/lib/types/WebSocketConfig.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/WebSocketConfig.ts#L6)
+[video/lib/types/WebSocketConfig.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/WebSocketConfig.ts#L6)
 
 ***
 
@@ -4141,4 +4271,4 @@ The unique identifier of the WebSocket connection.
 
 #### Defined in
 
-[video/lib/types/Response/WebSocketConnectResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/video/lib/types/Response/WebSocketConnectResponse.ts#L4)
+[video/lib/types/Response/WebSocketConnectResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/video/lib/types/Response/WebSocketConnectResponse.ts#L4)

@@ -113,7 +113,7 @@ protected authType: AuthenticationType = AuthenticationType.QUERY_KEY_SECRET;
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/accounts.ts#L44)
+[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/accounts.ts#L44)
 
 ##### config
 
@@ -209,7 +209,119 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:42
+server-client/dist/lib/client.d.ts:43
+
+##### addBasicAuthToRequest()
+
+```ts
+protected addBasicAuthToRequest(request): Promise<VetchOptions>
+```
+
+Adds basic authentication headers to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addBasicAuthToRequest`](../Vonage%20Server%20Client#addbasicauthtorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:71
+
+##### addJWTToRequest()
+
+```ts
+protected addJWTToRequest(request): Promise<VetchOptions>
+```
+
+Adds a JWT to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addJWTToRequest`](../Vonage%20Server%20Client#addjwttorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:64
+
+##### addQueryKeySecretToRequest()
+
+```ts
+protected addQueryKeySecretToRequest(request): Promise<VetchOptions>
+```
+
+Adds API key and secret to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequest`](../Vonage%20Server%20Client#addquerykeysecrettorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:57
+
+##### addQueryKeySecretToRequestBody()
+
+```ts
+protected addQueryKeySecretToRequestBody(request): Promise<VetchOptions>
+```
+
+Adds API key and secret to the request body.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequestBody`](../Vonage%20Server%20Client#addquerykeysecrettorequestbody)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:50
 
 ##### getBalance()
 
@@ -240,7 +352,25 @@ console.log(`Auto-reload is ${balance.autoReload ? 'enabled' : 'disabled'}`);
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/accounts.ts#L58)
+[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/accounts.ts#L58)
+
+##### getConfig()
+
+```ts
+getConfig(): ConfigParams
+```
+
+###### Returns
+
+[`ConfigParams`](./Vonage%20Server%20Client#configparams)
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`getConfig`](../Vonage%20Server%20Client#getconfig)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:36
 
 ##### parseResponse()
 
@@ -278,7 +408,7 @@ The raw response from the request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:139
+server-client/dist/lib/client.d.ts:168
 
 ##### prepareBody()
 
@@ -306,7 +436,7 @@ The request options.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:129
+server-client/dist/lib/client.d.ts:158
 
 ##### prepareRequest()
 
@@ -334,7 +464,7 @@ The initial request options.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:122
+server-client/dist/lib/client.d.ts:151
 
 ##### sendDeleteRequest()
 
@@ -366,7 +496,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:49
+server-client/dist/lib/client.d.ts:78
 
 ##### sendFormSubmitRequest()
 
@@ -402,7 +532,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:57
+server-client/dist/lib/client.d.ts:86
 
 ##### sendGetRequest()
 
@@ -438,7 +568,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:65
+server-client/dist/lib/client.d.ts:94
 
 ##### sendPatchRequest()
 
@@ -474,7 +604,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:75
+server-client/dist/lib/client.d.ts:104
 
 ##### sendPostRequest()
 
@@ -510,7 +640,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:85
+server-client/dist/lib/client.d.ts:114
 
 ##### sendPutRequest()
 
@@ -546,7 +676,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:95
+server-client/dist/lib/client.d.ts:124
 
 ##### sendRequest()
 
@@ -578,7 +708,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:115
+server-client/dist/lib/client.d.ts:144
 
 ##### sendRequestWithData()
 
@@ -621,7 +751,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:106
+server-client/dist/lib/client.d.ts:135
 
 ##### topUpBalance()
 
@@ -662,7 +792,7 @@ if (response['error-code'] === '200') {
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/accounts.ts#L83)
+[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/accounts.ts#L83)
 
 ##### updateAccountCallbacks()
 
@@ -707,7 +837,7 @@ for (const [key, value] of Object.entries(response)) {
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/accounts.ts#L112)
+[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/accounts.ts#L112)
 
 ***
 
@@ -802,7 +932,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/secrets.ts#L26)
+[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/secrets.ts#L26)
 
 ##### config
 
@@ -898,7 +1028,119 @@ The request options to which authentication needs to be added.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:42
+server-client/dist/lib/client.d.ts:43
+
+##### addBasicAuthToRequest()
+
+```ts
+protected addBasicAuthToRequest(request): Promise<VetchOptions>
+```
+
+Adds basic authentication headers to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addBasicAuthToRequest`](../Vonage%20Server%20Client#addbasicauthtorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:71
+
+##### addJWTToRequest()
+
+```ts
+protected addJWTToRequest(request): Promise<VetchOptions>
+```
+
+Adds a JWT to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addJWTToRequest`](../Vonage%20Server%20Client#addjwttorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:64
+
+##### addQueryKeySecretToRequest()
+
+```ts
+protected addQueryKeySecretToRequest(request): Promise<VetchOptions>
+```
+
+Adds API key and secret to the request.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequest`](../Vonage%20Server%20Client#addquerykeysecrettorequest)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:57
+
+##### addQueryKeySecretToRequestBody()
+
+```ts
+protected addQueryKeySecretToRequestBody(request): Promise<VetchOptions>
+```
+
+Adds API key and secret to the request body.
+
+###### Parameters
+
+• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+
+The request options to which authentication needs to be added.
+
+###### Returns
+
+`Promise`\<[`VetchOptions`](./Vonage%20Vetch#vetchoptions)\>
+
+- The request options with the added authentication.
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequestBody`](../Vonage%20Server%20Client#addquerykeysecrettorequestbody)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:50
 
 ##### createSecret()
 
@@ -942,7 +1184,7 @@ console.log(`Created secret with ID ${id}`);
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/secrets.ts#L49)
+[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/secrets.ts#L49)
 
 ##### deleteSecret()
 
@@ -976,7 +1218,25 @@ await secretClient.deleteSecret('my-api-key', 'my-secret-id');
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/secrets.ts#L70)
+[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/secrets.ts#L70)
+
+##### getConfig()
+
+```ts
+getConfig(): ConfigParams
+```
+
+###### Returns
+
+[`ConfigParams`](./Vonage%20Server%20Client#configparams)
+
+###### Inherited from
+
+[`Client`](./Vonage%20Server%20Client/globals.md#client).[`getConfig`](../Vonage%20Server%20Client#getconfig)
+
+###### Defined in
+
+server-client/dist/lib/client.d.ts:36
 
 ##### getSecret()
 
@@ -1011,7 +1271,7 @@ console.log(`Secret with ID ${id} has been retrieved`);
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/secrets.ts#L88)
+[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/secrets.ts#L88)
 
 ##### listSecrets()
 
@@ -1045,7 +1305,7 @@ for (const secret of response._embedded.secrets) {
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/secrets.ts#L112)
+[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/secrets.ts#L112)
 
 ##### parseResponse()
 
@@ -1083,7 +1343,7 @@ The raw response from the request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:139
+server-client/dist/lib/client.d.ts:168
 
 ##### prepareBody()
 
@@ -1111,7 +1371,7 @@ The request options.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:129
+server-client/dist/lib/client.d.ts:158
 
 ##### prepareRequest()
 
@@ -1139,7 +1399,7 @@ The initial request options.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:122
+server-client/dist/lib/client.d.ts:151
 
 ##### sendDeleteRequest()
 
@@ -1171,7 +1431,7 @@ The URL endpoint for the DELETE request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:49
+server-client/dist/lib/client.d.ts:78
 
 ##### sendFormSubmitRequest()
 
@@ -1207,7 +1467,7 @@ Optional payload containing form data to send with the POST request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:57
+server-client/dist/lib/client.d.ts:86
 
 ##### sendGetRequest()
 
@@ -1243,7 +1503,7 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:65
+server-client/dist/lib/client.d.ts:94
 
 ##### sendPatchRequest()
 
@@ -1279,7 +1539,7 @@ Optional payload to be sent as the body of the PATCH request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:75
+server-client/dist/lib/client.d.ts:104
 
 ##### sendPostRequest()
 
@@ -1315,7 +1575,7 @@ Optional payload to be sent as the body of the POST request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:85
+server-client/dist/lib/client.d.ts:114
 
 ##### sendPutRequest()
 
@@ -1351,7 +1611,7 @@ Optional payload to be sent as the body of the PUT request.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:95
+server-client/dist/lib/client.d.ts:124
 
 ##### sendRequest()
 
@@ -1383,7 +1643,7 @@ The options defining the request, including URL, method, headers, and data.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:115
+server-client/dist/lib/client.d.ts:144
 
 ##### sendRequestWithData()
 
@@ -1426,7 +1686,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ###### Defined in
 
-server-client/dist/lib/client.d.ts:106
+server-client/dist/lib/client.d.ts:135
 
 ## Type Aliases
 
@@ -1468,7 +1728,7 @@ for a single API secret.
 
 #### Defined in
 
-[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
+[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
 
 ***
 
@@ -1511,7 +1771,7 @@ Send an empty string to unset this value.
 
 #### Defined in
 
-[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/types/AccountCallbacks.ts#L4)
+[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/types/AccountCallbacks.ts#L4)
 
 ***
 
@@ -1571,7 +1831,7 @@ Settings were updated if supplied; the details of the current settings are inclu
 
 #### Defined in
 
-[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
+[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
 
 ***
 
@@ -1603,7 +1863,7 @@ The current balance value.
 
 #### Defined in
 
-[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
+[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
 
 ***
 
@@ -1647,7 +1907,7 @@ parameters to these API endpoints.
 
 #### Defined in
 
-[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
+[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
 
 ***
 
@@ -1688,4 +1948,4 @@ may occur.
 
 #### Defined in
 
-[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/93593ca1a38dabfc8b39fff4b48682700864f1e0/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)
+[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/b50f412ab77429486298c68b85fc09bea35289a9/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)
