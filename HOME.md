@@ -22,7 +22,6 @@
 - [Vonage JWT](Vonage%20JWT/index.md)
 - [Vonage Numbers](Vonage%20Numbers/index.md)
 - [Vonage Pricing](Vonage%20Pricing/index.md)
-- [Vonage Proactive connect](Vonage%20Proactive%20connect/index.md)
 - [Vonage Redact](Vonage%20Redact/index.md)
 - [Vonage Server Client](Vonage%20Server%20Client/index.md)
 - [Vonage Server SDK](Vonage%20Server%20SDK/index.md)

@@ -16,7 +16,7 @@ Netowrk API purposes for generating the scope
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `FRAUD_PREVENTION_AND_DETECTION` | `"FraudPreventionAndDetection"` | Purpose for Fraud Prevention and Detection | [packages/network-client/lib/enums/purpose.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/enums/purpose.ts#L8) |
+| `FRAUD_PREVENTION_AND_DETECTION` | `"FraudPreventionAndDetection"` | Purpose for Fraud Prevention and Detection | [packages/network-client/lib/enums/purpose.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/enums/purpose.ts#L8) |
 
 ***
 
@@ -28,8 +28,8 @@ Scopes for the API
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `CHECK_SIM_SWAP` | `"check-sim-swap"` | Check for SIM Swap | [packages/network-client/lib/enums/scope.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/enums/scope.ts#L8) |
-| `NUMBER_VERIFICATION_VERIFY_READ` | `"number-verification-verify-read"` | Number Verification | [packages/network-client/lib/enums/scope.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/enums/scope.ts#L13) |
+| `CHECK_SIM_SWAP` | `"check-sim-swap"` | Check for SIM Swap | [packages/network-client/lib/enums/scope.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/enums/scope.ts#L8) |
+| `NUMBER_VERIFICATION_VERIFY_READ` | `"number-verification-verify-read"` | Number Verification | [packages/network-client/lib/enums/scope.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/enums/scope.ts#L13) |
 
 ## Classes
 
@@ -59,7 +59,7 @@ new InvalidPurposeError(): InvalidPurposeError
 
 ###### Defined in
 
-[packages/network-client/lib/errors/invalidPurposeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/errors/invalidPurposeError.ts#L5)
+[packages/network-client/lib/errors/invalidPurposeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/errors/invalidPurposeError.ts#L5)
 
 #### Properties
 
@@ -219,7 +219,7 @@ new InvalidScopeError(): InvalidScopeError
 
 ###### Defined in
 
-[packages/network-client/lib/errors/invalidScopeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/errors/invalidScopeError.ts#L5)
+[packages/network-client/lib/errors/invalidScopeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/errors/invalidScopeError.ts#L5)
 
 #### Properties
 
@@ -379,7 +379,7 @@ new MissingPurposeError(): MissingPurposeError
 
 ###### Defined in
 
-[packages/network-client/lib/errors/missingPurposeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/errors/missingPurposeError.ts#L5)
+[packages/network-client/lib/errors/missingPurposeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/errors/missingPurposeError.ts#L5)
 
 #### Properties
 
@@ -539,7 +539,7 @@ new MissingScopeError(): MissingScopeError
 
 ###### Defined in
 
-[packages/network-client/lib/errors/missingScopeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/errors/missingScopeError.ts#L5)
+[packages/network-client/lib/errors/missingScopeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/errors/missingScopeError.ts#L5)
 
 #### Properties
 
@@ -705,7 +705,7 @@ new NetworkClient(auth, config?): NetworkClient
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L62)
+[packages/network-client/lib/networkClient.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L62)
 
 #### Properties
 
@@ -719,7 +719,7 @@ The msisdn that will be used for API calls
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L45)
+[packages/network-client/lib/networkClient.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L45)
 
 ##### \_purpose?
 
@@ -731,7 +731,7 @@ The purpose for the scope
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L50)
+[packages/network-client/lib/networkClient.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L50)
 
 ##### \_scope?
 
@@ -743,7 +743,7 @@ The scope for the token
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L55)
+[packages/network-client/lib/networkClient.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L55)
 
 ##### accessToken?
 
@@ -755,7 +755,7 @@ The current token
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L35)
+[packages/network-client/lib/networkClient.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L35)
 
 ##### auth
 
@@ -803,7 +803,7 @@ Configuration settings for the client, including default hosts for various servi
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L60)
+[packages/network-client/lib/networkClient.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L60)
 
 ##### expires
 
@@ -815,7 +815,7 @@ Timestamp until the token expires
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L40)
+[packages/network-client/lib/networkClient.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L40)
 
 ##### gettingToken
 
@@ -827,7 +827,7 @@ Flags if we are currently getting a token
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L30)
+[packages/network-client/lib/networkClient.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L30)
 
 ##### transformers
 
@@ -901,7 +901,7 @@ The msisdn
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:81](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L81)
+[packages/network-client/lib/networkClient.ts:81](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L81)
 
 ##### purpose
 
@@ -939,7 +939,7 @@ The purpose
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:96](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L96)
+[packages/network-client/lib/networkClient.ts:96](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L96)
 
 ##### scope
 
@@ -985,7 +985,7 @@ The scope
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L123)
+[packages/network-client/lib/networkClient.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L123)
 
 #### Methods
 
@@ -1017,7 +1017,7 @@ The request with authentication added
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:154](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L154)
+[packages/network-client/lib/networkClient.ts:154](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L154)
 
 ##### addBasicAuthToRequest()
 
@@ -1153,7 +1153,7 @@ The URL for the OIDC flow
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:191](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L191)
+[packages/network-client/lib/networkClient.ts:191](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L191)
 
 ##### exchangeCodeForToken()
 
@@ -1177,7 +1177,7 @@ The network token token
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:224](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L224)
+[packages/network-client/lib/networkClient.ts:224](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L224)
 
 ##### getCIBAAccessToken()
 
@@ -1201,7 +1201,7 @@ The network token data
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:306](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L306)
+[packages/network-client/lib/networkClient.ts:306](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L306)
 
 ##### getCIBARequestId()
 
@@ -1219,7 +1219,7 @@ The CIBA request id
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:355](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L355)
+[packages/network-client/lib/networkClient.ts:355](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L355)
 
 ##### getCIBAToken()
 
@@ -1238,7 +1238,7 @@ then we can use that to get a network token.
 
 ###### Defined in
 
-[packages/network-client/lib/networkClient.ts:283](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/networkClient.ts#L283)
+[packages/network-client/lib/networkClient.ts:283](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/networkClient.ts#L283)
 
 ##### getConfig()
 
@@ -1675,7 +1675,7 @@ This is the minimum polling interval in seconds
 
 #### Defined in
 
-[packages/network-client/lib/types/responses/odicResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/types/responses/odicResponse.ts#L1)
+[packages/network-client/lib/types/responses/odicResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/types/responses/odicResponse.ts#L1)
 
 ***
 
@@ -1713,7 +1713,7 @@ The msisdn that will be used for API calls
 
 #### Defined in
 
-[packages/network-client/lib/types/parameters/networkAuthParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/types/parameters/networkAuthParameters.ts#L3)
+[packages/network-client/lib/types/parameters/networkAuthParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/types/parameters/networkAuthParameters.ts#L3)
 
 ***
 
@@ -1751,7 +1751,7 @@ The URL to redirect to for the OAuth flow
 
 #### Defined in
 
-[packages/network-client/lib/types/parameters/networkConfigParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/types/parameters/networkConfigParameters.ts#L3)
+[packages/network-client/lib/types/parameters/networkConfigParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/types/parameters/networkConfigParameters.ts#L3)
 
 ***
 
@@ -1789,4 +1789,4 @@ The type of token
 
 #### Defined in
 
-[packages/network-client/lib/types/responses/networkTokenResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/1bcbb7dc18f1c06e9f36a309b162199f79e42991/packages/network-client/lib/types/responses/networkTokenResponse.ts#L1)
+[packages/network-client/lib/types/responses/networkTokenResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/4aaa381dce2e29177837e683d2559bb4a7c2a9a2/packages/network-client/lib/types/responses/networkTokenResponse.ts#L1)
