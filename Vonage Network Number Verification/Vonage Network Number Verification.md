@@ -38,7 +38,7 @@ new NumberVerificationClient(auth, config?): NumberVerificationClient
 
 ###### Defined in
 
-[network-number-verification/lib/numberVerification.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8c20609da783ad6b54780486156ad87622478f52/packages/network-number-verification/lib/numberVerification.ts#L11)
+[network-number-verification/lib/numberVerification.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/fa0e8dbd26653742b07f6352593f7923bc586ad7/packages/network-number-verification/lib/numberVerification.ts#L11)
 
 #### Properties
 
@@ -1046,7 +1046,7 @@ verifyPhoneNumber(phoneNumber, accessToken?): Promise<boolean>
 
 ###### Defined in
 
-[network-number-verification/lib/numberVerification.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/8c20609da783ad6b54780486156ad87622478f52/packages/network-number-verification/lib/numberVerification.ts#L18)
+[network-number-verification/lib/numberVerification.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/fa0e8dbd26653742b07f6352593f7923bc586ad7/packages/network-number-verification/lib/numberVerification.ts#L18)
 
 ## Type Aliases
 
@@ -1068,7 +1068,7 @@ The phone number to verify.
 
 #### Defined in
 
-[network-number-verification/lib/types/requests/numberVerificationRequest.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8c20609da783ad6b54780486156ad87622478f52/packages/network-number-verification/lib/types/requests/numberVerificationRequest.ts#L1)
+[network-number-verification/lib/types/requests/numberVerificationRequest.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/fa0e8dbd26653742b07f6352593f7923bc586ad7/packages/network-number-verification/lib/types/requests/numberVerificationRequest.ts#L1)
 
 ***
 
@@ -1090,4 +1090,4 @@ The phone number that was verified.
 
 #### Defined in
 
-[network-number-verification/lib/types/responses/numberVerificationResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8c20609da783ad6b54780486156ad87622478f52/packages/network-number-verification/lib/types/responses/numberVerificationResponse.ts#L1)
+[network-number-verification/lib/types/responses/numberVerificationResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/fa0e8dbd26653742b07f6352593f7923bc586ad7/packages/network-number-verification/lib/types/responses/numberVerificationResponse.ts#L1)
