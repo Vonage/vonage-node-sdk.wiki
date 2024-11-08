@@ -99,7 +99,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[media/lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/media.ts#L33)
+[media/lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/media.ts#L33)
 
 ##### config
 
@@ -339,7 +339,7 @@ await mediaClient.deleteMediaItem('my-media-id');
 
 ###### Defined in
 
-[media/lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/media.ts#L172)
+[media/lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/media.ts#L172)
 
 ##### getConfig()
 
@@ -392,7 +392,7 @@ console.log(`  - Description: ${media.description}`);
 
 ###### Defined in
 
-[media/lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/media.ts#L120)
+[media/lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/media.ts#L120)
 
 ##### getMediaPage()
 
@@ -427,7 +427,7 @@ console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 
 ###### Defined in
 
-[media/lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/media.ts#L93)
+[media/lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/media.ts#L93)
 
 ##### listAllMediaItems()
 
@@ -471,7 +471,7 @@ for await (const media of mediaClient.listAllMediaItems({ public: true })) {
 
 ###### Defined in
 
-[media/lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/media.ts#L61)
+[media/lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/media.ts#L61)
 
 ##### parseResponse()
 
@@ -617,7 +617,7 @@ Sends a POST request with form data to the specified URL.
 
 The URL endpoint for the POST request.
 
-• **payload?**: `Record`\<`string`, `string`\>
+• **payload?**: `Record`\<`string`, `undefined` \| `string`\>
 
 Optional payload containing form data to send with the POST request.
 
@@ -887,7 +887,7 @@ await mediaClient.updateMediaItem(media);
 
 ###### Defined in
 
-[media/lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/media.ts#L144)
+[media/lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/media.ts#L144)
 
 ## Type Aliases
 
@@ -1032,7 +1032,7 @@ An optional title for the media file.
 
 #### Defined in
 
-[media/lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/types/mediaItem.ts#L4)
+[media/lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/types/mediaItem.ts#L4)
 
 ***
 
@@ -1091,7 +1091,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[media/lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+[media/lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 ***
 
@@ -1225,7 +1225,7 @@ pure response before the client will transform the keys into `camelCase`.
 
 #### Defined in
 
-[media/lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+[media/lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 ***
 
@@ -1281,4 +1281,4 @@ Retrieve results created on or after this timestamp.
 
 #### Defined in
 
-[media/lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/media/lib/types/mediaParameters.ts#L4)
+[media/lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/78b61993e8f350aefcc78ea333182ca8f9bea1c3/packages/media/lib/types/mediaParameters.ts#L4)
