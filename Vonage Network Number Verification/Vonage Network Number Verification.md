@@ -38,7 +38,7 @@ new NumberVerificationClient(auth, config?): NumberVerificationClient
 
 ###### Defined in
 
-[network-number-verification/lib/numberVerification.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/c2a1570fa8fe90a36fe8d03720da517c828e3120/packages/network-number-verification/lib/numberVerification.ts#L11)
+[network-number-verification/lib/numberVerification.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/network-number-verification/lib/numberVerification.ts#L11)
 
 #### Properties
 
@@ -240,6 +240,8 @@ server-client/dist/lib/client.d.ts:11
 
 ##### msisdn
 
+###### Get Signature
+
 ```ts
 get msisdn(): string
 ```
@@ -266,6 +268,8 @@ network-client/dist/networkClient.d.ts:40
 
 ##### purpose
 
+###### Get Signature
+
 ```ts
 get purpose(): Purpose
 ```
@@ -279,6 +283,14 @@ If the purpose is not set
 ###### Throws
 
 If the purpose is not valid
+
+###### Returns
+
+`Purpose`
+
+The purpose
+
+###### Set Signature
 
 ```ts
 set purpose(value): void
@@ -294,9 +306,7 @@ The purpose
 
 ###### Returns
 
-`Purpose`
-
-The purpose
+`void`
 
 ###### Inherited from
 
@@ -307,6 +317,8 @@ The purpose
 network-client/dist/networkClient.d.ts:48
 
 ##### scope
+
+###### Get Signature
 
 ```ts
 get scope(): Scope
@@ -321,6 +333,14 @@ If the scope is not set
 ###### Throws
 
 If the scope is not valid
+
+###### Returns
+
+[`Scope`](./Vonage%20Network%20Auth#scope)
+
+The scope
+
+###### Set Signature
 
 ```ts
 set scope(value): void
@@ -344,9 +364,7 @@ The scope
 
 ###### Returns
 
-[`Scope`](./Vonage%20Network%20Auth#scope)
-
-The scope
+`void`
 
 ###### Inherited from
 
@@ -1046,7 +1064,7 @@ verifyPhoneNumber(phoneNumber, accessToken?): Promise<boolean>
 
 ###### Defined in
 
-[network-number-verification/lib/numberVerification.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/c2a1570fa8fe90a36fe8d03720da517c828e3120/packages/network-number-verification/lib/numberVerification.ts#L18)
+[network-number-verification/lib/numberVerification.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/network-number-verification/lib/numberVerification.ts#L18)
 
 ## Type Aliases
 
@@ -1068,7 +1086,7 @@ The phone number to verify.
 
 #### Defined in
 
-[network-number-verification/lib/types/requests/numberVerificationRequest.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/c2a1570fa8fe90a36fe8d03720da517c828e3120/packages/network-number-verification/lib/types/requests/numberVerificationRequest.ts#L1)
+[network-number-verification/lib/types/requests/numberVerificationRequest.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/network-number-verification/lib/types/requests/numberVerificationRequest.ts#L1)
 
 ***
 
@@ -1090,4 +1108,4 @@ The phone number that was verified.
 
 #### Defined in
 
-[network-number-verification/lib/types/responses/numberVerificationResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/c2a1570fa8fe90a36fe8d03720da517c828e3120/packages/network-number-verification/lib/types/responses/numberVerificationResponse.ts#L1)
+[network-number-verification/lib/types/responses/numberVerificationResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/0be564e7cd254df64107d90a0e054d5df6c3b5ba/packages/network-number-verification/lib/types/responses/numberVerificationResponse.ts#L1)
