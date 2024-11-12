@@ -136,7 +136,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[network-sim-swap/lib/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/22a5935ec93491d901dce6d8e03fce7d50735499/packages/network-sim-swap/lib/simSwap.ts#L6)
+[network-sim-swap/lib/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/5ab39f8c625093e45c71cf96c82478e1e84fe428/packages/network-sim-swap/lib/simSwap.ts#L6)
 
 ##### config
 
@@ -562,7 +562,7 @@ checkSwapSim(params): Promise<boolean>
 
 ###### Defined in
 
-[network-sim-swap/lib/simSwap.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/22a5935ec93491d901dce6d8e03fce7d50735499/packages/network-sim-swap/lib/simSwap.ts#L8)
+[network-sim-swap/lib/simSwap.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/5ab39f8c625093e45c71cf96c82478e1e84fe428/packages/network-sim-swap/lib/simSwap.ts#L8)
 
 ##### exchangeCodeForToken()
 
@@ -1094,7 +1094,7 @@ The Phone number to check if the SIM was swapped
 
 #### Defined in
 
-[network-sim-swap/lib/types/parameters/simSwapParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/22a5935ec93491d901dce6d8e03fce7d50735499/packages/network-sim-swap/lib/types/parameters/simSwapParameters.ts#L1)
+[network-sim-swap/lib/types/parameters/simSwapParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/5ab39f8c625093e45c71cf96c82478e1e84fe428/packages/network-sim-swap/lib/types/parameters/simSwapParameters.ts#L1)
 
 ***
 
@@ -1116,4 +1116,4 @@ Weahter the SIM was swapped or not
 
 #### Defined in
 
-[network-sim-swap/lib/types/responses/simSwapResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/22a5935ec93491d901dce6d8e03fce7d50735499/packages/network-sim-swap/lib/types/responses/simSwapResponse.ts#L1)
+[network-sim-swap/lib/types/responses/simSwapResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/5ab39f8c625093e45c71cf96c82478e1e84fe428/packages/network-sim-swap/lib/types/responses/simSwapResponse.ts#L1)
