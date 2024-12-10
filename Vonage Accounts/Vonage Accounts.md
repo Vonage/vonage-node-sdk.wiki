@@ -117,7 +117,7 @@ protected authType: AuthenticationType = AuthenticationType.QUERY_KEY_SECRET;
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/accounts.ts#L44)
+[accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/accounts.ts#L44)
 
 ##### config
 
@@ -370,7 +370,7 @@ console.log(`Auto-reload is ${balance.autoReload ? 'enabled' : 'disabled'}`);
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/accounts.ts#L58)
+[accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/accounts.ts#L58)
 
 ##### getConfig()
 
@@ -840,7 +840,7 @@ if (response['error-code'] === '200') {
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/accounts.ts#L83)
+[accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/accounts.ts#L83)
 
 ##### updateAccountCallbacks()
 
@@ -887,7 +887,7 @@ for (const [key, value] of Object.entries(response)) {
 
 ###### Defined in
 
-[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/accounts.ts#L112)
+[accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/accounts.ts#L112)
 
 ***
 
@@ -986,7 +986,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/secrets.ts#L26)
+[accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/secrets.ts#L26)
 
 ##### config
 
@@ -1256,7 +1256,7 @@ console.log(`Created secret with ID ${id}`);
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/secrets.ts#L49)
+[accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/secrets.ts#L49)
 
 ##### deleteSecret()
 
@@ -1294,7 +1294,7 @@ await secretClient.deleteSecret('my-api-key', 'my-secret-id');
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/secrets.ts#L70)
+[accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/secrets.ts#L70)
 
 ##### getConfig()
 
@@ -1351,7 +1351,7 @@ console.log(`Secret with ID ${id} has been retrieved`);
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/secrets.ts#L88)
+[accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/secrets.ts#L88)
 
 ##### listSecrets()
 
@@ -1387,7 +1387,7 @@ for (const secret of response._embedded.secrets) {
 
 ###### Defined in
 
-[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/secrets.ts#L112)
+[accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/secrets.ts#L112)
 
 ##### parseResponse()
 
@@ -1839,7 +1839,7 @@ Send an empty string to unset this value.
 
 #### Defined in
 
-[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/types/AccountCallbacks.ts#L4)
+[accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/types/AccountCallbacks.ts#L4)
 
 ***
 
@@ -1899,7 +1899,7 @@ Settings were updated if supplied; the details of the current settings are inclu
 
 #### Defined in
 
-[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
+[accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
 
 ***
 
@@ -1941,7 +1941,7 @@ for a single API secret.
 
 #### Defined in
 
-[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
+[accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
 
 ***
 
@@ -1973,7 +1973,7 @@ The current balance value.
 
 #### Defined in
 
-[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
+[accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
 
 ***
 
@@ -2017,7 +2017,7 @@ parameters to these API endpoints.
 
 #### Defined in
 
-[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
+[accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
 
 ***
 
@@ -2058,4 +2058,4 @@ may occur.
 
 #### Defined in
 
-[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)
+[accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)

@@ -21,11 +21,11 @@ requirements and is supported by the API endpoint you're interacting with.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `md5hash` | `"MD5HASH"` | Represents the MD5 hash algorithm | [packages/auth/lib/enums/AlgroithmTypes.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/enums/AlgroithmTypes.ts#L10) |
-| `md5hmac` | `"MD5HMAC"` | Represents the HMAC-MD5 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/enums/AlgroithmTypes.ts#L13) |
-| `sha1hmac` | `"SHA1HMAC"` | Represents the HMAC-SHA1 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/enums/AlgroithmTypes.ts#L16) |
-| `sha256hmac` | `"SHA256HMAC"` | Represents the HMAC-SHA256 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/enums/AlgroithmTypes.ts#L19) |
-| `sha512hmac` | `"SHA512HMAC"` | Represents the HMAC-SHA512 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/enums/AlgroithmTypes.ts#L22) |
+| `md5hash` | `"MD5HASH"` | Represents the MD5 hash algorithm | [packages/auth/lib/enums/AlgroithmTypes.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/enums/AlgroithmTypes.ts#L10) |
+| `md5hmac` | `"MD5HMAC"` | Represents the HMAC-MD5 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/enums/AlgroithmTypes.ts#L13) |
+| `sha1hmac` | `"SHA1HMAC"` | Represents the HMAC-SHA1 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/enums/AlgroithmTypes.ts#L16) |
+| `sha256hmac` | `"SHA256HMAC"` | Represents the HMAC-SHA256 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/enums/AlgroithmTypes.ts#L19) |
+| `sha512hmac` | `"SHA512HMAC"` | Represents the HMAC-SHA512 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/enums/AlgroithmTypes.ts#L22) |
 
 ## Classes
 
@@ -77,7 +77,7 @@ new Auth(opts?): Auth
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L79)
+[packages/auth/lib/auth.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L79)
 
 #### Properties
 
@@ -97,7 +97,7 @@ Developer Dashboard.
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L49)
+[packages/auth/lib/auth.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L49)
 
 ##### apiSecret
 
@@ -115,7 +115,7 @@ Developer Dashboard.
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L54)
+[packages/auth/lib/auth.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L54)
 
 ##### applicationId?
 
@@ -133,7 +133,7 @@ authentication. This value can be found in your Vonage Developer Dashboard.
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L66)
+[packages/auth/lib/auth.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L66)
 
 ##### jwtOptions
 
@@ -150,7 +150,7 @@ and subject (user ID).
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:77](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L77)
+[packages/auth/lib/auth.ts:77](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L77)
 
 ##### privateKey?
 
@@ -170,7 +170,7 @@ authentication.
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L60)
+[packages/auth/lib/auth.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L60)
 
 ##### signature?
 
@@ -188,7 +188,7 @@ authentication.
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L72)
+[packages/auth/lib/auth.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L72)
 
 #### Methods
 
@@ -237,7 +237,7 @@ const basicAuthHeader = await auth.createBasicHeader();
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:174](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L174)
+[packages/auth/lib/auth.ts:174](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L174)
 
 ##### createBearerHeader()
 
@@ -268,7 +268,7 @@ const bearerAuthHeader = await auth.createBearerHeader();
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:209](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L209)
+[packages/auth/lib/auth.ts:209](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L209)
 
 ##### createSignatureHash()
 
@@ -345,7 +345,7 @@ const signatureHash = await auth.createSignatureHash({
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:248](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L248)
+[packages/auth/lib/auth.ts:248](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L248)
 
 ##### getQueryParams()
 
@@ -416,7 +416,7 @@ const queryParams = await auth.getQueryParams({
 
 ###### Defined in
 
-[packages/auth/lib/auth.ts:130](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/auth.ts#L130)
+[packages/auth/lib/auth.ts:130](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/auth.ts#L130)
 
 ***
 
@@ -450,7 +450,7 @@ new InvalidApiKeyError(): InvalidApiKeyError
 
 ###### Defined in
 
-[packages/auth/lib/errors/InvalidApiKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/errors/InvalidApiKeyError.ts#L11)
+[packages/auth/lib/errors/InvalidApiKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/errors/InvalidApiKeyError.ts#L11)
 
 #### Properties
 
@@ -622,7 +622,7 @@ new InvalidApiSecretError(): InvalidApiSecretError
 
 ###### Defined in
 
-[packages/auth/lib/errors/InvalidApiSecretError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/errors/InvalidApiSecretError.ts#L11)
+[packages/auth/lib/errors/InvalidApiSecretError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/errors/InvalidApiSecretError.ts#L11)
 
 #### Properties
 
@@ -794,7 +794,7 @@ new InvalidSignatureAlgorithmError(): InvalidSignatureAlgorithmError
 
 ###### Defined in
 
-[packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts#L11)
+[packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts#L11)
 
 #### Properties
 
@@ -966,7 +966,7 @@ new MissingApiKeyError(): MissingApiKeyError
 
 ###### Defined in
 
-[packages/auth/lib/errors/MissingApiKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/errors/MissingApiKeyError.ts#L11)
+[packages/auth/lib/errors/MissingApiKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/errors/MissingApiKeyError.ts#L11)
 
 #### Properties
 
@@ -1138,7 +1138,7 @@ new MissingApiSecretError(): MissingApiSecretError
 
 ###### Defined in
 
-[packages/auth/lib/errors/MissingApiSecretError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/errors/MissingApiSecretError.ts#L11)
+[packages/auth/lib/errors/MissingApiSecretError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/errors/MissingApiSecretError.ts#L11)
 
 #### Properties
 
@@ -1312,7 +1312,7 @@ new MissingSignatureError(): MissingSignatureError
 
 ###### Defined in
 
-[packages/auth/lib/errors/MissingSignatureError.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/errors/MissingSignatureError.ts#L13)
+[packages/auth/lib/errors/MissingSignatureError.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/errors/MissingSignatureError.ts#L13)
 
 #### Properties
 
@@ -1481,7 +1481,7 @@ Developer Dashboard.
 
 ###### Defined in
 
-[packages/auth/lib/types/AuthParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthParams.ts#L13)
+[packages/auth/lib/types/AuthParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthParams.ts#L13)
 
 ##### apiSecret?
 
@@ -1499,7 +1499,7 @@ Developer Dashboard.
 
 ###### Defined in
 
-[packages/auth/lib/types/AuthParams.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthParams.ts#L20)
+[packages/auth/lib/types/AuthParams.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthParams.ts#L20)
 
 ##### applicationId?
 
@@ -1517,7 +1517,7 @@ authentication. This value can be found in your Vonage Developer Dashboard.
 
 ###### Defined in
 
-[packages/auth/lib/types/AuthParams.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthParams.ts#L36)
+[packages/auth/lib/types/AuthParams.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthParams.ts#L36)
 
 ##### jwtOptions?
 
@@ -1534,7 +1534,7 @@ and subject (user ID).
 
 ###### Defined in
 
-[packages/auth/lib/types/AuthParams.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthParams.ts#L49)
+[packages/auth/lib/types/AuthParams.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthParams.ts#L49)
 
 ##### privateKey?
 
@@ -1554,7 +1554,7 @@ authentication.
 
 ###### Defined in
 
-[packages/auth/lib/types/AuthParams.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthParams.ts#L29)
+[packages/auth/lib/types/AuthParams.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthParams.ts#L29)
 
 ##### signature?
 
@@ -1572,7 +1572,7 @@ authentication.
 
 ###### Defined in
 
-[packages/auth/lib/types/AuthParams.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthParams.ts#L43)
+[packages/auth/lib/types/AuthParams.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthParams.ts#L43)
 
 #### Methods
 
@@ -1593,7 +1593,7 @@ Asynchronously generates a basic authentication header.
 
 ###### Defined in
 
-[packages/auth/lib/interfaces/AuthInterface.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/interfaces/AuthInterface.ts#L41)
+[packages/auth/lib/interfaces/AuthInterface.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/interfaces/AuthInterface.ts#L41)
 
 ##### createBearerHeader()
 
@@ -1612,7 +1612,7 @@ Asynchronously generates a bearer authentication header.
 
 ###### Defined in
 
-[packages/auth/lib/interfaces/AuthInterface.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/interfaces/AuthInterface.ts#L49)
+[packages/auth/lib/interfaces/AuthInterface.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/interfaces/AuthInterface.ts#L49)
 
 ##### createSignatureHash()
 
@@ -1647,7 +1647,7 @@ Parameters to merge with the generated
 
 ###### Defined in
 
-[packages/auth/lib/interfaces/AuthInterface.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/interfaces/AuthInterface.ts#L33)
+[packages/auth/lib/interfaces/AuthInterface.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/interfaces/AuthInterface.ts#L33)
 
 ##### getQueryParams()
 
@@ -1682,7 +1682,7 @@ Additional parameters to merge with the
 
 ###### Defined in
 
-[packages/auth/lib/interfaces/AuthInterface.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/interfaces/AuthInterface.ts#L21)
+[packages/auth/lib/interfaces/AuthInterface.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/interfaces/AuthInterface.ts#L21)
 
 ## Type Aliases
 
@@ -1759,7 +1759,7 @@ authentication.
 
 #### Defined in
 
-[packages/auth/lib/types/AuthParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthParams.ts#L7)
+[packages/auth/lib/types/AuthParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthParams.ts#L7)
 
 ***
 
@@ -1800,7 +1800,7 @@ This method of authentication, using API credentials in query
 
 #### Defined in
 
-[packages/auth/lib/types/AuthQueryParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthQueryParams.ts#L9)
+[packages/auth/lib/types/AuthQueryParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthQueryParams.ts#L9)
 
 ***
 
@@ -1852,7 +1852,7 @@ attacks by making each signature unique to a specific time window.
 
 #### Defined in
 
-[packages/auth/lib/types/AuthSignedParams.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/AuthSignedParams.ts#L12)
+[packages/auth/lib/types/AuthSignedParams.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/AuthSignedParams.ts#L12)
 
 ***
 
@@ -1886,4 +1886,4 @@ authenticity of the message. It should be kept private and secure.
 
 #### Defined in
 
-[packages/auth/lib/types/SignedHashParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/auth/lib/types/SignedHashParams.ts#L7)
+[packages/auth/lib/types/SignedHashParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/auth/lib/types/SignedHashParams.ts#L7)
