@@ -16,9 +16,9 @@ Enumeration of features for a virtual number.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `MMS` | `"MMS"` | Supports Multimedia Messaging Service (MMS). | [numbers/lib/enums/Feature.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/Feature.ts#L8) |
-| `SMS` | `"SMS"` | Supports Short Message Service (SMS). | [numbers/lib/enums/Feature.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/Feature.ts#L13) |
-| `VOICE` | `"VOICE"` | Supports Voice calling. | [numbers/lib/enums/Feature.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/Feature.ts#L18) |
+| `MMS` | `"MMS"` | Supports Multimedia Messaging Service (MMS). | [numbers/lib/enums/Feature.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/Feature.ts#L8) |
+| `SMS` | `"SMS"` | Supports Short Message Service (SMS). | [numbers/lib/enums/Feature.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/Feature.ts#L13) |
+| `VOICE` | `"VOICE"` | Supports Voice calling. | [numbers/lib/enums/Feature.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/Feature.ts#L18) |
 
 ***
 
@@ -30,9 +30,9 @@ Enumeration of line types for virtual numbers.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `LANDLINE` | `"landline"` | Landline type. | [numbers/lib/enums/LineType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/LineType.ts#L8) |
-| `LANDLINE_TOLL_FREE` | `"landline-toll-free"` | Landline toll-free type. | [numbers/lib/enums/LineType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/LineType.ts#L18) |
-| `MOBILE_LVN` | `"mobile-lvn"` | Mobile LVN (Local Virtual Number) type. | [numbers/lib/enums/LineType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/LineType.ts#L13) |
+| `LANDLINE` | `"landline"` | Landline type. | [numbers/lib/enums/LineType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/LineType.ts#L8) |
+| `LANDLINE_TOLL_FREE` | `"landline-toll-free"` | Landline toll-free type. | [numbers/lib/enums/LineType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/LineType.ts#L18) |
+| `MOBILE_LVN` | `"mobile-lvn"` | Mobile LVN (Local Virtual Number) type. | [numbers/lib/enums/LineType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/LineType.ts#L13) |
 
 ***
 
@@ -44,7 +44,7 @@ Enumeration of messages callback types.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `App` | `"app"` | Callback type for an application. | [numbers/lib/enums/MessagesCallbackTypeEnum.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/MessagesCallbackTypeEnum.ts#L8) |
+| `App` | `"app"` | Callback type for an application. | [numbers/lib/enums/MessagesCallbackTypeEnum.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/MessagesCallbackTypeEnum.ts#L8) |
 
 ***
 
@@ -56,9 +56,9 @@ Enumeration of search patterns.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `CONTAINS` | `1` | Indicates a search for values that contain the given pattern. | [numbers/lib/enums/SearchPattern.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/SearchPattern.ts#L13) |
-| `ENDS_WITH` | `2` | Indicates a search for values that end with the given pattern. | [numbers/lib/enums/SearchPattern.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/SearchPattern.ts#L18) |
-| `START_WITH` | `0` | Indicates a search for values that start with the given pattern. | [numbers/lib/enums/SearchPattern.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/SearchPattern.ts#L8) |
+| `CONTAINS` | `1` | Indicates a search for values that contain the given pattern. | [numbers/lib/enums/SearchPattern.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/SearchPattern.ts#L13) |
+| `ENDS_WITH` | `2` | Indicates a search for values that end with the given pattern. | [numbers/lib/enums/SearchPattern.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/SearchPattern.ts#L18) |
+| `START_WITH` | `0` | Indicates a search for values that start with the given pattern. | [numbers/lib/enums/SearchPattern.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/SearchPattern.ts#L8) |
 
 ***
 
@@ -70,9 +70,9 @@ Enumeration of voice callback types.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `App` | `"app"` | Callback type for an application. | [numbers/lib/enums/VoiceCallbackTypeEnum.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L18) |
-| `Sip` | `"sip"` | Callback type for SIP. | [numbers/lib/enums/VoiceCallbackTypeEnum.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L8) |
-| `Tel` | `"tel"` | Callback type for telephone (tel). | [numbers/lib/enums/VoiceCallbackTypeEnum.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L13) |
+| `App` | `"app"` | Callback type for an application. | [numbers/lib/enums/VoiceCallbackTypeEnum.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L18) |
+| `Sip` | `"sip"` | Callback type for SIP. | [numbers/lib/enums/VoiceCallbackTypeEnum.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L8) |
+| `Tel` | `"tel"` | Callback type for telephone (tel). | [numbers/lib/enums/VoiceCallbackTypeEnum.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/enums/VoiceCallbackTypeEnum.ts#L13) |
 
 ## Classes
 
@@ -167,10 +167,12 @@ server-client/dist/lib/client.d.ts:24
 ##### authType
 
 ```ts
-protected authType: AuthenticationType = AuthenticationType.QUERY_KEY_SECRET;
+protected authType: AuthenticationType = AuthenticationType.BASIC;
 ```
 
-The type of authentication used for the client's requests.
+###### See
+
+[Client.authType](./Vonage%20Messages#authtype)
 
 ###### Overrides
 
@@ -178,7 +180,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[numbers/lib/numbers.ts:124](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/numbers.ts#L124)
+[numbers/lib/numbers.ts:127](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/numbers.ts#L127)
 
 ##### config
 
@@ -443,7 +445,7 @@ if (resp.errorCode) {
 
 ###### Defined in
 
-[numbers/lib/numbers.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/numbers.ts#L148)
+[numbers/lib/numbers.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/numbers.ts#L152)
 
 ##### cancelNumber()
 
@@ -486,7 +488,7 @@ if (resp.errorCode) {
 
 ###### Defined in
 
-[numbers/lib/numbers.ts:184](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/numbers.ts#L184)
+[numbers/lib/numbers.ts:188](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/numbers.ts#L188)
 
 ##### getAvailableNumbers()
 
@@ -532,7 +534,7 @@ for (const number of resp.numbers) {
 
 ###### Defined in
 
-[numbers/lib/numbers.ts:222](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/numbers.ts#L222)
+[numbers/lib/numbers.ts:226](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/numbers.ts#L226)
 
 ##### getConfig()
 
@@ -588,7 +590,7 @@ for (const number of resp.numbers) {
 
 ###### Defined in
 
-[numbers/lib/numbers.ts:264](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/numbers.ts#L264)
+[numbers/lib/numbers.ts:268](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/numbers.ts#L268)
 
 ##### parseResponse()
 
@@ -1040,7 +1042,7 @@ if (resp.errorCode) {
 
 ###### Defined in
 
-[numbers/lib/numbers.ts:300](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/numbers.ts#L300)
+[numbers/lib/numbers.ts:304](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/numbers.ts#L304)
 
 ## Type Aliases
 
@@ -1303,7 +1305,7 @@ ISO 3166-1 alpha-2 country codes.
 
 #### Defined in
 
-[numbers/lib/types/Country.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/Country.ts#L4)
+[numbers/lib/types/Country.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/Country.ts#L4)
 
 ***
 
@@ -1335,7 +1337,7 @@ An array of available numbers and their details.
 
 #### Defined in
 
-[numbers/lib/types/NumbersAvailableList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersAvailableList.ts#L6)
+[numbers/lib/types/NumbersAvailableList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersAvailableList.ts#L6)
 
 ***
 
@@ -1396,7 +1398,7 @@ Example: "mobile-lvn" or "landline".
 
 #### Defined in
 
-[numbers/lib/types/NumbersAvailableNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersAvailableNumber.ts#L7)
+[numbers/lib/types/NumbersAvailableNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersAvailableNumber.ts#L7)
 
 ***
 
@@ -1424,7 +1426,7 @@ This is no longer in use
 
 #### Defined in
 
-[numbers/lib/types/NumbersClassParameters.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersClassParameters.ts#L9)
+[numbers/lib/types/NumbersClassParameters.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersClassParameters.ts#L9)
 
 ***
 
@@ -1476,7 +1478,7 @@ Example: "Invalid request."
 
 #### Defined in
 
-[numbers/lib/types/NumbersEmptyResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersEmptyResponse.ts#L4)
+[numbers/lib/types/NumbersEmptyResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersEmptyResponse.ts#L4)
 
 ***
 
@@ -1551,7 +1553,7 @@ The maximum number of results to return.
 
 #### Defined in
 
-[numbers/lib/types/NumbersOwnedFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersOwnedFilter.ts#L7)
+[numbers/lib/types/NumbersOwnedFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersOwnedFilter.ts#L7)
 
 ***
 
@@ -1583,7 +1585,7 @@ An array of owned numbers and their details.
 
 #### Defined in
 
-[numbers/lib/types/NumbersOwnedList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersOwnedList.ts#L6)
+[numbers/lib/types/NumbersOwnedList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersOwnedList.ts#L6)
 
 ***
 
@@ -1680,7 +1682,7 @@ Example: "aaaaaaaa-bbbb-cccc-dddd-0123456789ab".
 
 #### Defined in
 
-[numbers/lib/types/NumbersOwnedNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersOwnedNumber.ts#L7)
+[numbers/lib/types/NumbersOwnedNumber.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersOwnedNumber.ts#L7)
 
 ***
 
@@ -1722,7 +1724,7 @@ An optional target API key.
 
 #### Defined in
 
-[numbers/lib/types/NumbersParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersParams.ts#L6)
+[numbers/lib/types/NumbersParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersParams.ts#L6)
 
 ***
 
@@ -1797,7 +1799,7 @@ The maximum number of results to return.
 
 #### Defined in
 
-[numbers/lib/types/NumbersQueryOwnedFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersQueryOwnedFilter.ts#L6)
+[numbers/lib/types/NumbersQueryOwnedFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersQueryOwnedFilter.ts#L6)
 
 ***
 
@@ -1839,7 +1841,7 @@ An optional target API key.
 
 #### Defined in
 
-[numbers/lib/types/NumbersQueryParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersQueryParams.ts#L6)
+[numbers/lib/types/NumbersQueryParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersQueryParams.ts#L6)
 
 ***
 
@@ -1897,7 +1899,7 @@ The maximum number of results to return.
 
 #### Defined in
 
-[numbers/lib/types/NumbersQuerySearchFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersQuerySearchFilter.ts#L6)
+[numbers/lib/types/NumbersQuerySearchFilter.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersQuerySearchFilter.ts#L6)
 
 ***
 
@@ -2000,7 +2002,7 @@ The voice status callback URL.
 
 #### Defined in
 
-[numbers/lib/types/NumbersQueryUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersQueryUpdateParams.ts#L7)
+[numbers/lib/types/NumbersQueryUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersQueryUpdateParams.ts#L7)
 
 ***
 
@@ -2020,7 +2022,7 @@ The type of the response data.
 
 #### Defined in
 
-[numbers/lib/types/NumbersResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersResponse.ts#L7)
+[numbers/lib/types/NumbersResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersResponse.ts#L7)
 
 ***
 
@@ -2094,7 +2096,7 @@ The type of the phone number.
 
 #### Defined in
 
-[numbers/lib/types/NumbersSearchFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersSearchFilter.ts#L7)
+[numbers/lib/types/NumbersSearchFilter.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersSearchFilter.ts#L7)
 
 ***
 
@@ -2134,7 +2136,7 @@ Filter numbers that start with a specific string.
 
 #### Defined in
 
-[numbers/lib/types/NumbersSearchSimple.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersSearchSimple.ts#L4)
+[numbers/lib/types/NumbersSearchSimple.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersSearchSimple.ts#L4)
 
 ***
 
@@ -2252,4 +2254,4 @@ The URL of the voice status callback.
 
 #### Defined in
 
-[numbers/lib/types/NumbersUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/54f846a8898ca0096556c5b91176fa2c32094d9b/packages/numbers/lib/types/NumbersUpdateParams.ts#L7)
+[numbers/lib/types/NumbersUpdateParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/837dda8096484c1f457b17593d4c76ea03509992/packages/numbers/lib/types/NumbersUpdateParams.ts#L7)
