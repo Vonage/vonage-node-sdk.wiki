@@ -1,4 +1,4 @@
-[**Documentation**](index.md) • **Docs**
+[**Documentation**](index.md)
 
 ***
 
@@ -7,10 +7,11 @@
 ## Packages
 
 - [Vonage Accounts](Vonage%20Accounts/index.md)
-- [Vonage JWT](Vonage%20JWT/index.md)
 - [Vonage Audit](Vonage%20Audit/index.md)
 - [Vonage Auth](Vonage%20Auth/index.md)
 - [Vonage Conversations](Vonage%20Conversations/index.md)
+- [Vonage JWT](Vonage%20JWT/index.md)
+- [Vonage JWT](Vonage%20JWT/index.md)
 - [Vonage JWT](Vonage%20JWT/index.md)
 - [Vonage Media](Vonage%20Media/index.md)
 - [Vonage Meetings](Vonage%20Meetings/index.md)
@@ -19,7 +20,6 @@
 - [Vonage Network Number Verification](Vonage%20Network%20Number%20Verification/index.md)
 - [Vonage Network SIM Swap](Vonage%20Network%20SIM%20Swap/index.md)
 - [Vonage Number Insights V2](Vonage%20Number%20Insights%20V2/index.md)
-- [Vonage JWT](Vonage%20JWT/index.md)
 - [Vonage Numbers](Vonage%20Numbers/index.md)
 - [Vonage Pricing](Vonage%20Pricing/index.md)
 - [Vonage Redact](Vonage%20Redact/index.md)

@@ -1,4 +1,4 @@
-[**Vonage Conversations**](index.md) • **Docs**
+[**Vonage Conversations**](index.md)
 
 ***
 
@@ -16,11 +16,11 @@ Enum representing the type of communication channel.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `APP` | `"app"` | Represents an app channel. | [conversations/lib/enums/channelType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/channelType.ts#L18) |
-| `PHONE` | `"phone"` | Represents a phone channel. | [conversations/lib/enums/channelType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/channelType.ts#L8) |
-| `SIP` | `"sip"` | Represents a SIP channel. | [conversations/lib/enums/channelType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/channelType.ts#L13) |
-| `VBC` | `"vbc"` | Represents a VBC (Voice Business Cloud) channel. | [conversations/lib/enums/channelType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/channelType.ts#L28) |
-| `WEBSOCKET` | `"websocket"` | Represents a WebSocket channel. | [conversations/lib/enums/channelType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/channelType.ts#L23) |
+| `APP` | `"app"` | Represents an app channel. | [conversations/lib/enums/channelType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/channelType.ts#L18) |
+| `PHONE` | `"phone"` | Represents a phone channel. | [conversations/lib/enums/channelType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/channelType.ts#L8) |
+| `SIP` | `"sip"` | Represents a SIP channel. | [conversations/lib/enums/channelType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/channelType.ts#L13) |
+| `VBC` | `"vbc"` | Represents a VBC (Voice Business Cloud) channel. | [conversations/lib/enums/channelType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/channelType.ts#L28) |
+| `WEBSOCKET` | `"websocket"` | Represents a WebSocket channel. | [conversations/lib/enums/channelType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/channelType.ts#L23) |
 
 ***
 
@@ -32,9 +32,9 @@ Conversation state
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `ACTIVE` | `"ACTIVE"` | Conversation is still active | [conversations/lib/enums/conversationState.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/conversationState.ts#L8) |
-| `DELETED` | `"DELETED"` | Conversation is deleted | [conversations/lib/enums/conversationState.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/conversationState.ts#L18) |
-| `INACTIVE` | `"INACTIVE"` | Conversation is inactive | [conversations/lib/enums/conversationState.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/conversationState.ts#L13) |
+| `ACTIVE` | `"ACTIVE"` | Conversation is still active | [conversations/lib/enums/conversationState.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/conversationState.ts#L8) |
+| `DELETED` | `"DELETED"` | Conversation is deleted | [conversations/lib/enums/conversationState.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/conversationState.ts#L18) |
+| `INACTIVE` | `"INACTIVE"` | Conversation is inactive | [conversations/lib/enums/conversationState.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/conversationState.ts#L13) |
 
 ***
 
@@ -44,16 +44,16 @@ Conversation state
 
 | Enumeration Member | Value | Defined in |
 | ------ | ------ | ------ |
-| `AUDIO` | `"audio"` | [conversations/lib/enums/eventMessageType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L4) |
-| `CUSTOM` | `"custom"` | [conversations/lib/enums/eventMessageType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L8) |
-| `FILE` | `"file"` | [conversations/lib/enums/eventMessageType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L6) |
-| `IMAGE` | `"image"` | [conversations/lib/enums/eventMessageType.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L3) |
-| `LOCATION` | `"location"` | [conversations/lib/enums/eventMessageType.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L10) |
-| `RANDOM` | `"random"` | [conversations/lib/enums/eventMessageType.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L11) |
-| `TEMPLATE` | `"template"` | [conversations/lib/enums/eventMessageType.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L7) |
-| `TEXT` | `"text"` | [conversations/lib/enums/eventMessageType.ts:2](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L2) |
-| `VCARD` | `"vcard"` | [conversations/lib/enums/eventMessageType.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L9) |
-| `VIDEO` | `"video"` | [conversations/lib/enums/eventMessageType.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventMessageType.ts#L5) |
+| `AUDIO` | `"audio"` | [conversations/lib/enums/eventMessageType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L4) |
+| `CUSTOM` | `"custom"` | [conversations/lib/enums/eventMessageType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L8) |
+| `FILE` | `"file"` | [conversations/lib/enums/eventMessageType.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L6) |
+| `IMAGE` | `"image"` | [conversations/lib/enums/eventMessageType.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L3) |
+| `LOCATION` | `"location"` | [conversations/lib/enums/eventMessageType.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L10) |
+| `RANDOM` | `"random"` | [conversations/lib/enums/eventMessageType.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L11) |
+| `TEMPLATE` | `"template"` | [conversations/lib/enums/eventMessageType.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L7) |
+| `TEXT` | `"text"` | [conversations/lib/enums/eventMessageType.ts:2](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L2) |
+| `VCARD` | `"vcard"` | [conversations/lib/enums/eventMessageType.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L9) |
+| `VIDEO` | `"video"` | [conversations/lib/enums/eventMessageType.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventMessageType.ts#L5) |
 
 ***
 
@@ -65,27 +65,27 @@ Enum representing various types of events and their descriptions.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `AUDIO_DTMF` | `"audio:dtmf"` | Audio: Play DTMF audio | [conversations/lib/enums/eventsTypes.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L28) |
-| `AUDIO_EAR_MUFF_OFF` | `"audio:earmuff:off"` | Audio: Earmuff audio | [conversations/lib/enums/eventsTypes.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L58) |
-| `AUDIO_EAR_MUFF_ON` | `"audio:earmuff:on"` | Audio: Earmuff audio | [conversations/lib/enums/eventsTypes.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L53) |
-| `AUDIO_MUTE_OFF` | `"audio:mute:off"` | Audio: Unmute audio | [conversations/lib/enums/eventsTypes.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L48) |
-| `AUDIO_MUTE_ON` | `"audio:mute:on"` | Audio: Mute audio | [conversations/lib/enums/eventsTypes.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L43) |
-| `AUDIO_PLAY` | `"audio:play"` | Audio: Play audio | [conversations/lib/enums/eventsTypes.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L8) |
-| `AUDIO_PLAY_STOP` | `"audio:play:stop"` | Audio: Stop currently playing audio | [conversations/lib/enums/eventsTypes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L13) |
-| `AUDIO_RECORD` | `"audio:record"` | Audio: Record the audio in the conversation | [conversations/lib/enums/eventsTypes.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L33) |
-| `AUDIO_RECORD_STOP` | `"audio:record:stop"` | Audio: Stop current recording of audio | [conversations/lib/enums/eventsTypes.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L38) |
-| `AUDIO_SAY` | `"audio:say"` | Audio: Use TTS to speak the given text | [conversations/lib/enums/eventsTypes.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L18) |
-| `AUDIO_SAY_STOP` | `"audio:say:stop"` | Audio: Stop currently playing TTS | [conversations/lib/enums/eventsTypes.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L23) |
-| `AUDIO_SPEAKING_OFF` | `"audio:speaking:off"` | Audio: Speaking on | [conversations/lib/enums/eventsTypes.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L68) |
-| `AUDIO_SPEAKING_ON` | `"audio:speaking:on"` | Audio: Speaking on | [conversations/lib/enums/eventsTypes.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L63) |
-| `CUSTOM` | `"custom"` | Custom: Custom event | [conversations/lib/enums/eventsTypes.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L73) |
-| `EPHEMERAL` | `"ephemeral"` | Ephemeral: Ephemeral | [conversations/lib/enums/eventsTypes.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L78) |
-| `MESSAGE` | `"message"` | Message: Message (Text, Image, Audio, Video, File, Template, Custom, VCard, Location, Random) | [conversations/lib/enums/eventsTypes.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L83) |
-| `MESSAGE_DELIVERED` | `"message:delivered"` | Message: Message delivered | [conversations/lib/enums/eventsTypes.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L108) |
-| `MESSAGE_REJECTED` | `"message:rejected"` | Message: Message rejected | [conversations/lib/enums/eventsTypes.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L93) |
-| `MESSAGE_SEEN` | `"message:seen"` | Message: Message seen | [conversations/lib/enums/eventsTypes.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L103) |
-| `MESSAGE_SUBMITTED` | `"message:submitted"` | Message: Message submitted | [conversations/lib/enums/eventsTypes.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L88) |
-| `MESSAGE_UNDELIVERABLE` | `"message:undeliverable"` | Message: Message undeliverable | [conversations/lib/enums/eventsTypes.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/eventsTypes.ts#L98) |
+| `AUDIO_DTMF` | `"audio:dtmf"` | Audio: Play DTMF audio | [conversations/lib/enums/eventsTypes.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L28) |
+| `AUDIO_EAR_MUFF_OFF` | `"audio:earmuff:off"` | Audio: Earmuff audio | [conversations/lib/enums/eventsTypes.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L58) |
+| `AUDIO_EAR_MUFF_ON` | `"audio:earmuff:on"` | Audio: Earmuff audio | [conversations/lib/enums/eventsTypes.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L53) |
+| `AUDIO_MUTE_OFF` | `"audio:mute:off"` | Audio: Unmute audio | [conversations/lib/enums/eventsTypes.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L48) |
+| `AUDIO_MUTE_ON` | `"audio:mute:on"` | Audio: Mute audio | [conversations/lib/enums/eventsTypes.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L43) |
+| `AUDIO_PLAY` | `"audio:play"` | Audio: Play audio | [conversations/lib/enums/eventsTypes.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L8) |
+| `AUDIO_PLAY_STOP` | `"audio:play:stop"` | Audio: Stop currently playing audio | [conversations/lib/enums/eventsTypes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L13) |
+| `AUDIO_RECORD` | `"audio:record"` | Audio: Record the audio in the conversation | [conversations/lib/enums/eventsTypes.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L33) |
+| `AUDIO_RECORD_STOP` | `"audio:record:stop"` | Audio: Stop current recording of audio | [conversations/lib/enums/eventsTypes.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L38) |
+| `AUDIO_SAY` | `"audio:say"` | Audio: Use TTS to speak the given text | [conversations/lib/enums/eventsTypes.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L18) |
+| `AUDIO_SAY_STOP` | `"audio:say:stop"` | Audio: Stop currently playing TTS | [conversations/lib/enums/eventsTypes.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L23) |
+| `AUDIO_SPEAKING_OFF` | `"audio:speaking:off"` | Audio: Speaking on | [conversations/lib/enums/eventsTypes.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L68) |
+| `AUDIO_SPEAKING_ON` | `"audio:speaking:on"` | Audio: Speaking on | [conversations/lib/enums/eventsTypes.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L63) |
+| `CUSTOM` | `"custom"` | Custom: Custom event | [conversations/lib/enums/eventsTypes.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L73) |
+| `EPHEMERAL` | `"ephemeral"` | Ephemeral: Ephemeral | [conversations/lib/enums/eventsTypes.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L78) |
+| `MESSAGE` | `"message"` | Message: Message (Text, Image, Audio, Video, File, Template, Custom, VCard, Location, Random) | [conversations/lib/enums/eventsTypes.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L83) |
+| `MESSAGE_DELIVERED` | `"message:delivered"` | Message: Message delivered | [conversations/lib/enums/eventsTypes.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L108) |
+| `MESSAGE_REJECTED` | `"message:rejected"` | Message: Message rejected | [conversations/lib/enums/eventsTypes.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L93) |
+| `MESSAGE_SEEN` | `"message:seen"` | Message: Message seen | [conversations/lib/enums/eventsTypes.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L103) |
+| `MESSAGE_SUBMITTED` | `"message:submitted"` | Message: Message submitted | [conversations/lib/enums/eventsTypes.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L88) |
+| `MESSAGE_UNDELIVERABLE` | `"message:undeliverable"` | Message: Message undeliverable | [conversations/lib/enums/eventsTypes.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/eventsTypes.ts#L98) |
 
 ***
 
@@ -97,9 +97,9 @@ The status of a leg
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `ANSWERED` | `"answered"` | The leg is answered | [conversations/lib/enums/legStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/legStatus.ts#L18) |
-| `RINGING` | `"ringing"` | The leg is ringing | [conversations/lib/enums/legStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/legStatus.ts#L13) |
-| `STARTED` | `"started"` | The leg is started | [conversations/lib/enums/legStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/legStatus.ts#L8) |
+| `ANSWERED` | `"answered"` | The leg is answered | [conversations/lib/enums/legStatus.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/legStatus.ts#L18) |
+| `RINGING` | `"ringing"` | The leg is ringing | [conversations/lib/enums/legStatus.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/legStatus.ts#L13) |
+| `STARTED` | `"started"` | The leg is started | [conversations/lib/enums/legStatus.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/legStatus.ts#L8) |
 
 ***
 
@@ -111,10 +111,10 @@ Enum representing the state of a member.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `INVITED` | `"INVITED"` | The member has been invited to join the conversation. | [conversations/lib/enums/memberState.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/memberState.ts#L8) |
-| `JOINED` | `"JOINED"` | The member has joined the conversation. | [conversations/lib/enums/memberState.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/memberState.ts#L13) |
-| `LEFT` | `"LEFT"` | The member has left the conversation. | [conversations/lib/enums/memberState.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/memberState.ts#L18) |
-| `UNKNOWN` | `"UNKNOWN"` | The state of the member is unknown or undefined. | [conversations/lib/enums/memberState.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/memberState.ts#L23) |
+| `INVITED` | `"INVITED"` | The member has been invited to join the conversation. | [conversations/lib/enums/memberState.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/memberState.ts#L8) |
+| `JOINED` | `"JOINED"` | The member has joined the conversation. | [conversations/lib/enums/memberState.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/memberState.ts#L13) |
+| `LEFT` | `"LEFT"` | The member has left the conversation. | [conversations/lib/enums/memberState.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/memberState.ts#L18) |
+| `UNKNOWN` | `"UNKNOWN"` | The state of the member is unknown or undefined. | [conversations/lib/enums/memberState.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/memberState.ts#L23) |
 
 ***
 
@@ -126,30 +126,30 @@ Enum representing various reasons
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `ADDRESS_INCOMPLETE` | `"address_incomplete"` | Address incomplete. | [conversations/lib/enums/reasonMessages.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L83) |
-| `BAD_EXTENSION` | `"bad_extension"` | Bad extension. | [conversations/lib/enums/reasonMessages.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L48) |
-| `BAD_GATEWAY` | `"bad_gateway"` | Bad gateway. | [conversations/lib/enums/reasonMessages.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L78) |
-| `BANNED_CALL_ENDED` | `"banned_call_ended"` | Call ended due to being banned. | [conversations/lib/enums/reasonMessages.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L118) |
-| `BUSY` | `"busy"` | The recipient is currently busy. | [conversations/lib/enums/reasonMessages.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L13) |
-| `BUSY_HERE` | `"busy_here"` | Recipient is busy here. | [conversations/lib/enums/reasonMessages.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L53) |
-| `CANCELLED` | `"cancelled"` | The request was cancelled. | [conversations/lib/enums/reasonMessages.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L23) |
-| `FAILED` | `"failed"` | General failure. | [conversations/lib/enums/reasonMessages.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L8) |
-| `FLOW_FAILED` | `"flow_failed"` | Flow execution failed. | [conversations/lib/enums/reasonMessages.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L123) |
-| `FORBIDDEN` | `"forbidden"` | Forbidden access. | [conversations/lib/enums/reasonMessages.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L68) |
-| `GONE` | `"gone"` | Resource has gone away. | [conversations/lib/enums/reasonMessages.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L73) |
-| `NOT_FOUND` | `"not_found"` | Resource not found. | [conversations/lib/enums/reasonMessages.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L38) |
-| `NOT_IMPLEMENTED` | `"not_implemented"` | Not implemented. | [conversations/lib/enums/reasonMessages.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L93) |
-| `OK` | `"ok"` | Operation was successful. | [conversations/lib/enums/reasonMessages.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L33) |
-| `PAYMENT_REQUIRED` | `"payment_required"` | Payment is required. | [conversations/lib/enums/reasonMessages.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L113) |
-| `REJECTED` | `"rejected"` | The request was rejected. | [conversations/lib/enums/reasonMessages.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L28) |
-| `REQUEST_TERMINATED` | `"request_terminated"` | Request terminated. | [conversations/lib/enums/reasonMessages.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L43) |
-| `REQUEST_TIMEOUT` | `"request_timeout"` | Request timeout. | [conversations/lib/enums/reasonMessages.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L58) |
-| `SERVER_INTERNAL_ERROR` | `"server_internal_error"` | Internal server error. | [conversations/lib/enums/reasonMessages.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L88) |
-| `SERVER_TIMEOUT` | `"server_timeout"` | Server timeout. | [conversations/lib/enums/reasonMessages.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L98) |
-| `SERVICE_UNAVAILABLE` | `"service_unavailable"` | Service is unavailable. | [conversations/lib/enums/reasonMessages.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L108) |
-| `TEMPORARILY_UNAVAILABLE` | `"temporarily_unavailable"` | Temporarily unavailable. | [conversations/lib/enums/reasonMessages.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L63) |
-| `TIMEOUT` | `"timeout"` | Operation timed out. | [conversations/lib/enums/reasonMessages.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L18) |
-| `VERSION_NOT_SUPPORTED` | `"version_not_supported"` | Version not supported. | [conversations/lib/enums/reasonMessages.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/enums/reasonMessages.ts#L103) |
+| `ADDRESS_INCOMPLETE` | `"address_incomplete"` | Address incomplete. | [conversations/lib/enums/reasonMessages.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L83) |
+| `BAD_EXTENSION` | `"bad_extension"` | Bad extension. | [conversations/lib/enums/reasonMessages.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L48) |
+| `BAD_GATEWAY` | `"bad_gateway"` | Bad gateway. | [conversations/lib/enums/reasonMessages.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L78) |
+| `BANNED_CALL_ENDED` | `"banned_call_ended"` | Call ended due to being banned. | [conversations/lib/enums/reasonMessages.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L118) |
+| `BUSY` | `"busy"` | The recipient is currently busy. | [conversations/lib/enums/reasonMessages.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L13) |
+| `BUSY_HERE` | `"busy_here"` | Recipient is busy here. | [conversations/lib/enums/reasonMessages.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L53) |
+| `CANCELLED` | `"cancelled"` | The request was cancelled. | [conversations/lib/enums/reasonMessages.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L23) |
+| `FAILED` | `"failed"` | General failure. | [conversations/lib/enums/reasonMessages.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L8) |
+| `FLOW_FAILED` | `"flow_failed"` | Flow execution failed. | [conversations/lib/enums/reasonMessages.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L123) |
+| `FORBIDDEN` | `"forbidden"` | Forbidden access. | [conversations/lib/enums/reasonMessages.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L68) |
+| `GONE` | `"gone"` | Resource has gone away. | [conversations/lib/enums/reasonMessages.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L73) |
+| `NOT_FOUND` | `"not_found"` | Resource not found. | [conversations/lib/enums/reasonMessages.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L38) |
+| `NOT_IMPLEMENTED` | `"not_implemented"` | Not implemented. | [conversations/lib/enums/reasonMessages.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L93) |
+| `OK` | `"ok"` | Operation was successful. | [conversations/lib/enums/reasonMessages.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L33) |
+| `PAYMENT_REQUIRED` | `"payment_required"` | Payment is required. | [conversations/lib/enums/reasonMessages.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L113) |
+| `REJECTED` | `"rejected"` | The request was rejected. | [conversations/lib/enums/reasonMessages.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L28) |
+| `REQUEST_TERMINATED` | `"request_terminated"` | Request terminated. | [conversations/lib/enums/reasonMessages.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L43) |
+| `REQUEST_TIMEOUT` | `"request_timeout"` | Request timeout. | [conversations/lib/enums/reasonMessages.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L58) |
+| `SERVER_INTERNAL_ERROR` | `"server_internal_error"` | Internal server error. | [conversations/lib/enums/reasonMessages.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L88) |
+| `SERVER_TIMEOUT` | `"server_timeout"` | Server timeout. | [conversations/lib/enums/reasonMessages.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L98) |
+| `SERVICE_UNAVAILABLE` | `"service_unavailable"` | Service is unavailable. | [conversations/lib/enums/reasonMessages.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L108) |
+| `TEMPORARILY_UNAVAILABLE` | `"temporarily_unavailable"` | Temporarily unavailable. | [conversations/lib/enums/reasonMessages.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L63) |
+| `TIMEOUT` | `"timeout"` | Operation timed out. | [conversations/lib/enums/reasonMessages.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L18) |
+| `VERSION_NOT_SUPPORTED` | `"version_not_supported"` | Version not supported. | [conversations/lib/enums/reasonMessages.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/enums/reasonMessages.ts#L103) |
 
 ## Classes
 
@@ -199,11 +199,15 @@ Creates a new instance of the Client.
 
 ###### Parameters
 
-• **credentials**: [`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) \| [`AuthParams`](../Vonage%20Auth#authparams)
+###### credentials
 
 The authentication credentials or an authentication instance.
 
-• **options?**: [`ConfigParams`](./Vonage%20Server%20Client#configparams)
+[`AuthInterface`](./Vonage%20Auth/globals.md#authinterface) | [`AuthParams`](../Vonage%20Auth#authparams)
+
+###### options?
+
+[`ConfigParams`](./Vonage%20Server%20Client#configparams)
 
 Optional configuration settings for the client.
 
@@ -251,7 +255,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:174](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L174)
+[conversations/lib/conversations.ts:174](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L174)
 
 ##### config
 
@@ -297,9 +301,13 @@ omit: (keys, obj) => TransformedObject;
 
 ###### Parameters
 
-• **keys**: `string`[]
+###### keys
 
-• **obj**: [`ObjectToTransform`](./Vonage%20Server%20Client#objecttotransform)
+`string`[]
+
+###### obj
+
+[`ObjectToTransform`](./Vonage%20Server%20Client#objecttotransform)
 
 ###### Returns
 
@@ -331,7 +339,9 @@ Adds the appropriate authentication headers or parameters to the request based o
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -359,7 +369,9 @@ Adds basic authentication headers to the request.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -387,7 +399,9 @@ Adds a JWT to the request.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -415,7 +429,9 @@ Adds API key and secret to the request.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -443,7 +459,9 @@ Adds API key and secret to the request body.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -471,7 +489,9 @@ Creates a new conversation with the provided details.
 
 ###### Parameters
 
-• **conversation**: [`Conversation`](./Vonage-Conversations.md)
+###### conversation
+
+[`Conversation`](./Vonage-Conversations.md)
 
 The conversation details to be created.
 
@@ -499,7 +519,7 @@ console.log(conversation.id);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:273](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L273)
+[conversations/lib/conversations.ts:273](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L273)
 
 ##### createEvent()
 
@@ -511,11 +531,15 @@ Creates a new event with the provided details.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to create the event in.
 
-• **event**: [`Event`](./Vonage-Conversations.md)
+###### event
+
+[`Event`](./Vonage-Conversations.md)
 
 The event details to be created.
 
@@ -543,7 +567,7 @@ console.log(event.id);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:806](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L806)
+[conversations/lib/conversations.ts:806](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L806)
 
 ##### createMember()
 
@@ -555,11 +579,15 @@ Creates a new member with the provided details.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to create the member in.
 
-• **member**: [`Member`](./Vonage-Conversations.md)
+###### member
+
+[`Member`](./Vonage-Conversations.md)
 
 The member details to be created.
 
@@ -590,7 +618,7 @@ console.log(member.id);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:577](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L577)
+[conversations/lib/conversations.ts:577](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L577)
 
 ##### deleteConversation()
 
@@ -602,7 +630,9 @@ Deletes an conversation by its unique identifier.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The unique identifier of the conversation to delete.
 
@@ -626,7 +656,7 @@ await conversationClient.deleteConversation(conversation_ID);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:354](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L354)
+[conversations/lib/conversations.ts:354](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L354)
 
 ##### deleteEvent()
 
@@ -638,11 +668,15 @@ Deletes an event by its unique identifier.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to delete the event from.
 
-• **eventId**: `string`
+###### eventId
+
+`string`
 
 The unique identifier of the conversation to delete.
 
@@ -666,7 +700,7 @@ await eventClient.deleteEvent(conversation_ID);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:839](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L839)
+[conversations/lib/conversations.ts:839](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L839)
 
 ##### getConfig()
 
@@ -696,7 +730,9 @@ Retrieves an conversation by its unique identifier.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The unique identifier of the conversation to retrieve.
 
@@ -721,7 +757,7 @@ console.log(conversation.name);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:300](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L300)
+[conversations/lib/conversations.ts:300](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L300)
 
 ##### getConversationPage()
 
@@ -733,7 +769,9 @@ Retrieves a page of conversations based on filter parameters.
 
 ###### Parameters
 
-• **filter**: [`ListConversationsParameters`](./Vonage-Conversations.md)
+###### filter
+
+[`ListConversationsParameters`](./Vonage-Conversations.md)
 
 The filter parameters for pagination.
 
@@ -764,7 +802,7 @@ conversations.conversations.forEach(conversation => {
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L230)
+[conversations/lib/conversations.ts:230](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L230)
 
 ##### getEvent()
 
@@ -776,11 +814,15 @@ Retrieves an event by its unique identifier.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to retrieve the event from.
 
-• **eventId**: `string`
+###### eventId
+
+`string`
 
 The unique identifier of the event to retrieve.
 
@@ -805,7 +847,7 @@ console.log(event.name);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:775](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L775)
+[conversations/lib/conversations.ts:775](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L775)
 
 ##### getEventPage()
 
@@ -817,11 +859,15 @@ Retrieves a page of events based on filter parameters.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to retrieve events from.
 
-• **filter**: [`ListEventParameters`](./Vonage-Conversations.md)
+###### filter
+
+[`ListEventParameters`](./Vonage-Conversations.md)
 
 The filter parameters for pagination.
 
@@ -852,7 +898,7 @@ events.events.forEach(event => {
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:737](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L737)
+[conversations/lib/conversations.ts:737](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L737)
 
 ##### getMe()
 
@@ -864,7 +910,9 @@ This retrieves the member associated with the sub claim on the JWT
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to retrieve the member from.
 
@@ -889,7 +937,7 @@ console.log(member.name);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:633](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L633)
+[conversations/lib/conversations.ts:633](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L633)
 
 ##### getMember()
 
@@ -901,11 +949,15 @@ Retrieves an member by its unique identifier.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to retrieve the member from.
 
-• **memberId**: `string`
+###### memberId
+
+`string`
 
 The unique identifier of the member to retrieve.
 
@@ -930,7 +982,7 @@ console.log(member.name);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:606](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L606)
+[conversations/lib/conversations.ts:606](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L606)
 
 ##### getMemberPage()
 
@@ -942,11 +994,15 @@ Retrieves a page of members in a conversation based on filter parameters.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to retrieve members from.
 
-• **filter**: [`ListMemberParameters`](./Vonage-Conversations.md) = `{}`
+###### filter
+
+[`ListMemberParameters`](./Vonage-Conversations.md) = `{}`
 
 The filter parameters for pagination.
 
@@ -980,7 +1036,7 @@ members.members.forEach(member => {
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:536](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L536)
+[conversations/lib/conversations.ts:536](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L536)
 
 ##### getUserSessionsPage()
 
@@ -992,11 +1048,15 @@ Retrieves a page of sessions based on filter parameters.
 
 ###### Parameters
 
-• **userId**: `string`
+###### userId
+
+`string`
 
 The user id to retrieve sessions from.
 
-• **filter**: [`ListSessionParameters`](./Vonage-Conversations.md)
+###### filter
+
+[`ListSessionParameters`](./Vonage-Conversations.md)
 
 The filter parameters for pagination.
 
@@ -1030,7 +1090,7 @@ sessions.sessions.forEach(session => {
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:457](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L457)
+[conversations/lib/conversations.ts:457](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L457)
 
 ##### listAllConversations()
 
@@ -1042,7 +1102,9 @@ Retrieves all conversations, iterating over paginated results.
 
 ###### Parameters
 
-• **params?**: [`ListConversationsParameters`](./Vonage-Conversations.md) = `{}`
+###### params?
+
+[`ListConversationsParameters`](./Vonage-Conversations.md) = `{}`
 
 Optional filter parameters.
 
@@ -1068,7 +1130,7 @@ for await (const conversation of conversationClient.listAllConversations()) {
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:192](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L192)
+[conversations/lib/conversations.ts:192](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L192)
 
 ##### listAllEvents()
 
@@ -1080,11 +1142,15 @@ Retrieves all events, iterating over paginated results.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to retrieve events from.
 
-• **params?**: [`ListEventParameters`](./Vonage-Conversations.md) = `{}`
+###### params?
+
+[`ListEventParameters`](./Vonage-Conversations.md) = `{}`
 
 Optional filter parameters.
 
@@ -1110,7 +1176,7 @@ for await (const event of eventClient.listAllEvents()) {
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:697](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L697)
+[conversations/lib/conversations.ts:697](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L697)
 
 ##### listAllMembers()
 
@@ -1122,11 +1188,15 @@ Retrieves all members, iterating over paginated results.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to retrieve members from.
 
-• **params?**: [`ListMemberParameters`](./Vonage-Conversations.md) = `{}`
+###### params?
+
+[`ListMemberParameters`](./Vonage-Conversations.md) = `{}`
 
 Optional filter parameters.
 
@@ -1152,7 +1222,7 @@ for await (const member of memberClient.listAllMembers(CONVERSATION_ID)) {
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:493](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L493)
+[conversations/lib/conversations.ts:493](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L493)
 
 ##### listAllUserConversations()
 
@@ -1164,11 +1234,15 @@ Retrieves all conversations, for a user
 
 ###### Parameters
 
-• **userId**: `string`
+###### userId
+
+`string`
 
 The user id to retrieve conversations from.
 
-• **params?**: [`ListConversationsParameters`](./Vonage-Conversations.md) = `{}`
+###### params?
+
+[`ListConversationsParameters`](./Vonage-Conversations.md) = `{}`
 
 Optional filter parameters.
 
@@ -1194,7 +1268,7 @@ for await (const conversation of conversationClient.listAllUserConversations(USE
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:377](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L377)
+[conversations/lib/conversations.ts:377](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L377)
 
 ##### listAllUserSessions()
 
@@ -1206,11 +1280,15 @@ Retrieves all session, for a user
 
 ###### Parameters
 
-• **userId**: `string`
+###### userId
+
+`string`
 
 The user id to retrieve sessions from.
 
-• **params?**: [`ListSessionParameters`](./Vonage-Conversations.md) = `{}`
+###### params?
+
+[`ListSessionParameters`](./Vonage-Conversations.md) = `{}`
 
 Optional filter parameters.
 
@@ -1236,7 +1314,7 @@ for await (const session of conversationClient.listAllUserSessions(USER_ID)) {
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:414](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L414)
+[conversations/lib/conversations.ts:414](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L414)
 
 ##### parseResponse()
 
@@ -1254,11 +1332,15 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
-• **response**: `Response`
+###### response
+
+`Response`
 
 The raw response from the request.
 
@@ -1286,7 +1368,9 @@ Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -1314,7 +1398,9 @@ Prepares the request with necessary headers, authentication, and query parameter
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The initial request options.
 
@@ -1346,7 +1432,9 @@ Sends a DELETE request to the specified URL.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the DELETE request.
 
@@ -1378,11 +1466,15 @@ Sends a POST request with form data to the specified URL.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the POST request.
 
-• **payload?**: `Record`\<`string`, `undefined` \| `string`\>
+###### payload?
+
+`Record`\<`string`, `undefined` \| `string`\>
 
 Optional payload containing form data to send with the POST request.
 
@@ -1414,11 +1506,13 @@ Sends a GET request to the specified URL with optional query parameters.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the GET request.
 
-• **queryParams?**
+###### queryParams?
 
 Optional query parameters to append to the URL. These should be compatible with Node's URLSearchParams.
 
@@ -1450,11 +1544,13 @@ Sends a PATCH request to the specified URL with an optional payload.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the PATCH request.
 
-• **payload?**
+###### payload?
 
 Optional payload to be sent as the body of the PATCH request.
 
@@ -1486,11 +1582,13 @@ Sends a POST request to the specified URL with an optional payload.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the POST request.
 
-• **payload?**
+###### payload?
 
 Optional payload to be sent as the body of the POST request.
 
@@ -1522,11 +1620,13 @@ Sends a PUT request to the specified URL with an optional payload.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the PUT request.
 
-• **payload?**
+###### payload?
 
 Optional payload to be sent as the body of the PUT request.
 
@@ -1558,7 +1658,9 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
@@ -1593,15 +1695,19 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 ###### Parameters
 
-• **method**: `POST` \| `PUT` \| `PATCH`
+###### method
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
-• **url**: `string`
+`POST` | `PUT` | `PATCH`
+
+###### url
+
+`string`
 
 The URL endpoint for the request.
 
-• **payload?**
+###### payload?
 
 Optional payload to be sent as the body of the request, JSON-encoded.
 
@@ -1629,7 +1735,9 @@ Updates an existing conversation with the provided details.
 
 ###### Parameters
 
-• **conversation**: [`Conversation`](./Vonage-Conversations.md)
+###### conversation
+
+[`Conversation`](./Vonage-Conversations.md)
 
 The conversation details to be updated.
 
@@ -1657,7 +1765,7 @@ console.log(conversation.name);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L329)
+[conversations/lib/conversations.ts:329](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L329)
 
 ##### updateMember()
 
@@ -1674,15 +1782,21 @@ Setting the state to left will result in the member leaving the conversation.
 
 ###### Parameters
 
-• **conversationId**: `string`
+###### conversationId
+
+`string`
 
 The conversation id to update the member in.
 
-• **memberId**: `string`
+###### memberId
+
+`string`
 
 The member details to be updated.
 
-• **params**: [`UpdateMemberParameters`](./Vonage-Conversations.md)
+###### params
+
+[`UpdateMemberParameters`](./Vonage-Conversations.md)
 
 The update parameters.
 
@@ -1715,7 +1829,7 @@ console.log(member.name);
 
 ###### Defined in
 
-[conversations/lib/conversations.ts:667](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/conversations.ts#L667)
+[conversations/lib/conversations.ts:667](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/conversations.ts#L667)
 
 ## Type Aliases
 
@@ -1732,7 +1846,7 @@ type AnyChannel:
 
 #### Defined in
 
-[conversations/lib/types/anyChannel.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/anyChannel.ts#L7)
+[conversations/lib/types/anyChannel.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/anyChannel.ts#L7)
 
 ***
 
@@ -1770,7 +1884,7 @@ type AnyMessageBody:
 
 #### Defined in
 
-[conversations/lib/types/anyMessageBody.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/anyMessageBody.ts#L29)
+[conversations/lib/types/anyMessageBody.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/anyMessageBody.ts#L29)
 
 ***
 
@@ -1782,7 +1896,7 @@ type AnyMessageBodyResponse: { [P in keyof AnyMessageBody as SnakeToCamelCase<P>
 
 #### Defined in
 
-[conversations/lib/types/responses/eventResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/eventResponse.ts#L14)
+[conversations/lib/types/responses/eventResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/eventResponse.ts#L14)
 
 ***
 
@@ -1814,7 +1928,7 @@ The app user.
 
 #### Defined in
 
-[conversations/lib/types/appChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/appChannel.ts#L6)
+[conversations/lib/types/appChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/appChannel.ts#L6)
 
 ***
 
@@ -1844,7 +1958,7 @@ Word recognized
 
 #### Defined in
 
-[conversations/lib/types/messageASRBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageASRBody.ts#L3)
+[conversations/lib/types/messageASRBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageASRBody.ts#L3)
 
 ***
 
@@ -1884,7 +1998,7 @@ Indicates whether audio is muted.
 
 #### Defined in
 
-[conversations/lib/types/audioSettings.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/audioSettings.ts#L4)
+[conversations/lib/types/audioSettings.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/audioSettings.ts#L4)
 
 ***
 
@@ -1930,7 +2044,7 @@ Indicates whether audio is muted.
 
 #### Defined in
 
-[conversations/lib/types/requests/createMemberRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/requests/createMemberRequest.ts#L4)
+[conversations/lib/types/requests/createMemberRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/requests/createMemberRequest.ts#L4)
 
 ***
 
@@ -1976,7 +2090,7 @@ Indicates whether audio is muted.
 
 #### Defined in
 
-[conversations/lib/types/responses/memberResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/memberResponse.ts#L6)
+[conversations/lib/types/responses/memberResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/memberResponse.ts#L6)
 
 ***
 
@@ -2054,7 +2168,7 @@ optional properties: object;
 
 The conversation's properties
 
-##### properties.customData
+###### properties.customData
 
 ```ts
 properties.customData: Record<string, unknown>;
@@ -2062,7 +2176,7 @@ properties.customData: Record<string, unknown>;
 
 Custom key-value pairs to be included with the conversation.
 
-##### properties.customSortKey
+###### properties.customSortKey
 
 ```ts
 properties.customSortKey: string;
@@ -2070,7 +2184,7 @@ properties.customSortKey: string;
 
 The conversation's custom sort key.
 
-##### properties.ttl?
+###### properties.ttl?
 
 ```ts
 optional properties.ttl: number;
@@ -2080,7 +2194,7 @@ The conversation's time to leave.
 
 After how many seconds the conversation is deleted.
 
-##### properties.type
+###### properties.type
 
 ```ts
 properties.type: string;
@@ -2122,7 +2236,7 @@ readonly optional timestamp: object;
 
 Timestamps for when the conversation was created, updated, and destroyed.
 
-##### timestamp.created?
+###### timestamp.created?
 
 ```ts
 readonly optional timestamp.created: string;
@@ -2130,7 +2244,7 @@ readonly optional timestamp.created: string;
 
 The time the conversation was created.
 
-##### timestamp.destroyed?
+###### timestamp.destroyed?
 
 ```ts
 readonly optional timestamp.destroyed: string;
@@ -2138,7 +2252,7 @@ readonly optional timestamp.destroyed: string;
 
 The time the conversation was destroyed (if applicable).
 
-##### timestamp.updated?
+###### timestamp.updated?
 
 ```ts
 readonly optional timestamp.updated: string;
@@ -2148,7 +2262,7 @@ The time the conversation was last updated.
 
 #### Defined in
 
-[conversations/lib/types/conversation.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/conversation.ts#L8)
+[conversations/lib/types/conversation.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/conversation.ts#L8)
 
 ***
 
@@ -2186,7 +2300,7 @@ optional params: object;
 
 Callback parameters.
 
-##### params.applicationId?
+###### params.applicationId?
 
 ```ts
 optional params.applicationId: string;
@@ -2194,7 +2308,7 @@ optional params.applicationId: string;
 
 The application ID for the callback.
 
-##### params.nccoUrl?
+###### params.nccoUrl?
 
 ```ts
 optional params.nccoUrl: string;
@@ -2212,7 +2326,7 @@ The callback URL.
 
 #### Defined in
 
-[conversations/lib/types/conversationCallback.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/conversationCallback.ts#L5)
+[conversations/lib/types/conversationCallback.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/conversationCallback.ts#L5)
 
 ***
 
@@ -2250,7 +2364,7 @@ optional params: object;
 
 Callback parameters.
 
-##### params.applicationId?
+###### params.applicationId?
 
 ```ts
 optional params.applicationId: string;
@@ -2258,7 +2372,7 @@ optional params.applicationId: string;
 
 The application ID for the callback.
 
-##### params.ncco\_url?
+###### params.ncco\_url?
 
 ```ts
 optional params.ncco_url: string;
@@ -2276,7 +2390,7 @@ The callback URL.
 
 #### Defined in
 
-[conversations/lib/types/requests/conversationCallbackRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/requests/conversationCallbackRequest.ts#L4)
+[conversations/lib/types/requests/conversationCallbackRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/requests/conversationCallbackRequest.ts#L4)
 
 ***
 
@@ -2316,7 +2430,7 @@ How many items are in the page.
 
 #### Defined in
 
-[conversations/lib/types/conversationPage.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/conversationPage.ts#L7)
+[conversations/lib/types/conversationPage.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/conversationPage.ts#L7)
 
 ***
 
@@ -2338,7 +2452,7 @@ _embedded: object;
 
 Embedded data containing a list of conversations.
 
-##### \_embedded.conversations
+###### \_embedded.conversations
 
 ```ts
 _embedded.conversations: ConversationResponse[];
@@ -2354,7 +2468,7 @@ The number of records returned in this response.
 
 #### Defined in
 
-[conversations/lib/types/responses/conversationPageResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/conversationPageResponse.ts#L7)
+[conversations/lib/types/responses/conversationPageResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/conversationPageResponse.ts#L7)
 
 ***
 
@@ -2392,7 +2506,7 @@ optional properties: object;
 
 The conversation's properties
 
-##### properties.custom\_data
+###### properties.custom\_data
 
 ```ts
 properties.custom_data: Record<string, unknown>;
@@ -2400,7 +2514,7 @@ properties.custom_data: Record<string, unknown>;
 
 Custom key-value pairs to be included with the conversation.
 
-##### properties.custom\_sort\_key
+###### properties.custom\_sort\_key
 
 ```ts
 properties.custom_sort_key: string;
@@ -2408,7 +2522,7 @@ properties.custom_sort_key: string;
 
 The conversation's custom sort key.
 
-##### properties.ttl?
+###### properties.ttl?
 
 ```ts
 optional properties.ttl: number;
@@ -2418,7 +2532,7 @@ The conversation's time to leave.
 
 After how many seconds the conversation is deleted.
 
-##### properties.type
+###### properties.type
 
 ```ts
 properties.type: string;
@@ -2436,7 +2550,7 @@ The last Event ID in this conversation. This ID can be used to retrieve a specif
 
 #### Defined in
 
-[conversations/lib/types/responses/conversationResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/conversationResponse.ts#L7)
+[conversations/lib/types/responses/conversationResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/conversationResponse.ts#L7)
 
 ***
 
@@ -2503,7 +2617,7 @@ optional properties: object;
 
 Conversation properties (optional).
 
-##### properties.custom\_data?
+###### properties.custom\_data?
 
 ```ts
 optional properties.custom_data: Record<string, unknown>;
@@ -2511,7 +2625,7 @@ optional properties.custom_data: Record<string, unknown>;
 
 Custom data as key-value pairs (optional).
 
-##### properties.custom\_sort\_key?
+###### properties.custom\_sort\_key?
 
 ```ts
 optional properties.custom_sort_key: string;
@@ -2519,7 +2633,7 @@ optional properties.custom_sort_key: string;
 
 Custom sort key (optional).
 
-##### properties.ttl?
+###### properties.ttl?
 
 ```ts
 optional properties.ttl: number;
@@ -2527,7 +2641,7 @@ optional properties.ttl: number;
 
 Time to leave in seconds for an empty conversation (optional).
 
-##### properties.type?
+###### properties.type?
 
 ```ts
 optional properties.type: string;
@@ -2537,7 +2651,7 @@ Custom conversation type (optional).
 
 #### Defined in
 
-[conversations/lib/types/requests/createConversationRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/requests/createConversationRequest.ts#L11)
+[conversations/lib/types/requests/createConversationRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/requests/createConversationRequest.ts#L11)
 
 ***
 
@@ -2557,7 +2671,7 @@ body: AnyMessageBodyResponse;
 
 #### Defined in
 
-[conversations/lib/types/requests/createEventRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/requests/createEventRequest.ts#L4)
+[conversations/lib/types/requests/createEventRequest.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/requests/createEventRequest.ts#L4)
 
 ***
 
@@ -2603,7 +2717,7 @@ media: object;
 
 Media-related information for the member.
 
-##### media.audio
+###### media.audio
 
 ```ts
 media.audio: boolean;
@@ -2611,7 +2725,7 @@ media.audio: boolean;
 
 Indicates whether the member has audio.
 
-##### media.audio\_settings
+###### media.audio\_settings
 
 ```ts
 media.audio_settings: AudioSettingsRequest;
@@ -2643,7 +2757,7 @@ user: object;
 
 The matching user for this member.
 
-##### user.id
+###### user.id
 
 ```ts
 user.id: string;
@@ -2651,7 +2765,7 @@ user.id: string;
 
 The user's ID.
 
-##### user.name
+###### user.name
 
 ```ts
 user.name: string;
@@ -2661,7 +2775,7 @@ The user's name.
 
 #### Defined in
 
-[conversations/lib/types/requests/createMemberRequest.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/requests/createMemberRequest.ts#L29)
+[conversations/lib/types/requests/createMemberRequest.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/requests/createMemberRequest.ts#L29)
 
 ***
 
@@ -2697,7 +2811,7 @@ optional fromMember: object;
 
 Sender Memeber
 
-##### fromMember.id
+###### fromMember.id
 
 ```ts
 fromMember.id: string;
@@ -2739,7 +2853,7 @@ Message type
 
 #### Defined in
 
-[conversations/lib/types/event.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/event.ts#L5)
+[conversations/lib/types/event.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/event.ts#L5)
 
 ***
 
@@ -2777,7 +2891,7 @@ The number of items returned on this page.
 
 #### Defined in
 
-[conversations/lib/types/eventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/eventPage.ts#L4)
+[conversations/lib/types/eventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/eventPage.ts#L4)
 
 ***
 
@@ -2807,7 +2921,7 @@ The number of items returned on this page.
 
 #### Defined in
 
-[conversations/lib/types/responses/eventPageResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/eventPageResponse.ts#L4)
+[conversations/lib/types/responses/eventPageResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/eventPageResponse.ts#L4)
 
 ***
 
@@ -2825,19 +2939,19 @@ type EventResponse: object & Omit<Event, "fromUser" | "body" | "fromMember"> & A
 _embedded: object;
 ```
 
-##### \_embedded.from\_member
+###### \_embedded.from\_member
 
 ```ts
 _embedded.from_member: object;
 ```
 
-##### \_embedded.from\_member.id
+###### \_embedded.from\_member.id
 
 ```ts
 _embedded.from_member.id: string;
 ```
 
-##### \_embedded.from\_user
+###### \_embedded.from\_user
 
 ```ts
 _embedded.from_user: EventUserResponse;
@@ -2851,7 +2965,7 @@ body: AnyMessageBodyResponse;
 
 #### Defined in
 
-[conversations/lib/types/responses/eventResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/eventResponse.ts#L18)
+[conversations/lib/types/responses/eventResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/eventResponse.ts#L18)
 
 ***
 
@@ -2905,7 +3019,7 @@ The user's name.
 
 #### Defined in
 
-[conversations/lib/types/eventUser.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/eventUser.ts#L1)
+[conversations/lib/types/eventUser.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/eventUser.ts#L1)
 
 ***
 
@@ -2925,7 +3039,7 @@ display_name: string;
 
 #### Defined in
 
-[conversations/lib/types/responses/eventResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/eventResponse.ts#L10)
+[conversations/lib/types/responses/eventResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/eventResponse.ts#L10)
 
 ***
 
@@ -2945,7 +3059,7 @@ invited: object;
 
 Details about the initiator when the member invited.
 
-##### invited.isSystem
+###### invited.isSystem
 
 ```ts
 invited.isSystem: boolean;
@@ -2955,7 +3069,7 @@ true if the user was invited by an admin JWT
 
 #### Defined in
 
-[conversations/lib/types/member.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/member.ts#L31)
+[conversations/lib/types/member.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/member.ts#L31)
 
 ***
 
@@ -2977,7 +3091,7 @@ invited: object;
 
 Details about the initiator when the member invited.
 
-##### invited.is\_system
+###### invited.is\_system
 
 ```ts
 invited.is_system: boolean;
@@ -2987,7 +3101,7 @@ true if the user was invited by an admin JWT
 
 #### Defined in
 
-[conversations/lib/types/responses/memberResponse.ts:56](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/memberResponse.ts#L56)
+[conversations/lib/types/responses/memberResponse.ts:56](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/memberResponse.ts#L56)
 
 ***
 
@@ -3009,7 +3123,7 @@ joined: object;
 
 Details about the initiator when the member joined.
 
-##### joined.isSystem
+###### joined.isSystem
 
 ```ts
 joined.isSystem: boolean;
@@ -3017,7 +3131,7 @@ joined.isSystem: boolean;
 
 true if the user was invited by an admin JWT
 
-##### joined.memberId
+###### joined.memberId
 
 ```ts
 joined.memberId: string;
@@ -3025,7 +3139,7 @@ joined.memberId: string;
 
 The member ID of the initiator.
 
-##### joined.userId
+###### joined.userId
 
 ```ts
 joined.userId: string;
@@ -3035,7 +3149,7 @@ The user ID of the initiator.
 
 #### Defined in
 
-[conversations/lib/types/member.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/member.ts#L9)
+[conversations/lib/types/member.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/member.ts#L9)
 
 ***
 
@@ -3057,7 +3171,7 @@ joined: object;
 
 Details about the initiator when the member joined.
 
-##### joined.is\_system
+###### joined.is\_system
 
 ```ts
 joined.is_system: boolean;
@@ -3065,7 +3179,7 @@ joined.is_system: boolean;
 
 true if the user was invited by an admin JWT
 
-##### joined.member\_id
+###### joined.member\_id
 
 ```ts
 joined.member_id: string;
@@ -3073,7 +3187,7 @@ joined.member_id: string;
 
 The member ID of the initiator.
 
-##### joined.user\_id
+###### joined.user\_id
 
 ```ts
 joined.user_id: string;
@@ -3083,7 +3197,7 @@ The user ID of the initiator.
 
 #### Defined in
 
-[conversations/lib/types/responses/memberResponse.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/memberResponse.ts#L31)
+[conversations/lib/types/responses/memberResponse.ts:31](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/memberResponse.ts#L31)
 
 ***
 
@@ -3121,7 +3235,7 @@ If the leg is successful
 
 #### Defined in
 
-[conversations/lib/types/messageLegBody.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageLegBody.ts#L5)
+[conversations/lib/types/messageLegBody.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageLegBody.ts#L5)
 
 ***
 
@@ -3200,7 +3314,7 @@ Return this amount of records in the response.
 
 #### Defined in
 
-[conversations/lib/types/parameters/listConversationsParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/parameters/listConversationsParameters.ts#L4)
+[conversations/lib/types/parameters/listConversationsParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/parameters/listConversationsParameters.ts#L4)
 
 ***
 
@@ -3275,7 +3389,7 @@ The ID to start returning events at.
 
 #### Defined in
 
-[conversations/lib/types/parameters/listEventParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/parameters/listEventParameters.ts#L4)
+[conversations/lib/types/parameters/listEventParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/parameters/listEventParameters.ts#L4)
 
 ***
 
@@ -3317,7 +3431,7 @@ Return this number of members
 
 #### Defined in
 
-[conversations/lib/types/parameters/listMemberParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/parameters/listMemberParameters.ts#L1)
+[conversations/lib/types/parameters/listMemberParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/parameters/listMemberParameters.ts#L1)
 
 ***
 
@@ -3337,7 +3451,7 @@ A Mmbmer as its returned from the API in the listMembers
 _embedded: object;
 ```
 
-##### \_embedded.user
+###### \_embedded.user
 
 ```ts
 _embedded.user: MemberUserResponse;
@@ -3363,7 +3477,7 @@ The member's state
 
 #### Defined in
 
-[conversations/lib/types/responses/listMemberResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/listMemberResponse.ts#L9)
+[conversations/lib/types/responses/listMemberResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/listMemberResponse.ts#L9)
 
 ***
 
@@ -3408,7 +3522,7 @@ Return the records per page
 
 #### Defined in
 
-[conversations/lib/types/parameters/listSessionParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/parameters/listSessionParameters.ts#L1)
+[conversations/lib/types/parameters/listSessionParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/parameters/listSessionParameters.ts#L1)
 
 ***
 
@@ -3476,7 +3590,7 @@ optional media: object;
 
 Media-related information for the member.
 
-##### media.audio
+###### media.audio
 
 ```ts
 media.audio: boolean;
@@ -3484,7 +3598,7 @@ media.audio: boolean;
 
 Indicates whether audio is active.
 
-##### media.audioSettings
+###### media.audioSettings
 
 ```ts
 media.audioSettings: AudioSettings;
@@ -3508,7 +3622,7 @@ optional timestamp: object;
 
 Timestamps for various states of the member.
 
-##### timestamp.invited
+###### timestamp.invited
 
 ```ts
 timestamp.invited: string;
@@ -3516,7 +3630,7 @@ timestamp.invited: string;
 
 Timestamp when the member was invited.
 
-##### timestamp.joined
+###### timestamp.joined
 
 ```ts
 timestamp.joined: string;
@@ -3524,7 +3638,7 @@ timestamp.joined: string;
 
 Timestamp when the member joined.
 
-##### timestamp.left
+###### timestamp.left
 
 ```ts
 timestamp.left: string;
@@ -3546,7 +3660,7 @@ Either the user id or name is required.
 
 #### Defined in
 
-[conversations/lib/types/member.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/member.ts#L46)
+[conversations/lib/types/member.ts:46](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/member.ts#L46)
 
 ***
 
@@ -3584,7 +3698,7 @@ The list of members.
 
 #### Defined in
 
-[conversations/lib/types/memberPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/memberPage.ts#L4)
+[conversations/lib/types/memberPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/memberPage.ts#L4)
 
 ***
 
@@ -3604,7 +3718,7 @@ _embedded: object;
 
 HAL Page response
 
-##### \_embedded.members
+###### \_embedded.members
 
 ```ts
 _embedded.members: ListMemberResponse[];
@@ -3622,7 +3736,7 @@ Number of members in the page.
 
 #### Defined in
 
-[conversations/lib/types/responses/memberPageResponse.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/memberPageResponse.ts#L5)
+[conversations/lib/types/responses/memberPageResponse.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/memberPageResponse.ts#L5)
 
 ***
 
@@ -3642,7 +3756,7 @@ A Mmbmer as its returned from the API
 _embedded: object;
 ```
 
-##### \_embedded.user
+###### \_embedded.user
 
 ```ts
 _embedded.user: MemberUserResponse;
@@ -3698,7 +3812,7 @@ media: object;
 
 Media-related information for the member.
 
-##### media.audio
+###### media.audio
 
 ```ts
 media.audio: boolean;
@@ -3706,7 +3820,7 @@ media.audio: boolean;
 
 Indicates whether audio is active.
 
-##### media.audio\_settings
+###### media.audio\_settings
 
 ```ts
 media.audio_settings: AudioSettingsResponse;
@@ -3730,7 +3844,7 @@ timestamp: object;
 
 Timestamps for various states of the member.
 
-##### timestamp.invited
+###### timestamp.invited
 
 ```ts
 timestamp.invited: string;
@@ -3738,7 +3852,7 @@ timestamp.invited: string;
 
 Timestamp when the member was invited.
 
-##### timestamp.joined
+###### timestamp.joined
 
 ```ts
 timestamp.joined: string;
@@ -3746,7 +3860,7 @@ timestamp.joined: string;
 
 Timestamp when the member joined.
 
-##### timestamp.left
+###### timestamp.left
 
 ```ts
 timestamp.left: string;
@@ -3756,7 +3870,7 @@ Timestamp when the member left.
 
 #### Defined in
 
-[conversations/lib/types/responses/memberResponse.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/memberResponse.ts#L71)
+[conversations/lib/types/responses/memberResponse.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/memberResponse.ts#L71)
 
 ***
 
@@ -3796,7 +3910,7 @@ The Unique name for the user
 
 #### Defined in
 
-[conversations/lib/types/responses/memberUserResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/memberUserResponse.ts#L6)
+[conversations/lib/types/responses/memberUserResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/memberUserResponse.ts#L6)
 
 ***
 
@@ -3816,7 +3930,7 @@ asr: object;
 
 ASR Result
 
-##### asr.asrId
+###### asr.asrId
 
 ```ts
 asr.asrId: string;
@@ -3824,7 +3938,7 @@ asr.asrId: string;
 
 ASR Id
 
-##### asr.callId
+###### asr.callId
 
 ```ts
 asr.callId: string;
@@ -3832,7 +3946,7 @@ asr.callId: string;
 
 ASR Call Id
 
-##### asr.endTime?
+###### asr.endTime?
 
 ```ts
 optional asr.endTime: string;
@@ -3844,7 +3958,7 @@ ASR End Time
 
 Present only when recording is done
 
-##### asr.error
+###### asr.error
 
 ```ts
 asr.error: string;
@@ -3852,7 +3966,7 @@ asr.error: string;
 
 ASR Error
 
-##### asr.format?
+###### asr.format?
 
 ```ts
 optional asr.format: string;
@@ -3864,7 +3978,7 @@ ASR Audio Format
 
 Present only when recording is done
 
-##### asr.mediaServiceUUID?
+###### asr.mediaServiceUUID?
 
 ```ts
 optional asr.mediaServiceUUID: string;
@@ -3876,7 +3990,7 @@ ASR Media Service UUID
 
 Present only when recording is done
 
-##### asr.result?
+###### asr.result?
 
 ```ts
 optional asr.result: ASRResult[];
@@ -3888,7 +4002,7 @@ ASR Results
 
 Present only when recording is happening
 
-##### asr.size?
+###### asr.size?
 
 ```ts
 optional asr.size: number;
@@ -3900,7 +4014,7 @@ ASR File size
 
 Present only when recording is done
 
-##### asr.startTime?
+###### asr.startTime?
 
 ```ts
 optional asr.startTime: string;
@@ -3912,7 +4026,7 @@ ASR Start Time
 
 Present only when recording is done
 
-##### asr.timeoutReason?
+###### asr.timeoutReason?
 
 ```ts
 optional asr.timeoutReason: string;
@@ -3934,7 +4048,7 @@ Channel Information
 
 #### Defined in
 
-[conversations/lib/types/messageASRBody.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageASRBody.ts#L15)
+[conversations/lib/types/messageASRBody.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageASRBody.ts#L15)
 
 ***
 
@@ -3954,7 +4068,7 @@ audio: object;
 
 Message audio
 
-##### audio.url
+###### audio.url
 
 ```ts
 audio.url: string;
@@ -3972,7 +4086,7 @@ Message type
 
 #### Defined in
 
-[conversations/lib/types/messageAudioBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageAudioBody.ts#L3)
+[conversations/lib/types/messageAudioBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageAudioBody.ts#L3)
 
 ***
 
@@ -3992,7 +4106,7 @@ channel: object;
 
 Channel Details
 
-##### channel.from
+###### channel.from
 
 ```ts
 channel.from: AnyChannel;
@@ -4000,7 +4114,7 @@ channel.from: AnyChannel;
 
 Channel is coming from user/type
 
-##### channel.to
+###### channel.to
 
 ```ts
 channel.to: AnyChannel;
@@ -4034,7 +4148,7 @@ Message Type
 
 #### Defined in
 
-[conversations/lib/types/messageChannelBody.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageChannelBody.ts#L4)
+[conversations/lib/types/messageChannelBody.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageChannelBody.ts#L4)
 
 ***
 
@@ -4094,7 +4208,7 @@ readonly optional timestamp: object;
 
 Timestamps for when the conversation was created, updated, and destroyed.
 
-##### timestamp.created?
+###### timestamp.created?
 
 ```ts
 readonly optional timestamp.created: string;
@@ -4102,7 +4216,7 @@ readonly optional timestamp.created: string;
 
 The time the conversation was created.
 
-##### timestamp.destroyed?
+###### timestamp.destroyed?
 
 ```ts
 readonly optional timestamp.destroyed: string;
@@ -4110,7 +4224,7 @@ readonly optional timestamp.destroyed: string;
 
 The time the conversation was destroyed (if applicable).
 
-##### timestamp.updated?
+###### timestamp.updated?
 
 ```ts
 readonly optional timestamp.updated: string;
@@ -4120,7 +4234,7 @@ The time the conversation was last updated.
 
 #### Defined in
 
-[conversations/lib/types/messageConversationBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageConversationBody.ts#L3)
+[conversations/lib/types/messageConversationBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageConversationBody.ts#L3)
 
 ***
 
@@ -4150,7 +4264,7 @@ Message type
 
 #### Defined in
 
-[conversations/lib/types/messageCustomBody.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageCustomBody.ts#L4)
+[conversations/lib/types/messageCustomBody.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageCustomBody.ts#L4)
 
 ***
 
@@ -4172,7 +4286,7 @@ The event id.
 
 #### Defined in
 
-[conversations/lib/types/messageEventBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageEventBody.ts#L1)
+[conversations/lib/types/messageEventBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageEventBody.ts#L1)
 
 ***
 
@@ -4190,7 +4304,7 @@ type MessageFileBody: object;
 file: object;
 ```
 
-##### file.url
+###### file.url
 
 ```ts
 file.url: string;
@@ -4208,7 +4322,7 @@ Message type
 
 #### Defined in
 
-[conversations/lib/types/messageFileBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageFileBody.ts#L3)
+[conversations/lib/types/messageFileBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageFileBody.ts#L3)
 
 ***
 
@@ -4228,7 +4342,7 @@ image: object;
 
 Message image
 
-##### image.url
+###### image.url
 
 ```ts
 image.url: string;
@@ -4246,7 +4360,7 @@ Message type
 
 #### Defined in
 
-[conversations/lib/types/messageImageBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageImageBody.ts#L3)
+[conversations/lib/types/messageImageBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageImageBody.ts#L3)
 
 ***
 
@@ -4298,7 +4412,7 @@ statusHistory: object;
 
 Last status of the leg
 
-##### statusHistory.conversationId?
+###### statusHistory.conversationId?
 
 ```ts
 optional statusHistory.conversationId: string;
@@ -4306,7 +4420,7 @@ optional statusHistory.conversationId: string;
 
 Conversation Id
 
-##### statusHistory.knockerId?
+###### statusHistory.knockerId?
 
 ```ts
 optional statusHistory.knockerId: string;
@@ -4314,7 +4428,7 @@ optional statusHistory.knockerId: string;
 
 Id of the knocker
 
-##### statusHistory.memberId?
+###### statusHistory.memberId?
 
 ```ts
 optional statusHistory.memberId: string;
@@ -4322,7 +4436,7 @@ optional statusHistory.memberId: string;
 
 Member Id
 
-##### statusHistory.state
+###### statusHistory.state
 
 ```ts
 statusHistory.state: LegState;
@@ -4330,7 +4444,7 @@ statusHistory.state: LegState;
 
 Last state of the leg
 
-##### statusHistory.status
+###### statusHistory.status
 
 ```ts
 statusHistory.status: CallStatus;
@@ -4348,7 +4462,7 @@ Channel type of the message leg
 
 #### Defined in
 
-[conversations/lib/types/messageLegBody.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageLegBody.ts#L23)
+[conversations/lib/types/messageLegBody.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageLegBody.ts#L23)
 
 ***
 
@@ -4366,7 +4480,7 @@ type MessageLocationBody: object;
 location: object;
 ```
 
-##### location.address
+###### location.address
 
 ```ts
 location.address: string;
@@ -4374,7 +4488,7 @@ location.address: string;
 
 Address
 
-##### location.latitude
+###### location.latitude
 
 ```ts
 location.latitude: string;
@@ -4382,7 +4496,7 @@ location.latitude: string;
 
 Latitude
 
-##### location.longitude
+###### location.longitude
 
 ```ts
 location.longitude: string;
@@ -4390,7 +4504,7 @@ location.longitude: string;
 
 Longitude
 
-##### location.name
+###### location.name
 
 ```ts
 location.name: string;
@@ -4408,7 +4522,7 @@ Message Type
 
 #### Defined in
 
-[conversations/lib/types/messageLocationBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageLocationBody.ts#L3)
+[conversations/lib/types/messageLocationBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageLocationBody.ts#L3)
 
 ***
 
@@ -4438,7 +4552,7 @@ Member ID
 
 #### Defined in
 
-[conversations/lib/types/messageMemberBody.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageMemberBody.ts#L4)
+[conversations/lib/types/messageMemberBody.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageMemberBody.ts#L4)
 
 ***
 
@@ -4458,7 +4572,7 @@ channel: object;
 
 Channel information.
 
-##### channel.from
+###### channel.from
 
 ```ts
 channel.from: object;
@@ -4466,7 +4580,7 @@ channel.from: object;
 
 Channel message was sent from.
 
-##### channel.from.from
+###### channel.from.from
 
 ```ts
 channel.from.from: object;
@@ -4474,7 +4588,7 @@ channel.from.from: object;
 
 From Channel information.
 
-##### channel.from.from.type
+###### channel.from.from.type
 
 ```ts
 channel.from.from.type: Channels;
@@ -4482,7 +4596,7 @@ channel.from.from.type: Channels;
 
 Channel type.
 
-##### channel.from.to
+###### channel.from.to
 
 ```ts
 channel.from.to: object;
@@ -4490,7 +4604,7 @@ channel.from.to: object;
 
 To Channel information.
 
-##### channel.from.to.type
+###### channel.from.to.type
 
 ```ts
 channel.from.to.type: string;
@@ -4498,7 +4612,7 @@ channel.from.to.type: string;
 
 Channel type.
 
-##### channel.from.to.user
+###### channel.from.to.user
 
 ```ts
 channel.from.to.user: string;
@@ -4506,7 +4620,7 @@ channel.from.to.user: string;
 
 User ID.
 
-##### channel.from.type
+###### channel.from.type
 
 ```ts
 channel.from.type: Channels;
@@ -4514,7 +4628,7 @@ channel.from.type: Channels;
 
 Channel type.
 
-##### channel.headers
+###### channel.headers
 
 ```ts
 channel.headers: Record<string, string>;
@@ -4522,7 +4636,7 @@ channel.headers: Record<string, string>;
 
 Message headers
 
-##### channel.id
+###### channel.id
 
 ```ts
 channel.id: string;
@@ -4530,7 +4644,7 @@ channel.id: string;
 
 Mmessage Id
 
-##### channel.to
+###### channel.to
 
 ```ts
 channel.to: object;
@@ -4538,7 +4652,7 @@ channel.to: object;
 
 Channel message was sent to.
 
-##### channel.to.from
+###### channel.to.from
 
 ```ts
 channel.to.from: object;
@@ -4546,7 +4660,7 @@ channel.to.from: object;
 
 From Channel information.
 
-##### channel.to.from.type
+###### channel.to.from.type
 
 ```ts
 channel.to.from.type: Channels;
@@ -4554,7 +4668,7 @@ channel.to.from.type: Channels;
 
 Channel type.
 
-##### channel.to.to
+###### channel.to.to
 
 ```ts
 channel.to.to: object;
@@ -4562,7 +4676,7 @@ channel.to.to: object;
 
 To Channel information.
 
-##### channel.to.to.type
+###### channel.to.to.type
 
 ```ts
 channel.to.to.type: string;
@@ -4570,7 +4684,7 @@ channel.to.to.type: string;
 
 Channel type.
 
-##### channel.to.to.user
+###### channel.to.to.user
 
 ```ts
 channel.to.to.user: string;
@@ -4578,7 +4692,7 @@ channel.to.to.user: string;
 
 User ID.
 
-##### channel.to.type
+###### channel.to.type
 
 ```ts
 channel.to.type: Channels;
@@ -4586,7 +4700,7 @@ channel.to.type: Channels;
 
 Channel type.
 
-##### channel.type
+###### channel.type
 
 ```ts
 channel.type: 
@@ -4633,7 +4747,7 @@ The method used to send the DTMF event.
 
 #### Defined in
 
-[conversations/lib/types/messagePlayDTMFBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messagePlayDTMFBody.ts#L3)
+[conversations/lib/types/messagePlayDTMFBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messagePlayDTMFBody.ts#L3)
 
 ***
 
@@ -4653,7 +4767,7 @@ messageType: EventMessageType.RANDOM;
 
 #### Defined in
 
-[conversations/lib/types/messageRandomBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageRandomBody.ts#L3)
+[conversations/lib/types/messageRandomBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageRandomBody.ts#L3)
 
 ***
 
@@ -4745,7 +4859,7 @@ transcription: object;
 
 Transcription settings
 
-##### transcription.language
+###### transcription.language
 
 ```ts
 transcription.language: string;
@@ -4753,7 +4867,7 @@ transcription.language: string;
 
 Transcription language
 
-##### transcription.sentimentAnalysis
+###### transcription.sentimentAnalysis
 
 ```ts
 transcription.sentimentAnalysis: boolean;
@@ -4771,7 +4885,7 @@ Recording URL
 
 #### Defined in
 
-[conversations/lib/types/messageRecordBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageRecordBody.ts#L1)
+[conversations/lib/types/messageRecordBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageRecordBody.ts#L1)
 
 ***
 
@@ -4793,7 +4907,7 @@ Recording ID
 
 #### Defined in
 
-[conversations/lib/types/messageRecordIdBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageRecordIdBody.ts#L1)
+[conversations/lib/types/messageRecordIdBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageRecordIdBody.ts#L1)
 
 ***
 
@@ -4825,7 +4939,7 @@ sessionDestination: string;
 
 #### Defined in
 
-[conversations/lib/types/messageRTCAnswerBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageRTCAnswerBody.ts#L3)
+[conversations/lib/types/messageRTCAnswerBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageRTCAnswerBody.ts#L3)
 
 ***
 
@@ -4847,7 +4961,7 @@ RTC ID
 
 #### Defined in
 
-[conversations/lib/types/messageRTCIdBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageRTCIdBody.ts#L1)
+[conversations/lib/types/messageRTCIdBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageRTCIdBody.ts#L1)
 
 ***
 
@@ -4933,7 +5047,7 @@ The name of the voice to use
 
 #### Defined in
 
-[conversations/lib/types/messageSayBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageSayBody.ts#L1)
+[conversations/lib/types/messageSayBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageSayBody.ts#L1)
 
 ***
 
@@ -4955,7 +5069,7 @@ The ID of the message.
 
 #### Defined in
 
-[conversations/lib/types/messageSayIdBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageSayIdBody.ts#L1)
+[conversations/lib/types/messageSayIdBody.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageSayIdBody.ts#L1)
 
 ***
 
@@ -4983,7 +5097,7 @@ This is the same body for RTC and SIP
 
 #### Defined in
 
-[conversations/lib/types/messageSIPBody.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageSIPBody.ts#L8)
+[conversations/lib/types/messageSIPBody.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageSIPBody.ts#L8)
 
 ***
 
@@ -5011,7 +5125,7 @@ This is the same body for RTC and SIP
 
 #### Defined in
 
-[conversations/lib/types/messageSIPDirectionBody.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageSIPDirectionBody.ts#L9)
+[conversations/lib/types/messageSIPDirectionBody.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageSIPDirectionBody.ts#L9)
 
 ***
 
@@ -5033,7 +5147,7 @@ bandwidth: object;
 
 Bandwidth of the call
 
-##### bandwidth.byteIn
+###### bandwidth.byteIn
 
 ```ts
 bandwidth.byteIn: number;
@@ -5041,7 +5155,7 @@ bandwidth.byteIn: number;
 
 Total number of bytes received
 
-##### bandwidth.byteOut
+###### bandwidth.byteOut
 
 ```ts
 bandwidth.byteOut: number;
@@ -5057,7 +5171,7 @@ quality: object;
 
 Quality of the call
 
-##### quality.flawTotal
+###### quality.flawTotal
 
 ```ts
 quality.flawTotal: number;
@@ -5065,7 +5179,7 @@ quality.flawTotal: number;
 
 Total number of packets that had flaws
 
-##### quality.jitterBurstRate
+###### quality.jitterBurstRate
 
 ```ts
 quality.jitterBurstRate: number;
@@ -5073,7 +5187,7 @@ quality.jitterBurstRate: number;
 
 Average amount of jitter burst
 
-##### quality.jitterLossRate
+###### quality.jitterLossRate
 
 ```ts
 quality.jitterLossRate: number;
@@ -5081,7 +5195,7 @@ quality.jitterLossRate: number;
 
 Average amount of jitter loss
 
-##### quality.jitterMaxVar
+###### quality.jitterMaxVar
 
 ```ts
 quality.jitterMaxVar: number;
@@ -5089,7 +5203,7 @@ quality.jitterMaxVar: number;
 
 Most amount ofjitter
 
-##### quality.jitterMinVar
+###### quality.jitterMinVar
 
 ```ts
 quality.jitterMinVar: number;
@@ -5097,7 +5211,7 @@ quality.jitterMinVar: number;
 
 Least amount of jitter
 
-##### quality.mosScore
+###### quality.mosScore
 
 ```ts
 quality.mosScore: number;
@@ -5105,7 +5219,7 @@ quality.mosScore: number;
 
 The MOS score of the call
 
-##### quality.packetCnt
+###### quality.packetCnt
 
 ```ts
 quality.packetCnt: number;
@@ -5113,7 +5227,7 @@ quality.packetCnt: number;
 
 Total number of packets
 
-##### quality.packetLossPerc
+###### quality.packetLossPerc
 
 ```ts
 quality.packetLossPerc: number;
@@ -5121,7 +5235,7 @@ quality.packetLossPerc: number;
 
 Total number of packets lost
 
-##### quality.qualityPercentage
+###### quality.qualityPercentage
 
 ```ts
 quality.qualityPercentage: number;
@@ -5137,7 +5251,7 @@ reason: object;
 
 The reason of the call hangup
 
-##### reason.code
+###### reason.code
 
 ```ts
 reason.code: string;
@@ -5145,7 +5259,7 @@ reason.code: string;
 
 The SIP reason Code of the call
 
-##### reason.sipCode
+###### reason.sipCode
 
 ```ts
 reason.sipCode: string;
@@ -5153,7 +5267,7 @@ reason.sipCode: string;
 
 The SIP code of the call
 
-##### reason.text
+###### reason.text
 
 ```ts
 reason.text: string;
@@ -5167,7 +5281,7 @@ This is the same body for RTC and SIP
 
 #### Defined in
 
-[conversations/lib/types/messageSIPHangupBody.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageSIPHangupBody.ts#L8)
+[conversations/lib/types/messageSIPHangupBody.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageSIPHangupBody.ts#L8)
 
 ***
 
@@ -5197,7 +5311,7 @@ Type of SIP call
 
 #### Defined in
 
-[conversations/lib/types/messageSIPMachineBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageSIPMachineBody.ts#L3)
+[conversations/lib/types/messageSIPMachineBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageSIPMachineBody.ts#L3)
 
 ***
 
@@ -5291,7 +5405,7 @@ state: object;
 
 State of the call
 
-##### state.status
+###### state.status
 
 ```ts
 state.status: CallStatus;
@@ -5321,7 +5435,7 @@ This is the same body for RTC and SIP
 
 #### Defined in
 
-[conversations/lib/types/messageSIPStatusBody.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageSIPStatusBody.ts#L9)
+[conversations/lib/types/messageSIPStatusBody.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageSIPStatusBody.ts#L9)
 
 ***
 
@@ -5339,7 +5453,7 @@ type MessageStatusBody: object;
 optional audio: object;
 ```
 
-##### audio.url
+###### audio.url
 
 ```ts
 audio.url: string;
@@ -5380,7 +5494,7 @@ Message error
 optional file: object;
 ```
 
-##### file.url
+###### file.url
 
 ```ts
 file.url: string;
@@ -5402,7 +5516,7 @@ Member ID of the sender.
 optional image: object;
 ```
 
-##### image.url
+###### image.url
 
 ```ts
 image.url: string;
@@ -5416,7 +5530,7 @@ Image URL
 optional location: object;
 ```
 
-##### location.address
+###### location.address
 
 ```ts
 location.address: string;
@@ -5424,7 +5538,7 @@ location.address: string;
 
 Location address
 
-##### location.latitude
+###### location.latitude
 
 ```ts
 location.latitude: number;
@@ -5432,7 +5546,7 @@ location.latitude: number;
 
 Latitude
 
-##### location.longitude
+###### location.longitude
 
 ```ts
 location.longitude: number;
@@ -5440,7 +5554,7 @@ location.longitude: number;
 
 Longitude
 
-##### location.name
+###### location.name
 
 ```ts
 location.name: string;
@@ -5478,13 +5592,13 @@ The ID of the message.
 optional template: object;
 ```
 
-##### template.name
+###### template.name
 
 ```ts
 template.name: string;
 ```
 
-##### template.parameters
+###### template.parameters
 
 ```ts
 template.parameters: string[];
@@ -5514,7 +5628,7 @@ Member ID of the recipient.
 optional vcard: object;
 ```
 
-##### vcard.url
+###### vcard.url
 
 ```ts
 vcard.url: string;
@@ -5528,7 +5642,7 @@ VCard URL
 optional video: object;
 ```
 
-##### video.url
+###### video.url
 
 ```ts
 video.url: string;
@@ -5542,7 +5656,7 @@ Video URL
 optional whatsapp: object;
 ```
 
-##### whatsapp.locale
+###### whatsapp.locale
 
 ```ts
 whatsapp.locale: string;
@@ -5550,7 +5664,7 @@ whatsapp.locale: string;
 
 Whats App locale
 
-##### whatsapp.policy
+###### whatsapp.policy
 
 ```ts
 whatsapp.policy: string;
@@ -5560,7 +5674,7 @@ Whats App policy
 
 #### Defined in
 
-[conversations/lib/types/messageStatusBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageStatusBody.ts#L3)
+[conversations/lib/types/messageStatusBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageStatusBody.ts#L3)
 
 ***
 
@@ -5588,7 +5702,7 @@ template: object;
 
 Message template
 
-##### template.name
+###### template.name
 
 ```ts
 template.name: string;
@@ -5596,7 +5710,7 @@ template.name: string;
 
 Template name
 
-##### template.parameters
+###### template.parameters
 
 ```ts
 template.parameters: unknown[];
@@ -5604,7 +5718,7 @@ template.parameters: unknown[];
 
 Template parameters
 
-##### template.whatsapp
+###### template.whatsapp
 
 ```ts
 template.whatsapp: object;
@@ -5612,7 +5726,7 @@ template.whatsapp: object;
 
 Whatsapp settings
 
-##### template.whatsapp.locale
+###### template.whatsapp.locale
 
 ```ts
 template.whatsapp.locale: string;
@@ -5620,7 +5734,7 @@ template.whatsapp.locale: string;
 
 Template locale
 
-##### template.whatsapp.policy
+###### template.whatsapp.policy
 
 ```ts
 template.whatsapp.policy: string;
@@ -5630,7 +5744,7 @@ Template policy
 
 #### Defined in
 
-[conversations/lib/types/messageTemplateBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageTemplateBody.ts#L3)
+[conversations/lib/types/messageTemplateBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageTemplateBody.ts#L3)
 
 ***
 
@@ -5660,7 +5774,7 @@ Message text
 
 #### Defined in
 
-[conversations/lib/types/messageTextBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageTextBody.ts#L3)
+[conversations/lib/types/messageTextBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageTextBody.ts#L3)
 
 ***
 
@@ -5678,7 +5792,7 @@ type MessageVCardBody: object;
 image: object;
 ```
 
-##### image.url
+###### image.url
 
 ```ts
 image.url: string;
@@ -5702,7 +5816,7 @@ vcard: object;
 
 Message vcard
 
-##### vcard.url
+###### vcard.url
 
 ```ts
 vcard.url: string;
@@ -5712,7 +5826,7 @@ Vcard url
 
 #### Defined in
 
-[conversations/lib/types/messageVCardBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageVCardBody.ts#L3)
+[conversations/lib/types/messageVCardBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageVCardBody.ts#L3)
 
 ***
 
@@ -5740,7 +5854,7 @@ video: object;
 
 Message video
 
-##### video.url
+###### video.url
 
 ```ts
 video.url: string;
@@ -5750,7 +5864,7 @@ Video URL
 
 #### Defined in
 
-[conversations/lib/types/messageVideoBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/messageVideoBody.ts#L3)
+[conversations/lib/types/messageVideoBody.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/messageVideoBody.ts#L3)
 
 ***
 
@@ -5782,7 +5896,7 @@ The type of channel (phone).
 
 #### Defined in
 
-[conversations/lib/types/phoneNumberChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/phoneNumberChannel.ts#L6)
+[conversations/lib/types/phoneNumberChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/phoneNumberChannel.ts#L6)
 
 ***
 
@@ -5818,7 +5932,7 @@ properties: object;
 
 Session properties
 
-##### properties.ttl
+###### properties.ttl
 
 ```ts
 properties.ttl: number;
@@ -5836,7 +5950,7 @@ User for the session
 
 #### Defined in
 
-[conversations/lib/types/session.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/session.ts#L13)
+[conversations/lib/types/session.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/session.ts#L13)
 
 ***
 
@@ -5874,7 +5988,7 @@ Sessions in the page.
 
 #### Defined in
 
-[conversations/lib/types/sessionPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/sessionPage.ts#L4)
+[conversations/lib/types/sessionPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/sessionPage.ts#L4)
 
 ***
 
@@ -5894,7 +6008,7 @@ _embedded: object;
 
 HAL Page response
 
-##### \_embedded.sessions
+###### \_embedded.sessions
 
 ```ts
 _embedded.sessions: SessionResponse[];
@@ -5912,7 +6026,7 @@ Number of members in the page.
 
 #### Defined in
 
-[conversations/lib/types/responses/sessionPageResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/sessionPageResponse.ts#L4)
+[conversations/lib/types/responses/sessionPageResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/sessionPageResponse.ts#L4)
 
 ***
 
@@ -5932,7 +6046,7 @@ A session as its returned from the API
 _embedded: object;
 ```
 
-##### \_embedded.api\_key
+###### \_embedded.api\_key
 
 ```ts
 _embedded.api_key: string;
@@ -5940,7 +6054,7 @@ _embedded.api_key: string;
 
 API Key for the session.
 
-##### \_embedded.user
+###### \_embedded.user
 
 ```ts
 _embedded.user: SessionUser;
@@ -5950,7 +6064,7 @@ The matching user for this member.
 
 #### Defined in
 
-[conversations/lib/types/responses/sessionResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/responses/sessionResponse.ts#L6)
+[conversations/lib/types/responses/sessionResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/responses/sessionResponse.ts#L6)
 
 ***
 
@@ -5980,7 +6094,7 @@ The name of the user.
 
 #### Defined in
 
-[conversations/lib/types/session.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/session.ts#L1)
+[conversations/lib/types/session.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/session.ts#L1)
 
 ***
 
@@ -6028,7 +6142,7 @@ The SIP username.
 
 #### Defined in
 
-[conversations/lib/types/sipChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/sipChannel.ts#L6)
+[conversations/lib/types/sipChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/sipChannel.ts#L6)
 
 ***
 
@@ -6058,7 +6172,7 @@ optional reason: object;
 
 The reason for the update.
 
-##### reason.code
+###### reason.code
 
 ```ts
 reason.code: string;
@@ -6066,7 +6180,7 @@ reason.code: string;
 
 The reason code.
 
-##### reason.text
+###### reason.text
 
 ```ts
 reason.text: string;
@@ -6087,7 +6201,7 @@ required when setting to `MemberState.JOINED`
 
 #### Defined in
 
-[conversations/lib/types/parameters/updateMemberParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/parameters/updateMemberParameters.ts#L6)
+[conversations/lib/types/parameters/updateMemberParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/parameters/updateMemberParameters.ts#L6)
 
 ***
 
@@ -6119,7 +6233,7 @@ The type of channel (VBC).
 
 #### Defined in
 
-[conversations/lib/types/vbcChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/vbcChannel.ts#L6)
+[conversations/lib/types/vbcChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/vbcChannel.ts#L6)
 
 ***
 
@@ -6159,4 +6273,4 @@ The WebSocket URI.
 
 #### Defined in
 
-[conversations/lib/types/websocketChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/conversations/lib/types/websocketChannel.ts#L6)
+[conversations/lib/types/websocketChannel.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/conversations/lib/types/websocketChannel.ts#L6)

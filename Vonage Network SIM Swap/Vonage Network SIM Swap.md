@@ -1,4 +1,4 @@
-[**Vonage Network SIM Swap**](index.md) • **Docs**
+[**Vonage Network SIM Swap**](index.md)
 
 ***
 
@@ -24,9 +24,13 @@ new SIMSwap(auth, config?): SIMSwap
 
 ###### Parameters
 
-• **auth**: [`NetworkAuthParameters`](./Vonage%20Network%20Auth#networkauthparameters)
+###### auth
 
-• **config?**: [`NetworkConfigParameters`](./Vonage%20Network%20Auth#networkconfigparameters)
+[`NetworkAuthParameters`](./Vonage%20Network%20Auth#networkauthparameters)
+
+###### config?
+
+[`NetworkConfigParameters`](./Vonage%20Network%20Auth#networkconfigparameters)
 
 ###### Returns
 
@@ -136,7 +140,7 @@ The type of authentication used for the client's requests.
 
 ###### Defined in
 
-[network-sim-swap/lib/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/network-sim-swap/lib/simSwap.ts#L6)
+[network-sim-swap/lib/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/network-sim-swap/lib/simSwap.ts#L6)
 
 ##### config
 
@@ -214,9 +218,13 @@ omit: (keys, obj) => TransformedObject;
 
 ###### Parameters
 
-• **keys**: `string`[]
+###### keys
 
-• **obj**: [`ObjectToTransform`](./Vonage%20Server%20Client#objecttotransform)
+`string`[]
+
+###### obj
+
+[`ObjectToTransform`](./Vonage%20Server%20Client#objecttotransform)
 
 ###### Returns
 
@@ -300,7 +308,9 @@ Set the purpose
 
 ###### Parameters
 
-• **value**: `Purpose`
+###### value
+
+`Purpose`
 
 The purpose
 
@@ -358,7 +368,9 @@ If the scope is not set
 
 ###### Parameters
 
-• **value**: [`Scope`](./Vonage%20Network%20Auth#scope)
+###### value
+
+[`Scope`](./Vonage%20Network%20Auth#scope)
 
 The scope
 
@@ -388,7 +400,9 @@ This will make the calls to get a network token if required.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request to add authentication to
 
@@ -416,7 +430,9 @@ Adds basic authentication headers to the request.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -444,7 +460,9 @@ Adds a JWT to the request.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -472,7 +490,9 @@ Adds API key and secret to the request.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -500,7 +520,9 @@ Adds API key and secret to the request body.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options to which authentication needs to be added.
 
@@ -528,7 +550,9 @@ Build the URL for the OIDC flow
 
 ###### Parameters
 
-• **state?**: `string`
+###### state?
+
+`string`
 
 The state to use
 
@@ -554,7 +578,9 @@ checkSwapSim(params): Promise<boolean>
 
 ###### Parameters
 
-• **params**: [`SIMSwapParameters`](./Vonage-Network-SIM-Swap.md)
+###### params
+
+[`SIMSwapParameters`](./Vonage-Network-SIM-Swap.md)
 
 ###### Returns
 
@@ -562,7 +588,7 @@ checkSwapSim(params): Promise<boolean>
 
 ###### Defined in
 
-[network-sim-swap/lib/simSwap.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/network-sim-swap/lib/simSwap.ts#L8)
+[network-sim-swap/lib/simSwap.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/network-sim-swap/lib/simSwap.ts#L8)
 
 ##### exchangeCodeForToken()
 
@@ -574,7 +600,9 @@ Exchange the code for a network token
 
 ###### Parameters
 
-• **code**: `string`
+###### code
+
+`string`
 
 The code to exchange
 
@@ -602,7 +630,9 @@ Get a network token
 
 ###### Parameters
 
-• **cibaRequestId**: `string`
+###### cibaRequestId
+
+`string`
 
 The CIBA request id
 
@@ -699,11 +729,15 @@ The expected type of the parsed response data.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
-• **response**: `Response`
+###### response
+
+`Response`
 
 The raw response from the request.
 
@@ -731,7 +765,9 @@ Prepares the body for the request based on the content type.
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The request options.
 
@@ -759,7 +795,9 @@ Prepares the request with necessary headers, authentication, and query parameter
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The initial request options.
 
@@ -791,7 +829,9 @@ Sends a DELETE request to the specified URL.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the DELETE request.
 
@@ -823,11 +863,15 @@ Sends a POST request with form data to the specified URL.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the POST request.
 
-• **payload?**: `Record`\<`string`, `undefined` \| `string`\>
+###### payload?
+
+`Record`\<`string`, `undefined` \| `string`\>
 
 Optional payload containing form data to send with the POST request.
 
@@ -859,11 +903,13 @@ Sends a GET request to the specified URL with optional query parameters.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the GET request.
 
-• **queryParams?**
+###### queryParams?
 
 Optional query parameters to append to the URL. These should be compatible with Node's URLSearchParams.
 
@@ -895,11 +941,13 @@ Sends a PATCH request to the specified URL with an optional payload.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the PATCH request.
 
-• **payload?**
+###### payload?
 
 Optional payload to be sent as the body of the PATCH request.
 
@@ -931,11 +979,13 @@ Sends a POST request to the specified URL with an optional payload.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the POST request.
 
-• **payload?**
+###### payload?
 
 Optional payload to be sent as the body of the POST request.
 
@@ -967,11 +1017,13 @@ Sends a PUT request to the specified URL with an optional payload.
 
 ###### Parameters
 
-• **url**: `string`
+###### url
+
+`string`
 
 The URL endpoint for the PUT request.
 
-• **payload?**
+###### payload?
 
 Optional payload to be sent as the body of the PUT request.
 
@@ -1003,7 +1055,9 @@ Sends a request adding necessary headers, handling authentication, and parsing t
 
 ###### Parameters
 
-• **request**: [`VetchOptions`](./Vonage%20Vetch#vetchoptions)
+###### request
+
+[`VetchOptions`](./Vonage%20Vetch#vetchoptions)
 
 The options defining the request, including URL, method, headers, and data.
 
@@ -1038,15 +1092,19 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 ###### Parameters
 
-• **method**: `POST` \| `PUT` \| `PATCH`
+###### method
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
-• **url**: `string`
+`POST` | `PUT` | `PATCH`
+
+###### url
+
+`string`
 
 The URL endpoint for the request.
 
-• **payload?**
+###### payload?
 
 Optional payload to be sent as the body of the request, JSON-encoded.
 
@@ -1094,7 +1152,7 @@ The Phone number to check if the SIM was swapped
 
 #### Defined in
 
-[network-sim-swap/lib/types/parameters/simSwapParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/network-sim-swap/lib/types/parameters/simSwapParameters.ts#L1)
+[network-sim-swap/lib/types/parameters/simSwapParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/network-sim-swap/lib/types/parameters/simSwapParameters.ts#L1)
 
 ***
 
@@ -1116,4 +1174,4 @@ Weahter the SIM was swapped or not
 
 #### Defined in
 
-[network-sim-swap/lib/types/responses/simSwapResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/998c56b0db7e5e7b374439c44b9eaae906276725/packages/network-sim-swap/lib/types/responses/simSwapResponse.ts#L1)
+[network-sim-swap/lib/types/responses/simSwapResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/8fedf2e188ca86bf9a0b2a8f13452f465fc5a3c6/packages/network-sim-swap/lib/types/responses/simSwapResponse.ts#L1)
