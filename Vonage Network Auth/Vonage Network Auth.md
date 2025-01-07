@@ -10,17 +10,21 @@
 
 ### Purpose
 
+Defined in: [packages/network-client/lib/enums/purpose.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/enums/purpose.ts#L4)
+
 Netowrk API purposes for generating the scope
 
 #### Enumeration Members
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `FRAUD_PREVENTION_AND_DETECTION` | `"FraudPreventionAndDetection"` | Purpose for Fraud Prevention and Detection | [packages/network-client/lib/enums/purpose.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/enums/purpose.ts#L8) |
+| <a id="fraud_prevention_and_detection"></a> `FRAUD_PREVENTION_AND_DETECTION` | `"FraudPreventionAndDetection"` | Purpose for Fraud Prevention and Detection | [packages/network-client/lib/enums/purpose.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/enums/purpose.ts#L8) |
 
 ***
 
 ### Scope
+
+Defined in: [packages/network-client/lib/enums/scope.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/enums/scope.ts#L4)
 
 Scopes for the API
 
@@ -28,12 +32,14 @@ Scopes for the API
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| `CHECK_SIM_SWAP` | `"check-sim-swap"` | Check for SIM Swap | [packages/network-client/lib/enums/scope.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/enums/scope.ts#L8) |
-| `NUMBER_VERIFICATION_VERIFY_READ` | `"number-verification-verify-read"` | Number Verification | [packages/network-client/lib/enums/scope.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/enums/scope.ts#L13) |
+| <a id="check_sim_swap"></a> `CHECK_SIM_SWAP` | `"check-sim-swap"` | Check for SIM Swap | [packages/network-client/lib/enums/scope.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/enums/scope.ts#L8) |
+| <a id="number_verification_verify_read"></a> `NUMBER_VERIFICATION_VERIFY_READ` | `"number-verification-verify-read"` | Number Verification | [packages/network-client/lib/enums/scope.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/enums/scope.ts#L13) |
 
 ## Classes
 
 ### InvalidPurposeError
+
+Defined in: [packages/network-client/lib/errors/invalidPurposeError.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/errors/invalidPurposeError.ts#L4)
 
 Error thrown when purpose is invalid
 
@@ -49,17 +55,17 @@ Error thrown when purpose is invalid
 new InvalidPurposeError(): InvalidPurposeError
 ```
 
+Defined in: [packages/network-client/lib/errors/invalidPurposeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/errors/invalidPurposeError.ts#L5)
+
 ###### Returns
 
 [`InvalidPurposeError`](./Vonage-Network-Auth.md)
 
 ###### Overrides
 
-`Error.constructor`
-
-###### Defined in
-
-[packages/network-client/lib/errors/invalidPurposeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/errors/invalidPurposeError.ts#L5)
+```ts
+Error.constructor
+```
 
 #### Properties
 
@@ -69,13 +75,13 @@ new InvalidPurposeError(): InvalidPurposeError
 optional cause: unknown;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
+
 ###### Inherited from
 
-`Error.cause`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es2022.error.d.ts:24
+```ts
+Error.cause
+```
 
 ##### message
 
@@ -83,13 +89,13 @@ node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 message: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1077
+
 ###### Inherited from
 
-`Error.message`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1077
+```ts
+Error.message
+```
 
 ##### name
 
@@ -97,13 +103,13 @@ node\_modules/typescript/lib/lib.es5.d.ts:1077
 name: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
+
 ###### Inherited from
 
-`Error.name`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1076
+```ts
+Error.name
+```
 
 ##### stack?
 
@@ -111,19 +117,21 @@ node\_modules/typescript/lib/lib.es5.d.ts:1076
 optional stack: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
+
 ###### Inherited from
 
-`Error.stack`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1078
+```ts
+Error.stack
+```
 
 ##### prepareStackTrace()?
 
 ```ts
 static optional prepareStackTrace: (err, stackTraces) => any;
 ```
+
+Defined in: node\_modules/@types/node/globals.d.ts:143
 
 Optional override for formatting stack traces
 
@@ -147,11 +155,9 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 
 ###### Inherited from
 
-`Error.prepareStackTrace`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:143
+```ts
+Error.prepareStackTrace
+```
 
 ##### stackTraceLimit
 
@@ -159,13 +165,13 @@ node\_modules/@types/node/globals.d.ts:143
 static stackTraceLimit: number;
 ```
 
+Defined in: node\_modules/@types/node/globals.d.ts:145
+
 ###### Inherited from
 
-`Error.stackTraceLimit`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:145
+```ts
+Error.stackTraceLimit
+```
 
 #### Methods
 
@@ -174,6 +180,8 @@ node\_modules/@types/node/globals.d.ts:145
 ```ts
 static captureStackTrace(targetObject, constructorOpt?): void
 ```
+
+Defined in: node\_modules/@types/node/globals.d.ts:136
 
 Create .stack property on a target object
 
@@ -193,15 +201,15 @@ Create .stack property on a target object
 
 ###### Inherited from
 
-`Error.captureStackTrace`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:136
+```ts
+Error.captureStackTrace
+```
 
 ***
 
 ### InvalidScopeError
+
+Defined in: [packages/network-client/lib/errors/invalidScopeError.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/errors/invalidScopeError.ts#L4)
 
 Error thrown when scope is invalid
 
@@ -217,17 +225,17 @@ Error thrown when scope is invalid
 new InvalidScopeError(): InvalidScopeError
 ```
 
+Defined in: [packages/network-client/lib/errors/invalidScopeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/errors/invalidScopeError.ts#L5)
+
 ###### Returns
 
 [`InvalidScopeError`](./Vonage-Network-Auth.md)
 
 ###### Overrides
 
-`Error.constructor`
-
-###### Defined in
-
-[packages/network-client/lib/errors/invalidScopeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/errors/invalidScopeError.ts#L5)
+```ts
+Error.constructor
+```
 
 #### Properties
 
@@ -237,13 +245,13 @@ new InvalidScopeError(): InvalidScopeError
 optional cause: unknown;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
+
 ###### Inherited from
 
-`Error.cause`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es2022.error.d.ts:24
+```ts
+Error.cause
+```
 
 ##### message
 
@@ -251,13 +259,13 @@ node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 message: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1077
+
 ###### Inherited from
 
-`Error.message`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1077
+```ts
+Error.message
+```
 
 ##### name
 
@@ -265,13 +273,13 @@ node\_modules/typescript/lib/lib.es5.d.ts:1077
 name: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
+
 ###### Inherited from
 
-`Error.name`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1076
+```ts
+Error.name
+```
 
 ##### stack?
 
@@ -279,19 +287,21 @@ node\_modules/typescript/lib/lib.es5.d.ts:1076
 optional stack: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
+
 ###### Inherited from
 
-`Error.stack`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1078
+```ts
+Error.stack
+```
 
 ##### prepareStackTrace()?
 
 ```ts
 static optional prepareStackTrace: (err, stackTraces) => any;
 ```
+
+Defined in: node\_modules/@types/node/globals.d.ts:143
 
 Optional override for formatting stack traces
 
@@ -315,11 +325,9 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 
 ###### Inherited from
 
-`Error.prepareStackTrace`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:143
+```ts
+Error.prepareStackTrace
+```
 
 ##### stackTraceLimit
 
@@ -327,13 +335,13 @@ node\_modules/@types/node/globals.d.ts:143
 static stackTraceLimit: number;
 ```
 
+Defined in: node\_modules/@types/node/globals.d.ts:145
+
 ###### Inherited from
 
-`Error.stackTraceLimit`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:145
+```ts
+Error.stackTraceLimit
+```
 
 #### Methods
 
@@ -342,6 +350,8 @@ node\_modules/@types/node/globals.d.ts:145
 ```ts
 static captureStackTrace(targetObject, constructorOpt?): void
 ```
+
+Defined in: node\_modules/@types/node/globals.d.ts:136
 
 Create .stack property on a target object
 
@@ -361,15 +371,15 @@ Create .stack property on a target object
 
 ###### Inherited from
 
-`Error.captureStackTrace`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:136
+```ts
+Error.captureStackTrace
+```
 
 ***
 
 ### MissingPurposeError
+
+Defined in: [packages/network-client/lib/errors/missingPurposeError.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/errors/missingPurposeError.ts#L4)
 
 Error thrown when purpose is invalid
 
@@ -385,17 +395,17 @@ Error thrown when purpose is invalid
 new MissingPurposeError(): MissingPurposeError
 ```
 
+Defined in: [packages/network-client/lib/errors/missingPurposeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/errors/missingPurposeError.ts#L5)
+
 ###### Returns
 
 [`MissingPurposeError`](./Vonage-Network-Auth.md)
 
 ###### Overrides
 
-`Error.constructor`
-
-###### Defined in
-
-[packages/network-client/lib/errors/missingPurposeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/errors/missingPurposeError.ts#L5)
+```ts
+Error.constructor
+```
 
 #### Properties
 
@@ -405,13 +415,13 @@ new MissingPurposeError(): MissingPurposeError
 optional cause: unknown;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
+
 ###### Inherited from
 
-`Error.cause`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es2022.error.d.ts:24
+```ts
+Error.cause
+```
 
 ##### message
 
@@ -419,13 +429,13 @@ node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 message: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1077
+
 ###### Inherited from
 
-`Error.message`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1077
+```ts
+Error.message
+```
 
 ##### name
 
@@ -433,13 +443,13 @@ node\_modules/typescript/lib/lib.es5.d.ts:1077
 name: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
+
 ###### Inherited from
 
-`Error.name`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1076
+```ts
+Error.name
+```
 
 ##### stack?
 
@@ -447,19 +457,21 @@ node\_modules/typescript/lib/lib.es5.d.ts:1076
 optional stack: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
+
 ###### Inherited from
 
-`Error.stack`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1078
+```ts
+Error.stack
+```
 
 ##### prepareStackTrace()?
 
 ```ts
 static optional prepareStackTrace: (err, stackTraces) => any;
 ```
+
+Defined in: node\_modules/@types/node/globals.d.ts:143
 
 Optional override for formatting stack traces
 
@@ -483,11 +495,9 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 
 ###### Inherited from
 
-`Error.prepareStackTrace`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:143
+```ts
+Error.prepareStackTrace
+```
 
 ##### stackTraceLimit
 
@@ -495,13 +505,13 @@ node\_modules/@types/node/globals.d.ts:143
 static stackTraceLimit: number;
 ```
 
+Defined in: node\_modules/@types/node/globals.d.ts:145
+
 ###### Inherited from
 
-`Error.stackTraceLimit`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:145
+```ts
+Error.stackTraceLimit
+```
 
 #### Methods
 
@@ -510,6 +520,8 @@ node\_modules/@types/node/globals.d.ts:145
 ```ts
 static captureStackTrace(targetObject, constructorOpt?): void
 ```
+
+Defined in: node\_modules/@types/node/globals.d.ts:136
 
 Create .stack property on a target object
 
@@ -529,15 +541,15 @@ Create .stack property on a target object
 
 ###### Inherited from
 
-`Error.captureStackTrace`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:136
+```ts
+Error.captureStackTrace
+```
 
 ***
 
 ### MissingScopeError
+
+Defined in: [packages/network-client/lib/errors/missingScopeError.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/errors/missingScopeError.ts#L4)
 
 Error thrown when no scope is set for a request.
 
@@ -553,17 +565,17 @@ Error thrown when no scope is set for a request.
 new MissingScopeError(): MissingScopeError
 ```
 
+Defined in: [packages/network-client/lib/errors/missingScopeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/errors/missingScopeError.ts#L5)
+
 ###### Returns
 
 [`MissingScopeError`](./Vonage-Network-Auth.md)
 
 ###### Overrides
 
-`Error.constructor`
-
-###### Defined in
-
-[packages/network-client/lib/errors/missingScopeError.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/errors/missingScopeError.ts#L5)
+```ts
+Error.constructor
+```
 
 #### Properties
 
@@ -573,13 +585,13 @@ new MissingScopeError(): MissingScopeError
 optional cause: unknown;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:24
+
 ###### Inherited from
 
-`Error.cause`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es2022.error.d.ts:24
+```ts
+Error.cause
+```
 
 ##### message
 
@@ -587,13 +599,13 @@ node\_modules/typescript/lib/lib.es2022.error.d.ts:24
 message: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1077
+
 ###### Inherited from
 
-`Error.message`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1077
+```ts
+Error.message
+```
 
 ##### name
 
@@ -601,13 +613,13 @@ node\_modules/typescript/lib/lib.es5.d.ts:1077
 name: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
+
 ###### Inherited from
 
-`Error.name`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1076
+```ts
+Error.name
+```
 
 ##### stack?
 
@@ -615,19 +627,21 @@ node\_modules/typescript/lib/lib.es5.d.ts:1076
 optional stack: string;
 ```
 
+Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
+
 ###### Inherited from
 
-`Error.stack`
-
-###### Defined in
-
-node\_modules/typescript/lib/lib.es5.d.ts:1078
+```ts
+Error.stack
+```
 
 ##### prepareStackTrace()?
 
 ```ts
 static optional prepareStackTrace: (err, stackTraces) => any;
 ```
+
+Defined in: node\_modules/@types/node/globals.d.ts:143
 
 Optional override for formatting stack traces
 
@@ -651,11 +665,9 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 
 ###### Inherited from
 
-`Error.prepareStackTrace`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:143
+```ts
+Error.prepareStackTrace
+```
 
 ##### stackTraceLimit
 
@@ -663,13 +675,13 @@ node\_modules/@types/node/globals.d.ts:143
 static stackTraceLimit: number;
 ```
 
+Defined in: node\_modules/@types/node/globals.d.ts:145
+
 ###### Inherited from
 
-`Error.stackTraceLimit`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:145
+```ts
+Error.stackTraceLimit
+```
 
 #### Methods
 
@@ -678,6 +690,8 @@ node\_modules/@types/node/globals.d.ts:145
 ```ts
 static captureStackTrace(targetObject, constructorOpt?): void
 ```
+
+Defined in: node\_modules/@types/node/globals.d.ts:136
 
 Create .stack property on a target object
 
@@ -697,15 +711,15 @@ Create .stack property on a target object
 
 ###### Inherited from
 
-`Error.captureStackTrace`
-
-###### Defined in
-
-node\_modules/@types/node/globals.d.ts:136
+```ts
+Error.captureStackTrace
+```
 
 ***
 
 ### NetworkClient
+
+Defined in: [packages/network-client/lib/networkClient.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L26)
 
 #### Extends
 
@@ -723,6 +737,8 @@ node\_modules/@types/node/globals.d.ts:136
 ```ts
 new NetworkClient(auth, config?): NetworkClient
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L62)
 
 ###### Parameters
 
@@ -742,10 +758,6 @@ new NetworkClient(auth, config?): NetworkClient
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`constructor`](../Vonage%20Server%20Client#constructors)
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L62)
-
 #### Properties
 
 ##### \_msisdn
@@ -754,23 +766,19 @@ new NetworkClient(auth, config?): NetworkClient
 protected _msisdn: string;
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L45)
+
 The msisdn that will be used for API calls
-
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L45)
 
 ##### \_purpose?
 
 ```ts
-protected optional _purpose: Purpose;
+protected optional _purpose: FRAUD_PREVENTION_AND_DETECTION;
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L50)
+
 The purpose for the scope
-
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L50)
 
 ##### \_scope?
 
@@ -778,11 +786,9 @@ The purpose for the scope
 protected optional _scope: Scope;
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L55)
+
 The scope for the token
-
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L55)
 
 ##### accessToken?
 
@@ -790,11 +796,9 @@ The scope for the token
 protected optional accessToken: string;
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L35)
+
 The current token
-
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L35)
 
 ##### auth
 
@@ -802,15 +806,13 @@ The current token
 protected auth: AuthInterface;
 ```
 
+Defined in: packages/server-client/dist/lib/client.d.ts:24
+
 The authentication instance responsible for generating authentication headers and query parameters.
 
 ###### Inherited from
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`auth`](../Vonage%20Server%20Client#auth)
-
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:24
 
 ##### authType?
 
@@ -818,15 +820,13 @@ packages/server-client/dist/lib/client.d.ts:24
 protected optional authType: AuthenticationType;
 ```
 
+Defined in: packages/server-client/dist/lib/client.d.ts:20
+
 The type of authentication used for the client's requests.
 
 ###### Inherited from
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`authType`](../Vonage%20Server%20Client#authtype)
-
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:20
 
 ##### config
 
@@ -834,15 +834,13 @@ packages/server-client/dist/lib/client.d.ts:20
 protected config: NetworkConfigParameters;
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L60)
+
 Configuration settings for the client, including default hosts for various services and other request settings.
 
 ###### Overrides
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`config`](../Vonage%20Server%20Client#config)
-
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L60)
 
 ##### expires
 
@@ -850,11 +848,9 @@ Configuration settings for the client, including default hosts for various servi
 protected expires: number = 0;
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L40)
+
 Timestamp until the token expires
-
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L40)
 
 ##### gettingToken
 
@@ -862,17 +858,17 @@ Timestamp until the token expires
 protected gettingToken: boolean = false;
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L30)
+
 Flags if we are currently getting a token
-
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L30)
 
 ##### transformers
 
 ```ts
 static transformers: object;
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:11
 
 Static property containing utility transformers.
 
@@ -918,10 +914,6 @@ snakeCaseObjectKeys: PartialTransformFunction;
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`transformers`](../Vonage%20Server%20Client#transformers)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:11
-
 #### Accessors
 
 ##### msisdn
@@ -931,6 +923,8 @@ packages/server-client/dist/lib/client.d.ts:11
 ```ts
 get msisdn(): string
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:81](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L81)
 
 Get the msisdn
 
@@ -944,17 +938,15 @@ If the msisdn is not set
 
 The msisdn
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:81](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L81)
-
 ##### purpose
 
 ###### Get Signature
 
 ```ts
-get purpose(): Purpose
+get purpose(): FRAUD_PREVENTION_AND_DETECTION
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:96](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L96)
 
 Get the purpose
 
@@ -968,7 +960,7 @@ If the purpose is not valid
 
 ###### Returns
 
-`Purpose`
+[`FRAUD_PREVENTION_AND_DETECTION`](./Vonage-Network-Auth.md)
 
 The purpose
 
@@ -978,23 +970,21 @@ The purpose
 set purpose(value): void
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L112)
+
 Set the purpose
 
 ###### Parameters
 
 ###### value
 
-`Purpose`
+[`FRAUD_PREVENTION_AND_DETECTION`](./Vonage-Network-Auth.md)
 
 The purpose
 
 ###### Returns
 
 `void`
-
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:96](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L96)
 
 ##### scope
 
@@ -1003,6 +993,8 @@ The purpose
 ```ts
 get scope(): Scope
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L123)
 
 Get the scope
 
@@ -1026,6 +1018,8 @@ The scope
 set scope(value): void
 ```
 
+Defined in: [packages/network-client/lib/networkClient.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L142)
+
 Set the scope
 
 ###### Throws
@@ -1048,10 +1042,6 @@ The scope
 
 `void`
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L123)
-
 #### Methods
 
 ##### addAuthenticationToRequest()
@@ -1059,6 +1049,8 @@ The scope
 ```ts
 addAuthenticationToRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:154](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L154)
 
 Add authentication to the auth
 
@@ -1082,15 +1074,13 @@ The request with authentication added
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`addAuthenticationToRequest`](../Vonage%20Server%20Client#addauthenticationtorequest)
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:154](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L154)
-
 ##### addBasicAuthToRequest()
 
 ```ts
 protected addBasicAuthToRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:71
 
 Adds basic authentication headers to the request.
 
@@ -1112,15 +1102,13 @@ The request options to which authentication needs to be added.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`addBasicAuthToRequest`](../Vonage%20Server%20Client#addbasicauthtorequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:71
-
 ##### addJWTToRequest()
 
 ```ts
 protected addJWTToRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:64
 
 Adds a JWT to the request.
 
@@ -1142,15 +1130,13 @@ The request options to which authentication needs to be added.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`addJWTToRequest`](../Vonage%20Server%20Client#addjwttorequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:64
-
 ##### addQueryKeySecretToRequest()
 
 ```ts
 protected addQueryKeySecretToRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:57
 
 Adds API key and secret to the request.
 
@@ -1172,15 +1158,13 @@ The request options to which authentication needs to be added.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequest`](../Vonage%20Server%20Client#addquerykeysecrettorequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:57
-
 ##### addQueryKeySecretToRequestBody()
 
 ```ts
 protected addQueryKeySecretToRequestBody(request): Promise<VetchOptions>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:50
 
 Adds API key and secret to the request body.
 
@@ -1202,15 +1186,13 @@ The request options to which authentication needs to be added.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequestBody`](../Vonage%20Server%20Client#addquerykeysecrettorequestbody)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:50
-
 ##### buildOIDCURL()
 
 ```ts
 buildOIDCURL(state): string
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:191](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L191)
 
 Build the URL for the OIDC flow
 
@@ -1228,15 +1210,13 @@ The state to use
 
 The URL for the OIDC flow
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:191](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L191)
-
 ##### exchangeCodeForToken()
 
 ```ts
 exchangeCodeForToken(code): Promise<NetworkTokenResponse>
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:224](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L224)
 
 Exchange the code for a network token
 
@@ -1254,15 +1234,13 @@ The code to exchange
 
 The network token token
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:224](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L224)
-
 ##### getCIBAAccessToken()
 
 ```ts
 protected getCIBAAccessToken(cibaRequestId): Promise<NetworkTokenResponse>
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:306](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L306)
 
 Get a network token
 
@@ -1280,15 +1258,13 @@ The CIBA request id
 
 The network token data
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:306](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L306)
-
 ##### getCIBARequestId()
 
 ```ts
 protected getCIBARequestId(): Promise<string>
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:355](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L355)
 
 Get an CIBA request id
 
@@ -1298,15 +1274,13 @@ Get an CIBA request id
 
 The CIBA request id
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:355](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L355)
-
 ##### getCIBAToken()
 
 ```ts
 protected getCIBAToken(): Promise<void>
 ```
+
+Defined in: [packages/network-client/lib/networkClient.ts:283](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/networkClient.ts#L283)
 
 Get the access token for the CIBA flow
 
@@ -1317,15 +1291,13 @@ then we can use that to get a network token.
 
 `Promise`\<`void`\>
 
-###### Defined in
-
-[packages/network-client/lib/networkClient.ts:283](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/networkClient.ts#L283)
-
 ##### getConfig()
 
 ```ts
 getConfig(): ConfigParams
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:36
 
 ###### Returns
 
@@ -1335,15 +1307,13 @@ getConfig(): ConfigParams
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`getConfig`](../Vonage%20Server%20Client#getconfig)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:36
-
 ##### parseResponse()
 
 ```ts
 protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:168
 
 Parses the response based on its content type.
 
@@ -1377,15 +1347,13 @@ The raw response from the request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`parseResponse`](../Vonage%20Server%20Client#parseresponse)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:168
-
 ##### prepareBody()
 
 ```ts
 protected prepareBody(request): undefined | string
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:158
 
 Prepares the body for the request based on the content type.
 
@@ -1407,15 +1375,13 @@ The request options.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareBody`](../Vonage%20Server%20Client#preparebody)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:158
-
 ##### prepareRequest()
 
 ```ts
 protected prepareRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:151
 
 Prepares the request with necessary headers, authentication, and query parameters.
 
@@ -1437,15 +1403,13 @@ The initial request options.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`prepareRequest`](../Vonage%20Server%20Client#preparerequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:151
-
 ##### sendDeleteRequest()
 
 ```ts
 sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:78
 
 Sends a DELETE request to the specified URL.
 
@@ -1471,15 +1435,13 @@ The URL endpoint for the DELETE request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendDeleteRequest`](../Vonage%20Server%20Client#senddeleterequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:78
-
 ##### sendFormSubmitRequest()
 
 ```ts
 sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:86
 
 Sends a POST request with form data to the specified URL.
 
@@ -1511,15 +1473,13 @@ Optional payload containing form data to send with the POST request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendFormSubmitRequest`](../Vonage%20Server%20Client#sendformsubmitrequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:86
-
 ##### sendGetRequest()
 
 ```ts
 sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:94
 
 Sends a GET request to the specified URL with optional query parameters.
 
@@ -1549,15 +1509,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendGetRequest`](../Vonage%20Server%20Client#sendgetrequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:94
-
 ##### sendPatchRequest()
 
 ```ts
 sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:104
 
 Sends a PATCH request to the specified URL with an optional payload.
 
@@ -1587,15 +1545,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPatchRequest`](../Vonage%20Server%20Client#sendpatchrequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:104
-
 ##### sendPostRequest()
 
 ```ts
 sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:114
 
 Sends a POST request to the specified URL with an optional payload.
 
@@ -1625,15 +1581,13 @@ Optional payload to be sent as the body of the POST request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPostRequest`](../Vonage%20Server%20Client#sendpostrequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:114
-
 ##### sendPutRequest()
 
 ```ts
 sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:124
 
 Sends a PUT request to the specified URL with an optional payload.
 
@@ -1663,15 +1617,13 @@ Optional payload to be sent as the body of the PUT request.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendPutRequest`](../Vonage%20Server%20Client#sendputrequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:124
-
 ##### sendRequest()
 
 ```ts
 sendRequest<T>(request): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:144
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
@@ -1697,10 +1649,6 @@ The options defining the request, including URL, method, headers, and data.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequest`](../Vonage%20Server%20Client#sendrequest)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:144
-
 ##### sendRequestWithData()
 
 ```ts
@@ -1709,6 +1657,8 @@ sendRequestWithData<T>(
    url, 
 payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: packages/server-client/dist/lib/client.d.ts:135
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
@@ -1722,7 +1672,7 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
-`POST` | `PUT` | `PATCH`
+[`POST`](./Vonage%20Vetch/globals.md#post) | [`PUT`](../Vonage%20Vetch/globals.md#put) | [`PATCH`](../Vonage%20Vetch#patch)
 
 ###### url
 
@@ -1744,17 +1694,15 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`sendRequestWithData`](../Vonage%20Server%20Client#sendrequestwithdata)
 
-###### Defined in
-
-packages/server-client/dist/lib/client.d.ts:135
-
 ## Type Aliases
 
 ### CIBAResponse
 
 ```ts
-type CIBAResponse: object;
+type CIBAResponse = object;
 ```
+
+Defined in: [packages/network-client/lib/types/responses/odicResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/types/responses/odicResponse.ts#L1)
 
 #### Type declaration
 
@@ -1782,17 +1730,15 @@ optional interval: string;
 
 This is the minimum polling interval in seconds
 
-#### Defined in
-
-[packages/network-client/lib/types/responses/odicResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/types/responses/odicResponse.ts#L1)
-
 ***
 
 ### NetworkAuthParameters
 
 ```ts
-type NetworkAuthParameters: AuthParams & object;
+type NetworkAuthParameters = AuthParams & object;
 ```
+
+Defined in: [packages/network-client/lib/types/parameters/networkAuthParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/types/parameters/networkAuthParameters.ts#L3)
 
 #### Type declaration
 
@@ -1820,17 +1766,15 @@ msisdn: string;
 
 The msisdn that will be used for API calls
 
-#### Defined in
-
-[packages/network-client/lib/types/parameters/networkAuthParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/types/parameters/networkAuthParameters.ts#L3)
-
 ***
 
 ### NetworkConfigParameters
 
 ```ts
-type NetworkConfigParameters: ConfigParams & object;
+type NetworkConfigParameters = ConfigParams & object;
 ```
+
+Defined in: [packages/network-client/lib/types/parameters/networkConfigParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/types/parameters/networkConfigParameters.ts#L3)
 
 #### Type declaration
 
@@ -1858,17 +1802,15 @@ optional redirectUri: string;
 
 The URL to redirect to for the OAuth flow
 
-#### Defined in
-
-[packages/network-client/lib/types/parameters/networkConfigParameters.ts:3](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/types/parameters/networkConfigParameters.ts#L3)
-
 ***
 
 ### NetworkTokenResponse
 
 ```ts
-type NetworkTokenResponse: object;
+type NetworkTokenResponse = object;
 ```
+
+Defined in: [packages/network-client/lib/types/responses/networkTokenResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-client/lib/types/responses/networkTokenResponse.ts#L1)
 
 #### Type declaration
 
@@ -1895,7 +1837,3 @@ token_type: "Bearer";
 ```
 
 The type of token
-
-#### Defined in
-
-[packages/network-client/lib/types/responses/networkTokenResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-client/lib/types/responses/networkTokenResponse.ts#L1)

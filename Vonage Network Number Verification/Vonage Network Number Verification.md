@@ -10,6 +10,8 @@
 
 ### NumberVerificationClient
 
+Defined in: [network-number-verification/lib/numberVerification.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-number-verification/lib/numberVerification.ts#L10)
+
 #### Extends
 
 - [`NetworkClient`](./Vonage%20Network%20Auth#networkclient)
@@ -21,6 +23,8 @@
 ```ts
 new NumberVerificationClient(auth, config?): NumberVerificationClient
 ```
+
+Defined in: [network-number-verification/lib/numberVerification.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-number-verification/lib/numberVerification.ts#L11)
 
 ###### Parameters
 
@@ -40,10 +44,6 @@ new NumberVerificationClient(auth, config?): NumberVerificationClient
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`constructor`](../Vonage%20Network%20Auth#constructors-4)
 
-###### Defined in
-
-[network-number-verification/lib/numberVerification.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-number-verification/lib/numberVerification.ts#L11)
-
 #### Properties
 
 ##### \_msisdn
@@ -52,21 +52,21 @@ new NumberVerificationClient(auth, config?): NumberVerificationClient
 protected _msisdn: string;
 ```
 
+Defined in: network-client/dist/networkClient.d.ts:21
+
 The msisdn that will be used for API calls
 
 ###### Inherited from
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`_msisdn`](../Vonage%20Network%20Auth#_msisdn)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:21
-
 ##### \_purpose?
 
 ```ts
-protected optional _purpose: Purpose;
+protected optional _purpose: FRAUD_PREVENTION_AND_DETECTION;
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:25
 
 The purpose for the scope
 
@@ -74,15 +74,13 @@ The purpose for the scope
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`_purpose`](../Vonage%20Network%20Auth#_purpose)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:25
-
 ##### \_scope?
 
 ```ts
 protected optional _scope: Scope;
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:29
 
 The scope for the token
 
@@ -90,15 +88,13 @@ The scope for the token
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`_scope`](../Vonage%20Network%20Auth#_scope)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:29
-
 ##### accessToken?
 
 ```ts
 protected optional accessToken: string;
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:13
 
 The current token
 
@@ -106,15 +102,13 @@ The current token
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`accessToken`](../Vonage%20Network%20Auth#accesstoken)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:13
-
 ##### auth
 
 ```ts
 protected auth: AuthInterface;
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:24
 
 The authentication instance responsible for generating authentication headers and query parameters.
 
@@ -122,15 +116,13 @@ The authentication instance responsible for generating authentication headers an
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`auth`](../Vonage%20Network%20Auth#auth)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:24
-
 ##### authType?
 
 ```ts
 protected optional authType: AuthenticationType;
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:20
 
 The type of authentication used for the client's requests.
 
@@ -138,15 +130,13 @@ The type of authentication used for the client's requests.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`authType`](../Vonage%20Network%20Auth#authtype)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:20
-
 ##### config
 
 ```ts
 protected config: NetworkConfigParameters;
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:33
 
 Configuration settings for the client, including default hosts for various services and other request settings.
 
@@ -154,15 +144,13 @@ Configuration settings for the client, including default hosts for various servi
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`config`](../Vonage%20Network%20Auth#config)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:33
-
 ##### expires
 
 ```ts
 protected expires: number;
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:17
 
 Timestamp until the token expires
 
@@ -170,15 +158,13 @@ Timestamp until the token expires
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`expires`](../Vonage%20Network%20Auth#expires)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:17
-
 ##### gettingToken
 
 ```ts
 protected gettingToken: boolean;
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:9
 
 Flags if we are currently getting a token
 
@@ -186,15 +172,13 @@ Flags if we are currently getting a token
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`gettingToken`](../Vonage%20Network%20Auth#gettingtoken)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:9
-
 ##### transformers
 
 ```ts
 static transformers: object;
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:11
 
 Static property containing utility transformers.
 
@@ -240,10 +224,6 @@ snakeCaseObjectKeys: PartialTransformFunction;
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`transformers`](../Vonage%20Network%20Auth#transformers)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:11
-
 #### Accessors
 
 ##### msisdn
@@ -253,6 +233,8 @@ server-client/dist/lib/client.d.ts:11
 ```ts
 get msisdn(): string
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:40
 
 Get the msisdn
 
@@ -270,17 +252,15 @@ The msisdn
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`msisdn`](../Vonage%20Network%20Auth#msisdn)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:40
-
 ##### purpose
 
 ###### Get Signature
 
 ```ts
-get purpose(): Purpose
+get purpose(): FRAUD_PREVENTION_AND_DETECTION
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:48
 
 Get the purpose
 
@@ -294,7 +274,7 @@ If the purpose is not valid
 
 ###### Returns
 
-`Purpose`
+[`FRAUD_PREVENTION_AND_DETECTION`](./Vonage%20Network%20Auth#fraud_prevention_and_detection)
 
 The purpose
 
@@ -304,13 +284,15 @@ The purpose
 set purpose(value): void
 ```
 
+Defined in: network-client/dist/networkClient.d.ts:53
+
 Set the purpose
 
 ###### Parameters
 
 ###### value
 
-`Purpose`
+[`FRAUD_PREVENTION_AND_DETECTION`](./Vonage%20Network%20Auth#fraud_prevention_and_detection)
 
 The purpose
 
@@ -322,10 +304,6 @@ The purpose
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`purpose`](../Vonage%20Network%20Auth#purpose-1)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:48
-
 ##### scope
 
 ###### Get Signature
@@ -333,6 +311,8 @@ network-client/dist/networkClient.d.ts:48
 ```ts
 get scope(): Scope
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:61
 
 Get the scope
 
@@ -355,6 +335,8 @@ The scope
 ```ts
 set scope(value): void
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:69
 
 Set the scope
 
@@ -382,10 +364,6 @@ The scope
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`scope`](../Vonage%20Network%20Auth#scope-1)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:61
-
 #### Methods
 
 ##### addAuthenticationToRequest()
@@ -393,6 +371,8 @@ network-client/dist/networkClient.d.ts:61
 ```ts
 addAuthenticationToRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:78
 
 Add authentication to the auth
 
@@ -416,15 +396,13 @@ The request with authentication added
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`addAuthenticationToRequest`](../Vonage%20Network%20Auth#addauthenticationtorequest)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:78
-
 ##### addBasicAuthToRequest()
 
 ```ts
 protected addBasicAuthToRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:71
 
 Adds basic authentication headers to the request.
 
@@ -446,15 +424,13 @@ The request options to which authentication needs to be added.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`addBasicAuthToRequest`](../Vonage%20Network%20Auth#addbasicauthtorequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:71
-
 ##### addJWTToRequest()
 
 ```ts
 protected addJWTToRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:64
 
 Adds a JWT to the request.
 
@@ -476,15 +452,13 @@ The request options to which authentication needs to be added.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`addJWTToRequest`](../Vonage%20Network%20Auth#addjwttorequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:64
-
 ##### addQueryKeySecretToRequest()
 
 ```ts
 protected addQueryKeySecretToRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:57
 
 Adds API key and secret to the request.
 
@@ -506,15 +480,13 @@ The request options to which authentication needs to be added.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`addQueryKeySecretToRequest`](../Vonage%20Network%20Auth#addquerykeysecrettorequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:57
-
 ##### addQueryKeySecretToRequestBody()
 
 ```ts
 protected addQueryKeySecretToRequestBody(request): Promise<VetchOptions>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:50
 
 Adds API key and secret to the request body.
 
@@ -536,15 +508,13 @@ The request options to which authentication needs to be added.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`addQueryKeySecretToRequestBody`](../Vonage%20Network%20Auth#addquerykeysecrettorequestbody)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:50
-
 ##### buildOIDCURL()
 
 ```ts
 buildOIDCURL(state?): string
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:85
 
 Build the URL for the OIDC flow
 
@@ -566,15 +536,13 @@ The URL for the OIDC flow
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`buildOIDCURL`](../Vonage%20Network%20Auth#buildoidcurl)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:85
-
 ##### exchangeCodeForToken()
 
 ```ts
 exchangeCodeForToken(code): Promise<NetworkTokenResponse>
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:92
 
 Exchange the code for a network token
 
@@ -596,15 +564,13 @@ The network token token
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`exchangeCodeForToken`](../Vonage%20Network%20Auth#exchangecodefortoken)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:92
-
 ##### getCIBAAccessToken()
 
 ```ts
 protected getCIBAAccessToken(cibaRequestId): Promise<NetworkTokenResponse>
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:106
 
 Get a network token
 
@@ -626,15 +592,13 @@ The network token data
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`getCIBAAccessToken`](../Vonage%20Network%20Auth#getcibaaccesstoken)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:106
-
 ##### getCIBARequestId()
 
 ```ts
 protected getCIBARequestId(): Promise<string>
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:112
 
 Get an CIBA request id
 
@@ -648,15 +612,13 @@ The CIBA request id
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`getCIBARequestId`](../Vonage%20Network%20Auth#getcibarequestid)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:112
-
 ##### getCIBAToken()
 
 ```ts
 protected getCIBAToken(): Promise<void>
 ```
+
+Defined in: network-client/dist/networkClient.d.ts:99
 
 Get the access token for the CIBA flow
 
@@ -671,15 +633,13 @@ then we can use that to get a network token.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`getCIBAToken`](../Vonage%20Network%20Auth#getcibatoken)
 
-###### Defined in
-
-network-client/dist/networkClient.d.ts:99
-
 ##### getConfig()
 
 ```ts
 getConfig(): ConfigParams
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:36
 
 ###### Returns
 
@@ -689,15 +649,13 @@ getConfig(): ConfigParams
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`getConfig`](../Vonage%20Network%20Auth#getconfig)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:36
-
 ##### parseResponse()
 
 ```ts
 protected parseResponse<T>(request, response): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:168
 
 Parses the response based on its content type.
 
@@ -731,15 +689,13 @@ The raw response from the request.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`parseResponse`](../Vonage%20Network%20Auth#parseresponse)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:168
-
 ##### prepareBody()
 
 ```ts
 protected prepareBody(request): undefined | string
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:158
 
 Prepares the body for the request based on the content type.
 
@@ -761,15 +717,13 @@ The request options.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`prepareBody`](../Vonage%20Network%20Auth#preparebody)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:158
-
 ##### prepareRequest()
 
 ```ts
 protected prepareRequest(request): Promise<VetchOptions>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:151
 
 Prepares the request with necessary headers, authentication, and query parameters.
 
@@ -791,15 +745,13 @@ The initial request options.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`prepareRequest`](../Vonage%20Network%20Auth#preparerequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:151
-
 ##### sendDeleteRequest()
 
 ```ts
 sendDeleteRequest<T>(url): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:78
 
 Sends a DELETE request to the specified URL.
 
@@ -825,15 +777,13 @@ The URL endpoint for the DELETE request.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`sendDeleteRequest`](../Vonage%20Network%20Auth#senddeleterequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:78
-
 ##### sendFormSubmitRequest()
 
 ```ts
 sendFormSubmitRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:86
 
 Sends a POST request with form data to the specified URL.
 
@@ -865,15 +815,13 @@ Optional payload containing form data to send with the POST request.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`sendFormSubmitRequest`](../Vonage%20Network%20Auth#sendformsubmitrequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:86
-
 ##### sendGetRequest()
 
 ```ts
 sendGetRequest<T>(url, queryParams?): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:94
 
 Sends a GET request to the specified URL with optional query parameters.
 
@@ -903,15 +851,13 @@ Optional query parameters to append to the URL. These should be compatible with 
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`sendGetRequest`](../Vonage%20Network%20Auth#sendgetrequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:94
-
 ##### sendPatchRequest()
 
 ```ts
 sendPatchRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:104
 
 Sends a PATCH request to the specified URL with an optional payload.
 
@@ -941,15 +887,13 @@ Optional payload to be sent as the body of the PATCH request.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`sendPatchRequest`](../Vonage%20Network%20Auth#sendpatchrequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:104
-
 ##### sendPostRequest()
 
 ```ts
 sendPostRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:114
 
 Sends a POST request to the specified URL with an optional payload.
 
@@ -979,15 +923,13 @@ Optional payload to be sent as the body of the POST request.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`sendPostRequest`](../Vonage%20Network%20Auth#sendpostrequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:114
-
 ##### sendPutRequest()
 
 ```ts
 sendPutRequest<T>(url, payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:124
 
 Sends a PUT request to the specified URL with an optional payload.
 
@@ -1017,15 +959,13 @@ Optional payload to be sent as the body of the PUT request.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`sendPutRequest`](../Vonage%20Network%20Auth#sendputrequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:124
-
 ##### sendRequest()
 
 ```ts
 sendRequest<T>(request): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:144
 
 Sends a request adding necessary headers, handling authentication, and parsing the response.
 
@@ -1051,10 +991,6 @@ The options defining the request, including URL, method, headers, and data.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`sendRequest`](../Vonage%20Network%20Auth#sendrequest)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:144
-
 ##### sendRequestWithData()
 
 ```ts
@@ -1063,6 +999,8 @@ sendRequestWithData<T>(
    url, 
 payload?): Promise<VetchResponse<T>>
 ```
+
+Defined in: server-client/dist/lib/client.d.ts:135
 
 Sends a request with JSON-encoded data to the specified URL using the provided HTTP method.
 
@@ -1076,7 +1014,7 @@ Sends a request with JSON-encoded data to the specified URL using the provided H
 
 The HTTP method to be used for the request (only POST, PATCH, or PUT are acceptable).
 
-`POST` | `PUT` | `PATCH`
+[`POST`](./Vonage%20Vetch/globals.md#post) | [`PUT`](../Vonage%20Vetch/globals.md#put) | [`PATCH`](../Vonage%20Vetch#patch)
 
 ###### url
 
@@ -1098,15 +1036,13 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 [`NetworkClient`](./Vonage%20Network%20Auth/globals.md#networkclient).[`sendRequestWithData`](../Vonage%20Network%20Auth#sendrequestwithdata)
 
-###### Defined in
-
-server-client/dist/lib/client.d.ts:135
-
 ##### verifyPhoneNumber()
 
 ```ts
 verifyPhoneNumber(phoneNumber, accessToken?): Promise<boolean>
 ```
+
+Defined in: [network-number-verification/lib/numberVerification.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-number-verification/lib/numberVerification.ts#L18)
 
 ###### Parameters
 
@@ -1122,17 +1058,15 @@ verifyPhoneNumber(phoneNumber, accessToken?): Promise<boolean>
 
 `Promise`\<`boolean`\>
 
-###### Defined in
-
-[network-number-verification/lib/numberVerification.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-number-verification/lib/numberVerification.ts#L18)
-
 ## Type Aliases
 
 ### NumberVerificationRequest
 
 ```ts
-type NumberVerificationRequest: object;
+type NumberVerificationRequest = object;
 ```
+
+Defined in: [network-number-verification/lib/types/requests/numberVerificationRequest.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-number-verification/lib/types/requests/numberVerificationRequest.ts#L1)
 
 #### Type declaration
 
@@ -1144,17 +1078,15 @@ phoneNumber: string;
 
 The phone number to verify.
 
-#### Defined in
-
-[network-number-verification/lib/types/requests/numberVerificationRequest.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-number-verification/lib/types/requests/numberVerificationRequest.ts#L1)
-
 ***
 
 ### NumberVerificationResponse
 
 ```ts
-type NumberVerificationResponse: object;
+type NumberVerificationResponse = object;
 ```
+
+Defined in: [network-number-verification/lib/types/responses/numberVerificationResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/network-number-verification/lib/types/responses/numberVerificationResponse.ts#L1)
 
 #### Type declaration
 
@@ -1165,7 +1097,3 @@ devicePhoneNumberVerified: boolean;
 ```
 
 The phone number that was verified.
-
-#### Defined in
-
-[network-number-verification/lib/types/responses/numberVerificationResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/3ecb9786e211cfe9d40fb8c54f60b20e340c61b2/packages/network-number-verification/lib/types/responses/numberVerificationResponse.ts#L1)
