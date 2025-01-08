@@ -10,7 +10,7 @@
 
 ### Accounts
 
-Defined in: [accounts/lib/accounts.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/accounts.ts#L40)
+Defined in: [accounts/lib/accounts.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/accounts.ts#L40)
 
 Client class to interact with the Account API which enables users to manage
 their Vonage API Account programmatically.
@@ -105,7 +105,7 @@ The authentication instance responsible for generating authentication headers an
 protected authType: AuthenticationType = AuthenticationType.BASIC;
 ```
 
-Defined in: [accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/accounts.ts#L44)
+Defined in: [accounts/lib/accounts.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/accounts.ts#L44)
 
 ###### See
 
@@ -329,7 +329,7 @@ The request options to which authentication needs to be added.
 getBalance(): Promise<GetBalanceResponse>
 ```
 
-Defined in: [accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/accounts.ts#L58)
+Defined in: [accounts/lib/accounts.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/accounts.ts#L58)
 
 Retrieves the current balance of the Vonage API account.
 
@@ -761,7 +761,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 topUpBalance(trx): Promise<TopUpBalanceResponse>
 ```
 
-Defined in: [accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/accounts.ts#L83)
+Defined in: [accounts/lib/accounts.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/accounts.ts#L83)
 
 Tops up the account balance when auto-reload is enabled.
 The top-up amount corresponds to the amount added when auto-reload was enabled.
@@ -802,7 +802,7 @@ if (response['error-code'] === '200') {
 updateAccountCallbacks(callbacks): Promise<AccountUpdateResponse>
 ```
 
-Defined in: [accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/accounts.ts#L112)
+Defined in: [accounts/lib/accounts.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/accounts.ts#L112)
 
 Updates the default webhook URLs associated with the account for:
 - Inbound SMS messages
@@ -845,7 +845,7 @@ for (const [key, value] of Object.entries(response)) {
 
 ### Secrets
 
-Defined in: [accounts/lib/secrets.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/secrets.ts#L25)
+Defined in: [accounts/lib/secrets.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/secrets.ts#L25)
 
 Client class to interact with the Account API to create secrets in
 their Vonage API Account programmatically.
@@ -928,7 +928,7 @@ The authentication instance responsible for generating authentication headers an
 protected authType: AuthenticationType = AuthenticationType.BASIC;
 ```
 
-Defined in: [accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/secrets.ts#L26)
+Defined in: [accounts/lib/secrets.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/secrets.ts#L26)
 
 The type of authentication used for the client's requests.
 
@@ -1150,7 +1150,7 @@ The request options to which authentication needs to be added.
 createSecret(apiKey, secret): Promise<APISecretResponse>
 ```
 
-Defined in: [accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/secrets.ts#L49)
+Defined in: [accounts/lib/secrets.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/secrets.ts#L49)
 
 Create a new API secret for a given API key.
 
@@ -1196,7 +1196,7 @@ console.log(`Created secret with ID ${id}`);
 deleteSecret(apiKey, id): Promise<void>
 ```
 
-Defined in: [accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/secrets.ts#L70)
+Defined in: [accounts/lib/secrets.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/secrets.ts#L70)
 
 Revoke (delete) an existing API secret for a given API key.
 
@@ -1248,7 +1248,7 @@ Defined in: server-client/dist/lib/client.d.ts:36
 getSecret(apiKey, id): Promise<APISecretResponse>
 ```
 
-Defined in: [accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/secrets.ts#L88)
+Defined in: [accounts/lib/secrets.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/secrets.ts#L88)
 
 Retrieve the details of a specific API secret for a given API key.
 
@@ -1285,7 +1285,7 @@ console.log(`Secret with ID ${id} has been retrieved`);
 listSecrets(apiKey): Promise<ListAPISecretsResponse>
 ```
 
-Defined in: [accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/secrets.ts#L112)
+Defined in: [accounts/lib/secrets.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/secrets.ts#L112)
 
 List all the secrets associated with a particular API key.
 
@@ -1708,7 +1708,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 type AccountCallbacks = object;
 ```
 
-Defined in: [accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/types/AccountCallbacks.ts#L4)
+Defined in: [accounts/lib/types/AccountCallbacks.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/types/AccountCallbacks.ts#L4)
 
 Represents the callbacks associated with an account.
 
@@ -1749,7 +1749,7 @@ Send an empty string to unset this value.
 type AccountUpdateResponse = object;
 ```
 
-Defined in: [accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
+Defined in: [accounts/lib/types/Response/AccountUpdateResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/types/Response/AccountUpdateResponse.ts#L7)
 
 Represents the response structure when updating account settings.
 
@@ -1807,7 +1807,7 @@ Settings were updated if supplied; the details of the current settings are inclu
 type APISecretResponse = APILinks & object;
 ```
 
-Defined in: [accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
+Defined in: [accounts/lib/types/Response/APISecretResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/types/Response/APISecretResponse.ts#L13)
 
 Represents the response structure for an individual API secret.
 
@@ -1847,7 +1847,7 @@ for a single API secret.
 type GetBalanceResponse = object;
 ```
 
-Defined in: [accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
+Defined in: [accounts/lib/types/Response/GetBalanceResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/types/Response/GetBalanceResponse.ts#L4)
 
 Represents the response structure when querying for account balance.
 
@@ -1877,7 +1877,7 @@ The current balance value.
 type ListAPISecretsResponse = APILinks & object;
 ```
 
-Defined in: [accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
+Defined in: [accounts/lib/types/Response/ListAPISecretsResponse.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/types/Response/ListAPISecretsResponse.ts#L16)
 
 Represents the response structure when listing API secrets.
 
@@ -1919,7 +1919,7 @@ parameters to these API endpoints.
 type TopUpBalanceResponse = object;
 ```
 
-Defined in: [accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/f83aaf08559fb25247f9b8f7512809e2ba90f600/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)
+Defined in: [accounts/lib/types/Response/TopUpBalanceResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/40cfa577c1669eeaf53fec439337cc1aa7611572/packages/accounts/lib/types/Response/TopUpBalanceResponse.ts#L12)
 
 Represents the response structure when performing a top-up operation for account balance.
 
