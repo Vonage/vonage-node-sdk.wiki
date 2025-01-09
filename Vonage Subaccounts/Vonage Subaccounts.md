@@ -10,7 +10,7 @@
 
 ### SubAccounts
 
-Defined in: [subaccounts/lib/subaccount.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L29)
+Defined in: [subaccounts/lib/subaccount.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L29)
 
 Represents a client for interacting with Vonage Subaccounts API. This class provides methods
 for managing subaccounts, credit transfers, balance transfers, and number transfers.
@@ -75,7 +75,7 @@ The authentication instance responsible for generating authentication headers an
 protected authType: AuthenticationType = AuthenticationType.BASIC;
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L30)
+Defined in: [subaccounts/lib/subaccount.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L30)
 
 The type of authentication used for the client's requests.
 
@@ -297,7 +297,7 @@ The request options to which authentication needs to be added.
 createSubAccount(subAccount): Promise<SubAccount>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L73)
+Defined in: [subaccounts/lib/subaccount.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L73)
 
 Creates a new subaccount under the primary account.
 
@@ -337,7 +337,7 @@ Defined in: server-client/dist/lib/client.d.ts:36
 getPrimaryAccount(): Promise<Account>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L60)
+Defined in: [subaccounts/lib/subaccount.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L60)
 
 Retrieves information about the primary account associated with the subaccounts.
 
@@ -353,7 +353,7 @@ A promise that resolves to information about the primary account.
 getSubAccount(subAccountId): Promise<SubAccount>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:90](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L90)
+Defined in: [subaccounts/lib/subaccount.ts:90](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L90)
 
 Retrieves information about a specific subaccount by its ID.
 
@@ -377,7 +377,7 @@ A promise that resolves to the subaccount information.
 getSubAccountPage(): Promise<SubAccountResponsePage>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L37)
+Defined in: [subaccounts/lib/subaccount.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L37)
 
 Retrieves a page of subaccounts associated with the primary account.
 
@@ -393,7 +393,7 @@ A promise that resolves to a page of subaccount information.
 listBalanceTransfers(params): Promise<BalanceTransfer[]>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:159](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L159)
+Defined in: [subaccounts/lib/subaccount.ts:159](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L159)
 
 Retrieves a list of balance transfers that have taken place for a primary account within a specified time period.
 
@@ -417,7 +417,7 @@ A promise that resolves to an array of balance transfer information.
 listCreditTransfers(params): Promise<CreditTransfer[]>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L123)
+Defined in: [subaccounts/lib/subaccount.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L123)
 
 Retrieves a list of credit transfers that have taken place for a primary account within a specified time period.
 
@@ -441,7 +441,7 @@ A promise that resolves to an array of credit transfer information.
 listSubAccounts(): Promise<SubAccount[]>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L50)
+Defined in: [subaccounts/lib/subaccount.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L50)
 
 Retrieves a list of subaccounts associated with the primary account.
 
@@ -844,7 +844,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 transferBalance(params): Promise<BalanceTransfer>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L178)
+Defined in: [subaccounts/lib/subaccount.ts:178](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L178)
 
 Transfers balance between a primary account and one of its subaccounts.
 
@@ -868,7 +868,7 @@ A promise that resolves to the details of the balance transfer.
 transferCredit(params): Promise<CreditTransfer>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L142)
+Defined in: [subaccounts/lib/subaccount.ts:142](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L142)
 
 Transfers credit limit between a primary account and one of its subaccounts.
 
@@ -892,7 +892,7 @@ A promise that resolves to information about the credit transfer.
 transferNumber(params): Promise<NumberTransfer>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:197](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L197)
+Defined in: [subaccounts/lib/subaccount.ts:197](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L197)
 
 Transfers a phone number from one account to another.
 
@@ -916,7 +916,7 @@ A promise that resolves to the details of the number transfer.
 updateSubAccount(subAccountId, params): Promise<SubAccount>
 ```
 
-Defined in: [subaccounts/lib/subaccount.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/subaccount.ts#L105)
+Defined in: [subaccounts/lib/subaccount.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/subaccount.ts#L105)
 
 Modifies one or more properties of a specific subaccount.
 
@@ -948,7 +948,7 @@ A promise that resolves to the modified subaccount information.
 type Account = object;
 ```
 
-Defined in: [subaccounts/lib/types/account.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/account.ts#L5)
+Defined in: [subaccounts/lib/types/account.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/account.ts#L5)
 
 Type definition representing an account, which includes properties such as
 `apiKey`, `name`, `createdAt`, `suspended`, `balance`, and `creditLimit`.
@@ -1016,7 +1016,7 @@ type AccountResponse = object & Omit<SubAccount,
 | "creditLimit">;
 ```
 
-Defined in: [subaccounts/lib/types/responses/accountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/responses/accountResponse.ts#L13)
+Defined in: [subaccounts/lib/types/responses/accountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/responses/accountResponse.ts#L13)
 
 Type definition for the response representing an account, which includes
 properties such as `api_key`, `created_at`, `balance`, and `credit_limit`.
@@ -1070,7 +1070,7 @@ pure response before the client will transform the keys into `camelCase`.
 type BalanceTransfer = object;
 ```
 
-Defined in: [subaccounts/lib/types/balanceTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/balanceTransfer.ts#L5)
+Defined in: [subaccounts/lib/types/balanceTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/balanceTransfer.ts#L5)
 
 Type definition representing a balance transfer, which includes properties
 such as `balanceTransferId`, `amount`, `from`, `to`, `reference`, and `createdAt`.
@@ -1133,7 +1133,7 @@ The destination account to which the balance is transferred.
 type BalanceTransferListParameters = object;
 ```
 
-Defined in: [subaccounts/lib/types/parameters/balanceTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/parameters/balanceTransferListParameters.ts#L4)
+Defined in: [subaccounts/lib/types/parameters/balanceTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/parameters/balanceTransferListParameters.ts#L4)
 
 Type definition for parameters used to retrieve a list of balance transfers for a primary account.
 
@@ -1171,7 +1171,7 @@ Subaccount to filter by. You may send this multiple times to filter on multiple 
 type BalanceTransferPageResponse = object & APILinks;
 ```
 
-Defined in: [subaccounts/lib/types/responses/balanceTransferPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/responses/balanceTransferPageResponse.ts#L12)
+Defined in: [subaccounts/lib/types/responses/balanceTransferPageResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/responses/balanceTransferPageResponse.ts#L12)
 
 Type definition for the response representing a page of balance transfers,
 which includes an array of `balance_transfers` and APILinks.
@@ -1205,7 +1205,7 @@ pure response before the client will transform the keys into `camelCase`.
 type BalanceTransferParameters = object;
 ```
 
-Defined in: [subaccounts/lib/types/parameters/balanceTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/parameters/balanceTransferParameters.ts#L4)
+Defined in: [subaccounts/lib/types/parameters/balanceTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/parameters/balanceTransferParameters.ts#L4)
 
 Type definition for parameters used to transfer balance between accounts.
 
@@ -1251,7 +1251,7 @@ The account ID to which the balance is transferred.
 type BalanceTransferResponse = object & Omit<BalanceTransfer, "balanceTransferId" | "createdAt">;
 ```
 
-Defined in: [subaccounts/lib/types/responses/balanceTransferResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/responses/balanceTransferResponse.ts#L12)
+Defined in: [subaccounts/lib/types/responses/balanceTransferResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/responses/balanceTransferResponse.ts#L12)
 
 Type definition for the response representing a balance transfer, which includes properties such as
 `balance_transfer_id` and `created_at`. This type combines properties from the balance transfer response with the
@@ -1288,7 +1288,7 @@ transform the keys into `camelCase`.
 type CreditTransfer = object;
 ```
 
-Defined in: [subaccounts/lib/types/creditTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/creditTransfer.ts#L5)
+Defined in: [subaccounts/lib/types/creditTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/creditTransfer.ts#L5)
 
 Type definition representing a credit transfer, which includes properties such as `creditTransferId`, `amount`,
 `from`, `to`, `reference`, and `createdAt`.
@@ -1351,7 +1351,7 @@ The destination account to which the credit is transferred.
 type CreditTransferListParameters = object;
 ```
 
-Defined in: [subaccounts/lib/types/parameters/creditTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/parameters/creditTransferListParameters.ts#L4)
+Defined in: [subaccounts/lib/types/parameters/creditTransferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/parameters/creditTransferListParameters.ts#L4)
 
 Type definition for parameters used to retrieve a list of credit transfers for a primary account.
 
@@ -1389,7 +1389,7 @@ optional sub: string;
 type CreditTransferParameters = object;
 ```
 
-Defined in: [subaccounts/lib/types/parameters/creditTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/parameters/creditTransferParameters.ts#L4)
+Defined in: [subaccounts/lib/types/parameters/creditTransferParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/parameters/creditTransferParameters.ts#L4)
 
 Type definition for parameters used to perform a credit transfer between accounts.
 
@@ -1435,7 +1435,7 @@ The account ID to which the credit is transferred.
 type CreditTransferResponse = object & Omit<CreditTransfer, "creditTransferId" | "createdAt">;
 ```
 
-Defined in: [subaccounts/lib/types/responses/creditTransferResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/responses/creditTransferResponse.ts#L13)
+Defined in: [subaccounts/lib/types/responses/creditTransferResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/responses/creditTransferResponse.ts#L13)
 
 Type definition for the response representing a credit transfer, which
 includes properties such as `credit_transfer_id` and `created_at`. This type
@@ -1473,7 +1473,7 @@ pure response before the client will transform the keys into `camelCase`.
 type CreditTransferResponsePage = object;
 ```
 
-Defined in: [subaccounts/lib/types/responses/creditTransferResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/responses/creditTransferResponsePage.ts#L11)
+Defined in: [subaccounts/lib/types/responses/creditTransferResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/responses/creditTransferResponsePage.ts#L11)
 
 Type definition for the response representing a page of credit transfers,
 which includes an array of `credit_transfers`.
@@ -1507,7 +1507,7 @@ pure response before the client will transform the keys into `camelCase`.
 type NumberTransfer = object;
 ```
 
-Defined in: [subaccounts/lib/types/numberTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/numberTransfer.ts#L5)
+Defined in: [subaccounts/lib/types/numberTransfer.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/numberTransfer.ts#L5)
 
 Type definition representing a number transfer, which includes properties such as `number`, `country`, `from`, and
 `to`.
@@ -1554,7 +1554,7 @@ The destination account to which the number is transferred.
 type SubAccount = object & Account;
 ```
 
-Defined in: [subaccounts/lib/types/subAccount.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/subAccount.ts#L8)
+Defined in: [subaccounts/lib/types/subAccount.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/subAccount.ts#L8)
 
 Type definition representing a subaccount, which includes properties such
 as `primaryAccountApiKey` and `usePrimaryAccountBalance`, in addition to
@@ -1586,7 +1586,7 @@ Flag indicating whether to use the primary account balance (true) or not (false)
 type SubAccountCreateParameters = object;
 ```
 
-Defined in: [subaccounts/lib/types/parameters/subAccountCreateParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/parameters/subAccountCreateParameters.ts#L4)
+Defined in: [subaccounts/lib/types/parameters/subAccountCreateParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/parameters/subAccountCreateParameters.ts#L4)
 
 Type definition for parameters used to create a subaccount for a primary account.
 
@@ -1632,7 +1632,7 @@ Default value is true.
 type SubAccountCreateRequest = object & Omit<SubAccountCreateParameters, "usePrimaryAccountBalance">;
 ```
 
-Defined in: [subaccounts/lib/types/requests/subAccountCreateRequest.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/requests/subAccountCreateRequest.ts#L8)
+Defined in: [subaccounts/lib/types/requests/subAccountCreateRequest.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/requests/subAccountCreateRequest.ts#L8)
 
 Type definition for the request used to create a subaccount for a primary account.
 It combines the `use_primary_account_balance` property with the properties from `SubAccountCreateParameters`
@@ -1656,7 +1656,7 @@ Flag indicating whether to use the primary account balance (true) or not (false)
 type SubAccountModifyParameters = object;
 ```
 
-Defined in: [subaccounts/lib/types/parameters/subAccountModifyParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/parameters/subAccountModifyParameters.ts#L4)
+Defined in: [subaccounts/lib/types/parameters/subAccountModifyParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/parameters/subAccountModifyParameters.ts#L4)
 
 Type definition for parameters used to modify a subaccount's properties.
 
@@ -1686,7 +1686,7 @@ optional suspended: boolean;
 type SubAccountResponse = object & AccountResponse;
 ```
 
-Defined in: [subaccounts/lib/types/responses/subAccountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/responses/subAccountResponse.ts#L13)
+Defined in: [subaccounts/lib/types/responses/subAccountResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/responses/subAccountResponse.ts#L13)
 
 Type definition for the response representing a subaccount, which includes
 properties such as `primary_account_api_key` and
@@ -1724,7 +1724,7 @@ pure response before the client will transform the keys into `camelCase`.
 type SubAccountResponsePage = object & APILinks;
 ```
 
-Defined in: [subaccounts/lib/types/responses/subAccountResponsePage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/responses/subAccountResponsePage.ts#L14)
+Defined in: [subaccounts/lib/types/responses/subAccountResponsePage.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/responses/subAccountResponsePage.ts#L14)
 
 Type definition for the response representing a page of subaccounts, which
 includes properties such as `total_balance`, `total_credit_limit`,
@@ -1781,7 +1781,7 @@ pure response before the client will transform the keys into `camelCase`.
 type TransferListParameters = object;
 ```
 
-Defined in: [subaccounts/lib/types/parameters/transferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/d80476cbfff839c48ecded6f37e8a1e25e989fb0/packages/subaccounts/lib/types/parameters/transferListParameters.ts#L4)
+Defined in: [subaccounts/lib/types/parameters/transferListParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/65dc1f0088a37dabc39c9890235207f741ae5b30/packages/subaccounts/lib/types/parameters/transferListParameters.ts#L4)
 
 Type definition for parameters used to retrieve a list of transfers for a primary account.
 
