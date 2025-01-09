@@ -10,7 +10,7 @@
 
 ### Media
 
-Defined in: [media/lib/media.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/media.ts#L32)
+Defined in: [media/lib/media.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/media.ts#L32)
 
 Client class to interact with the Media API which enables users to manage
 their media items programmatically.
@@ -93,7 +93,7 @@ The authentication instance responsible for generating authentication headers an
 protected authType: AuthenticationType = AuthenticationType.JWT;
 ```
 
-Defined in: [media/lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/media.ts#L33)
+Defined in: [media/lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/media.ts#L33)
 
 The type of authentication used for the client's requests.
 
@@ -315,7 +315,7 @@ The request options to which authentication needs to be added.
 deleteMediaItem(mediaId): Promise<void>
 ```
 
-Defined in: [media/lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/media.ts#L172)
+Defined in: [media/lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/media.ts#L172)
 
 Deletes a specific media item by its unique identifier.
 
@@ -363,7 +363,7 @@ Defined in: server-client/dist/lib/client.d.ts:36
 getMediaItem(mediaId): Promise<MediaItem>
 ```
 
-Defined in: [media/lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/media.ts#L120)
+Defined in: [media/lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/media.ts#L120)
 
 Retrieves information about a specific media item by its unique identifier.
 
@@ -398,7 +398,7 @@ console.log(`  - Description: ${media.description}`);
 getMediaPage(params): Promise<MediaItemPageResponse>
 ```
 
-Defined in: [media/lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/media.ts#L93)
+Defined in: [media/lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/media.ts#L93)
 
 Retrieves a page of media items based on the specified parameters.
 
@@ -433,7 +433,7 @@ console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 listAllMediaItems(params): AsyncGenerator<MediaItem, void & MediaItem, undefined>
 ```
 
-Defined in: [media/lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/media.ts#L61)
+Defined in: [media/lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/media.ts#L61)
 
 Retrieves a paginated list of media items, yielding each item sequentially.
 
@@ -864,7 +864,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 updateMediaItem(media): Promise<void>
 ```
 
-Defined in: [media/lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/media.ts#L144)
+Defined in: [media/lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/media.ts#L144)
 
 Updates the information of a specific media item based on the provided data.
 
@@ -901,7 +901,7 @@ await mediaClient.updateMediaItem(media);
 type MediaItem = object;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/types/mediaItem.ts#L4)
+Defined in: [media/lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/types/mediaItem.ts#L4)
 
 Represents a media item.
 
@@ -1044,7 +1044,7 @@ An optional title for the media file.
 type MediaItemPageResponse = object & APILinks;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+Defined in: [media/lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 Represents the response data for a page of media items.
 
@@ -1101,7 +1101,7 @@ pure response before the client will transform the keys into `camelCase`.
 type MediaItemResponse = object;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 Represents the response data for a media item.
 
@@ -1233,7 +1233,7 @@ pure response before the client will transform the keys into `camelCase`.
 type MediaParameters = object;
 ```
 
-Defined in: [media/lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/436ace13fc0d6189462f47008700e029a4465064/packages/media/lib/types/mediaParameters.ts#L4)
+Defined in: [media/lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/ed7002a226951c0994dc9e55fc876a03888a337f/packages/media/lib/types/mediaParameters.ts#L4)
 
 Represents parameters for querying media items.
 
