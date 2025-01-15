@@ -10,7 +10,7 @@
 
 ### CallerType
 
-Defined in: [number-insights/lib/enums/CallerType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/CallerType.ts#L4)
+Defined in: [number-insights/lib/enums/CallerType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/CallerType.ts#L4)
 
 Enum representing the type of caller for a phone number.
 
@@ -18,15 +18,15 @@ Enum representing the type of caller for a phone number.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="business"></a> `BUSINESS` | `"business"` | The value will be "business" if the owner of a phone number is a business. | [number-insights/lib/enums/CallerType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/CallerType.ts#L13) |
-| <a id="consumer"></a> `CONSUMER` | `"consumer"` | The value will be "consumer" if the owner of a phone number is an individual. | [number-insights/lib/enums/CallerType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/CallerType.ts#L18) |
-| <a id="unknown"></a> `UNKNOWN` | `"unknown"` | The value will be "unknown" if the information about the caller type is not available. | [number-insights/lib/enums/CallerType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/CallerType.ts#L8) |
+| <a id="business"></a> `BUSINESS` | `"business"` | The value will be "business" if the owner of a phone number is a business. | [number-insights/lib/enums/CallerType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/CallerType.ts#L13) |
+| <a id="consumer"></a> `CONSUMER` | `"consumer"` | The value will be "consumer" if the owner of a phone number is an individual. | [number-insights/lib/enums/CallerType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/CallerType.ts#L18) |
+| <a id="unknown"></a> `UNKNOWN` | `"unknown"` | The value will be "unknown" if the information about the caller type is not available. | [number-insights/lib/enums/CallerType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/CallerType.ts#L8) |
 
 ***
 
 ### LookupOutcome
 
-Defined in: [number-insights/lib/enums/LookupOutcome.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/LookupOutcome.ts#L4)
+Defined in: [number-insights/lib/enums/LookupOutcome.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/LookupOutcome.ts#L4)
 
 Enum representing the outcomes of a lookup operation.
 
@@ -34,15 +34,15 @@ Enum representing the outcomes of a lookup operation.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="failed"></a> `FAILED` | `2` | The lookup operation failed. | [number-insights/lib/enums/LookupOutcome.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/LookupOutcome.ts#L18) |
-| <a id="partial_success"></a> `PARTIAL_SUCCESS` | `1` | The lookup operation partially succeeded. | [number-insights/lib/enums/LookupOutcome.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/LookupOutcome.ts#L13) |
-| <a id="success"></a> `SUCCESS` | `0` | The lookup operation was successful. | [number-insights/lib/enums/LookupOutcome.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/LookupOutcome.ts#L8) |
+| <a id="failed"></a> `FAILED` | `2` | The lookup operation failed. | [number-insights/lib/enums/LookupOutcome.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/LookupOutcome.ts#L18) |
+| <a id="partial_success"></a> `PARTIAL_SUCCESS` | `1` | The lookup operation partially succeeded. | [number-insights/lib/enums/LookupOutcome.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/LookupOutcome.ts#L13) |
+| <a id="success"></a> `SUCCESS` | `0` | The lookup operation was successful. | [number-insights/lib/enums/LookupOutcome.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/LookupOutcome.ts#L8) |
 
 ***
 
 ### NetworkType
 
-Defined in: [number-insights/lib/enums/NetworkType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/NetworkType.ts#L4)
+Defined in: [number-insights/lib/enums/NetworkType.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/NetworkType.ts#L4)
 
 Enum representing the type of network associated with a phone number.
 
@@ -50,19 +50,19 @@ Enum representing the type of network associated with a phone number.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="landline"></a> `LANDLINE` | `"landline"` | The phone number is associated with a landline network. | [number-insights/lib/enums/NetworkType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/NetworkType.ts#L13) |
-| <a id="landline_premium"></a> `LANDLINE_PREMIUM` | `"landline_premium"` | The phone number is associated with a premium landline network. | [number-insights/lib/enums/NetworkType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/NetworkType.ts#L18) |
-| <a id="landline_tollfree"></a> `LANDLINE_TOLLFREE` | `"landline_tollfree"` | The phone number is associated with a toll-free landline network. | [number-insights/lib/enums/NetworkType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/NetworkType.ts#L23) |
-| <a id="mobile"></a> `MOBILE` | `"mobile"` | The phone number is associated with a mobile network. | [number-insights/lib/enums/NetworkType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/NetworkType.ts#L8) |
-| <a id="pager"></a> `PAGER` | `"pager"` | The phone number is associated with a pager network. | [number-insights/lib/enums/NetworkType.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/NetworkType.ts#L38) |
-| <a id="unknown-1"></a> `UNKNOWN` | `"unknown"` | The type of network associated with the phone number is unknown. | [number-insights/lib/enums/NetworkType.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/NetworkType.ts#L33) |
-| <a id="virtual"></a> `VIRTUAL` | `"virtual"` | The phone number is associated with a virtual network. | [number-insights/lib/enums/NetworkType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/NetworkType.ts#L28) |
+| <a id="landline"></a> `LANDLINE` | `"landline"` | The phone number is associated with a landline network. | [number-insights/lib/enums/NetworkType.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/NetworkType.ts#L13) |
+| <a id="landline_premium"></a> `LANDLINE_PREMIUM` | `"landline_premium"` | The phone number is associated with a premium landline network. | [number-insights/lib/enums/NetworkType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/NetworkType.ts#L18) |
+| <a id="landline_tollfree"></a> `LANDLINE_TOLLFREE` | `"landline_tollfree"` | The phone number is associated with a toll-free landline network. | [number-insights/lib/enums/NetworkType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/NetworkType.ts#L23) |
+| <a id="mobile"></a> `MOBILE` | `"mobile"` | The phone number is associated with a mobile network. | [number-insights/lib/enums/NetworkType.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/NetworkType.ts#L8) |
+| <a id="pager"></a> `PAGER` | `"pager"` | The phone number is associated with a pager network. | [number-insights/lib/enums/NetworkType.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/NetworkType.ts#L38) |
+| <a id="unknown-1"></a> `UNKNOWN` | `"unknown"` | The type of network associated with the phone number is unknown. | [number-insights/lib/enums/NetworkType.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/NetworkType.ts#L33) |
+| <a id="virtual"></a> `VIRTUAL` | `"virtual"` | The phone number is associated with a virtual network. | [number-insights/lib/enums/NetworkType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/NetworkType.ts#L28) |
 
 ***
 
 ### Reachable
 
-Defined in: [number-insights/lib/enums/Reachable.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/Reachable.ts#L4)
+Defined in: [number-insights/lib/enums/Reachable.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/Reachable.ts#L4)
 
 Enum representing the reachability status of a phone number.
 
@@ -70,18 +70,18 @@ Enum representing the reachability status of a phone number.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="absent"></a> `ABSENT` | `"absent"` | The phone number's owner is absent. | [number-insights/lib/enums/Reachable.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/Reachable.ts#L23) |
-| <a id="bad_number"></a> `BAD_NUMBER` | `"bad_number"` | The phone number is invalid or a bad number. | [number-insights/lib/enums/Reachable.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/Reachable.ts#L28) |
-| <a id="blacklisted"></a> `BLACKLISTED` | `"blacklisted"` | The phone number is blacklisted. | [number-insights/lib/enums/Reachable.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/Reachable.ts#L33) |
-| <a id="reachable-1"></a> `REACHABLE` | `"reachable"` | The phone number is reachable. | [number-insights/lib/enums/Reachable.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/Reachable.ts#L13) |
-| <a id="undeliverable"></a> `UNDELIVERABLE` | `"undeliverable"` | The phone number is undeliverable. | [number-insights/lib/enums/Reachable.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/Reachable.ts#L18) |
-| <a id="unknown-2"></a> `UNKNOWN` | `"unknown"` | The reachability status is unknown. | [number-insights/lib/enums/Reachable.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/Reachable.ts#L8) |
+| <a id="absent"></a> `ABSENT` | `"absent"` | The phone number's owner is absent. | [number-insights/lib/enums/Reachable.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/Reachable.ts#L23) |
+| <a id="bad_number"></a> `BAD_NUMBER` | `"bad_number"` | The phone number is invalid or a bad number. | [number-insights/lib/enums/Reachable.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/Reachable.ts#L28) |
+| <a id="blacklisted"></a> `BLACKLISTED` | `"blacklisted"` | The phone number is blacklisted. | [number-insights/lib/enums/Reachable.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/Reachable.ts#L33) |
+| <a id="reachable-1"></a> `REACHABLE` | `"reachable"` | The phone number is reachable. | [number-insights/lib/enums/Reachable.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/Reachable.ts#L13) |
+| <a id="undeliverable"></a> `UNDELIVERABLE` | `"undeliverable"` | The phone number is undeliverable. | [number-insights/lib/enums/Reachable.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/Reachable.ts#L18) |
+| <a id="unknown-2"></a> `UNKNOWN` | `"unknown"` | The reachability status is unknown. | [number-insights/lib/enums/Reachable.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/Reachable.ts#L8) |
 
 ***
 
 ### ValidNumber
 
-Defined in: [number-insights/lib/enums/ValidNumber.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/ValidNumber.ts#L4)
+Defined in: [number-insights/lib/enums/ValidNumber.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/ValidNumber.ts#L4)
 
 Enum representing the validity status of a phone number.
 
@@ -89,17 +89,17 @@ Enum representing the validity status of a phone number.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="inferred"></a> `INFERRED` | `"inferred"` | The validity of the phone number is inferred. | [number-insights/lib/enums/ValidNumber.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/ValidNumber.ts#L23) |
-| <a id="inferred_not_valid"></a> `INFERRED_NOT_VALID` | `"inferred_not_valid"` | The inferred validity of the phone number is not valid. | [number-insights/lib/enums/ValidNumber.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/ValidNumber.ts#L28) |
-| <a id="not_valid"></a> `NOT_VALID` | `"not_valid"` | The phone number is not valid. | [number-insights/lib/enums/ValidNumber.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/ValidNumber.ts#L18) |
-| <a id="unknown-3"></a> `UNKNOWN` | `"unknown"` | The validity status is unknown. | [number-insights/lib/enums/ValidNumber.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/ValidNumber.ts#L8) |
-| <a id="valid"></a> `VALID` | `"valid"` | The phone number is valid. | [number-insights/lib/enums/ValidNumber.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/enums/ValidNumber.ts#L13) |
+| <a id="inferred"></a> `INFERRED` | `"inferred"` | The validity of the phone number is inferred. | [number-insights/lib/enums/ValidNumber.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/ValidNumber.ts#L23) |
+| <a id="inferred_not_valid"></a> `INFERRED_NOT_VALID` | `"inferred_not_valid"` | The inferred validity of the phone number is not valid. | [number-insights/lib/enums/ValidNumber.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/ValidNumber.ts#L28) |
+| <a id="not_valid"></a> `NOT_VALID` | `"not_valid"` | The phone number is not valid. | [number-insights/lib/enums/ValidNumber.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/ValidNumber.ts#L18) |
+| <a id="unknown-3"></a> `UNKNOWN` | `"unknown"` | The validity status is unknown. | [number-insights/lib/enums/ValidNumber.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/ValidNumber.ts#L8) |
+| <a id="valid"></a> `VALID` | `"valid"` | The phone number is valid. | [number-insights/lib/enums/ValidNumber.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/enums/ValidNumber.ts#L13) |
 
 ## Classes
 
 ### NumberInsights
 
-Defined in: [number-insights/lib/number-insights.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/number-insights.ts#L41)
+Defined in: [number-insights/lib/number-insights.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/number-insights.ts#L41)
 
 Client for the Vonage Number Insights API.
 
@@ -411,7 +411,7 @@ The request options to which authentication needs to be added.
 advancedLookup(phoneNumber, options?): Promise<AdvancedResponse>
 ```
 
-Defined in: [number-insights/lib/number-insights.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/number-insights.ts#L54)
+Defined in: [number-insights/lib/number-insights.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/number-insights.ts#L54)
 
 Perform an advanced number lookup operation.
 
@@ -451,7 +451,7 @@ asyncAdvancedLookup(
 options?): Promise<AsyncAdvancedResponse>
 ```
 
-Defined in: [number-insights/lib/number-insights.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/number-insights.ts#L94)
+Defined in: [number-insights/lib/number-insights.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/number-insights.ts#L94)
 
 Perform an asynchronous advanced number lookup operation.
 
@@ -507,7 +507,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 basicLookup(phoneNumber, options?): Promise<BasicResponse>
 ```
 
-Defined in: [number-insights/lib/number-insights.ts:132](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/number-insights.ts#L132)
+Defined in: [number-insights/lib/number-insights.ts:132](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/number-insights.ts#L132)
 
 Perform a basic number lookup operation.
 
@@ -958,7 +958,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 standardLookup(phoneNumber, options?): Promise<StandardResponse>
 ```
 
-Defined in: [number-insights/lib/number-insights.ts:169](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/number-insights.ts#L169)
+Defined in: [number-insights/lib/number-insights.ts:169](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/number-insights.ts#L169)
 
 Perform a standard number lookup operation.
 
@@ -1008,7 +1008,7 @@ console.log(`The request ID is ${lookup.request_id}`);
 type AdvancedLookupOptions = StandardLookupOptions & object;
 ```
 
-Defined in: [number-insights/lib/types/AdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/AdvancedLookupOptions.ts#L6)
+Defined in: [number-insights/lib/types/AdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/AdvancedLookupOptions.ts#L6)
 
 Interface representing advanced lookup options for a phone number lookup operation.
 
@@ -1031,7 +1031,7 @@ If `true`, real-time data is included; otherwise, it's not included.
 type AdvancedResponse = StandardResponse & object;
 ```
 
-Defined in: [number-insights/lib/types/Responses/AdvancedResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/Responses/AdvancedResponse.ts#L18)
+Defined in: [number-insights/lib/types/Responses/AdvancedResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/Responses/AdvancedResponse.ts#L18)
 
 Type representing an advanced response from a phone number lookup operation.
 
@@ -1098,7 +1098,7 @@ pure response before the client will transform the keys into `camelCase`.
 type AsyncAdvancedLookupOptions = StandardLookupOptions & object;
 ```
 
-Defined in: [number-insights/lib/types/AsyncAdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/AsyncAdvancedLookupOptions.ts#L6)
+Defined in: [number-insights/lib/types/AsyncAdvancedLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/AsyncAdvancedLookupOptions.ts#L6)
 
 Interface representing asynchronous advanced lookup options for a phone number lookup operation.
 
@@ -1120,7 +1120,7 @@ The callback URL to which the lookup response will be sent asynchronously.
 type AsyncAdvancedResponse = object;
 ```
 
-Defined in: [number-insights/lib/types/Responses/AsyncAdvancedResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/Responses/AsyncAdvancedResponse.ts#L9)
+Defined in: [number-insights/lib/types/Responses/AsyncAdvancedResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/Responses/AsyncAdvancedResponse.ts#L9)
 
 Type representing an asynchronous advanced response from a phone number lookup operation.
 This response may include additional details about the request and its status.
@@ -1188,7 +1188,7 @@ pure response before the client will transform the keys into `camelCase`.
 type BasicLookupOptions = object;
 ```
 
-Defined in: [number-insights/lib/types/BasicLookupOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/BasicLookupOptions.ts#L4)
+Defined in: [number-insights/lib/types/BasicLookupOptions.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/BasicLookupOptions.ts#L4)
 
 Basic lookup options for a phone number lookup operation.
 
@@ -1210,7 +1210,7 @@ The two-character country code for the phone number's country.
 type BasicResponse = object;
 ```
 
-Defined in: [number-insights/lib/types/Responses/BasicResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/Responses/BasicResponse.ts#L8)
+Defined in: [number-insights/lib/types/Responses/BasicResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/Responses/BasicResponse.ts#L8)
 
 Type representing a basic response from a phone number lookup operation.
 
@@ -1301,7 +1301,7 @@ pure response before the client will transform the keys into `camelCase`.
 type CallerIdentityResponse = object;
 ```
 
-Defined in: [number-insights/lib/types/Responses/CallerIdentityResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/Responses/CallerIdentityResponse.ts#L10)
+Defined in: [number-insights/lib/types/Responses/CallerIdentityResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/Responses/CallerIdentityResponse.ts#L10)
 
 Type representing the identity of a caller.
 
@@ -1352,7 +1352,7 @@ pure response before the client will transform the keys into `camelCase`.
 type CarrierInfoResponse = object;
 ```
 
-Defined in: [number-insights/lib/types/Responses/CarrierInforResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/Responses/CarrierInforResponse.ts#L10)
+Defined in: [number-insights/lib/types/Responses/CarrierInforResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/Responses/CarrierInforResponse.ts#L10)
 
 Type representing carrier information.
 
@@ -1403,7 +1403,7 @@ pure response before the client will transform the keys into `camelCase`.
 type NumberInsightsResponse<T> = VetchResponse<T>;
 ```
 
-Defined in: [number-insights/lib/types/NumberInsightsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/NumberInsightsResponse.ts#L7)
+Defined in: [number-insights/lib/types/NumberInsightsResponse.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/NumberInsightsResponse.ts#L7)
 
 Interface representing a response from a number insights operation.
 This extends the `VetchResponse<T>` interface.
@@ -1420,7 +1420,7 @@ This extends the `VetchResponse<T>` interface.
 type RealTimeDataResponse = object;
 ```
 
-Defined in: [number-insights/lib/types/Responses/RealTimeDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/Responses/RealTimeDataResponse.ts#L8)
+Defined in: [number-insights/lib/types/Responses/RealTimeDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/Responses/RealTimeDataResponse.ts#L8)
 
 Type representing real-time data related to a phone number.
 
@@ -1451,7 +1451,7 @@ pure response before the client will transform the keys into `camelCase`.
 type RoamingDataResponse = object;
 ```
 
-Defined in: [number-insights/lib/types/Responses/RoamingDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/Responses/RoamingDataResponse.ts#L8)
+Defined in: [number-insights/lib/types/Responses/RoamingDataResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/Responses/RoamingDataResponse.ts#L8)
 
 Type representing information about the roaming status of a phone number.
 
@@ -1494,7 +1494,7 @@ pure response before the client will transform the keys into `camelCase`.
 type StandardLookupOptions = BasicLookupOptions & object;
 ```
 
-Defined in: [number-insights/lib/types/StandardLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/StandardLookupOptions.ts#L6)
+Defined in: [number-insights/lib/types/StandardLookupOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/StandardLookupOptions.ts#L6)
 
 Interface representing standard lookup options for a phone number lookup operation.
 
@@ -1517,7 +1517,7 @@ If `true`, CNAME information is included; otherwise, it's not included.
 type StandardResponse = BasicResponse & object;
 ```
 
-Defined in: [number-insights/lib/types/Responses/StandardResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/aa9d54a242b4e5ff22e3c7219776ae7a2db3b81a/packages/number-insights/lib/types/Responses/StandardResponse.ts#L14)
+Defined in: [number-insights/lib/types/Responses/StandardResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insights/lib/types/Responses/StandardResponse.ts#L14)
 
 Type representing a standard response from a phone number lookup operation.
 This response includes various details such as pricing, carrier information, porting status, and caller identity.
