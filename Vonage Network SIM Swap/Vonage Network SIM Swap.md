@@ -10,7 +10,7 @@
 
 ### SIMSwap
 
-Defined in: [network-sim-swap/lib/simSwap.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/network-sim-swap/lib/simSwap.ts#L5)
+Defined in: [network-sim-swap/lib/simSwap.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/network-sim-swap/lib/simSwap.ts#L5)
 
 #### Extends
 
@@ -122,7 +122,7 @@ The authentication instance responsible for generating authentication headers an
 protected optional authType: CIBA = AuthenticationType.CIBA;
 ```
 
-Defined in: [network-sim-swap/lib/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/network-sim-swap/lib/simSwap.ts#L6)
+Defined in: [network-sim-swap/lib/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/network-sim-swap/lib/simSwap.ts#L6)
 
 The type of authentication used for the client's requests.
 
@@ -542,7 +542,7 @@ The URL for the OIDC flow
 checkSwapSim(params): Promise<boolean>
 ```
 
-Defined in: [network-sim-swap/lib/simSwap.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/network-sim-swap/lib/simSwap.ts#L8)
+Defined in: [network-sim-swap/lib/simSwap.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/network-sim-swap/lib/simSwap.ts#L8)
 
 ###### Parameters
 
@@ -1062,7 +1062,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 type SIMSwapParameters = object;
 ```
 
-Defined in: [network-sim-swap/lib/types/parameters/simSwapParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/network-sim-swap/lib/types/parameters/simSwapParameters.ts#L1)
+Defined in: [network-sim-swap/lib/types/parameters/simSwapParameters.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/network-sim-swap/lib/types/parameters/simSwapParameters.ts#L1)
 
 #### Type declaration
 
@@ -1092,7 +1092,7 @@ The Phone number to check if the SIM was swapped
 type SIMSwapResponse = object;
 ```
 
-Defined in: [network-sim-swap/lib/types/responses/simSwapResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/network-sim-swap/lib/types/responses/simSwapResponse.ts#L1)
+Defined in: [network-sim-swap/lib/types/responses/simSwapResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/network-sim-swap/lib/types/responses/simSwapResponse.ts#L1)
 
 #### Type declaration
 

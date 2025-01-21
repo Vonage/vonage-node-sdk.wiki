@@ -10,7 +10,7 @@
 
 ### Vonage
 
-Defined in: [vonage.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L21)
+Defined in: [vonage.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L21)
 
 Represents the Vonage SDK for interacting with Vonage APIs.
 
@@ -22,7 +22,7 @@ Represents the Vonage SDK for interacting with Vonage APIs.
 new Vonage(credentials, options?): Vonage
 ```
 
-Defined in: [vonage.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L112)
+Defined in: [vonage.ts:112](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L112)
 
 The credentials used for authentication.
 
@@ -52,7 +52,7 @@ Optional configuration parameters.
 accounts: Accounts;
 ```
 
-Defined in: [vonage.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L35)
+Defined in: [vonage.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L35)
 
 Provides access to the Accounts API.
 
@@ -62,7 +62,7 @@ Provides access to the Accounts API.
 applications: Applications;
 ```
 
-Defined in: [vonage.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L40)
+Defined in: [vonage.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L40)
 
 Provides access to the Applications API.
 
@@ -72,7 +72,7 @@ Provides access to the Applications API.
 conversations: Conversations;
 ```
 
-Defined in: [vonage.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L105)
+Defined in: [vonage.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L105)
 
 Provides access to the Conversations API.
 
@@ -82,7 +82,7 @@ Provides access to the Conversations API.
 protected credentials: AuthInterface;
 ```
 
-Defined in: [vonage.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L25)
+Defined in: [vonage.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L25)
 
 The credentials used for authentication.
 
@@ -92,7 +92,7 @@ The credentials used for authentication.
 messages: Messages;
 ```
 
-Defined in: [vonage.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L45)
+Defined in: [vonage.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L45)
 
 Provides access to the Messages API.
 
@@ -102,7 +102,7 @@ Provides access to the Messages API.
 numberInsights: NumberInsights;
 ```
 
-Defined in: [vonage.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L50)
+Defined in: [vonage.ts:50](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L50)
 
 Provides access to the Number Insights API.
 
@@ -112,7 +112,7 @@ Provides access to the Number Insights API.
 numbers: Numbers;
 ```
 
-Defined in: [vonage.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L55)
+Defined in: [vonage.ts:55](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L55)
 
 Provides access to the Numbers API.
 
@@ -122,7 +122,7 @@ Provides access to the Numbers API.
 protected options: ConfigParams;
 ```
 
-Defined in: [vonage.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L30)
+Defined in: [vonage.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L30)
 
 Optional configuration parameters.
 
@@ -132,7 +132,7 @@ Optional configuration parameters.
 pricing: Pricing;
 ```
 
-Defined in: [vonage.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L60)
+Defined in: [vonage.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L60)
 
 Provides access to the Pricing API.
 
@@ -142,7 +142,7 @@ Provides access to the Pricing API.
 redact: Redact;
 ```
 
-Defined in: [vonage.ts:65](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L65)
+Defined in: [vonage.ts:65](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L65)
 
 Provides access to the Redact API.
 
@@ -152,7 +152,7 @@ Provides access to the Redact API.
 secrets: Secrets;
 ```
 
-Defined in: [vonage.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L70)
+Defined in: [vonage.ts:70](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L70)
 
 Provides access to the Secrets API.
 
@@ -162,7 +162,7 @@ Provides access to the Secrets API.
 sms: SMS;
 ```
 
-Defined in: [vonage.ts:75](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L75)
+Defined in: [vonage.ts:75](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L75)
 
 Provides access to the SMS API.
 
@@ -172,7 +172,7 @@ Provides access to the SMS API.
 users: Users;
 ```
 
-Defined in: [vonage.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L80)
+Defined in: [vonage.ts:80](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L80)
 
 Provides access to the Users API.
 
@@ -182,7 +182,7 @@ Provides access to the Users API.
 verify: Verify;
 ```
 
-Defined in: [vonage.ts:90](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L90)
+Defined in: [vonage.ts:90](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L90)
 
 Provides access to the Verify API.
 
@@ -192,7 +192,7 @@ Provides access to the Verify API.
 verify2: Verify2;
 ```
 
-Defined in: [vonage.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L85)
+Defined in: [vonage.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L85)
 
 Provides access to the Verify V2 API.
 
@@ -202,7 +202,7 @@ Provides access to the Verify V2 API.
 video: Video;
 ```
 
-Defined in: [vonage.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L100)
+Defined in: [vonage.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L100)
 
 Provides access to the Video API.
 
@@ -212,6 +212,6 @@ Provides access to the Video API.
 voice: Voice;
 ```
 
-Defined in: [vonage.ts:95](https://github.com/Vonage/vonage-node-sdk/blob/44b468d17068db1a89577a80fc94ec6164ae86b7/packages/server-sdk/lib/vonage.ts#L95)
+Defined in: [vonage.ts:95](https://github.com/Vonage/vonage-node-sdk/blob/0890bf85dada44548f6dfb9adee75aac7c526749/packages/server-sdk/lib/vonage.ts#L95)
 
 Provides access to the Voice API.
