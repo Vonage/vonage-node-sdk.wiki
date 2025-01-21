@@ -10,7 +10,7 @@
 
 ### Insight
 
-Defined in: [number-insight-v2/lib/enums/insight.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/insight.ts#L4)
+Defined in: [number-insight-v2/lib/enums/insight.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/insight.ts#L4)
 
 Enum representing the types of insights available for phone number checks.
 
@@ -18,14 +18,14 @@ Enum representing the types of insights available for phone number checks.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="fraud_score"></a> `FRAUD_SCORE` | `"fraud_score"` | Use this insight to check the fraud score associated with a phone number. | [number-insight-v2/lib/enums/insight.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/insight.ts#L8) |
-| <a id="sim_swap"></a> `SIM_SWAP` | `"sim_swap"` | Use this insight to check if a SIM swap has occurred for a phone number in the last 7 days. | [number-insight-v2/lib/enums/insight.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/insight.ts#L13) |
+| <a id="fraud_score"></a> `FRAUD_SCORE` | `"fraud_score"` | Use this insight to check the fraud score associated with a phone number. | [number-insight-v2/lib/enums/insight.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/insight.ts#L8) |
+| <a id="sim_swap"></a> `SIM_SWAP` | `"sim_swap"` | Use this insight to check if a SIM swap has occurred for a phone number in the last 7 days. | [number-insight-v2/lib/enums/insight.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/insight.ts#L13) |
 
 ***
 
 ### Label
 
-Defined in: [number-insight-v2/lib/enums/label.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/label.ts#L4)
+Defined in: [number-insight-v2/lib/enums/label.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/label.ts#L4)
 
 Enum representing the labels for risk scores.
 
@@ -33,15 +33,15 @@ Enum representing the labels for risk scores.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="high"></a> `HIGH` | `"high"` | Represents a high risk score. | [number-insight-v2/lib/enums/label.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/label.ts#L18) |
-| <a id="low"></a> `LOW` | `"low"` | Represents a low risk score. | [number-insight-v2/lib/enums/label.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/label.ts#L8) |
-| <a id="medium"></a> `MEDIUM` | `"medium"` | Represents a medium risk score. | [number-insight-v2/lib/enums/label.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/label.ts#L13) |
+| <a id="high"></a> `HIGH` | `"high"` | Represents a high risk score. | [number-insight-v2/lib/enums/label.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/label.ts#L18) |
+| <a id="low"></a> `LOW` | `"low"` | Represents a low risk score. | [number-insight-v2/lib/enums/label.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/label.ts#L8) |
+| <a id="medium"></a> `MEDIUM` | `"medium"` | Represents a medium risk score. | [number-insight-v2/lib/enums/label.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/label.ts#L13) |
 
 ***
 
 ### RiskRecommendation
 
-Defined in: [number-insight-v2/lib/enums/riskRecommendation.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L4)
+Defined in: [number-insight-v2/lib/enums/riskRecommendation.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L4)
 
 Enum representing the recommendations based on risk scores.
 
@@ -49,15 +49,15 @@ Enum representing the recommendations based on risk scores.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="allow"></a> `ALLOW` | `"allow"` | Indicates that it is recommended to allow the action based on the risk score. | [number-insight-v2/lib/enums/riskRecommendation.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L8) |
-| <a id="block"></a> `BLOCK` | `"block"` | Indicates that it is recommended to block the action based on the risk score. | [number-insight-v2/lib/enums/riskRecommendation.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L18) |
-| <a id="flag"></a> `FLAG` | `"flag"` | Indicates that it is recommended to flag the action based on the risk score. | [number-insight-v2/lib/enums/riskRecommendation.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L13) |
+| <a id="allow"></a> `ALLOW` | `"allow"` | Indicates that it is recommended to allow the action based on the risk score. | [number-insight-v2/lib/enums/riskRecommendation.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L8) |
+| <a id="block"></a> `BLOCK` | `"block"` | Indicates that it is recommended to block the action based on the risk score. | [number-insight-v2/lib/enums/riskRecommendation.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L18) |
+| <a id="flag"></a> `FLAG` | `"flag"` | Indicates that it is recommended to flag the action based on the risk score. | [number-insight-v2/lib/enums/riskRecommendation.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/riskRecommendation.ts#L13) |
 
 ***
 
 ### Status
 
-Defined in: [number-insight-v2/lib/enums/status.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/status.ts#L4)
+Defined in: [number-insight-v2/lib/enums/status.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/status.ts#L4)
 
 Enum representing the possible status values for an operation.
 
@@ -65,14 +65,14 @@ Enum representing the possible status values for an operation.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="completed"></a> `COMPLETED` | `"completed"` | Indicates that the operation has been completed successfully. | [number-insight-v2/lib/enums/status.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/status.ts#L8) |
-| <a id="failed"></a> `FAILED` | `"failed"` | Indicates that the operation has failed. | [number-insight-v2/lib/enums/status.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/enums/status.ts#L13) |
+| <a id="completed"></a> `COMPLETED` | `"completed"` | Indicates that the operation has been completed successfully. | [number-insight-v2/lib/enums/status.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/status.ts#L8) |
+| <a id="failed"></a> `FAILED` | `"failed"` | Indicates that the operation has failed. | [number-insight-v2/lib/enums/status.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/enums/status.ts#L13) |
 
 ## Classes
 
 ### NumberInsightV2
 
-Defined in: [number-insight-v2/lib/numberInsightV2.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/numberInsightV2.ts#L8)
+Defined in: [number-insight-v2/lib/numberInsightV2.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/numberInsightV2.ts#L8)
 
 Number Insight v2 is designed to give fraud scores for Application Integrations.
 This class represents the client for making fraud check requests.
@@ -137,7 +137,7 @@ The authentication instance responsible for generating authentication headers an
 protected authType: AuthenticationType = AuthenticationType.BASIC;
 ```
 
-Defined in: [number-insight-v2/lib/numberInsightV2.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/numberInsightV2.ts#L9)
+Defined in: [number-insight-v2/lib/numberInsightV2.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/numberInsightV2.ts#L9)
 
 The type of authentication used for the client's requests.
 
@@ -353,13 +353,13 @@ The request options to which authentication needs to be added.
 
 [`Client`](./Vonage%20Server%20Client/globals.md#client).[`addQueryKeySecretToRequestBody`](../Vonage%20Server%20Client#addquerykeysecrettorequestbody)
 
-##### checkForFraud()
+##### ~~checkForFraud()~~
 
 ```ts
 checkForFraud(params): Promise<FraudCheck>
 ```
 
-Defined in: [number-insight-v2/lib/numberInsightV2.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/numberInsightV2.ts#L60)
+Defined in: [number-insight-v2/lib/numberInsightV2.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/numberInsightV2.ts#L61)
 
 Make a fraud check request with the provided parameters.
 
@@ -376,6 +376,10 @@ The parameters for the fraud check request.
 `Promise`\<[`FraudCheck`](./Vonage-Number-Insights-V2.md)\>
 
 - A Promise that resolves with the fraud score response.
+
+###### Deprecated
+
+This service is deprecated and will be turned off.
 
 ###### Examples
 
@@ -825,19 +829,19 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ## Type Aliases
 
-### FraudCheck
+### ~~FraudCheck~~
 
 ```ts
 type FraudCheck = object;
 ```
 
-Defined in: [number-insight-v2/lib/types/fraudCheck.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/types/fraudCheck.ts#L8)
+Defined in: [number-insight-v2/lib/types/fraudCheck.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/types/fraudCheck.ts#L10)
 
 Represents the result of a fraud check request.
 
 #### Type declaration
 
-##### fraudScore?
+##### ~~fraudScore?~~
 
 ```ts
 optional fraudScore: FraudScore;
@@ -845,7 +849,7 @@ optional fraudScore: FraudScore;
 
 The result of the 'fraud_score' insight operation (optional).
 
-##### phone
+##### ~~phone~~
 
 ```ts
 phone: PhoneInfo;
@@ -853,7 +857,7 @@ phone: PhoneInfo;
 
 An object containing information about the phone number used in the fraud check operation(s).
 
-##### requestId
+##### ~~requestId~~
 
 ```ts
 requestId: string;
@@ -861,7 +865,7 @@ requestId: string;
 
 Unique UUID for this request for reference.
 
-##### simSwap?
+##### ~~simSwap?~~
 
 ```ts
 optional simSwap: SimSwap;
@@ -869,7 +873,7 @@ optional simSwap: SimSwap;
 
 The result of the 'sim_swap' insight operation (optional).
 
-##### type
+##### ~~type~~
 
 ```ts
 type: "phone";
@@ -877,21 +881,25 @@ type: "phone";
 
 The type of lookup used in the request. Currently always 'phone'.
 
+#### Deprecated
+
+This service is deprecated and will be turned off.
+
 ***
 
-### FraudCheckParameters
+### ~~FraudCheckParameters~~
 
 ```ts
 type FraudCheckParameters = object;
 ```
 
-Defined in: [number-insight-v2/lib/types/parameters/fraudParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/types/parameters/fraudParameters.ts#L6)
+Defined in: [number-insight-v2/lib/types/parameters/fraudParameters.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/types/parameters/fraudParameters.ts#L8)
 
 Represents the parameters for making a fraud check request.
 
 #### Type declaration
 
-##### insights
+##### ~~insights~~
 
 ```ts
 insights: Insight[];
@@ -899,7 +907,7 @@ insights: Insight[];
 
 The insight(s) you need, at least one of: 'fraud_score' and 'sim_swap'.
 
-##### phone
+##### ~~phone~~
 
 ```ts
 phone: string;
@@ -908,13 +916,17 @@ phone: string;
 A single phone number that you need insight about in the E.164 format.
 Don't use a leading + or 00 when entering a phone number, start with the country code, e.g., 447700900000.
 
-##### type
+##### ~~type~~
 
 ```ts
 type: "phone";
 ```
 
 The type of lookup used in the request. Currently always 'phone'.
+
+#### Deprecated
+
+This service is deprecated and will be turned off.
 
 ***
 
@@ -924,7 +936,7 @@ The type of lookup used in the request. Currently always 'phone'.
 type FraudCheckRequest = object;
 ```
 
-Defined in: [number-insight-v2/lib/types/requests/fraudCheckRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/types/requests/fraudCheckRequest.ts#L10)
+Defined in: [number-insight-v2/lib/types/requests/fraudCheckRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/types/requests/fraudCheckRequest.ts#L10)
 
 Represents a fraud check request.
 
@@ -968,7 +980,7 @@ pure response before the client will transform the keys into `camelCase`.
 type FraudCheckResponse = object & Omit<FraudCheck, "requestId" | "fraudScore" | "simSwap">;
 ```
 
-Defined in: [number-insight-v2/lib/types/responses/fraudCheckResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/types/responses/fraudCheckResponse.ts#L12)
+Defined in: [number-insight-v2/lib/types/responses/fraudCheckResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/types/responses/fraudCheckResponse.ts#L12)
 
 Represents the response from a fraud check request.
 
@@ -1005,19 +1017,19 @@ pure response before the client will transform the keys into `camelCase`.
 
 ***
 
-### FraudScore
+### ~~FraudScore~~
 
 ```ts
 type FraudScore = object;
 ```
 
-Defined in: [number-insight-v2/lib/types/fraudScore.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/types/fraudScore.ts#L6)
+Defined in: [number-insight-v2/lib/types/fraudScore.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/types/fraudScore.ts#L8)
 
 Represents the result of the fraud_score insight operation.
 
 #### Type declaration
 
-##### label
+##### ~~label~~
 
 ```ts
 label: Label;
@@ -1026,7 +1038,7 @@ label: Label;
 Mapping of risk score to a verbose description.
 Must be one of the values from the 'Label' enum.
 
-##### riskRecommendation
+##### ~~riskRecommendation~~
 
 ```ts
 riskRecommendation: RiskRecommendation;
@@ -1035,7 +1047,7 @@ riskRecommendation: RiskRecommendation;
 Recommended action based on the riskScore.
 Must be one of the values from the 'RiskRecommendation' enum.
 
-##### riskScore
+##### ~~riskScore~~
 
 ```ts
 riskScore: string;
@@ -1043,7 +1055,7 @@ riskScore: string;
 
 Score derived from evaluating fraud-related data associated with the phone number.
 
-##### status
+##### ~~status~~
 
 ```ts
 status: Status;
@@ -1051,6 +1063,10 @@ status: Status;
 
 The status of the fraud_score call.
 Must be one of the values from the 'Status' enum.
+
+#### Deprecated
+
+This service is deprecated and will be turned off.
 
 ***
 
@@ -1060,7 +1076,7 @@ Must be one of the values from the 'Status' enum.
 type FraudScoreResponse = object & Omit<FraudScore, "riskRecommendation" | "riskScore">;
 ```
 
-Defined in: [number-insight-v2/lib/types/responses/fraudScoreResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/types/responses/fraudScoreResponse.ts#L11)
+Defined in: [number-insight-v2/lib/types/responses/fraudScoreResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/types/responses/fraudScoreResponse.ts#L11)
 
 Represents the response data for the 'fraud_score' insight operation.
 
@@ -1096,7 +1112,7 @@ pure response before the client will transform the keys into `camelCase`.
 type PhoneInfo = object;
 ```
 
-Defined in: [number-insight-v2/lib/types/phoneInfo.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/types/phoneInfo.ts#L4)
+Defined in: [number-insight-v2/lib/types/phoneInfo.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/types/phoneInfo.ts#L4)
 
 Represents information about a phone number.
 
@@ -1136,7 +1152,7 @@ Included if insights included 'fraud_score'.
 type SimSwap = object;
 ```
 
-Defined in: [number-insight-v2/lib/types/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/be51daebee46de2d24bd2c535c06e466c8f78891/packages/number-insight-v2/lib/types/simSwap.ts#L6)
+Defined in: [number-insight-v2/lib/types/simSwap.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/f786adddbbf9e13676fc8142eb836b17f0ce9fab/packages/number-insight-v2/lib/types/simSwap.ts#L6)
 
 Represents the result of the sim_swap insight operation.
 
