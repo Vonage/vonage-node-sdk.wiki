@@ -10,7 +10,7 @@
 
 ### NumberVerificationClient
 
-Defined in: [network-number-verification/lib/numberVerification.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/network-number-verification/lib/numberVerification.ts#L10)
+Defined in: [network-number-verification/lib/numberVerification.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/network-number-verification/lib/numberVerification.ts#L10)
 
 #### Extends
 
@@ -24,7 +24,7 @@ Defined in: [network-number-verification/lib/numberVerification.ts:10](https://g
 new NumberVerificationClient(auth, config?): NumberVerificationClient
 ```
 
-Defined in: [network-number-verification/lib/numberVerification.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/network-number-verification/lib/numberVerification.ts#L11)
+Defined in: [network-number-verification/lib/numberVerification.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/network-number-verification/lib/numberVerification.ts#L11)
 
 ###### Parameters
 
@@ -1042,7 +1042,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 verifyPhoneNumber(phoneNumber, accessToken?): Promise<boolean>
 ```
 
-Defined in: [network-number-verification/lib/numberVerification.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/network-number-verification/lib/numberVerification.ts#L18)
+Defined in: [network-number-verification/lib/numberVerification.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/network-number-verification/lib/numberVerification.ts#L18)
 
 ###### Parameters
 
@@ -1066,7 +1066,7 @@ Defined in: [network-number-verification/lib/numberVerification.ts:18](https://g
 type NumberVerificationRequest = object;
 ```
 
-Defined in: [network-number-verification/lib/types/requests/numberVerificationRequest.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/network-number-verification/lib/types/requests/numberVerificationRequest.ts#L1)
+Defined in: [network-number-verification/lib/types/requests/numberVerificationRequest.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/network-number-verification/lib/types/requests/numberVerificationRequest.ts#L1)
 
 #### Type declaration
 
@@ -1086,7 +1086,7 @@ The phone number to verify.
 type NumberVerificationResponse = object;
 ```
 
-Defined in: [network-number-verification/lib/types/responses/numberVerificationResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/network-number-verification/lib/types/responses/numberVerificationResponse.ts#L1)
+Defined in: [network-number-verification/lib/types/responses/numberVerificationResponse.ts:1](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/network-number-verification/lib/types/responses/numberVerificationResponse.ts#L1)
 
 #### Type declaration
 

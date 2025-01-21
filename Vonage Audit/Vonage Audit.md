@@ -10,7 +10,7 @@
 
 ### AuditEventTypes
 
-Defined in: [audit/lib/enums.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L14)
+Defined in: [audit/lib/enums.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L14)
 
 Audit Events are generated automatically by Vonage as the user interacts with
 either a Vonage API or the Vonage Dashboard. Each Audit Event object has a
@@ -30,39 +30,39 @@ Documentation [https://developer.vonage.com/en/audit/concepts/audit-events](http
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="account_secret_create"></a> `ACCOUNT_SECRET_CREATE` | `"ACCOUNT_SECRET_CREATE"` | Secret Rotation operation. | [audit/lib/enums.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L63) |
-| <a id="account_secret_delete"></a> `ACCOUNT_SECRET_DELETE` | `"ACCOUNT_SECRET_DELETE"` | Secret Rotation operation. | [audit/lib/enums.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L58) |
-| <a id="account_update_settings_api"></a> `ACCOUNT_UPDATE_SETTINGS_API` | `"ACCOUNT_UPDATE_SETTINGS_API"` | Account Settings updated via API. | [audit/lib/enums.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L73) |
-| <a id="account_update_spammer"></a> `ACCOUNT_UPDATE_SPAMMER` | `"ACCOUNT_UPDATE_SPAMMER"` | Account Settings updated via API. | [audit/lib/enums.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L68) |
-| <a id="app_create"></a> `APP_CREATE` | `"APP_CREATE"` | App created. | [audit/lib/enums.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L103) |
-| <a id="app_delete"></a> `APP_DELETE` | `"APP_DELETE"` | App deleted. | [audit/lib/enums.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L113) |
-| <a id="app_disable"></a> `APP_DISABLE` | `"APP_DISABLE"` | App disabled. | [audit/lib/enums.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L118) |
-| <a id="app_enable"></a> `APP_ENABLE` | `"APP_ENABLE"` | App enabled. | [audit/lib/enums.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L123) |
-| <a id="app_update"></a> `APP_UPDATE` | `"APP_UPDATE"` | App updated. | [audit/lib/enums.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L108) |
-| <a id="autoreload_disable"></a> `AUTORELOAD_DISABLE` | `"AUTORELOAD_DISABLE"` | Automatic reload disabled. | [audit/lib/enums.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L148) |
-| <a id="autoreload_enable"></a> `AUTORELOAD_ENABLE` | `"AUTORELOAD_ENABLE"` | Automatic reload enabled. | [audit/lib/enums.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L138) |
-| <a id="autoreload_update"></a> `AUTORELOAD_UPDATE` | `"AUTORELOAD_UPDATE"` | Automatic reload settings updated. | [audit/lib/enums.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L143) |
-| <a id="ip_whitelist_create"></a> `IP_WHITELIST_CREATE` | `"IP_WHITELIST_CREATE"` | Whitelist IP added. | [audit/lib/enums.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L128) |
-| <a id="ip_whitelist_delete"></a> `IP_WHITELIST_DELETE` | `"IP_WHITELIST_DELETE"` | Whitelist IP deleted. | [audit/lib/enums.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L133) |
-| <a id="number_assign"></a> `NUMBER_ASSIGN` | `"NUMBER_ASSIGN"` | Number assigned. | [audit/lib/enums.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L78) |
-| <a id="number_linked"></a> `NUMBER_LINKED` | `"NUMBER_LINKED"` | Number linked to Vonage application. | [audit/lib/enums.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L93) |
-| <a id="number_release"></a> `NUMBER_RELEASE` | `"NUMBER_RELEASE"` | Number released. | [audit/lib/enums.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L88) |
-| <a id="number_unlinked"></a> `NUMBER_UNLINKED` | `"NUMBER_UNLINKED"` | Number unlinked from Vonage application. | [audit/lib/enums.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L98) |
-| <a id="number_updated"></a> `NUMBER_UPDATED` | `"NUMBER_UPDATED"` | Number updated. | [audit/lib/enums.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L83) |
-| <a id="user_api_keys_update"></a> `USER_API_KEYS_UPDATE` | `"USER_API_KEYS_UPDATE"` | Sub-accounts for user updated. | [audit/lib/enums.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L53) |
-| <a id="user_billing_update"></a> `USER_BILLING_UPDATE` | `"USER_BILLING_UPDATE"` | User billing updated. | [audit/lib/enums.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L28) |
-| <a id="user_create"></a> `USER_CREATE` | `"USER_CREATE"` | User created. | [audit/lib/enums.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L33) |
-| <a id="user_login"></a> `USER_LOGIN` | `"USER_LOGIN"` | User login (Premium Support only). | [audit/lib/enums.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L38) |
-| <a id="user_logout"></a> `USER_LOGOUT` | `"USER_LOGOUT"` | User logout (Premium Support only). | [audit/lib/enums.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L43) |
-| <a id="user_product_search"></a> `USER_PRODUCT_SEARCH` | `"USER_PRODUCT_SEARCH"` | Relates to searching for CDRs or logs in Dashboard. | [audit/lib/enums.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L48) |
-| <a id="user_status"></a> `USER_STATUS` | `"USER_STATUS"` | User status updated. | [audit/lib/enums.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L18) |
-| <a id="user_update"></a> `USER_UPDATE` | `"USER_UPDATE"` | User updated. | [audit/lib/enums.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/enums.ts#L23) |
+| <a id="account_secret_create"></a> `ACCOUNT_SECRET_CREATE` | `"ACCOUNT_SECRET_CREATE"` | Secret Rotation operation. | [audit/lib/enums.ts:63](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L63) |
+| <a id="account_secret_delete"></a> `ACCOUNT_SECRET_DELETE` | `"ACCOUNT_SECRET_DELETE"` | Secret Rotation operation. | [audit/lib/enums.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L58) |
+| <a id="account_update_settings_api"></a> `ACCOUNT_UPDATE_SETTINGS_API` | `"ACCOUNT_UPDATE_SETTINGS_API"` | Account Settings updated via API. | [audit/lib/enums.ts:73](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L73) |
+| <a id="account_update_spammer"></a> `ACCOUNT_UPDATE_SPAMMER` | `"ACCOUNT_UPDATE_SPAMMER"` | Account Settings updated via API. | [audit/lib/enums.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L68) |
+| <a id="app_create"></a> `APP_CREATE` | `"APP_CREATE"` | App created. | [audit/lib/enums.ts:103](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L103) |
+| <a id="app_delete"></a> `APP_DELETE` | `"APP_DELETE"` | App deleted. | [audit/lib/enums.ts:113](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L113) |
+| <a id="app_disable"></a> `APP_DISABLE` | `"APP_DISABLE"` | App disabled. | [audit/lib/enums.ts:118](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L118) |
+| <a id="app_enable"></a> `APP_ENABLE` | `"APP_ENABLE"` | App enabled. | [audit/lib/enums.ts:123](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L123) |
+| <a id="app_update"></a> `APP_UPDATE` | `"APP_UPDATE"` | App updated. | [audit/lib/enums.ts:108](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L108) |
+| <a id="autoreload_disable"></a> `AUTORELOAD_DISABLE` | `"AUTORELOAD_DISABLE"` | Automatic reload disabled. | [audit/lib/enums.ts:148](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L148) |
+| <a id="autoreload_enable"></a> `AUTORELOAD_ENABLE` | `"AUTORELOAD_ENABLE"` | Automatic reload enabled. | [audit/lib/enums.ts:138](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L138) |
+| <a id="autoreload_update"></a> `AUTORELOAD_UPDATE` | `"AUTORELOAD_UPDATE"` | Automatic reload settings updated. | [audit/lib/enums.ts:143](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L143) |
+| <a id="ip_whitelist_create"></a> `IP_WHITELIST_CREATE` | `"IP_WHITELIST_CREATE"` | Whitelist IP added. | [audit/lib/enums.ts:128](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L128) |
+| <a id="ip_whitelist_delete"></a> `IP_WHITELIST_DELETE` | `"IP_WHITELIST_DELETE"` | Whitelist IP deleted. | [audit/lib/enums.ts:133](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L133) |
+| <a id="number_assign"></a> `NUMBER_ASSIGN` | `"NUMBER_ASSIGN"` | Number assigned. | [audit/lib/enums.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L78) |
+| <a id="number_linked"></a> `NUMBER_LINKED` | `"NUMBER_LINKED"` | Number linked to Vonage application. | [audit/lib/enums.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L93) |
+| <a id="number_release"></a> `NUMBER_RELEASE` | `"NUMBER_RELEASE"` | Number released. | [audit/lib/enums.ts:88](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L88) |
+| <a id="number_unlinked"></a> `NUMBER_UNLINKED` | `"NUMBER_UNLINKED"` | Number unlinked from Vonage application. | [audit/lib/enums.ts:98](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L98) |
+| <a id="number_updated"></a> `NUMBER_UPDATED` | `"NUMBER_UPDATED"` | Number updated. | [audit/lib/enums.ts:83](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L83) |
+| <a id="user_api_keys_update"></a> `USER_API_KEYS_UPDATE` | `"USER_API_KEYS_UPDATE"` | Sub-accounts for user updated. | [audit/lib/enums.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L53) |
+| <a id="user_billing_update"></a> `USER_BILLING_UPDATE` | `"USER_BILLING_UPDATE"` | User billing updated. | [audit/lib/enums.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L28) |
+| <a id="user_create"></a> `USER_CREATE` | `"USER_CREATE"` | User created. | [audit/lib/enums.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L33) |
+| <a id="user_login"></a> `USER_LOGIN` | `"USER_LOGIN"` | User login (Premium Support only). | [audit/lib/enums.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L38) |
+| <a id="user_logout"></a> `USER_LOGOUT` | `"USER_LOGOUT"` | User logout (Premium Support only). | [audit/lib/enums.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L43) |
+| <a id="user_product_search"></a> `USER_PRODUCT_SEARCH` | `"USER_PRODUCT_SEARCH"` | Relates to searching for CDRs or logs in Dashboard. | [audit/lib/enums.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L48) |
+| <a id="user_status"></a> `USER_STATUS` | `"USER_STATUS"` | User status updated. | [audit/lib/enums.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L18) |
+| <a id="user_update"></a> `USER_UPDATE` | `"USER_UPDATE"` | User updated. | [audit/lib/enums.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/enums.ts#L23) |
 
 ## Classes
 
 ### Audit
 
-Defined in: [audit/lib/audit.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/audit.ts#L28)
+Defined in: [audit/lib/audit.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/audit.ts#L28)
 
 Represents an SDK client for interacting with audit-related functionality.
 
@@ -144,7 +144,7 @@ The authentication instance responsible for generating authentication headers an
 authType: AuthenticationType = AuthenticationType.BASIC;
 ```
 
-Defined in: [audit/lib/audit.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/audit.ts#L33)
+Defined in: [audit/lib/audit.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/audit.ts#L33)
 
 The type of authentication used for the client's requests.
 
@@ -158,7 +158,7 @@ The type of authentication used for the client's requests.
 protected BASE_PATH: string = 'beta';
 ```
 
-Defined in: [audit/lib/audit.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/audit.ts#L30)
+Defined in: [audit/lib/audit.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/audit.ts#L30)
 
 ##### config
 
@@ -390,7 +390,7 @@ Defined in: server-client/dist/lib/client.d.ts:36
 getEvent(eventId): Promise<AuditEvent>
 ```
 
-Defined in: [audit/lib/audit.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/audit.ts#L105)
+Defined in: [audit/lib/audit.ts:105](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/audit.ts#L105)
 
 Retrieves a specific audit event by its ID.
 
@@ -423,7 +423,7 @@ console.log(auditEvent.id);
 getEvents(params): AsyncGenerator<AuditEvent, void, undefined>
 ```
 
-Defined in: [audit/lib/audit.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/audit.ts#L68)
+Defined in: [audit/lib/audit.ts:68](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/audit.ts#L68)
 
 Retrieves a list of audit events based on specified parameters.
 
@@ -864,7 +864,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 type AuditEvent = object;
 ```
 
-Defined in: [audit/lib/types/auditEvent.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/types/auditEvent.ts#L5)
+Defined in: [audit/lib/types/auditEvent.ts:5](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/types/auditEvent.ts#L5)
 
 Represents an Audit Event.
 
@@ -958,7 +958,7 @@ The ID of the user that the audit event is associated with.
 type AuditEventListResponse = object;
 ```
 
-Defined in: [audit/lib/types/auditEventListResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/types/auditEventListResponse.ts#L12)
+Defined in: [audit/lib/types/auditEventListResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/types/auditEventListResponse.ts#L12)
 
 Represents the response containing a list of audit events.
 
@@ -1007,7 +1007,7 @@ pure response before the client will transform the keys into `camelCase`
 type AuditEventPage = object;
 ```
 
-Defined in: [audit/lib/types/auditEventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/types/auditEventPage.ts#L4)
+Defined in: [audit/lib/types/auditEventPage.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/types/auditEventPage.ts#L4)
 
 Represents information about the pagination of audit events.
 
@@ -1053,7 +1053,7 @@ The total number of pages available.
 type AuditEventResponse = object & Pick<AuditEvent, "id" | "source" | "context">;
 ```
 
-Defined in: [audit/lib/types/auditEventResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/types/auditEventResponse.ts#L11)
+Defined in: [audit/lib/types/auditEventResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/types/auditEventResponse.ts#L11)
 
 Represents an Audit Event.
 
@@ -1128,7 +1128,7 @@ pure response before the client will transform the keys into `camelCase`
 type AuditParams = object;
 ```
 
-Defined in: [audit/lib/types/auditParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/types/auditParams.ts#L6)
+Defined in: [audit/lib/types/auditParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/types/auditParams.ts#L6)
 
 Represents parameters for querying audit events.
 
@@ -1190,7 +1190,7 @@ The number of items per page.
 type AuditResponse<T> = VetchResponse<T>;
 ```
 
-Defined in: [audit/lib/types/auditResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/4c582a2a9fbd36daef629b7f5352134ed9938c9f/packages/audit/lib/types/auditResponse.ts#L6)
+Defined in: [audit/lib/types/auditResponse.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/cb3ee3d7a8aaa4a4db8ae4b5d56f46397fd8e868/packages/audit/lib/types/auditResponse.ts#L6)
 
 #### Type Parameters
 
