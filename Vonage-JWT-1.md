@@ -63,7 +63,7 @@ npm run test
 
 ### InvalidApplicationIdError
 
-Defined in: [packages/jwt/lib/errors/invalidApplicationIdError.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/errors/invalidApplicationIdError.ts#L9)
+Defined in: [packages/jwt/lib/errors/invalidApplicationIdError.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/errors/invalidApplicationIdError.ts#L9)
 
 InvalidMissingApplicationIdError` class for throwing an error when the
 application id is not a valid string. You can get the application ID from
@@ -82,7 +82,7 @@ created the application.
 new InvalidApplicationIdError(): InvalidApplicationIdError;
 ```
 
-Defined in: [packages/jwt/lib/errors/invalidApplicationIdError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/errors/invalidApplicationIdError.ts#L10)
+Defined in: [packages/jwt/lib/errors/invalidApplicationIdError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/errors/invalidApplicationIdError.ts#L10)
 
 ###### Returns
 
@@ -236,7 +236,7 @@ Error.captureStackTrace
 
 ### InvalidPrivateKeyError
 
-Defined in: [packages/jwt/lib/errors/invalidPrivateKeyError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/errors/invalidPrivateKeyError.ts#L10)
+Defined in: [packages/jwt/lib/errors/invalidPrivateKeyError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/errors/invalidPrivateKeyError.ts#L10)
 
 `InvalidPrivateKeyError` class for throwing an error when the private key
 is invalid. The private key must either be the string of the key or a buffer
@@ -256,7 +256,7 @@ the key.
 new InvalidPrivateKeyError(): InvalidPrivateKeyError;
 ```
 
-Defined in: [packages/jwt/lib/errors/invalidPrivateKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/errors/invalidPrivateKeyError.ts#L11)
+Defined in: [packages/jwt/lib/errors/invalidPrivateKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/errors/invalidPrivateKeyError.ts#L11)
 
 ###### Returns
 
@@ -410,7 +410,7 @@ Error.captureStackTrace
 
 ### MissingApplicationIdError
 
-Defined in: [packages/jwt/lib/errors/missingApplicationIdError.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/errors/missingApplicationIdError.ts#L9)
+Defined in: [packages/jwt/lib/errors/missingApplicationIdError.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/errors/missingApplicationIdError.ts#L9)
 
 `MissingApplicationIdError` class for throwing an error when the
 application id is missing. You can get the application ID from your developer
@@ -429,7 +429,7 @@ application.
 new MissingApplicationIdError(): MissingApplicationIdError;
 ```
 
-Defined in: [packages/jwt/lib/errors/missingApplicationIdError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/errors/missingApplicationIdError.ts#L10)
+Defined in: [packages/jwt/lib/errors/missingApplicationIdError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/errors/missingApplicationIdError.ts#L10)
 
 ###### Returns
 
@@ -583,7 +583,7 @@ Error.captureStackTrace
 
 ### MissingPrivateKeyError
 
-Defined in: [packages/jwt/lib/errors/missingPrivateKeyError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/errors/missingPrivateKeyError.ts#L10)
+Defined in: [packages/jwt/lib/errors/missingPrivateKeyError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/errors/missingPrivateKeyError.ts#L10)
 
 `MissingPrivateKeyError` class for throwing an error when the private key
 is missing. The private key must either be the string of the key or a buffer
@@ -603,7 +603,7 @@ the key.
 new MissingPrivateKeyError(): MissingPrivateKeyError;
 ```
 
-Defined in: [packages/jwt/lib/errors/missingPrivateKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/errors/missingPrivateKeyError.ts#L11)
+Defined in: [packages/jwt/lib/errors/missingPrivateKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/errors/missingPrivateKeyError.ts#L11)
 
 ###### Returns
 
@@ -761,7 +761,7 @@ Error.captureStackTrace
 type ACL = object;
 ```
 
-Defined in: [packages/jwt/lib/types/acl.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/acl.ts#L19)
+Defined in: [packages/jwt/lib/types/acl.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/acl.ts#L19)
 
 Represents an Access Control List (ACL) with rules for different paths.
 
@@ -773,7 +773,7 @@ Represents an Access Control List (ACL) with rules for different paths.
 paths: Record<string, ACLRule>;
 ```
 
-Defined in: [packages/jwt/lib/types/acl.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/acl.ts#L23)
+Defined in: [packages/jwt/lib/types/acl.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/acl.ts#L23)
 
 Rules associated with different paths.
 
@@ -785,7 +785,7 @@ Rules associated with different paths.
 type ACLRule = object;
 ```
 
-Defined in: [packages/jwt/lib/types/acl.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/acl.ts#L4)
+Defined in: [packages/jwt/lib/types/acl.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/acl.ts#L4)
 
 Represents a rule for Access Control List (ACL).
 
@@ -797,7 +797,7 @@ Represents a rule for Access Control List (ACL).
 optional filters: Record<string, string | number | unknown | unknown[]>;
 ```
 
-Defined in: [packages/jwt/lib/types/acl.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/acl.ts#L13)
+Defined in: [packages/jwt/lib/types/acl.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/acl.ts#L13)
 
 Filters associated with this rule for more fine-grained control.
 
@@ -807,7 +807,7 @@ Filters associated with this rule for more fine-grained control.
 optional methods: ("POST" | "PUT" | "PATCH" | "GET" | "DELETE")[];
 ```
 
-Defined in: [packages/jwt/lib/types/acl.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/acl.ts#L8)
+Defined in: [packages/jwt/lib/types/acl.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/acl.ts#L8)
 
 An array of HTTP methods allowed by this rule.
 
@@ -819,7 +819,7 @@ An array of HTTP methods allowed by this rule.
 type Claims = object;
 ```
 
-Defined in: [packages/jwt/lib/types/claims.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/claims.ts#L8)
+Defined in: [packages/jwt/lib/types/claims.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/claims.ts#L8)
 
 JWT claims.
 
@@ -835,7 +835,7 @@ JWT claims.
 optional acl: ACL;
 ```
 
-Defined in: [packages/jwt/lib/types/claims.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/claims.ts#L33)
+Defined in: [packages/jwt/lib/types/claims.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/claims.ts#L33)
 
 Access Control List claim, provides access control information.
 
@@ -845,7 +845,7 @@ Access Control List claim, provides access control information.
 optional application_id: string;
 ```
 
-Defined in: [packages/jwt/lib/types/claims.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/claims.ts#L44)
+Defined in: [packages/jwt/lib/types/claims.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/claims.ts#L44)
 
 Application ID claim, identifies the application that is the subject of
 the JWT.
@@ -856,7 +856,7 @@ the JWT.
 optional exp: number;
 ```
 
-Defined in: [packages/jwt/lib/types/claims.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/claims.ts#L12)
+Defined in: [packages/jwt/lib/types/claims.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/claims.ts#L12)
 
 Expiration time of the JWT.
 
@@ -866,7 +866,7 @@ Expiration time of the JWT.
 optional iat: number;
 ```
 
-Defined in: [packages/jwt/lib/types/claims.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/claims.ts#L38)
+Defined in: [packages/jwt/lib/types/claims.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/claims.ts#L38)
 
 Issued At claim, identifies the time at which the JWT was issued.
 
@@ -876,7 +876,7 @@ Issued At claim, identifies the time at which the JWT was issued.
 optional jti: string;
 ```
 
-Defined in: [packages/jwt/lib/types/claims.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/claims.ts#L22)
+Defined in: [packages/jwt/lib/types/claims.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/claims.ts#L22)
 
 JWT ID claim, provides a unique identifier for the JWT.
 
@@ -886,7 +886,7 @@ JWT ID claim, provides a unique identifier for the JWT.
 optional nbf: number;
 ```
 
-Defined in: [packages/jwt/lib/types/claims.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/claims.ts#L28)
+Defined in: [packages/jwt/lib/types/claims.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/claims.ts#L28)
 
 Not Before claim, identifies the time before which the JWT must not be
 accepted for processing.
@@ -897,7 +897,7 @@ accepted for processing.
 optional sub: string;
 ```
 
-Defined in: [packages/jwt/lib/types/claims.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/claims.ts#L17)
+Defined in: [packages/jwt/lib/types/claims.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/claims.ts#L17)
 
 Subject claim, identifies the principal that is the subject of the JWT.
 
@@ -909,7 +909,7 @@ Subject claim, identifies the principal that is the subject of the JWT.
 type GeneratorOptions = object;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L6)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L6)
 
 Claims to pass in for the token generator.
 
@@ -929,7 +929,7 @@ Additional custom properties and values.
 optional acl: ACL;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L35)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:35](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L35)
 
 Access control list.
 
@@ -939,7 +939,7 @@ Access control list.
 optional exp: number;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L47)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L47)
 
 The time at which the JWT expires.
 
@@ -951,7 +951,7 @@ If set to a time less than issued_at, the token will expire in 15 minutes.
 optional issued_at: number;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L15)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L15)
 
 The time at which the JWT was issued.
 
@@ -961,7 +961,7 @@ The time at which the JWT was issued.
 optional jti: string;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L25)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L25)
 
 JSON Web Token ID.
 
@@ -971,7 +971,7 @@ JSON Web Token ID.
 optional key: string;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L40)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:40](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L40)
 
 Additional properties and values.
 
@@ -981,7 +981,7 @@ Additional properties and values.
 optional notBefore: number;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L30)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L30)
 
 The time before which the JWT is not yet valid.
 
@@ -991,7 +991,7 @@ The time before which the JWT is not yet valid.
 optional subject: string;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L20)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L20)
 
 Subject of the token.
 
@@ -1001,7 +1001,7 @@ Subject of the token.
 optional ttl: number;
 ```
 
-Defined in: [packages/jwt/lib/types/generatorOptions.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/types/generatorOptions.ts#L10)
+Defined in: [packages/jwt/lib/types/generatorOptions.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/types/generatorOptions.ts#L10)
 
 Time to live in seconds.
 
@@ -1016,7 +1016,7 @@ function tokenGenerate(
    opts?): string;
 ```
 
-Defined in: [packages/jwt/lib/tokenGenerate.ts:87](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/tokenGenerate.ts#L87)
+Defined in: [packages/jwt/lib/tokenGenerate.ts:87](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/tokenGenerate.ts#L87)
 
 Generates a JWT token.
 
@@ -1099,7 +1099,7 @@ const token = tokenGenerate(applicationId, privateKey, {
 function verifySignature(jwt, privateKey): boolean;
 ```
 
-Defined in: [packages/jwt/lib/verifySignature.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/8ae0ebbe4f90b55bac891ec9624fbc56f991d476/packages/jwt/lib/verifySignature.ts#L34)
+Defined in: [packages/jwt/lib/verifySignature.ts:34](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/jwt/lib/verifySignature.ts#L34)
 
 Verifies a JWT token
 
