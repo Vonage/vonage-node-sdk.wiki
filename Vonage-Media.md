@@ -79,7 +79,7 @@ npm run test
 
 ### Media
 
-Defined in: [media/lib/media.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/media.ts#L32)
+Defined in: [media/lib/media.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/media.ts#L32)
 
 Client class to interact with the Media API which enables users to manage
 their media items programmatically.
@@ -162,7 +162,7 @@ The authentication instance responsible for generating authentication headers an
 protected authType: AuthenticationType = AuthenticationType.JWT;
 ```
 
-Defined in: [media/lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/media.ts#L33)
+Defined in: [media/lib/media.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/media.ts#L33)
 
 The type of authentication used for the client's requests.
 
@@ -384,7 +384,7 @@ The request options to which authentication needs to be added.
 deleteMediaItem(mediaId): Promise<void>;
 ```
 
-Defined in: [media/lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/media.ts#L172)
+Defined in: [media/lib/media.ts:172](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/media.ts#L172)
 
 Deletes a specific media item by its unique identifier.
 
@@ -432,7 +432,7 @@ Defined in: server-client/dist/lib/client.d.ts:36
 getMediaItem(mediaId): Promise<MediaItem>;
 ```
 
-Defined in: [media/lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/media.ts#L120)
+Defined in: [media/lib/media.ts:120](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/media.ts#L120)
 
 Retrieves information about a specific media item by its unique identifier.
 
@@ -467,7 +467,7 @@ console.log(`  - Description: ${media.description}`);
 getMediaPage(params): Promise<MediaItemPageResponse>;
 ```
 
-Defined in: [media/lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/media.ts#L93)
+Defined in: [media/lib/media.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/media.ts#L93)
 
 Retrieves a page of media items based on the specified parameters.
 
@@ -502,7 +502,7 @@ console.log(`Showing ${resp._embedded.media.length} media items on this page`);
 listAllMediaItems(params): AsyncGenerator<MediaItem, void & MediaItem, undefined>;
 ```
 
-Defined in: [media/lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/media.ts#L61)
+Defined in: [media/lib/media.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/media.ts#L61)
 
 Retrieves a paginated list of media items, yielding each item sequentially.
 
@@ -951,7 +951,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 updateMediaItem(media): Promise<void>;
 ```
 
-Defined in: [media/lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/media.ts#L144)
+Defined in: [media/lib/media.ts:144](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/media.ts#L144)
 
 Updates the information of a specific media item based on the provided data.
 
@@ -988,7 +988,7 @@ await mediaClient.updateMediaItem(media);
 type MediaItem = object;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L4)
+Defined in: [media/lib/types/mediaItem.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L4)
 
 Represents a media item.
 
@@ -1000,7 +1000,7 @@ Represents a media item.
 accountId: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L33)
+Defined in: [media/lib/types/mediaItem.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L33)
 
 The ID of your Nexmo account. This is the same as your API key.
 
@@ -1010,7 +1010,7 @@ The ID of your Nexmo account. This is the same as your API key.
 optional description: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L18)
+Defined in: [media/lib/types/mediaItem.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L18)
 
 An optional description of the media file.
 
@@ -1020,7 +1020,7 @@ An optional description of the media file.
 etag: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L54)
+Defined in: [media/lib/types/mediaItem.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L54)
 
 An identifier for the content. This will change if the content of the file has been changed
 (i.e., if you upload a new version of the file). For more information, see Wikipedia: HTTP ETag.
@@ -1031,7 +1031,7 @@ An identifier for the content. This will change if the content of the file has b
 id: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L8)
+Defined in: [media/lib/types/mediaItem.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L8)
 
 A UUID representing the object.
 
@@ -1041,7 +1041,7 @@ A UUID representing the object.
 maxDownloadsAllowed: number;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L43)
+Defined in: [media/lib/types/mediaItem.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L43)
 
 The maximum number of times the file may be downloaded.
 
@@ -1051,7 +1051,7 @@ The maximum number of times the file may be downloaded.
 mediaSize: number;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L59)
+Defined in: [media/lib/types/mediaItem.ts:59](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L59)
 
 The size of the file in bytes.
 
@@ -1061,7 +1061,7 @@ The size of the file in bytes.
 optional metadataPrimary: string | null;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L79)
+Defined in: [media/lib/types/mediaItem.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L79)
 
 A user-set string containing metadata about the media file.
 
@@ -1071,7 +1071,7 @@ A user-set string containing metadata about the media file.
 optional metadataSecondary: string | null;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:84](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L84)
+Defined in: [media/lib/types/mediaItem.ts:84](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L84)
 
 A user-set string containing further metadata about the media file.
 
@@ -1081,7 +1081,7 @@ A user-set string containing further metadata about the media file.
 mimeType: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L28)
+Defined in: [media/lib/types/mediaItem.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L28)
 
 The IETF MIME type of the file.
 
@@ -1091,7 +1091,7 @@ The IETF MIME type of the file.
 originalFileName: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L23)
+Defined in: [media/lib/types/mediaItem.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L23)
 
 The filename of the object as it was originally uploaded.
 
@@ -1101,7 +1101,7 @@ The filename of the object as it was originally uploaded.
 public: boolean;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:74](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L74)
+Defined in: [media/lib/types/mediaItem.ts:74](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L74)
 
 Whether the item is available for download without authentication.
 
@@ -1111,7 +1111,7 @@ Whether the item is available for download without authentication.
 storeId: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L38)
+Defined in: [media/lib/types/mediaItem.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L38)
 
 An internal identifier of how the file is stored.
 
@@ -1121,7 +1121,7 @@ An internal identifier of how the file is stored.
 timeCreated: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:64](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L64)
+Defined in: [media/lib/types/mediaItem.ts:64](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L64)
 
 A timestamp for the time that the file was created.
 
@@ -1131,7 +1131,7 @@ A timestamp for the time that the file was created.
 timeLastUpdated: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:69](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L69)
+Defined in: [media/lib/types/mediaItem.ts:69](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L69)
 
 A timestamp for the time that the file was last modified.
 
@@ -1141,7 +1141,7 @@ A timestamp for the time that the file was last modified.
 timesDownloaded: number;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L48)
+Defined in: [media/lib/types/mediaItem.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L48)
 
 The number of times the file has been downloaded.
 
@@ -1151,7 +1151,7 @@ The number of times the file has been downloaded.
 optional title: string;
 ```
 
-Defined in: [media/lib/types/mediaItem.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaItem.ts#L13)
+Defined in: [media/lib/types/mediaItem.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaItem.ts#L13)
 
 An optional title for the media file.
 
@@ -1163,7 +1163,7 @@ An optional title for the media file.
 type MediaItemPageResponse = object & APILinks;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
+Defined in: [media/lib/types/Responses/mediaItemResponsePage.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponsePage.ts#L11)
 
 Represents the response data for a page of media items.
 
@@ -1220,7 +1220,7 @@ pure response before the client will transform the keys into `camelCase`.
 type MediaItemResponse = object;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L8)
 
 Represents the response data for a media item.
 
@@ -1237,7 +1237,7 @@ pure response before the client will transform the keys into `camelCase`.
 account_id: string;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L22)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L22)
 
 The ID of your Nexmo account. This is the same as your API key.
 
@@ -1247,7 +1247,7 @@ The ID of your Nexmo account. This is the same as your API key.
 etag: string;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L78)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:78](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L78)
 
 An identifier for the content. This will change if the content of the file has been changed
 (i.e., if you upload a new version of the file). For more information, see Wikipedia: HTTP ETag.
@@ -1258,7 +1258,7 @@ An identifier for the content. This will change if the content of the file has b
 id: string;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L72)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L72)
 
 A UUID representing the object.
 
@@ -1268,7 +1268,7 @@ A UUID representing the object.
 max_downloads_allowed: number;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L32)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:32](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L32)
 
 The maximum number of times the file may be downloaded.
 
@@ -1278,7 +1278,7 @@ The maximum number of times the file may be downloaded.
 media_size: number;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L42)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:42](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L42)
 
 The size of the file in bytes.
 
@@ -1288,7 +1288,7 @@ The size of the file in bytes.
 optional metadata_primary: string | null;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L62)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:62](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L62)
 
 A user-set string containing metadata about the media file.
 
@@ -1298,7 +1298,7 @@ A user-set string containing metadata about the media file.
 optional metadata_secondary: string | null;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:67](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L67)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:67](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L67)
 
 A user-set string containing further metadata about the media file.
 
@@ -1308,7 +1308,7 @@ A user-set string containing further metadata about the media file.
 mime_type: string;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L17)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L17)
 
 The IETF MIME type of the file.
 
@@ -1318,7 +1318,7 @@ The IETF MIME type of the file.
 original_file_name: string;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L12)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L12)
 
 The filename of the object as it was originally uploaded.
 
@@ -1328,7 +1328,7 @@ The filename of the object as it was originally uploaded.
 public: boolean;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L57)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L57)
 
 Whether the item is available for download without authentication.
 
@@ -1338,7 +1338,7 @@ Whether the item is available for download without authentication.
 store_id: string;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L27)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L27)
 
 An internal identifier of how the file is stored.
 
@@ -1348,7 +1348,7 @@ An internal identifier of how the file is stored.
 time_created: string;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L47)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:47](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L47)
 
 A timestamp for the time that the file was created.
 
@@ -1358,7 +1358,7 @@ A timestamp for the time that the file was created.
 time_last_updated: string;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L52)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:52](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L52)
 
 A timestamp for the time that the file was last modified.
 
@@ -1368,7 +1368,7 @@ A timestamp for the time that the file was last modified.
 times_downloaded: number;
 ```
 
-Defined in: [media/lib/types/Responses/mediaItemResponse.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/Responses/mediaItemResponse.ts#L37)
+Defined in: [media/lib/types/Responses/mediaItemResponse.ts:37](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/Responses/mediaItemResponse.ts#L37)
 
 The number of times the file has been downloaded.
 
@@ -1380,7 +1380,7 @@ The number of times the file has been downloaded.
 type MediaParameters = object;
 ```
 
-Defined in: [media/lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaParameters.ts#L4)
+Defined in: [media/lib/types/mediaParameters.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaParameters.ts#L4)
 
 Represents parameters for querying media items.
 
@@ -1392,7 +1392,7 @@ Represents parameters for querying media items.
 optional endTime: string;
 ```
 
-Defined in: [media/lib/types/mediaParameters.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaParameters.ts#L28)
+Defined in: [media/lib/types/mediaParameters.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaParameters.ts#L28)
 
 Retrieve results created on or before this timestamp.
 
@@ -1402,7 +1402,7 @@ Retrieve results created on or before this timestamp.
 optional order: "ascending" | "descending";
 ```
 
-Defined in: [media/lib/types/mediaParameters.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaParameters.ts#L8)
+Defined in: [media/lib/types/mediaParameters.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaParameters.ts#L8)
 
 The order of search results. Must be one of 'ascending' or 'descending'.
 
@@ -1412,7 +1412,7 @@ The order of search results. Must be one of 'ascending' or 'descending'.
 optional pageIndex: number;
 ```
 
-Defined in: [media/lib/types/mediaParameters.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaParameters.ts#L13)
+Defined in: [media/lib/types/mediaParameters.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaParameters.ts#L13)
 
 Which page to retrieve in pagination.
 
@@ -1422,7 +1422,7 @@ Which page to retrieve in pagination.
 optional pageSize: number;
 ```
 
-Defined in: [media/lib/types/mediaParameters.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaParameters.ts#L18)
+Defined in: [media/lib/types/mediaParameters.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaParameters.ts#L18)
 
 How many items at most per page.
 
@@ -1432,6 +1432,6 @@ How many items at most per page.
 optional startTime: string;
 ```
 
-Defined in: [media/lib/types/mediaParameters.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/media/lib/types/mediaParameters.ts#L23)
+Defined in: [media/lib/types/mediaParameters.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/media/lib/types/mediaParameters.ts#L23)
 
 Retrieve results created on or after this timestamp.

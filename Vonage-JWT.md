@@ -116,7 +116,7 @@ https://developer.vonage.com/en/application/overview
 
 ### VoiceRegions
 
-Defined in: [applications/lib/enums/VoiceRegions.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/enums/VoiceRegions.ts#L9)
+Defined in: [applications/lib/enums/VoiceRegions.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/enums/VoiceRegions.ts#L9)
 
 Enumeration representing different voice regions.
 
@@ -130,18 +130,18 @@ If the call is using a regional endpoint this will override the application sett
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="apac_australia"></a> `APAC_AUSTRALIA` | `"apac-australia"` | **Description** Asia-Pacific - Australia region | [applications/lib/enums/VoiceRegions.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/enums/VoiceRegions.ts#L38) |
-| <a id="apac_sng"></a> `APAC_SNG` | `"apac-sng"` | **Description** Asia-Pacific - Singapore region | [applications/lib/enums/VoiceRegions.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/enums/VoiceRegions.ts#L33) |
-| <a id="eu_east"></a> `EU_EAST` | `"eu-east"` | **Description** Europe - East region | [applications/lib/enums/VoiceRegions.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/enums/VoiceRegions.ts#L28) |
-| <a id="eu_west"></a> `EU_WEST` | `"eu-west"` | **Description** Europe - West region | [applications/lib/enums/VoiceRegions.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/enums/VoiceRegions.ts#L23) |
-| <a id="na_east"></a> `NA_EAST` | `"na-east"` | **Description** North America - East region | [applications/lib/enums/VoiceRegions.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/enums/VoiceRegions.ts#L13) |
-| <a id="na_west"></a> `NA_WEST` | `"na-west"` | **Description** North America - West region | [applications/lib/enums/VoiceRegions.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/enums/VoiceRegions.ts#L18) |
+| <a id="apac_australia"></a> `APAC_AUSTRALIA` | `"apac-australia"` | **Description** Asia-Pacific - Australia region | [applications/lib/enums/VoiceRegions.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/enums/VoiceRegions.ts#L38) |
+| <a id="apac_sng"></a> `APAC_SNG` | `"apac-sng"` | **Description** Asia-Pacific - Singapore region | [applications/lib/enums/VoiceRegions.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/enums/VoiceRegions.ts#L33) |
+| <a id="eu_east"></a> `EU_EAST` | `"eu-east"` | **Description** Europe - East region | [applications/lib/enums/VoiceRegions.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/enums/VoiceRegions.ts#L28) |
+| <a id="eu_west"></a> `EU_WEST` | `"eu-west"` | **Description** Europe - West region | [applications/lib/enums/VoiceRegions.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/enums/VoiceRegions.ts#L23) |
+| <a id="na_east"></a> `NA_EAST` | `"na-east"` | **Description** North America - East region | [applications/lib/enums/VoiceRegions.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/enums/VoiceRegions.ts#L13) |
+| <a id="na_west"></a> `NA_WEST` | `"na-west"` | **Description** North America - West region | [applications/lib/enums/VoiceRegions.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/enums/VoiceRegions.ts#L18) |
 
 ## Classes
 
 ### Applications
 
-Defined in: [applications/lib/applications.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L57)
+Defined in: [applications/lib/applications.ts:57](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L57)
 
 #### Extends
 
@@ -203,7 +203,7 @@ The authentication instance responsible for generating authentication headers an
 authType: AuthenticationType = AuthenticationType.BASIC;
 ```
 
-Defined in: [applications/lib/applications.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L58)
+Defined in: [applications/lib/applications.ts:58](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L58)
 
 The type of authentication used for the client's requests.
 
@@ -425,7 +425,7 @@ The request options to which authentication needs to be added.
 createApplication(application): Promise<MergedApplication>;
 ```
 
-Defined in: [applications/lib/applications.ts:205](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L205)
+Defined in: [applications/lib/applications.ts:205](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L205)
 
 Creates a new application with the provided details.
 
@@ -479,7 +479,7 @@ console.log(application.id);
 deleteApplication(applicationId): Promise<void>;
 ```
 
-Defined in: [applications/lib/applications.ts:286](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L286)
+Defined in: [applications/lib/applications.ts:286](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L286)
 
 Deletes an application by its unique identifier.
 
@@ -515,7 +515,7 @@ await applicationClient.deleteApplication(APPLICATION_ID);
 getApplication(applicationId): Promise<MergedApplication>;
 ```
 
-Defined in: [applications/lib/applications.ts:232](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L232)
+Defined in: [applications/lib/applications.ts:232](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L232)
 
 Retrieves an application by its unique identifier.
 
@@ -552,7 +552,7 @@ console.log(application.name);
 getApplicationPage(filter): Promise<ApplicationPageList>;
 ```
 
-Defined in: [applications/lib/applications.ts:151](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L151)
+Defined in: [applications/lib/applications.ts:151](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L151)
 
 Retrieves a page of applications based on filter parameters.
 
@@ -616,7 +616,7 @@ Defined in: server-client/dist/lib/client.d.ts:36
 listAllApplications(params?): AsyncGenerator<MergedApplication, void & Application & object & APILinks, undefined>;
 ```
 
-Defined in: [applications/lib/applications.ts:111](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L111)
+Defined in: [applications/lib/applications.ts:111](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L111)
 
 Retrieves all applications, iterating over paginated results.
 
@@ -660,7 +660,7 @@ for await (const application of applicationClient.listAllApplications()) {
 listApplications(params): Promise<ApplicationPageList>;
 ```
 
-Defined in: [applications/lib/applications.ts:84](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L84)
+Defined in: [applications/lib/applications.ts:84](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L84)
 
 Retrieves a list of applications with optional pagination parameters.
 
@@ -1111,7 +1111,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 updateApplication(application): Promise<MergedApplication>;
 ```
 
-Defined in: [applications/lib/applications.ts:261](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L261)
+Defined in: [applications/lib/applications.ts:261](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L261)
 
 Updates an existing application with the provided details.
 
@@ -1153,7 +1153,7 @@ console.log(application.name);
 type AnswerCallbackUrl = object & CapabilityWebhook;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L8)
+Defined in: [applications/lib/types/CapabilityVoice.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L8)
 
 Vonage numbers that are linked to Vonage applications will use the answer_url
 to retrieve an NCCO
@@ -1184,7 +1184,7 @@ Socket timeout in milliseconds.
 type AnswerUrlResponse = object & CapabilityWebhookResponse;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityVoiceResponse.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityVoiceResponse.ts#L33)
+Defined in: [applications/lib/types/Response/CapabilityVoiceResponse.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityVoiceResponse.ts#L33)
 
 Answer URL configuration response
 
@@ -1230,7 +1230,7 @@ type AnyCapability =
   | CapabilityWebhook;
 ```
 
-Defined in: [applications/lib/types/index.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/index.ts#L9)
+Defined in: [applications/lib/types/index.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/index.ts#L9)
 
 ***
 
@@ -1240,7 +1240,7 @@ Defined in: [applications/lib/types/index.ts:9](https://github.com/Vonage/vonage
 type Application = object;
 ```
 
-Defined in: [applications/lib/types/Application.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Application.ts#L11)
+Defined in: [applications/lib/types/Application.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Application.ts#L11)
 
 Represents an application configuration.
 
@@ -1252,7 +1252,7 @@ Represents an application configuration.
 capabilities: object;
 ```
 
-Defined in: [applications/lib/types/Application.ts:65](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Application.ts#L65)
+Defined in: [applications/lib/types/Application.ts:65](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Application.ts#L65)
 
 Represents the capabilities configuration for an application.
 
@@ -1319,7 +1319,7 @@ Voice related configuration.
 optional id: string;
 ```
 
-Defined in: [applications/lib/types/Application.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Application.ts#L15)
+Defined in: [applications/lib/types/Application.ts:15](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Application.ts#L15)
 
 The application's unique ID.
 
@@ -1329,7 +1329,7 @@ The application's unique ID.
 optional keys: object;
 ```
 
-Defined in: [applications/lib/types/Application.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Application.ts#L29)
+Defined in: [applications/lib/types/Application.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Application.ts#L29)
 
 Represents the keys associated with an application.
 
@@ -1363,7 +1363,7 @@ You can find this value in your Vonage developer dashboard [https://dashboard.ne
 name: string;
 ```
 
-Defined in: [applications/lib/types/Application.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Application.ts#L23)
+Defined in: [applications/lib/types/Application.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Application.ts#L23)
 
 Friendly identifier for the application.
 
@@ -1377,7 +1377,7 @@ This is not unique.
 optional privacy: object;
 ```
 
-Defined in: [applications/lib/types/Application.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Application.ts#L51)
+Defined in: [applications/lib/types/Application.ts:51](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Application.ts#L51)
 
 Represents the privacy configuration for an application
 
@@ -1402,7 +1402,7 @@ improvement of Vonage's AI-based services and technologies.
 type ApplicationPageList = object & ApplicationPageResponse;
 ```
 
-Defined in: [applications/lib/types/ApplicationPageList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/ApplicationPageList.ts#L6)
+Defined in: [applications/lib/types/ApplicationPageList.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/ApplicationPageList.ts#L6)
 
 Represents a paginated list of applications.
 
@@ -1440,7 +1440,7 @@ The total number of pages returned.
 type ApplicationPageResponse = object & APILinks;
 ```
 
-Defined in: [applications/lib/types/Response/ApplicationPageResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/ApplicationPageResponse.ts#L13)
+Defined in: [applications/lib/types/Response/ApplicationPageResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/ApplicationPageResponse.ts#L13)
 
 Represents the response for a paginated list of applications.
 
@@ -1519,7 +1519,7 @@ https://developer.vonage.com/en/api/application.v2#listApplication
 type ApplicationResponse = object & Application & APILinks;
 ```
 
-Defined in: [applications/lib/types/Response/ApplicationResponse.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/ApplicationResponse.ts#L21)
+Defined in: [applications/lib/types/Response/ApplicationResponse.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/ApplicationResponse.ts#L21)
 
 Represents a response containing application information.
 
@@ -1652,7 +1652,7 @@ https://developer.vonage.com/en/api/application.v2#getApplication
 type CapabilityBulk = object;
 ```
 
-Defined in: [applications/lib/types/CapabilityBulk.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityBulk.ts#L6)
+Defined in: [applications/lib/types/CapabilityBulk.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityBulk.ts#L6)
 
 Represents a bulk capability configuration containing webhooks.
 
@@ -1664,7 +1664,7 @@ Represents a bulk capability configuration containing webhooks.
 webhooks: object;
 ```
 
-Defined in: [applications/lib/types/CapabilityBulk.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityBulk.ts#L10)
+Defined in: [applications/lib/types/CapabilityBulk.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityBulk.ts#L10)
 
 Webhook configuration for proactive-connect related events.
 
@@ -1692,7 +1692,7 @@ URL for running status related to bulk operations.
 type CapabilityBulkResponse = object;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityBulkResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityBulkResponse.ts#L10)
+Defined in: [applications/lib/types/Response/CapabilityBulkResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityBulkResponse.ts#L10)
 
 Represents the response for bulk-related capabilities configuration.
 
@@ -1709,7 +1709,7 @@ pure response before the client will transform the keys into `camelCase`
 webhooks: object;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityBulkResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityBulkResponse.ts#L14)
+Defined in: [applications/lib/types/Response/CapabilityBulkResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityBulkResponse.ts#L14)
 
 Webhook configuration for bulk events.
 
@@ -1737,7 +1737,7 @@ Webhook for events related to bulk run status.
 type CapabilityMeetings = object;
 ```
 
-Defined in: [applications/lib/types/CapabilityMeetings.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityMeetings.ts#L6)
+Defined in: [applications/lib/types/CapabilityMeetings.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityMeetings.ts#L6)
 
 Represents the meetings-related capabilities configuration for an application.
 
@@ -1749,7 +1749,7 @@ Represents the meetings-related capabilities configuration for an application.
 webhooks: object;
 ```
 
-Defined in: [applications/lib/types/CapabilityMeetings.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityMeetings.ts#L10)
+Defined in: [applications/lib/types/CapabilityMeetings.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityMeetings.ts#L10)
 
 Webhook configuration for meetings-related events.
 
@@ -1785,7 +1785,7 @@ Webhook for events related to changes in meeting sessions.
 type CapabilityMeetingsResponse = object;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityMeetingsResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityMeetingsResponse.ts#L10)
+Defined in: [applications/lib/types/Response/CapabilityMeetingsResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityMeetingsResponse.ts#L10)
 
 Represents the response for meetings-related capabilities configuration.
 
@@ -1802,7 +1802,7 @@ pure response before the client will transform the keys into `camelCase`
 webhooks: object;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityMeetingsResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityMeetingsResponse.ts#L14)
+Defined in: [applications/lib/types/Response/CapabilityMeetingsResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityMeetingsResponse.ts#L14)
 
 Webhook configuration for meetings-related events.
 
@@ -1838,7 +1838,7 @@ Webhook for events related to changes in meeting sessions.
 type CapabilityMessages = object;
 ```
 
-Defined in: [applications/lib/types/CapabilityMessages.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityMessages.ts#L6)
+Defined in: [applications/lib/types/CapabilityMessages.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityMessages.ts#L6)
 
 Represents a configuration for messaging capabilities.
 
@@ -1850,7 +1850,7 @@ Represents a configuration for messaging capabilities.
 authenticateInboundMedia: boolean;
 ```
 
-Defined in: [applications/lib/types/CapabilityMessages.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityMessages.ts#L30)
+Defined in: [applications/lib/types/CapabilityMessages.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityMessages.ts#L30)
 
 Whether to authenticate inbound media.
 
@@ -1860,7 +1860,7 @@ Whether to authenticate inbound media.
 version: "v1" | "v0.1";
 ```
 
-Defined in: [applications/lib/types/CapabilityMessages.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityMessages.ts#L25)
+Defined in: [applications/lib/types/CapabilityMessages.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityMessages.ts#L25)
 
 The version of messaging capabilities ('v1' or 'v0.1').
 
@@ -1870,7 +1870,7 @@ The version of messaging capabilities ('v1' or 'v0.1').
 webhooks: object;
 ```
 
-Defined in: [applications/lib/types/CapabilityMessages.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityMessages.ts#L10)
+Defined in: [applications/lib/types/CapabilityMessages.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityMessages.ts#L10)
 
 Webhook configuration for inbound messages.
 
@@ -1898,7 +1898,7 @@ URL for handling message status events.
 type CapabilityMessagesResponse = object & Omit<CapabilityMessages, "version" | "webhooks" | "authenticateInboundMedia">;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityMessagesResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityMessagesResponse.ts#L11)
+Defined in: [applications/lib/types/Response/CapabilityMessagesResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityMessagesResponse.ts#L11)
 
 Represents the response for messages-related capabilities configuration.
 
@@ -1949,7 +1949,7 @@ pure response before the client will transform the keys into `camelCase`
 type CapabilityRTC = object;
 ```
 
-Defined in: [applications/lib/types/CapabilityRTC.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityRTC.ts#L6)
+Defined in: [applications/lib/types/CapabilityRTC.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityRTC.ts#L6)
 
 Represents a configuration for RTC (Real-Time Communication) capabilities.
 
@@ -1961,7 +1961,7 @@ Represents a configuration for RTC (Real-Time Communication) capabilities.
 legPersistenceTime: number;
 ```
 
-Defined in: [applications/lib/types/CapabilityRTC.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityRTC.ts#L25)
+Defined in: [applications/lib/types/CapabilityRTC.ts:25](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityRTC.ts#L25)
 
 The leg persistence time for RTC in milliseconds.
 
@@ -1971,7 +1971,7 @@ The leg persistence time for RTC in milliseconds.
 signedCallbacks: boolean;
 ```
 
-Defined in: [applications/lib/types/CapabilityRTC.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityRTC.ts#L20)
+Defined in: [applications/lib/types/CapabilityRTC.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityRTC.ts#L20)
 
 Whether to use signed callbacks for RTC.
 
@@ -1981,7 +1981,7 @@ Whether to use signed callbacks for RTC.
 webhooks: object;
 ```
 
-Defined in: [applications/lib/types/CapabilityRTC.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityRTC.ts#L10)
+Defined in: [applications/lib/types/CapabilityRTC.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityRTC.ts#L10)
 
 Webhook configuration for RTC events.
 
@@ -2001,7 +2001,7 @@ URL for handling RTC events.
 type CapabilityRTCResponse = object;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityRTCResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityRTCResponse.ts#L10)
+Defined in: [applications/lib/types/Response/CapabilityRTCResponse.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityRTCResponse.ts#L10)
 
 Represents the response for RTC-related capabilities configuration.
 
@@ -2018,7 +2018,7 @@ pure response before the client will transform the keys into `camelCase`
 leg_persistence_time: number;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityRTCResponse.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityRTCResponse.ts#L29)
+Defined in: [applications/lib/types/Response/CapabilityRTCResponse.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityRTCResponse.ts#L29)
 
 The leg persistence time for RTC events.
 
@@ -2028,7 +2028,7 @@ The leg persistence time for RTC events.
 signed_callbacks: boolean;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityRTCResponse.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityRTCResponse.ts#L24)
+Defined in: [applications/lib/types/Response/CapabilityRTCResponse.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityRTCResponse.ts#L24)
 
 Whether to use signed webhooks for RTC events.
 
@@ -2038,7 +2038,7 @@ Whether to use signed webhooks for RTC events.
 webhooks: object;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityRTCResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityRTCResponse.ts#L14)
+Defined in: [applications/lib/types/Response/CapabilityRTCResponse.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityRTCResponse.ts#L14)
 
 Webhook configuration for RTC events.
 
@@ -2058,7 +2058,7 @@ Webhook for events related to RTC.
 type CapabilityVerify = object;
 ```
 
-Defined in: [applications/lib/types/CapabilityVerify.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVerify.ts#L6)
+Defined in: [applications/lib/types/CapabilityVerify.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVerify.ts#L6)
 
 Represents a configuration for verification capabilities.
 
@@ -2070,7 +2070,7 @@ Represents a configuration for verification capabilities.
 version: "v2";
 ```
 
-Defined in: [applications/lib/types/CapabilityVerify.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVerify.ts#L20)
+Defined in: [applications/lib/types/CapabilityVerify.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVerify.ts#L20)
 
 The version of verification capabilities ('v2').
 
@@ -2080,7 +2080,7 @@ The version of verification capabilities ('v2').
 webhooks: object;
 ```
 
-Defined in: [applications/lib/types/CapabilityVerify.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVerify.ts#L10)
+Defined in: [applications/lib/types/CapabilityVerify.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVerify.ts#L10)
 
 Webhook configuration for verification status events.
 
@@ -2100,7 +2100,7 @@ URL for handling verification status events.
 type CapabilityVerifyResponse = object & Omit<CapabilityVerify, "webhooks">;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityVerifyResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityVerifyResponse.ts#L11)
+Defined in: [applications/lib/types/Response/CapabilityVerifyResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityVerifyResponse.ts#L11)
 
 Represents the response for verification-related capabilities configuration.
 
@@ -2135,7 +2135,7 @@ pure response before the client will transform the keys into `camelCase`
 type CapabilityVoice = object;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L61)
+Defined in: [applications/lib/types/CapabilityVoice.ts:61](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L61)
 
 Represents the voice-related capabilities configuration for an application.
 
@@ -2151,7 +2151,7 @@ https://developer.vonage.com/en/getting-started/concepts/webhooks?lang=voice
 optional conversationsTTL: number;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L100)
+Defined in: [applications/lib/types/CapabilityVoice.ts:100](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L100)
 
 Conversation TTL
 
@@ -2166,7 +2166,7 @@ creation, in hours. 0 means infinite. Maximum value is 744 (i.e., 31 days).
 optional paymentEnabled: boolean;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L85)
+Defined in: [applications/lib/types/CapabilityVoice.ts:85](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L85)
 
 Indicates whether payment is enabled.
 
@@ -2176,7 +2176,7 @@ Indicates whether payment is enabled.
 optional payments: object;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:116](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L116)
+Defined in: [applications/lib/types/CapabilityVoice.ts:116](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L116)
 
 Payment gateway configuration.
 
@@ -2194,7 +2194,7 @@ List of payment gateways.
 optional region: VoiceRegions | string;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:111](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L111)
+Defined in: [applications/lib/types/CapabilityVoice.ts:111](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L111)
 
 Region to round calls
 
@@ -2211,7 +2211,7 @@ override the application setting.
 optional signedCallbacks: boolean;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:92](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L92)
+Defined in: [applications/lib/types/CapabilityVoice.ts:92](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L92)
 
 Whether to use signed webhooks for voice events.
 
@@ -2225,7 +2225,7 @@ Refer to [https://developer.vonage.com/en/getting-started/concepts/webhooks#deco
 optional webhooks: object;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:65](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L65)
+Defined in: [applications/lib/types/CapabilityVoice.ts:65](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L65)
 
 Webhook configuration for voice events.
 
@@ -2261,7 +2261,7 @@ Webhook for fallback voice call answer events.
 type CapabilityVoiceResponse = object & Omit<CapabilityVoice, "webhooks" | "paymentEnabled" | "signedCallbacks" | "conversationsTTL">;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityVoiceResponse.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityVoiceResponse.ts#L71)
+Defined in: [applications/lib/types/Response/CapabilityVoiceResponse.ts:71](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityVoiceResponse.ts#L71)
 
 Represents the response for voice-related capabilities configuration.
 
@@ -2338,7 +2338,7 @@ pure response before the client will transform the keys into `camelCase`
 type CapabilityWebhook = object;
 ```
 
-Defined in: [applications/lib/types/CapabilityWebhook.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityWebhook.ts#L4)
+Defined in: [applications/lib/types/CapabilityWebhook.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityWebhook.ts#L4)
 
 Represents the base properties for a capability webhook configuration.
 
@@ -2350,7 +2350,7 @@ Represents the base properties for a capability webhook configuration.
 address: string;
 ```
 
-Defined in: [applications/lib/types/CapabilityWebhook.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityWebhook.ts#L8)
+Defined in: [applications/lib/types/CapabilityWebhook.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityWebhook.ts#L8)
 
 The URL endpoint to which the webhook data will be sent.
 
@@ -2360,7 +2360,7 @@ The URL endpoint to which the webhook data will be sent.
 httpMethod: "POST" | "GET";
 ```
 
-Defined in: [applications/lib/types/CapabilityWebhook.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityWebhook.ts#L14)
+Defined in: [applications/lib/types/CapabilityWebhook.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityWebhook.ts#L14)
 
 The HTTP method to be used when sending data to the webhook endpoint.
 It can be either 'POST' or 'GET'.
@@ -2373,7 +2373,7 @@ It can be either 'POST' or 'GET'.
 type CapabilityWebhookResponse = object & Omit<CapabilityWebhook, "httpMethod">;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityWebhookResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityWebhookResponse.ts#L12)
+Defined in: [applications/lib/types/Response/CapabilityWebhookResponse.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityWebhookResponse.ts#L12)
 
 Represents the response for a capability webhook configuration.
 
@@ -2404,7 +2404,7 @@ pure response before the client will transform the keys into `camelCase`
 type EventCallbackUrl = object & CapabilityWebhook;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L26)
+Defined in: [applications/lib/types/CapabilityVoice.ts:26](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L26)
 
 Vonage numbers that are linked to Vonage applications will use the answer_url
 to retrieve an NCCO, and the event url to send call status information to you
@@ -2439,7 +2439,7 @@ https://developer.vonage.com/en/getting-started/concepts/webhooks?lang=voice
 type EventUrlResponse = object & CapabilityWebhookResponse;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityVoiceResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityVoiceResponse.ts#L13)
+Defined in: [applications/lib/types/Response/CapabilityVoiceResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityVoiceResponse.ts#L13)
 
 Event URL configuration response
 
@@ -2478,7 +2478,7 @@ pure response before the client will transform the keys into `camelCase`
 type FallbackAnswerUrl = object & CapabilityWebhook;
 ```
 
-Defined in: [applications/lib/types/CapabilityVoice.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/CapabilityVoice.ts#L44)
+Defined in: [applications/lib/types/CapabilityVoice.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/CapabilityVoice.ts#L44)
 
 The fallback answer url can optionally be configured. This is used when
 answer url is offline or returning an HTTP error code.
@@ -2513,7 +2513,7 @@ https://developer.vonage.com/en/getting-started/concepts/webhooks?lang=voice
 type FallbackAnswerUrlResponse = object & CapabilityWebhookResponse;
 ```
 
-Defined in: [applications/lib/types/Response/CapabilityVoiceResponse.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/Response/CapabilityVoiceResponse.ts#L53)
+Defined in: [applications/lib/types/Response/CapabilityVoiceResponse.ts:53](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/Response/CapabilityVoiceResponse.ts#L53)
 
 Fallback URL configuration response
 
@@ -2552,7 +2552,7 @@ pure response before the client will transform the keys into `camelCase`
 type ListApplicationParams = object;
 ```
 
-Defined in: [applications/lib/types/ListApplicationParams.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/ListApplicationParams.ts#L4)
+Defined in: [applications/lib/types/ListApplicationParams.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/ListApplicationParams.ts#L4)
 
 Parameters for listing applications with pagination.
 
@@ -2564,7 +2564,7 @@ Parameters for listing applications with pagination.
 optional page: number;
 ```
 
-Defined in: [applications/lib/types/ListApplicationParams.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/ListApplicationParams.ts#L19)
+Defined in: [applications/lib/types/ListApplicationParams.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/ListApplicationParams.ts#L19)
 
 The specific page number for pagination.
 
@@ -2574,7 +2574,7 @@ The specific page number for pagination.
 optional page_size: number;
 ```
 
-Defined in: [applications/lib/types/ListApplicationParams.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/ListApplicationParams.ts#L14)
+Defined in: [applications/lib/types/ListApplicationParams.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/ListApplicationParams.ts#L14)
 
 ###### Deprecated
 
@@ -2587,7 +2587,7 @@ The deprecated size of the page for pagination.
 optional pageSize: number;
 ```
 
-Defined in: [applications/lib/types/ListApplicationParams.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/types/ListApplicationParams.ts#L8)
+Defined in: [applications/lib/types/ListApplicationParams.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/types/ListApplicationParams.ts#L8)
 
 The size of the page for pagination.
 
@@ -2599,7 +2599,7 @@ The size of the page for pagination.
 type MergedApplication = Application & ApplicationResponse;
 ```
 
-Defined in: [applications/lib/applications.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/applications/lib/applications.ts#L44)
+Defined in: [applications/lib/applications.ts:44](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/applications/lib/applications.ts#L44)
 
 Represents the application with both the `snake_case` and the `camelCase` keys.
 

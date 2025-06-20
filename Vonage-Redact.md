@@ -121,7 +121,7 @@ npm run test
 
 ### ProductType
 
-Defined in: [redact/lib/enums/product.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/product.ts#L4)
+Defined in: [redact/lib/enums/product.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/product.ts#L4)
 
 Enum representing different product types for redaction requests.
 
@@ -129,17 +129,17 @@ Enum representing different product types for redaction requests.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="numberinsight"></a> `NumberInsight` | `"NumberInsight"` | Represents the Number Insight product. | [redact/lib/enums/product.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/product.ts#L18) |
-| <a id="sms"></a> `SMS` | `"SMS"` | Represents the SMS product. | [redact/lib/enums/product.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/product.ts#L8) |
-| <a id="verify"></a> `Verify` | `"Verify"` | Represents the Verify product. | [redact/lib/enums/product.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/product.ts#L23) |
-| <a id="verifysdk"></a> `VerifySDK` | `"VerifySDK"` | Represents the Verify SDK product. | [redact/lib/enums/product.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/product.ts#L28) |
-| <a id="voice"></a> `Voice` | `"Voice"` | Represents the Voice product. | [redact/lib/enums/product.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/product.ts#L13) |
+| <a id="numberinsight"></a> `NumberInsight` | `"NumberInsight"` | Represents the Number Insight product. | [redact/lib/enums/product.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/product.ts#L18) |
+| <a id="sms"></a> `SMS` | `"SMS"` | Represents the SMS product. | [redact/lib/enums/product.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/product.ts#L8) |
+| <a id="verify"></a> `Verify` | `"Verify"` | Represents the Verify product. | [redact/lib/enums/product.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/product.ts#L23) |
+| <a id="verifysdk"></a> `VerifySDK` | `"VerifySDK"` | Represents the Verify SDK product. | [redact/lib/enums/product.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/product.ts#L28) |
+| <a id="voice"></a> `Voice` | `"Voice"` | Represents the Voice product. | [redact/lib/enums/product.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/product.ts#L13) |
 
 ***
 
 ### Type
 
-Defined in: [redact/lib/enums/type.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/type.ts#L4)
+Defined in: [redact/lib/enums/type.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/type.ts#L4)
 
 Enum representing different message types for redaction requests.
 
@@ -147,14 +147,14 @@ Enum representing different message types for redaction requests.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="inbound"></a> `INBOUND` | `"Inbound"` | Represents an inbound message type. | [redact/lib/enums/type.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/type.ts#L8) |
-| <a id="outbound"></a> `OUTBOUND` | `"Outbound"` | Represents an outbound message type. | [redact/lib/enums/type.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/enums/type.ts#L13) |
+| <a id="inbound"></a> `INBOUND` | `"Inbound"` | Represents an inbound message type. | [redact/lib/enums/type.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/type.ts#L8) |
+| <a id="outbound"></a> `OUTBOUND` | `"Outbound"` | Represents an outbound message type. | [redact/lib/enums/type.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/enums/type.ts#L13) |
 
 ## Classes
 
 ### Redact
 
-Defined in: [redact/lib/redact.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/redact.ts#L7)
+Defined in: [redact/lib/redact.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/redact.ts#L7)
 
 Represents a client for the Redact API that extends the Vonage Client.
 
@@ -218,7 +218,7 @@ The authentication instance responsible for generating authentication headers an
 protected authType: AuthenticationType = AuthenticationType.BASIC;
 ```
 
-Defined in: [redact/lib/redact.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/redact.ts#L11)
+Defined in: [redact/lib/redact.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/redact.ts#L11)
 
 The authentication type used for Redact API requests.
 
@@ -554,7 +554,7 @@ The initial request options.
 redactMessage(params): Promise<void>;
 ```
 
-Defined in: [redact/lib/redact.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/redact.ts#L21)
+Defined in: [redact/lib/redact.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/redact.ts#L21)
 
 Redacts a specific message using the provided parameters.
 
@@ -887,7 +887,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 
 ### ErrorResponse
 
-Defined in: [redact/lib/interfaces/response/errorResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/response/errorResponse.ts#L4)
+Defined in: [redact/lib/interfaces/response/errorResponse.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/response/errorResponse.ts#L4)
 
 Represents an error response.
 
@@ -899,7 +899,7 @@ Represents an error response.
 detail: string;
 ```
 
-Defined in: [redact/lib/interfaces/response/errorResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/response/errorResponse.ts#L18)
+Defined in: [redact/lib/interfaces/response/errorResponse.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/response/errorResponse.ts#L18)
 
 A detailed description of the error.
 
@@ -909,7 +909,7 @@ A detailed description of the error.
 instance: string;
 ```
 
-Defined in: [redact/lib/interfaces/response/errorResponse.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/response/errorResponse.ts#L23)
+Defined in: [redact/lib/interfaces/response/errorResponse.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/response/errorResponse.ts#L23)
 
 An instance identifier associated with the error.
 
@@ -919,7 +919,7 @@ An instance identifier associated with the error.
 title: string;
 ```
 
-Defined in: [redact/lib/interfaces/response/errorResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/response/errorResponse.ts#L13)
+Defined in: [redact/lib/interfaces/response/errorResponse.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/response/errorResponse.ts#L13)
 
 A short title or summary of the error.
 
@@ -929,7 +929,7 @@ A short title or summary of the error.
 type: string;
 ```
 
-Defined in: [redact/lib/interfaces/response/errorResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/response/errorResponse.ts#L8)
+Defined in: [redact/lib/interfaces/response/errorResponse.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/response/errorResponse.ts#L8)
 
 The type of error.
 
@@ -937,7 +937,7 @@ The type of error.
 
 ### TransactionRequest
 
-Defined in: [redact/lib/interfaces/request/transactionRequest.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/request/transactionRequest.ts#L6)
+Defined in: [redact/lib/interfaces/request/transactionRequest.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/request/transactionRequest.ts#L6)
 
 Represents a request to redact a specific message.
 
@@ -949,7 +949,7 @@ Represents a request to redact a specific message.
 id: string;
 ```
 
-Defined in: [redact/lib/interfaces/request/transactionRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/request/transactionRequest.ts#L10)
+Defined in: [redact/lib/interfaces/request/transactionRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/request/transactionRequest.ts#L10)
 
 The transaction ID to redact.
 
@@ -959,7 +959,7 @@ The transaction ID to redact.
 product: ProductType;
 ```
 
-Defined in: [redact/lib/interfaces/request/transactionRequest.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/request/transactionRequest.ts#L16)
+Defined in: [redact/lib/interfaces/request/transactionRequest.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/request/transactionRequest.ts#L16)
 
 Product name that the ID provided relates to.
 Must be one of: sms, voice, number-insight, verify, verify-sdk, messages.
@@ -970,7 +970,7 @@ Must be one of: sms, voice, number-insight, verify, verify-sdk, messages.
 type: Type;
 ```
 
-Defined in: [redact/lib/interfaces/request/transactionRequest.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/interfaces/request/transactionRequest.ts#L21)
+Defined in: [redact/lib/interfaces/request/transactionRequest.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/interfaces/request/transactionRequest.ts#L21)
 
 Required if redacting SMS data. Must be one of: inbound, outbound.
 
@@ -982,7 +982,7 @@ Required if redacting SMS data. Must be one of: inbound, outbound.
 type TransactionParams = object;
 ```
 
-Defined in: [redact/lib/types/transactionParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/types/transactionParams.ts#L6)
+Defined in: [redact/lib/types/transactionParams.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/types/transactionParams.ts#L6)
 
 Represents parameters for a transaction redaction request.
 
@@ -994,7 +994,7 @@ Represents parameters for a transaction redaction request.
 id: string;
 ```
 
-Defined in: [redact/lib/types/transactionParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/types/transactionParams.ts#L10)
+Defined in: [redact/lib/types/transactionParams.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/types/transactionParams.ts#L10)
 
 The transaction ID to redact.
 
@@ -1004,7 +1004,7 @@ The transaction ID to redact.
 product: ProductType;
 ```
 
-Defined in: [redact/lib/types/transactionParams.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/types/transactionParams.ts#L16)
+Defined in: [redact/lib/types/transactionParams.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/types/transactionParams.ts#L16)
 
 Product name that the ID provided relates to.
 Must be one of: sms, voice, number-insight, verify, verify-sdk, messages.
@@ -1015,6 +1015,6 @@ Must be one of: sms, voice, number-insight, verify, verify-sdk, messages.
 optional type: Type;
 ```
 
-Defined in: [redact/lib/types/transactionParams.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/redact/lib/types/transactionParams.ts#L21)
+Defined in: [redact/lib/types/transactionParams.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/redact/lib/types/transactionParams.ts#L21)
 
 Required if redacting SMS data. Must be one of: inbound, outbound.

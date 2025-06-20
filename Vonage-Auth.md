@@ -92,7 +92,7 @@ npm run test
 
 ### AlgorithmTypes
 
-Defined in: [packages/auth/lib/enums/AlgroithmTypes.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/enums/AlgroithmTypes.ts#L8)
+Defined in: [packages/auth/lib/enums/AlgroithmTypes.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/enums/AlgroithmTypes.ts#L8)
 
 Enumeration of supported algorithm types for HMAC hashing.
 
@@ -105,17 +105,17 @@ requirements and is supported by the API endpoint you're interacting with.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="md5hash"></a> `md5hash` | `"MD5HASH"` | Represents the MD5 hash algorithm | [packages/auth/lib/enums/AlgroithmTypes.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/enums/AlgroithmTypes.ts#L10) |
-| <a id="md5hmac"></a> `md5hmac` | `"MD5HMAC"` | Represents the HMAC-MD5 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/enums/AlgroithmTypes.ts#L13) |
-| <a id="sha1hmac"></a> `sha1hmac` | `"SHA1HMAC"` | Represents the HMAC-SHA1 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/enums/AlgroithmTypes.ts#L16) |
-| <a id="sha256hmac"></a> `sha256hmac` | `"SHA256HMAC"` | Represents the HMAC-SHA256 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/enums/AlgroithmTypes.ts#L19) |
-| <a id="sha512hmac"></a> `sha512hmac` | `"SHA512HMAC"` | Represents the HMAC-SHA512 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/enums/AlgroithmTypes.ts#L22) |
+| <a id="md5hash"></a> `md5hash` | `"MD5HASH"` | Represents the MD5 hash algorithm | [packages/auth/lib/enums/AlgroithmTypes.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/enums/AlgroithmTypes.ts#L10) |
+| <a id="md5hmac"></a> `md5hmac` | `"MD5HMAC"` | Represents the HMAC-MD5 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/enums/AlgroithmTypes.ts#L13) |
+| <a id="sha1hmac"></a> `sha1hmac` | `"SHA1HMAC"` | Represents the HMAC-SHA1 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/enums/AlgroithmTypes.ts#L16) |
+| <a id="sha256hmac"></a> `sha256hmac` | `"SHA256HMAC"` | Represents the HMAC-SHA256 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:19](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/enums/AlgroithmTypes.ts#L19) |
+| <a id="sha512hmac"></a> `sha512hmac` | `"SHA512HMAC"` | Represents the HMAC-SHA512 hash algorithm, which uses a secret key for hashing. | [packages/auth/lib/enums/AlgroithmTypes.ts:22](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/enums/AlgroithmTypes.ts#L22) |
 
 ## Classes
 
 ### Auth
 
-Defined in: [packages/auth/lib/auth.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L45)
+Defined in: [packages/auth/lib/auth.ts:45](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L45)
 
 Authentication class used for generating Authentication headers and query parameters.
 
@@ -151,7 +151,7 @@ const auth = new Auth({
 new Auth(opts?): Auth;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L79)
+Defined in: [packages/auth/lib/auth.ts:79](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L79)
 
 ###### Parameters
 
@@ -171,7 +171,7 @@ Defined in: [packages/auth/lib/auth.ts:79](https://github.com/Vonage/vonage-node
 apiKey: string;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L49)
+Defined in: [packages/auth/lib/auth.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L49)
 
 The API key used to authenticate requests. It may be omitted if using JWT
 or signature authentication. This value can be found in your Vonage
@@ -187,7 +187,7 @@ Developer Dashboard.
 apiSecret: string;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L54)
+Defined in: [packages/auth/lib/auth.ts:54](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L54)
 
 The API secret used to authenticate requests. It may be omitted if using
 JWT or signature authentication. This value can be found in your Vonage
@@ -203,7 +203,7 @@ Developer Dashboard.
 optional applicationId: null | string;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L66)
+Defined in: [packages/auth/lib/auth.ts:66](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L66)
 
 The application ID used in conjunction with the private key for JWT
 authentication. It may be omitted if using API key/secret or signature
@@ -219,7 +219,7 @@ authentication. This value can be found in your Vonage Developer Dashboard.
 jwtOptions: GeneratorOptions;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:77](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L77)
+Defined in: [packages/auth/lib/auth.ts:77](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L77)
 
 Options for generating JWTs, including the JWT issuer (application ID)
 and subject (user ID).
@@ -234,7 +234,7 @@ and subject (user ID).
 optional privateKey: null | string;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L60)
+Defined in: [packages/auth/lib/auth.ts:60](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L60)
 
 The private key used for JWT authentication. It can be provided as a string
 (read from a file) or as a Buffer (opened directly from a file). This key
@@ -252,7 +252,7 @@ authentication.
 optional signature: null | SignedHashParams;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L72)
+Defined in: [packages/auth/lib/auth.ts:72](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L72)
 
 An object containing parameters for signature authentication, including the
 secret and algorithm. It may be omitted if using API key/secret or JWT
@@ -270,7 +270,7 @@ authentication.
 createBasicHeader(): Promise<string>;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:174](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L174)
+Defined in: [packages/auth/lib/auth.ts:174](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L174)
 
 Generates a basic authentication header.
 
@@ -315,7 +315,7 @@ const basicAuthHeader = await auth.createBasicHeader();
 createBearerHeader(): Promise<string>;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:209](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L209)
+Defined in: [packages/auth/lib/auth.ts:209](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L209)
 
 Generates a bearer authentication header.
 
@@ -344,7 +344,7 @@ const bearerAuthHeader = await auth.createBearerHeader();
 createSignatureHash<T>(params): Promise<AuthSignedParams & T>;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:248](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L248)
+Defined in: [packages/auth/lib/auth.ts:248](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L248)
 
 Generates a signature hash for authentication, merging it with
 provided parameters.
@@ -421,7 +421,7 @@ const signatureHash = await auth.createSignatureHash({
 getQueryParams<T>(params?): Promise<AuthQueryParams & T>;
 ```
 
-Defined in: [packages/auth/lib/auth.ts:130](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/auth.ts#L130)
+Defined in: [packages/auth/lib/auth.ts:130](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/auth.ts#L130)
 
 Generates query parameters for authentication, optionally merging with
 provided parameters.
@@ -490,7 +490,7 @@ const queryParams = await auth.getQueryParams({
 
 ### InvalidApiKeyError
 
-Defined in: [packages/auth/lib/errors/InvalidApiKeyError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/InvalidApiKeyError.ts#L10)
+Defined in: [packages/auth/lib/errors/InvalidApiKeyError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/InvalidApiKeyError.ts#L10)
 
 Error class representing a specific error scenario where an API key is
 provided but is not a valid string.
@@ -510,7 +510,7 @@ does not meet the expected format or type (string).
 new InvalidApiKeyError(): InvalidApiKeyError;
 ```
 
-Defined in: [packages/auth/lib/errors/InvalidApiKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/InvalidApiKeyError.ts#L11)
+Defined in: [packages/auth/lib/errors/InvalidApiKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/InvalidApiKeyError.ts#L11)
 
 ###### Returns
 
@@ -580,15 +580,111 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 Error.stack
 ```
 
-##### prepareStackTrace()?
+##### stackTraceLimit
 
 ```ts
-static optional prepareStackTrace: (err, stackTraces) => any;
+static stackTraceLimit: number;
 ```
 
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:98
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:149
 
-Optional override for formatting stack traces
+The `Error.stackTraceLimit` property specifies the number of stack frames
+collected by a stack trace (whether generated by `new Error().stack` or
+`Error.captureStackTrace(obj)`).
+
+The default value is `10` but may be set to any valid JavaScript number. Changes
+will affect any stack trace captured _after_ the value has been changed.
+
+If set to a non-number value, or set to a negative number, stack traces will
+not capture any frames.
+
+###### Inherited from
+
+```ts
+Error.stackTraceLimit
+```
+
+#### Methods
+
+##### captureStackTrace()
+
+```ts
+static captureStackTrace(targetObject, constructorOpt?): void;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:133
+
+Creates a `.stack` property on `targetObject`, which when accessed returns
+a string representing the location in the code at which
+`Error.captureStackTrace()` was called.
+
+```js
+const myObject = {};
+Error.captureStackTrace(myObject);
+myObject.stack;  // Similar to `new Error().stack`
+```
+
+The first line of the trace will be prefixed with
+`${myObject.name}: ${myObject.message}`.
+
+The optional `constructorOpt` argument accepts a function. If given, all frames
+above `constructorOpt`, including `constructorOpt`, will be omitted from the
+generated stack trace.
+
+The `constructorOpt` argument is useful for hiding implementation
+details of error generation from the user. For instance:
+
+```js
+function a() {
+  b();
+}
+
+function b() {
+  c();
+}
+
+function c() {
+  // Create an error without stack trace to avoid calculating the stack trace twice.
+  const { stackTraceLimit } = Error;
+  Error.stackTraceLimit = 0;
+  const error = new Error();
+  Error.stackTraceLimit = stackTraceLimit;
+
+  // Capture the stack trace above function b
+  Error.captureStackTrace(error, b); // Neither function c, nor b is included in the stack trace
+  throw error;
+}
+
+a();
+```
+
+###### Parameters
+
+###### targetObject
+
+`object`
+
+###### constructorOpt?
+
+`Function`
+
+###### Returns
+
+`void`
+
+###### Inherited from
+
+```ts
+Error.captureStackTrace
+```
+
+##### prepareStackTrace()
+
+```ts
+static prepareStackTrace(err, stackTraces): any;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:137
 
 ###### Parameters
 
@@ -614,57 +710,11 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 Error.prepareStackTrace
 ```
 
-##### stackTraceLimit
-
-```ts
-static stackTraceLimit: number;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:100
-
-###### Inherited from
-
-```ts
-Error.stackTraceLimit
-```
-
-#### Methods
-
-##### captureStackTrace()
-
-```ts
-static captureStackTrace(targetObject, constructorOpt?): void;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:91
-
-Create .stack property on a target object
-
-###### Parameters
-
-###### targetObject
-
-`object`
-
-###### constructorOpt?
-
-`Function`
-
-###### Returns
-
-`void`
-
-###### Inherited from
-
-```ts
-Error.captureStackTrace
-```
-
 ***
 
 ### InvalidApiSecretError
 
-Defined in: [packages/auth/lib/errors/InvalidApiSecretError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/InvalidApiSecretError.ts#L10)
+Defined in: [packages/auth/lib/errors/InvalidApiSecretError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/InvalidApiSecretError.ts#L10)
 
 Error class representing a specific error scenario where an API secret is
 provided but is not a valid string.
@@ -684,7 +734,7 @@ does not meet the expected format or type (string).
 new InvalidApiSecretError(): InvalidApiSecretError;
 ```
 
-Defined in: [packages/auth/lib/errors/InvalidApiSecretError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/InvalidApiSecretError.ts#L11)
+Defined in: [packages/auth/lib/errors/InvalidApiSecretError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/InvalidApiSecretError.ts#L11)
 
 ###### Returns
 
@@ -754,15 +804,111 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 Error.stack
 ```
 
-##### prepareStackTrace()?
+##### stackTraceLimit
 
 ```ts
-static optional prepareStackTrace: (err, stackTraces) => any;
+static stackTraceLimit: number;
 ```
 
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:98
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:149
 
-Optional override for formatting stack traces
+The `Error.stackTraceLimit` property specifies the number of stack frames
+collected by a stack trace (whether generated by `new Error().stack` or
+`Error.captureStackTrace(obj)`).
+
+The default value is `10` but may be set to any valid JavaScript number. Changes
+will affect any stack trace captured _after_ the value has been changed.
+
+If set to a non-number value, or set to a negative number, stack traces will
+not capture any frames.
+
+###### Inherited from
+
+```ts
+Error.stackTraceLimit
+```
+
+#### Methods
+
+##### captureStackTrace()
+
+```ts
+static captureStackTrace(targetObject, constructorOpt?): void;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:133
+
+Creates a `.stack` property on `targetObject`, which when accessed returns
+a string representing the location in the code at which
+`Error.captureStackTrace()` was called.
+
+```js
+const myObject = {};
+Error.captureStackTrace(myObject);
+myObject.stack;  // Similar to `new Error().stack`
+```
+
+The first line of the trace will be prefixed with
+`${myObject.name}: ${myObject.message}`.
+
+The optional `constructorOpt` argument accepts a function. If given, all frames
+above `constructorOpt`, including `constructorOpt`, will be omitted from the
+generated stack trace.
+
+The `constructorOpt` argument is useful for hiding implementation
+details of error generation from the user. For instance:
+
+```js
+function a() {
+  b();
+}
+
+function b() {
+  c();
+}
+
+function c() {
+  // Create an error without stack trace to avoid calculating the stack trace twice.
+  const { stackTraceLimit } = Error;
+  Error.stackTraceLimit = 0;
+  const error = new Error();
+  Error.stackTraceLimit = stackTraceLimit;
+
+  // Capture the stack trace above function b
+  Error.captureStackTrace(error, b); // Neither function c, nor b is included in the stack trace
+  throw error;
+}
+
+a();
+```
+
+###### Parameters
+
+###### targetObject
+
+`object`
+
+###### constructorOpt?
+
+`Function`
+
+###### Returns
+
+`void`
+
+###### Inherited from
+
+```ts
+Error.captureStackTrace
+```
+
+##### prepareStackTrace()
+
+```ts
+static prepareStackTrace(err, stackTraces): any;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:137
 
 ###### Parameters
 
@@ -788,57 +934,11 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 Error.prepareStackTrace
 ```
 
-##### stackTraceLimit
-
-```ts
-static stackTraceLimit: number;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:100
-
-###### Inherited from
-
-```ts
-Error.stackTraceLimit
-```
-
-#### Methods
-
-##### captureStackTrace()
-
-```ts
-static captureStackTrace(targetObject, constructorOpt?): void;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:91
-
-Create .stack property on a target object
-
-###### Parameters
-
-###### targetObject
-
-`object`
-
-###### constructorOpt?
-
-`Function`
-
-###### Returns
-
-`void`
-
-###### Inherited from
-
-```ts
-Error.captureStackTrace
-```
-
 ***
 
 ### InvalidSignatureAlgorithmError
 
-Defined in: [packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts#L10)
+Defined in: [packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts#L10)
 
 Error class representing a specific error scenario where an invalid
 signature algorithm is provided.
@@ -858,7 +958,7 @@ algorithm that is not supported or recognized.
 new InvalidSignatureAlgorithmError(): InvalidSignatureAlgorithmError;
 ```
 
-Defined in: [packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts#L11)
+Defined in: [packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/InvalidSignatureAlgroithmError.ts#L11)
 
 ###### Returns
 
@@ -928,15 +1028,111 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 Error.stack
 ```
 
-##### prepareStackTrace()?
+##### stackTraceLimit
 
 ```ts
-static optional prepareStackTrace: (err, stackTraces) => any;
+static stackTraceLimit: number;
 ```
 
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:98
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:149
 
-Optional override for formatting stack traces
+The `Error.stackTraceLimit` property specifies the number of stack frames
+collected by a stack trace (whether generated by `new Error().stack` or
+`Error.captureStackTrace(obj)`).
+
+The default value is `10` but may be set to any valid JavaScript number. Changes
+will affect any stack trace captured _after_ the value has been changed.
+
+If set to a non-number value, or set to a negative number, stack traces will
+not capture any frames.
+
+###### Inherited from
+
+```ts
+Error.stackTraceLimit
+```
+
+#### Methods
+
+##### captureStackTrace()
+
+```ts
+static captureStackTrace(targetObject, constructorOpt?): void;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:133
+
+Creates a `.stack` property on `targetObject`, which when accessed returns
+a string representing the location in the code at which
+`Error.captureStackTrace()` was called.
+
+```js
+const myObject = {};
+Error.captureStackTrace(myObject);
+myObject.stack;  // Similar to `new Error().stack`
+```
+
+The first line of the trace will be prefixed with
+`${myObject.name}: ${myObject.message}`.
+
+The optional `constructorOpt` argument accepts a function. If given, all frames
+above `constructorOpt`, including `constructorOpt`, will be omitted from the
+generated stack trace.
+
+The `constructorOpt` argument is useful for hiding implementation
+details of error generation from the user. For instance:
+
+```js
+function a() {
+  b();
+}
+
+function b() {
+  c();
+}
+
+function c() {
+  // Create an error without stack trace to avoid calculating the stack trace twice.
+  const { stackTraceLimit } = Error;
+  Error.stackTraceLimit = 0;
+  const error = new Error();
+  Error.stackTraceLimit = stackTraceLimit;
+
+  // Capture the stack trace above function b
+  Error.captureStackTrace(error, b); // Neither function c, nor b is included in the stack trace
+  throw error;
+}
+
+a();
+```
+
+###### Parameters
+
+###### targetObject
+
+`object`
+
+###### constructorOpt?
+
+`Function`
+
+###### Returns
+
+`void`
+
+###### Inherited from
+
+```ts
+Error.captureStackTrace
+```
+
+##### prepareStackTrace()
+
+```ts
+static prepareStackTrace(err, stackTraces): any;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:137
 
 ###### Parameters
 
@@ -962,57 +1158,11 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 Error.prepareStackTrace
 ```
 
-##### stackTraceLimit
-
-```ts
-static stackTraceLimit: number;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:100
-
-###### Inherited from
-
-```ts
-Error.stackTraceLimit
-```
-
-#### Methods
-
-##### captureStackTrace()
-
-```ts
-static captureStackTrace(targetObject, constructorOpt?): void;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:91
-
-Create .stack property on a target object
-
-###### Parameters
-
-###### targetObject
-
-`object`
-
-###### constructorOpt?
-
-`Function`
-
-###### Returns
-
-`void`
-
-###### Inherited from
-
-```ts
-Error.captureStackTrace
-```
-
 ***
 
 ### MissingApiKeyError
 
-Defined in: [packages/auth/lib/errors/MissingApiKeyError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/MissingApiKeyError.ts#L10)
+Defined in: [packages/auth/lib/errors/MissingApiKeyError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/MissingApiKeyError.ts#L10)
 
 Error class representing a specific error scenario where an API key is
 missing in the request.
@@ -1032,7 +1182,7 @@ necessary API key for authentication.
 new MissingApiKeyError(): MissingApiKeyError;
 ```
 
-Defined in: [packages/auth/lib/errors/MissingApiKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/MissingApiKeyError.ts#L11)
+Defined in: [packages/auth/lib/errors/MissingApiKeyError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/MissingApiKeyError.ts#L11)
 
 ###### Returns
 
@@ -1102,15 +1252,111 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 Error.stack
 ```
 
-##### prepareStackTrace()?
+##### stackTraceLimit
 
 ```ts
-static optional prepareStackTrace: (err, stackTraces) => any;
+static stackTraceLimit: number;
 ```
 
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:98
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:149
 
-Optional override for formatting stack traces
+The `Error.stackTraceLimit` property specifies the number of stack frames
+collected by a stack trace (whether generated by `new Error().stack` or
+`Error.captureStackTrace(obj)`).
+
+The default value is `10` but may be set to any valid JavaScript number. Changes
+will affect any stack trace captured _after_ the value has been changed.
+
+If set to a non-number value, or set to a negative number, stack traces will
+not capture any frames.
+
+###### Inherited from
+
+```ts
+Error.stackTraceLimit
+```
+
+#### Methods
+
+##### captureStackTrace()
+
+```ts
+static captureStackTrace(targetObject, constructorOpt?): void;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:133
+
+Creates a `.stack` property on `targetObject`, which when accessed returns
+a string representing the location in the code at which
+`Error.captureStackTrace()` was called.
+
+```js
+const myObject = {};
+Error.captureStackTrace(myObject);
+myObject.stack;  // Similar to `new Error().stack`
+```
+
+The first line of the trace will be prefixed with
+`${myObject.name}: ${myObject.message}`.
+
+The optional `constructorOpt` argument accepts a function. If given, all frames
+above `constructorOpt`, including `constructorOpt`, will be omitted from the
+generated stack trace.
+
+The `constructorOpt` argument is useful for hiding implementation
+details of error generation from the user. For instance:
+
+```js
+function a() {
+  b();
+}
+
+function b() {
+  c();
+}
+
+function c() {
+  // Create an error without stack trace to avoid calculating the stack trace twice.
+  const { stackTraceLimit } = Error;
+  Error.stackTraceLimit = 0;
+  const error = new Error();
+  Error.stackTraceLimit = stackTraceLimit;
+
+  // Capture the stack trace above function b
+  Error.captureStackTrace(error, b); // Neither function c, nor b is included in the stack trace
+  throw error;
+}
+
+a();
+```
+
+###### Parameters
+
+###### targetObject
+
+`object`
+
+###### constructorOpt?
+
+`Function`
+
+###### Returns
+
+`void`
+
+###### Inherited from
+
+```ts
+Error.captureStackTrace
+```
+
+##### prepareStackTrace()
+
+```ts
+static prepareStackTrace(err, stackTraces): any;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:137
 
 ###### Parameters
 
@@ -1136,57 +1382,11 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 Error.prepareStackTrace
 ```
 
-##### stackTraceLimit
-
-```ts
-static stackTraceLimit: number;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:100
-
-###### Inherited from
-
-```ts
-Error.stackTraceLimit
-```
-
-#### Methods
-
-##### captureStackTrace()
-
-```ts
-static captureStackTrace(targetObject, constructorOpt?): void;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:91
-
-Create .stack property on a target object
-
-###### Parameters
-
-###### targetObject
-
-`object`
-
-###### constructorOpt?
-
-`Function`
-
-###### Returns
-
-`void`
-
-###### Inherited from
-
-```ts
-Error.captureStackTrace
-```
-
 ***
 
 ### MissingApiSecretError
 
-Defined in: [packages/auth/lib/errors/MissingApiSecretError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/MissingApiSecretError.ts#L10)
+Defined in: [packages/auth/lib/errors/MissingApiSecretError.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/MissingApiSecretError.ts#L10)
 
 Error class representing a specific error scenario where an API secret is
 missing in the request.
@@ -1206,7 +1406,7 @@ necessary API secret for authentication.
 new MissingApiSecretError(): MissingApiSecretError;
 ```
 
-Defined in: [packages/auth/lib/errors/MissingApiSecretError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/MissingApiSecretError.ts#L11)
+Defined in: [packages/auth/lib/errors/MissingApiSecretError.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/MissingApiSecretError.ts#L11)
 
 ###### Returns
 
@@ -1276,15 +1476,111 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 Error.stack
 ```
 
-##### prepareStackTrace()?
+##### stackTraceLimit
 
 ```ts
-static optional prepareStackTrace: (err, stackTraces) => any;
+static stackTraceLimit: number;
 ```
 
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:98
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:149
 
-Optional override for formatting stack traces
+The `Error.stackTraceLimit` property specifies the number of stack frames
+collected by a stack trace (whether generated by `new Error().stack` or
+`Error.captureStackTrace(obj)`).
+
+The default value is `10` but may be set to any valid JavaScript number. Changes
+will affect any stack trace captured _after_ the value has been changed.
+
+If set to a non-number value, or set to a negative number, stack traces will
+not capture any frames.
+
+###### Inherited from
+
+```ts
+Error.stackTraceLimit
+```
+
+#### Methods
+
+##### captureStackTrace()
+
+```ts
+static captureStackTrace(targetObject, constructorOpt?): void;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:133
+
+Creates a `.stack` property on `targetObject`, which when accessed returns
+a string representing the location in the code at which
+`Error.captureStackTrace()` was called.
+
+```js
+const myObject = {};
+Error.captureStackTrace(myObject);
+myObject.stack;  // Similar to `new Error().stack`
+```
+
+The first line of the trace will be prefixed with
+`${myObject.name}: ${myObject.message}`.
+
+The optional `constructorOpt` argument accepts a function. If given, all frames
+above `constructorOpt`, including `constructorOpt`, will be omitted from the
+generated stack trace.
+
+The `constructorOpt` argument is useful for hiding implementation
+details of error generation from the user. For instance:
+
+```js
+function a() {
+  b();
+}
+
+function b() {
+  c();
+}
+
+function c() {
+  // Create an error without stack trace to avoid calculating the stack trace twice.
+  const { stackTraceLimit } = Error;
+  Error.stackTraceLimit = 0;
+  const error = new Error();
+  Error.stackTraceLimit = stackTraceLimit;
+
+  // Capture the stack trace above function b
+  Error.captureStackTrace(error, b); // Neither function c, nor b is included in the stack trace
+  throw error;
+}
+
+a();
+```
+
+###### Parameters
+
+###### targetObject
+
+`object`
+
+###### constructorOpt?
+
+`Function`
+
+###### Returns
+
+`void`
+
+###### Inherited from
+
+```ts
+Error.captureStackTrace
+```
+
+##### prepareStackTrace()
+
+```ts
+static prepareStackTrace(err, stackTraces): any;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:137
 
 ###### Parameters
 
@@ -1310,57 +1606,11 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 Error.prepareStackTrace
 ```
 
-##### stackTraceLimit
-
-```ts
-static stackTraceLimit: number;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:100
-
-###### Inherited from
-
-```ts
-Error.stackTraceLimit
-```
-
-#### Methods
-
-##### captureStackTrace()
-
-```ts
-static captureStackTrace(targetObject, constructorOpt?): void;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:91
-
-Create .stack property on a target object
-
-###### Parameters
-
-###### targetObject
-
-`object`
-
-###### constructorOpt?
-
-`Function`
-
-###### Returns
-
-`void`
-
-###### Inherited from
-
-```ts
-Error.captureStackTrace
-```
-
 ***
 
 ### MissingSignatureError
 
-Defined in: [packages/auth/lib/errors/MissingSignatureError.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/MissingSignatureError.ts#L12)
+Defined in: [packages/auth/lib/errors/MissingSignatureError.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/MissingSignatureError.ts#L12)
 
 Error class representing a specific error scenario where a signature
 algorithm is expected but missing in the request.
@@ -1382,7 +1632,7 @@ Users should select a value from the AlgorithmTypes enum.
 new MissingSignatureError(): MissingSignatureError;
 ```
 
-Defined in: [packages/auth/lib/errors/MissingSignatureError.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/errors/MissingSignatureError.ts#L13)
+Defined in: [packages/auth/lib/errors/MissingSignatureError.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/errors/MissingSignatureError.ts#L13)
 
 ###### Returns
 
@@ -1452,15 +1702,111 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 Error.stack
 ```
 
-##### prepareStackTrace()?
+##### stackTraceLimit
 
 ```ts
-static optional prepareStackTrace: (err, stackTraces) => any;
+static stackTraceLimit: number;
 ```
 
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:98
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:149
 
-Optional override for formatting stack traces
+The `Error.stackTraceLimit` property specifies the number of stack frames
+collected by a stack trace (whether generated by `new Error().stack` or
+`Error.captureStackTrace(obj)`).
+
+The default value is `10` but may be set to any valid JavaScript number. Changes
+will affect any stack trace captured _after_ the value has been changed.
+
+If set to a non-number value, or set to a negative number, stack traces will
+not capture any frames.
+
+###### Inherited from
+
+```ts
+Error.stackTraceLimit
+```
+
+#### Methods
+
+##### captureStackTrace()
+
+```ts
+static captureStackTrace(targetObject, constructorOpt?): void;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:133
+
+Creates a `.stack` property on `targetObject`, which when accessed returns
+a string representing the location in the code at which
+`Error.captureStackTrace()` was called.
+
+```js
+const myObject = {};
+Error.captureStackTrace(myObject);
+myObject.stack;  // Similar to `new Error().stack`
+```
+
+The first line of the trace will be prefixed with
+`${myObject.name}: ${myObject.message}`.
+
+The optional `constructorOpt` argument accepts a function. If given, all frames
+above `constructorOpt`, including `constructorOpt`, will be omitted from the
+generated stack trace.
+
+The `constructorOpt` argument is useful for hiding implementation
+details of error generation from the user. For instance:
+
+```js
+function a() {
+  b();
+}
+
+function b() {
+  c();
+}
+
+function c() {
+  // Create an error without stack trace to avoid calculating the stack trace twice.
+  const { stackTraceLimit } = Error;
+  Error.stackTraceLimit = 0;
+  const error = new Error();
+  Error.stackTraceLimit = stackTraceLimit;
+
+  // Capture the stack trace above function b
+  Error.captureStackTrace(error, b); // Neither function c, nor b is included in the stack trace
+  throw error;
+}
+
+a();
+```
+
+###### Parameters
+
+###### targetObject
+
+`object`
+
+###### constructorOpt?
+
+`Function`
+
+###### Returns
+
+`void`
+
+###### Inherited from
+
+```ts
+Error.captureStackTrace
+```
+
+##### prepareStackTrace()
+
+```ts
+static prepareStackTrace(err, stackTraces): any;
+```
+
+Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:137
 
 ###### Parameters
 
@@ -1486,57 +1832,11 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 Error.prepareStackTrace
 ```
 
-##### stackTraceLimit
-
-```ts
-static stackTraceLimit: number;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:100
-
-###### Inherited from
-
-```ts
-Error.stackTraceLimit
-```
-
-#### Methods
-
-##### captureStackTrace()
-
-```ts
-static captureStackTrace(targetObject, constructorOpt?): void;
-```
-
-Defined in: packages/auth/node\_modules/@types/node/globals.d.ts:91
-
-Create .stack property on a target object
-
-###### Parameters
-
-###### targetObject
-
-`object`
-
-###### constructorOpt?
-
-`Function`
-
-###### Returns
-
-`void`
-
-###### Inherited from
-
-```ts
-Error.captureStackTrace
-```
-
 ## Interfaces
 
 ### AuthInterface
 
-Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/interfaces/AuthInterface.ts#L10)
+Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/interfaces/AuthInterface.ts#L10)
 
 Interface defining the methods for handling various authentication
 mechanisms and parameter generation.
@@ -1553,7 +1853,7 @@ mechanisms and parameter generation.
 optional apiKey: null | string;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L13)
+Defined in: [packages/auth/lib/types/AuthParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L13)
 
 The API key used to authenticate requests. It may be omitted if using JWT
 or signature authentication. This value can be found in your Vonage
@@ -1569,7 +1869,7 @@ Developer Dashboard.
 optional apiSecret: null | string;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L20)
+Defined in: [packages/auth/lib/types/AuthParams.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L20)
 
 The API secret used to authenticate requests. It may be omitted if using
 JWT or signature authentication. This value can be found in your Vonage
@@ -1585,7 +1885,7 @@ Developer Dashboard.
 optional applicationId: null | string;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L36)
+Defined in: [packages/auth/lib/types/AuthParams.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L36)
 
 The application ID used in conjunction with the private key for JWT
 authentication. It may be omitted if using API key/secret or signature
@@ -1601,7 +1901,7 @@ authentication. This value can be found in your Vonage Developer Dashboard.
 optional jwtOptions: GeneratorOptions;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L49)
+Defined in: [packages/auth/lib/types/AuthParams.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L49)
 
 Options for generating JWTs, including the JWT issuer (application ID)
 and subject (user ID).
@@ -1616,7 +1916,7 @@ and subject (user ID).
 optional privateKey: null | string | Buffer;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L29)
+Defined in: [packages/auth/lib/types/AuthParams.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L29)
 
 The private key used for JWT authentication. It can be provided as a string
 (read from a file) or as a Buffer (opened directly from a file). This key
@@ -1634,7 +1934,7 @@ authentication.
 optional signature: null | SignedHashParams;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L43)
+Defined in: [packages/auth/lib/types/AuthParams.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L43)
 
 An object containing parameters for signature authentication, including the
 secret and algorithm. It may be omitted if using API key/secret or JWT
@@ -1652,7 +1952,7 @@ authentication.
 createBasicHeader(): Promise<string>;
 ```
 
-Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/interfaces/AuthInterface.ts#L41)
+Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/interfaces/AuthInterface.ts#L41)
 
 Asynchronously generates a basic authentication header.
 
@@ -1669,7 +1969,7 @@ Asynchronously generates a basic authentication header.
 createBearerHeader(): Promise<string>;
 ```
 
-Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/interfaces/AuthInterface.ts#L49)
+Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/interfaces/AuthInterface.ts#L49)
 
 Asynchronously generates a bearer authentication header.
 
@@ -1686,7 +1986,7 @@ Asynchronously generates a bearer authentication header.
 createSignatureHash<T>(params): Promise<AuthSignedParams & T>;
 ```
 
-Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/interfaces/AuthInterface.ts#L33)
+Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/interfaces/AuthInterface.ts#L33)
 
 Asynchronously generates a signature hash for authentication,
 merging it with provided parameters.
@@ -1721,7 +2021,7 @@ Parameters to merge with the generated
 getQueryParams<T>(params?): Promise<AuthQueryParams & T>;
 ```
 
-Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/interfaces/AuthInterface.ts#L21)
+Defined in: [packages/auth/lib/interfaces/AuthInterface.ts:21](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/interfaces/AuthInterface.ts#L21)
 
 Asynchronously generates query parameters for authentication,
 optionally merging with provided parameters.
@@ -1758,7 +2058,7 @@ Additional parameters to merge with the
 type AuthParams = object;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L7)
+Defined in: [packages/auth/lib/types/AuthParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L7)
 
 Represents the authentication parameters required for API requests.
 
@@ -1774,7 +2074,7 @@ Represents the authentication parameters required for API requests.
 optional apiKey: string | null;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L13)
+Defined in: [packages/auth/lib/types/AuthParams.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L13)
 
 The API key used to authenticate requests. It may be omitted if using JWT
 or signature authentication. This value can be found in your Vonage
@@ -1786,7 +2086,7 @@ Developer Dashboard.
 optional apiSecret: string | null;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L20)
+Defined in: [packages/auth/lib/types/AuthParams.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L20)
 
 The API secret used to authenticate requests. It may be omitted if using
 JWT or signature authentication. This value can be found in your Vonage
@@ -1798,7 +2098,7 @@ Developer Dashboard.
 optional applicationId: string | null;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L36)
+Defined in: [packages/auth/lib/types/AuthParams.ts:36](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L36)
 
 The application ID used in conjunction with the private key for JWT
 authentication. It may be omitted if using API key/secret or signature
@@ -1810,7 +2110,7 @@ authentication. This value can be found in your Vonage Developer Dashboard.
 optional jwtOptions: GeneratorOptions;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L49)
+Defined in: [packages/auth/lib/types/AuthParams.ts:49](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L49)
 
 Options for generating JWTs, including the JWT issuer (application ID)
 and subject (user ID).
@@ -1821,7 +2121,7 @@ and subject (user ID).
 optional privateKey: string | Buffer | null;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L29)
+Defined in: [packages/auth/lib/types/AuthParams.ts:29](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L29)
 
 The private key used for JWT authentication. It can be provided as a string
 (read from a file) or as a Buffer (opened directly from a file). This key
@@ -1835,7 +2135,7 @@ authentication.
 optional signature: SignedHashParams | null;
 ```
 
-Defined in: [packages/auth/lib/types/AuthParams.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthParams.ts#L43)
+Defined in: [packages/auth/lib/types/AuthParams.ts:43](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthParams.ts#L43)
 
 An object containing parameters for signature authentication, including the
 secret and algorithm. It may be omitted if using API key/secret or JWT
@@ -1849,7 +2149,7 @@ authentication.
 type AuthQueryParams = object;
 ```
 
-Defined in: [packages/auth/lib/types/AuthQueryParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthQueryParams.ts#L9)
+Defined in: [packages/auth/lib/types/AuthQueryParams.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthQueryParams.ts#L9)
 
 Represents the query parameters used for API request authentication.
 
@@ -1868,7 +2168,7 @@ This method of authentication, using API credentials in query
 api_key: string;
 ```
 
-Defined in: [packages/auth/lib/types/AuthQueryParams.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthQueryParams.ts#L14)
+Defined in: [packages/auth/lib/types/AuthQueryParams.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthQueryParams.ts#L14)
 
 The API key used to authenticate requests. This value can be found in your
 Vonage Developer Dashboard.
@@ -1879,7 +2179,7 @@ Vonage Developer Dashboard.
 api_secret: string;
 ```
 
-Defined in: [packages/auth/lib/types/AuthQueryParams.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthQueryParams.ts#L20)
+Defined in: [packages/auth/lib/types/AuthQueryParams.ts:20](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthQueryParams.ts#L20)
 
 The API secret used to authenticate requests. This value can also be found
 in your Vonage Developer Dashboard.
@@ -1892,7 +2192,7 @@ in your Vonage Developer Dashboard.
 type AuthSignedParams = object;
 ```
 
-Defined in: [packages/auth/lib/types/AuthSignedParams.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthSignedParams.ts#L12)
+Defined in: [packages/auth/lib/types/AuthSignedParams.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthSignedParams.ts#L12)
 
 Represents the parameters used for HMAC signature-based API request
 authentication.
@@ -1912,7 +2212,7 @@ https://developer.vonage.com/en/getting-started/concepts/signing-messages
 api_key: string;
 ```
 
-Defined in: [packages/auth/lib/types/AuthSignedParams.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthSignedParams.ts#L17)
+Defined in: [packages/auth/lib/types/AuthSignedParams.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthSignedParams.ts#L17)
 
 The API key used to authenticate requests. This value can be found in
 your Vonage Developer Dashboard.
@@ -1923,7 +2223,7 @@ your Vonage Developer Dashboard.
 optional sig: string;
 ```
 
-Defined in: [packages/auth/lib/types/AuthSignedParams.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthSignedParams.ts#L24)
+Defined in: [packages/auth/lib/types/AuthSignedParams.ts:24](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthSignedParams.ts#L24)
 
 The generated signature, used to verify the authenticity of the request.
 It's typically generated by hashing the request parameters with a
@@ -1935,7 +2235,7 @@ secret key.
 optional timestamp: string;
 ```
 
-Defined in: [packages/auth/lib/types/AuthSignedParams.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/AuthSignedParams.ts#L30)
+Defined in: [packages/auth/lib/types/AuthSignedParams.ts:30](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/AuthSignedParams.ts#L30)
 
 The UNIX timestamp when the request is made. Utilized to prevent replay
 attacks by making each signature unique to a specific time window.
@@ -1948,7 +2248,7 @@ attacks by making each signature unique to a specific time window.
 type SignedHashParams = object;
 ```
 
-Defined in: [packages/auth/lib/types/SignedHashParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/SignedHashParams.ts#L7)
+Defined in: [packages/auth/lib/types/SignedHashParams.ts:7](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/SignedHashParams.ts#L7)
 
 Represents the parameters required for generating a signed hash.
 
@@ -1960,7 +2260,7 @@ Represents the parameters required for generating a signed hash.
 algorithm: AlgorithmTypes;
 ```
 
-Defined in: [packages/auth/lib/types/SignedHashParams.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/SignedHashParams.ts#L18)
+Defined in: [packages/auth/lib/types/SignedHashParams.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/SignedHashParams.ts#L18)
 
 Specifies the algorithm type used for signing the hash. Utilizes the
 algorithm types defined in the `AlgorithmTypes` enum.
@@ -1971,7 +2271,7 @@ algorithm types defined in the `AlgorithmTypes` enum.
 secret: string;
 ```
 
-Defined in: [packages/auth/lib/types/SignedHashParams.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/auth/lib/types/SignedHashParams.ts#L12)
+Defined in: [packages/auth/lib/types/SignedHashParams.ts:12](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/auth/lib/types/SignedHashParams.ts#L12)
 
 The secret key used to sign the hash, ensuring the integrity and
 authenticity of the message. It should be kept private and secure.

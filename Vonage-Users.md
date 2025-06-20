@@ -80,7 +80,7 @@ npm run test
 
 ### SortOrder
 
-Defined in: [users/lib/enums/userSort.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/enums/userSort.ts#L4)
+Defined in: [users/lib/enums/userSort.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/enums/userSort.ts#L4)
 
 Enum representing the sorting order.
 
@@ -88,14 +88,14 @@ Enum representing the sorting order.
 
 | Enumeration Member | Value | Description | Defined in |
 | ------ | ------ | ------ | ------ |
-| <a id="asc"></a> `ASC` | `"ASC"` | Ascending order. | [users/lib/enums/userSort.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/enums/userSort.ts#L8) |
-| <a id="desc"></a> `DESC` | `"DESC"` | Descending order. | [users/lib/enums/userSort.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/enums/userSort.ts#L13) |
+| <a id="asc"></a> `ASC` | `"ASC"` | Ascending order. | [users/lib/enums/userSort.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/enums/userSort.ts#L8) |
+| <a id="desc"></a> `DESC` | `"DESC"` | Descending order. | [users/lib/enums/userSort.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/enums/userSort.ts#L13) |
 
 ## Classes
 
 ### Users
 
-Defined in: [users/lib/user.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/user.ts#L93)
+Defined in: [users/lib/user.ts:93](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/user.ts#L93)
 
 The `Users` class provides methods for managing user data through API requests.
 
@@ -163,7 +163,7 @@ The authentication instance responsible for generating authentication headers an
 protected authType: AuthenticationType = AuthenticationType.JWT;
 ```
 
-Defined in: [users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/user.ts#L94)
+Defined in: [users/lib/user.ts:94](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/user.ts#L94)
 
 The type of authentication used for the client's requests.
 
@@ -385,7 +385,7 @@ The request options to which authentication needs to be added.
 createUser(user): Promise<UserType>;
 ```
 
-Defined in: [users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/user.ts#L152)
+Defined in: [users/lib/user.ts:152](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/user.ts#L152)
 
 Creates a new user with the provided user data.
 
@@ -413,7 +413,7 @@ If there is an issue with the request or response.
 deleteUser(userId): Promise<void>;
 ```
 
-Defined in: [users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/user.ts#L199)
+Defined in: [users/lib/user.ts:199](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/user.ts#L199)
 
 Deletes the user with the specified user ID.
 
@@ -457,7 +457,7 @@ Defined in: server-client/dist/lib/client.d.ts:36
 getUser(userId): Promise<UserType>;
 ```
 
-Defined in: [users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/user.ts#L168)
+Defined in: [users/lib/user.ts:168](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/user.ts#L168)
 
 Retrieves user information for the specified user ID.
 
@@ -485,7 +485,7 @@ If there is an issue with the request or response, or if the user with the speci
 getUserPage(params?): Promise<UserPageResponse>;
 ```
 
-Defined in: [users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/user.ts#L134)
+Defined in: [users/lib/user.ts:134](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/user.ts#L134)
 
 Retrieves a page of users based on the provided parameters, such as pagination and filtering.
 
@@ -513,7 +513,7 @@ If there is an issue with the request or response.
 listAllUsers(params): AsyncGenerator<UserType, void & UserType, undefined>;
 ```
 
-Defined in: [users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/user.ts#L102)
+Defined in: [users/lib/user.ts:102](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/user.ts#L102)
 
 Retrieves a list of users, optionally paginated, based on the provided parameters.
 
@@ -942,7 +942,7 @@ Optional payload to be sent as the body of the request, JSON-encoded.
 updateUser(user): Promise<UserType>;
 ```
 
-Defined in: [users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/user.ts#L183)
+Defined in: [users/lib/user.ts:183](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/user.ts#L183)
 
 Updates the user information for the specified user.
 
@@ -972,7 +972,7 @@ If there is an issue with the request or response, or if the user with the speci
 type MessengerChannel = object;
 ```
 
-Defined in: [users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/messengerChannel.ts#L4)
+Defined in: [users/lib/types/messengerChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/messengerChannel.ts#L4)
 
 Represents a Messenger channel with an ID.
 
@@ -984,7 +984,7 @@ Represents a Messenger channel with an ID.
 id: string;
 ```
 
-Defined in: [users/lib/types/messengerChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/messengerChannel.ts#L8)
+Defined in: [users/lib/types/messengerChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/messengerChannel.ts#L8)
 
 The unique ID associated with the Messenger channel.
 
@@ -996,7 +996,7 @@ The unique ID associated with the Messenger channel.
 type MmsChannel = object;
 ```
 
-Defined in: [users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/mmsChannel.ts#L4)
+Defined in: [users/lib/types/mmsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/mmsChannel.ts#L4)
 
 Represents an MMS (Multimedia Messaging Service) channel with a phone number.
 
@@ -1008,7 +1008,7 @@ Represents an MMS (Multimedia Messaging Service) channel with a phone number.
 number: string;
 ```
 
-Defined in: [users/lib/types/mmsChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/mmsChannel.ts#L8)
+Defined in: [users/lib/types/mmsChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/mmsChannel.ts#L8)
 
 The phone number associated with the MMS channel.
 
@@ -1020,7 +1020,7 @@ The phone number associated with the MMS channel.
 type PstnChannel = object;
 ```
 
-Defined in: [users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/pstnChannel.ts#L4)
+Defined in: [users/lib/types/pstnChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/pstnChannel.ts#L4)
 
 Represents a PSTN (Public Switched Telephone Network) channel with a phone number.
 
@@ -1032,7 +1032,7 @@ Represents a PSTN (Public Switched Telephone Network) channel with a phone numbe
 number: number;
 ```
 
-Defined in: [users/lib/types/pstnChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/pstnChannel.ts#L8)
+Defined in: [users/lib/types/pstnChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/pstnChannel.ts#L8)
 
 The phone number associated with the PSTN channel.
 
@@ -1044,7 +1044,7 @@ The phone number associated with the PSTN channel.
 type SipChannel = object;
 ```
 
-Defined in: [users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/sipChannel.ts#L4)
+Defined in: [users/lib/types/sipChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/sipChannel.ts#L4)
 
 Represents a SIP (Session Initiation Protocol) channel with the URI, username, and password.
 
@@ -1056,7 +1056,7 @@ Represents a SIP (Session Initiation Protocol) channel with the URI, username, a
 password: string;
 ```
 
-Defined in: [users/lib/types/sipChannel.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/sipChannel.ts#L18)
+Defined in: [users/lib/types/sipChannel.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/sipChannel.ts#L18)
 
 The password for authentication with the SIP channel.
 
@@ -1066,7 +1066,7 @@ The password for authentication with the SIP channel.
 uri: string;
 ```
 
-Defined in: [users/lib/types/sipChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/sipChannel.ts#L8)
+Defined in: [users/lib/types/sipChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/sipChannel.ts#L8)
 
 The SIP URI associated with the channel.
 
@@ -1076,7 +1076,7 @@ The SIP URI associated with the channel.
 username: string;
 ```
 
-Defined in: [users/lib/types/sipChannel.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/sipChannel.ts#L13)
+Defined in: [users/lib/types/sipChannel.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/sipChannel.ts#L13)
 
 The username for authentication with the SIP channel.
 
@@ -1088,7 +1088,7 @@ The username for authentication with the SIP channel.
 type SmsChannel = object;
 ```
 
-Defined in: [users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/smsChannel.ts#L4)
+Defined in: [users/lib/types/smsChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/smsChannel.ts#L4)
 
 Represents an SMS (Short Message Service) channel with a phone number.
 
@@ -1100,7 +1100,7 @@ Represents an SMS (Short Message Service) channel with a phone number.
 number: string;
 ```
 
-Defined in: [users/lib/types/smsChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/smsChannel.ts#L8)
+Defined in: [users/lib/types/smsChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/smsChannel.ts#L8)
 
 The phone number associated with the SMS channel.
 
@@ -1112,7 +1112,7 @@ The phone number associated with the SMS channel.
 type UserChannelsRequest = object & Omit<Pick<UserType, "channels">, "websocket">;
 ```
 
-Defined in: [users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/requests/userRequest.ts#L27)
+Defined in: [users/lib/types/requests/userRequest.ts:27](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/requests/userRequest.ts#L27)
 
 Represents a request to create or update a user's channels.
 
@@ -1139,7 +1139,7 @@ pure response before the client will transform the keys into `camelCase`.
 type UserListParameters = object;
 ```
 
-Defined in: [users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/parameters/userListParameters.ts#L6)
+Defined in: [users/lib/types/parameters/userListParameters.ts:6](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/parameters/userListParameters.ts#L6)
 
 Parameters for listing users.
 
@@ -1151,7 +1151,7 @@ Parameters for listing users.
 optional cursor: string;
 ```
 
-Defined in: [users/lib/types/parameters/userListParameters.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/parameters/userListParameters.ts#L23)
+Defined in: [users/lib/types/parameters/userListParameters.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/parameters/userListParameters.ts#L23)
 
 The cursor to start returning results from. You are not expected to provide this manually,
 but to follow the URL provided in _links.next.href or _links.prev.href in the response which contains a cursor
@@ -1163,7 +1163,7 @@ value.
 optional name: string;
 ```
 
-Defined in: [users/lib/types/parameters/userListParameters.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/parameters/userListParameters.ts#L28)
+Defined in: [users/lib/types/parameters/userListParameters.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/parameters/userListParameters.ts#L28)
 
 Unique name for a user. Example: 'my_user_name'.
 
@@ -1173,7 +1173,7 @@ Unique name for a user. Example: 'my_user_name'.
 optional order: SortOrder;
 ```
 
-Defined in: [users/lib/types/parameters/userListParameters.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/parameters/userListParameters.ts#L16)
+Defined in: [users/lib/types/parameters/userListParameters.ts:16](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/parameters/userListParameters.ts#L16)
 
 The sorting order for the records. Must be one of: 'ASC' (Ascending) or 'DESC' (Descending).
 
@@ -1183,7 +1183,7 @@ The sorting order for the records. Must be one of: 'ASC' (Ascending) or 'DESC' (
 optional pageSize: number;
 ```
 
-Defined in: [users/lib/types/parameters/userListParameters.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/parameters/userListParameters.ts#L11)
+Defined in: [users/lib/types/parameters/userListParameters.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/parameters/userListParameters.ts#L11)
 
 The number of records to return in the response. Minimum: 1, Maximum: 100, Default: 10.
 Example: 10
@@ -1196,7 +1196,7 @@ Example: 10
 type UserPageResponse = object & APILinks;
 ```
 
-Defined in: [users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/responses/userPageResponse.ts#L11)
+Defined in: [users/lib/types/responses/userPageResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/responses/userPageResponse.ts#L11)
 
 Represents a page response containing a list of users.
 
@@ -1237,7 +1237,7 @@ pure response before the client will transform the keys into `camelCase`.
 type UserPropertiesRequest = object;
 ```
 
-Defined in: [users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/requests/userRequest.ts#L11)
+Defined in: [users/lib/types/requests/userRequest.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/requests/userRequest.ts#L11)
 
 Represents a request to create or update a user's properties.
 
@@ -1254,7 +1254,7 @@ pure response before the client will transform the keys into `camelCase`.
 custom_data: Record<string, string>;
 ```
 
-Defined in: [users/lib/types/requests/userRequest.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/requests/userRequest.ts#L17)
+Defined in: [users/lib/types/requests/userRequest.ts:17](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/requests/userRequest.ts#L17)
 
 Custom key-value pairs associated with the user.
 
@@ -1270,7 +1270,7 @@ Data here will not have their properties transformed
 type UserRequest = object & Omit<UserType, "imageUrl" | "properties">;
 ```
 
-Defined in: [users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/requests/userRequest.ts#L41)
+Defined in: [users/lib/types/requests/userRequest.ts:41](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/requests/userRequest.ts#L41)
 
 Represents a request to create or update a user.
 
@@ -1313,7 +1313,7 @@ pure response before the client will transform the keys into `camelCase`.
 type UserResponse = UserRequest & APILinks;
 ```
 
-Defined in: [users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/responses/userResponse.ts#L11)
+Defined in: [users/lib/types/responses/userResponse.ts:11](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/responses/userResponse.ts#L11)
 
 Represents a response containing user information.
 
@@ -1330,7 +1330,7 @@ pure response before the client will transform the keys into `camelCase`.
 type UserType = object;
 ```
 
-Defined in: [users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/userType.ts#L14)
+Defined in: [users/lib/types/userType.ts:14](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/userType.ts#L14)
 
 Represents a user with various properties and communication channels.
 
@@ -1342,7 +1342,7 @@ Represents a user with various properties and communication channels.
 optional channels: object;
 ```
 
-Defined in: [users/lib/types/userType.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/userType.ts#L48)
+Defined in: [users/lib/types/userType.ts:48](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/userType.ts#L48)
 
 Communication channels associated with the user.
 
@@ -1424,7 +1424,7 @@ WhatsApp channels.
 optional displayName: string;
 ```
 
-Defined in: [users/lib/types/userType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/userType.ts#L28)
+Defined in: [users/lib/types/userType.ts:28](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/userType.ts#L28)
 
 The display name of the user.
 
@@ -1434,7 +1434,7 @@ The display name of the user.
 optional id: string;
 ```
 
-Defined in: [users/lib/types/userType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/userType.ts#L18)
+Defined in: [users/lib/types/userType.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/userType.ts#L18)
 
 The unique ID associated with the user.
 
@@ -1444,7 +1444,7 @@ The unique ID associated with the user.
 optional imageUrl: string;
 ```
 
-Defined in: [users/lib/types/userType.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/userType.ts#L33)
+Defined in: [users/lib/types/userType.ts:33](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/userType.ts#L33)
 
 The URL of the user's image.
 
@@ -1454,7 +1454,7 @@ The URL of the user's image.
 optional name: string;
 ```
 
-Defined in: [users/lib/types/userType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/userType.ts#L23)
+Defined in: [users/lib/types/userType.ts:23](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/userType.ts#L23)
 
 The name of the user.
 
@@ -1464,7 +1464,7 @@ The name of the user.
 optional properties: object;
 ```
 
-Defined in: [users/lib/types/userType.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/userType.ts#L38)
+Defined in: [users/lib/types/userType.ts:38](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/userType.ts#L38)
 
 Custom data associated with the user.
 
@@ -1484,7 +1484,7 @@ Custom key-value pairs for user data.
 type VbcChannel = object;
 ```
 
-Defined in: [users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/vbcChannel.ts#L4)
+Defined in: [users/lib/types/vbcChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/vbcChannel.ts#L4)
 
 Represents a VBC (Voice Business Communication) channel with an extension.
 
@@ -1496,7 +1496,7 @@ Represents a VBC (Voice Business Communication) channel with an extension.
 extension: string;
 ```
 
-Defined in: [users/lib/types/vbcChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/vbcChannel.ts#L8)
+Defined in: [users/lib/types/vbcChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/vbcChannel.ts#L8)
 
 The extension associated with the VBC channel.
 
@@ -1508,7 +1508,7 @@ The extension associated with the VBC channel.
 type ViberChannel = object;
 ```
 
-Defined in: [users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/viberChannel.ts#L4)
+Defined in: [users/lib/types/viberChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/viberChannel.ts#L4)
 
 Represents a Viber channel with a phone number.
 
@@ -1520,7 +1520,7 @@ Represents a Viber channel with a phone number.
 number: string;
 ```
 
-Defined in: [users/lib/types/viberChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/viberChannel.ts#L8)
+Defined in: [users/lib/types/viberChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/viberChannel.ts#L8)
 
 The phone number associated with the Viber channel.
 
@@ -1532,7 +1532,7 @@ The phone number associated with the Viber channel.
 type WebsocketChannel = object;
 ```
 
-Defined in: [users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/websocketChannel.ts#L4)
+Defined in: [users/lib/types/websocketChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/websocketChannel.ts#L4)
 
 Represents a WebSocket channel configuration.
 
@@ -1544,7 +1544,7 @@ Represents a WebSocket channel configuration.
 optional contentType: string;
 ```
 
-Defined in: [users/lib/types/websocketChannel.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/websocketChannel.ts#L13)
+Defined in: [users/lib/types/websocketChannel.ts:13](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/websocketChannel.ts#L13)
 
 Optional content type for WebSocket channel data.
 
@@ -1554,7 +1554,7 @@ Optional content type for WebSocket channel data.
 optional headers: Record<string, string>;
 ```
 
-Defined in: [users/lib/types/websocketChannel.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/websocketChannel.ts#L18)
+Defined in: [users/lib/types/websocketChannel.ts:18](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/websocketChannel.ts#L18)
 
 Optional headers for WebSocket channel configuration.
 
@@ -1564,7 +1564,7 @@ Optional headers for WebSocket channel configuration.
 uri: string;
 ```
 
-Defined in: [users/lib/types/websocketChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/websocketChannel.ts#L8)
+Defined in: [users/lib/types/websocketChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/websocketChannel.ts#L8)
 
 The WebSocket URI for the channel.
 
@@ -1576,7 +1576,7 @@ The WebSocket URI for the channel.
 type WebSocketChannelRequest = object & Omit<WebsocketChannel, "contentType">;
 ```
 
-Defined in: [users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
+Defined in: [users/lib/types/requests/websocketChannelRequest.ts:10](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/requests/websocketChannelRequest.ts#L10)
 
 Represents a request to create or update a WebSocket channel.
 
@@ -1603,7 +1603,7 @@ pure response before the client will transform the keys into `camelCase`.
 type WebSocketChannelResponse = object & Omit<WebsocketChannel, "contentType">;
 ```
 
-Defined in: [users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
+Defined in: [users/lib/types/responses/websocketChannelResponse.ts:9](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/responses/websocketChannelResponse.ts#L9)
 
 Represents a response containing WebSocket channel information.
 
@@ -1630,7 +1630,7 @@ pure response before the client will transform the keys into `camelCase`.
 type WhatsappChannel = object;
 ```
 
-Defined in: [users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/whatsappChannel.ts#L4)
+Defined in: [users/lib/types/whatsappChannel.ts:4](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/whatsappChannel.ts#L4)
 
 Represents a WhatsApp channel with a phone number.
 
@@ -1642,6 +1642,6 @@ Represents a WhatsApp channel with a phone number.
 number: string;
 ```
 
-Defined in: [users/lib/types/whatsappChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/378a21e2e82a097bdcca1d171f44261ba84e3ff0/packages/users/lib/types/whatsappChannel.ts#L8)
+Defined in: [users/lib/types/whatsappChannel.ts:8](https://github.com/Vonage/vonage-node-sdk/blob/dac7a7c025f96746b6d9ddd78a9a20dc98a19346/packages/users/lib/types/whatsappChannel.ts#L8)
 
 The phone number associated with the WhatsApp channel.
